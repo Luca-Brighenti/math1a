@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { format, resolveConfig } from "prettier";
 import { A1_AUTHORED_OVERLAYS } from "./content_overlays/a1.mjs";
 import { A2_AUTHORED_OVERLAYS } from "./content_overlays/a2.mjs";
+import { A3_AUTHORED_OVERLAYS } from "./content_overlays/a3.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -926,6 +927,724 @@ const A2_QUESTION_SCENARIOS = {
       })
   ]
 };
+const A3_QUESTION_SCENARIOS = {
+  "A3.1": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\mathbb{C}"],
+        promptLatex:
+          "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}",
+        promptMarkdown:
+          "Type the smallest usual number system that must contain $2+3i$.",
+        solutionLatex: "\\mathbb{C}",
+        solutionMarkdown:
+          "$2+3i$ has non-zero imaginary part, so it is a complex non-real number."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "x^2+1=0",
+        promptMarkdown: "How many complex roots does $x^2+1=0$ have? Enter the count.",
+        solutionLatex: "2",
+        solutionMarkdown: "The roots are $i$ and $-i$, so there are 2 complex roots."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Complex numbers extend the real numbers so equations such as $x^2+1=0$ have solutions.",
+        distractors: [
+          "Complex numbers remove real numbers from the number system.",
+          "Complex numbers are used only for plotting and not for algebra."
+        ],
+        promptLatex: "i^2=-1",
+        promptMarkdown: "Choose the correct reason for introducing complex numbers.",
+        solutionLatex: "i^2=-1",
+        solutionMarkdown:
+          "The imaginary unit gives solutions to equations that have no real solution."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["i,-i", "-i,i"],
+        promptLatex: "x^2=-1",
+        promptMarkdown:
+          "Type the two complex solutions of $x^2=-1$, separated by a comma.",
+        solutionLatex: "i,-i",
+        solutionMarkdown: "By definition $i^2=-1$, and $(-i)^2=-1$ as well."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["a+0i"],
+        promptLatex: "a\\in\\mathbb{R}",
+        promptMarkdown: "Type a real number $a$ as a complex number in $a+bi$ form.",
+        solutionLatex: "a+0i",
+        solutionMarkdown: "Every real number is complex with imaginary coefficient 0."
+      })
+  ],
+  "A3.2": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["2+2i"],
+        promptLatex: "3i^2-2i^3+5",
+        promptMarkdown: "Simplify $3i^2-2i^3+5$ in standard form.",
+        solutionLatex: "2+2i",
+        solutionMarkdown: "Use $i^2=-1$ and $i^3=-i$: $3(-1)-2(-i)+5=2+2i$."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 7,
+        promptLatex: "\\operatorname{Im}(-4+7i)",
+        promptMarkdown: "Enter $\\operatorname{Im}(-4+7i)$.",
+        solutionLatex: "7",
+        solutionMarkdown: "The imaginary part is the coefficient of $i$, so it is 7."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown: "The imaginary part of $a+bi$ is $b$.",
+        distractors: [
+          "The imaginary part of $a+bi$ is $bi$.",
+          "The imaginary part of $a+bi$ is $a$."
+        ],
+        promptLatex: "z=a+bi",
+        promptMarkdown: "Choose the correct definition of imaginary part.",
+        solutionLatex: "\\operatorname{Im}(a+bi)=b",
+        solutionMarkdown:
+          "The imaginary part is a real coefficient, not the whole imaginary term."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "i^{37}",
+        promptMarkdown:
+          "Reduce the exponent of $i^{37}$ modulo 4. Enter the remainder.",
+        solutionLatex: "1",
+        solutionMarkdown: "Since $37=4\\cdot9+1$, $i^{37}=i^1=i$."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["-i"],
+        promptLatex: "i^{27}",
+        promptMarkdown: "Simplify $i^{27}$.",
+        solutionLatex: "-i",
+        solutionMarkdown: "Since $27\\equiv3\\pmod4$, $i^{27}=i^3=-i$."
+      })
+  ],
+  "A3.3": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["14-5i"],
+        promptLatex: "(2+3i)(1-4i)",
+        promptMarkdown: "Compute $(2+3i)(1-4i)$ in standard form.",
+        solutionLatex: "14-5i",
+        solutionMarkdown: "Expand and use $i^2=-1$: $2-8i+3i-12i^2=14-5i$."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\frac{1}{2}+\\frac{5}{2}i"],
+        promptLatex: "\\frac{3+2i}{1-i}",
+        promptMarkdown: "Write $\\frac{3+2i}{1-i}$ in standard form.",
+        solutionLatex: "\\frac{1}{2}+\\frac{5}{2}i",
+        solutionMarkdown:
+          "Multiply by $1+i$ over $1+i$ to get $\\frac{1+5i}{2}=\\frac12+\\frac52 i$."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "To divide by $a+bi$, multiply numerator and denominator by $a-bi$.",
+        distractors: [
+          "To divide by $a+bi$, multiply numerator and denominator by $a+bi$.",
+          "To divide complex numbers, divide real parts and imaginary parts separately."
+        ],
+        promptLatex: "\\overline{a+bi}=a-bi",
+        promptMarkdown: "Choose the correct complex-division move.",
+        solutionLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
+        solutionMarkdown: "The conjugate makes the denominator real."
+      }),
+    (entry) =>
+      a3Step({
+        entry,
+        promptLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
+        promptMarkdown: "Fill the multiplication formula for complex numbers.",
+        steps: [
+          {
+            acceptedLatex: ["ac-bd"],
+            hintMarkdown: "Use $i^2=-1$ for the real part.",
+            promptMarkdown: "Real part of $(a+bi)(c+di)$."
+          },
+          {
+            acceptedLatex: ["ad+bc"],
+            hintMarkdown: "Collect the coefficient of $i$.",
+            promptMarkdown: "Imaginary coefficient of $(a+bi)(c+di)$."
+          }
+        ],
+        solutionLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
+        solutionMarkdown:
+          "Expand, replace $i^2$ by $-1$, then collect real and imaginary terms."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["4+2i"],
+        promptLatex: "(1+5i)+(3-3i)",
+        promptMarkdown: "Compute $(1+5i)+(3-3i)$.",
+        solutionLatex: "4+2i",
+        solutionMarkdown: "Add real parts and imaginary coefficients separately."
+      })
+  ],
+  "A3.4": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["3+4i"],
+        promptLatex: "\\overline{3-4i}",
+        promptMarkdown: "Find $\\overline{3-4i}$.",
+        solutionLatex: "3+4i",
+        solutionMarkdown: "Conjugation changes the sign of the imaginary part."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 25,
+        promptLatex: "(3-4i)(3+4i)",
+        promptMarkdown: "Compute $(3-4i)(3+4i)$.",
+        solutionLatex: "25",
+        solutionMarkdown: "This is $3^2+4^2=25$."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Two complex numbers are equal exactly when their real parts and imaginary parts match.",
+        distractors: [
+          "Two complex numbers are equal when their moduli match.",
+          "Two complex numbers are equal when their imaginary parts match only."
+        ],
+        promptLatex: "a+bi=c+di",
+        promptMarkdown: "Choose the correct complex equality test.",
+        solutionLatex: "a=c\\text{ and }b=d",
+        solutionMarkdown: "Equality in standard form is component equality."
+      }),
+    (entry) =>
+      a3Step({
+        entry,
+        promptLatex: "z+\\overline{z}=2\\operatorname{Re}(z)",
+        promptMarkdown: "Fill the real-part identity for $z=a+bi$.",
+        steps: [
+          {
+            acceptedLatex: ["a-bi"],
+            hintMarkdown: "Conjugation changes the sign on $bi$.",
+            promptMarkdown: "Conjugate of $a+bi$."
+          },
+          {
+            acceptedLatex: ["2a"],
+            hintMarkdown: "Add $a+bi$ and $a-bi$.",
+            promptMarkdown: "Value of $z+\\overline{z}$."
+          }
+        ],
+        solutionLatex: "z+\\overline{z}=2a=2\\operatorname{Re}(z)",
+        solutionMarkdown: "The imaginary parts cancel, leaving twice the real part."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 3,
+        promptLatex: "z+\\overline{z}=6",
+        promptMarkdown: "If $z+\\overline{z}=6$, enter $\\operatorname{Re}(z)$.",
+        solutionLatex: "3",
+        solutionMarkdown:
+          "Since $z+\\overline{z}=2\\operatorname{Re}(z)$, the real part is 3."
+      })
+  ],
+  "A3.5": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["(-2,3)"],
+        promptLatex: "-2+3i",
+        promptMarkdown: "Type the Argand point for $-2+3i$ as an ordered pair.",
+        solutionLatex: "(-2,3)",
+        solutionMarkdown:
+          "The Argand point is $(\\operatorname{Re}z,\\operatorname{Im}z)=(-2,3)$."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["-1+2i"],
+        promptLatex: "i(2+i)",
+        promptMarkdown: "Compute $i(2+i)$.",
+        solutionLatex: "-1+2i",
+        solutionMarkdown: "$i(2+i)=2i+i^2=-1+2i$, a $90^\\circ$ rotation of $(2,1)$."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Conjugation reflects a point in the real axis on the Argand diagram.",
+        distractors: [
+          "Conjugation reflects a point in the imaginary axis.",
+          "Conjugation rotates every point by $90^\\circ$."
+        ],
+        promptLatex: "\\overline{a+bi}=a-bi",
+        promptMarkdown: "Choose the Argand-diagram meaning of conjugation.",
+        solutionLatex: "(a,b)\\mapsto(a,-b)",
+        solutionMarkdown:
+          "The real coordinate stays fixed and the imaginary coordinate changes sign."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 5,
+        promptLatex: "|3+4i|",
+        promptMarkdown: "Enter the distance of $3+4i$ from the origin.",
+        solutionLatex: "5",
+        solutionMarkdown: "The Argand distance from the origin is $\\sqrt{3^2+4^2}=5$."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["(4,2)"],
+        promptLatex: "(1+5i)+(3-3i)",
+        promptMarkdown: "Type the Argand point for $(1+5i)+(3-3i)$.",
+        solutionLatex: "(4,2)",
+        solutionMarkdown: "The sum is $4+2i$, which corresponds to $(4,2)$."
+      })
+  ],
+  "A3.6": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\sqrt{2}(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4})"],
+        promptLatex: "1+i",
+        promptMarkdown: "Type a polar form for $1+i$.",
+        solutionLatex: "\\sqrt{2}(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4})",
+        solutionMarkdown:
+          "The modulus is $\\sqrt2$ and the argument is $\\frac{\\pi}{4}$."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 1.414213562,
+        promptLatex: "|1+i|",
+        promptMarkdown: "Enter $|1+i|$ as a decimal.",
+        solutionLatex: "\\sqrt{2}",
+        solutionMarkdown: "$|1+i|=\\sqrt{1^2+1^2}=\\sqrt2$."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "The signs of real and imaginary parts determine the correct argument quadrant.",
+        distractors: [
+          "The equation $\\tan\\theta=b/a$ always gives the final principal argument without quadrant checks.",
+          "The modulus determines the argument."
+        ],
+        promptLatex: "\\tan\\theta=\\frac{b}{a}",
+        promptMarkdown: "Choose the correct warning when converting to polar form.",
+        solutionLatex: "\\theta\\text{ must be in the correct quadrant}",
+        solutionMarkdown:
+          "The tangent ratio gives a reference angle; the point decides the quadrant."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\sqrt{2}(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4})"],
+        promptLatex: "-1+i",
+        promptMarkdown: "Type a polar form for $-1+i$.",
+        solutionLatex: "\\sqrt{2}(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4})",
+        solutionMarkdown:
+          "The point is in quadrant II, so the argument is $\\frac{3\\pi}{4}$."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "|-2i|",
+        promptMarkdown: "Enter $|-2i|$.",
+        solutionLatex: "2",
+        solutionMarkdown: "The modulus of $0-2i$ is $\\sqrt{0^2+(-2)^2}=2$."
+      })
+  ],
+  "A3.7": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\cos3\\theta+i\\sin3\\theta"],
+        promptLatex: "(\\cos\\theta+i\\sin\\theta)^3",
+        promptMarkdown:
+          "Use De Moivre's theorem to simplify $(\\cos\\theta+i\\sin\\theta)^3$.",
+        solutionLatex: "\\cos3\\theta+i\\sin3\\theta",
+        solutionMarkdown: "De Moivre multiplies the argument by 3."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 3,
+        promptLatex: "z^3=1",
+        promptMarkdown: "How many cube roots of unity are there?",
+        solutionLatex: "3",
+        solutionMarkdown: "A non-zero complex number has 3 distinct cube roots."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown: "In polar multiplication, moduli multiply and arguments add.",
+        distractors: [
+          "In polar multiplication, moduli add and arguments multiply.",
+          "In polar multiplication, both moduli and arguments are squared."
+        ],
+        promptLatex: "r_1e^{i\\theta_1}r_2e^{i\\theta_2}",
+        promptMarkdown: "Choose the correct polar multiplication rule.",
+        solutionLatex: "r_1r_2e^{i(\\theta_1+\\theta_2)}",
+        solutionMarkdown: "This is why polar form is preferred for powers and roots."
+      }),
+    (entry) =>
+      a3Step({
+        entry,
+        promptLatex:
+          "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
+        promptMarkdown: "Fill the root formula for $n$th roots in polar form.",
+        steps: [
+          {
+            acceptedLatex: ["r^{1/n}"],
+            hintMarkdown: "Take the $n$th root of the modulus.",
+            promptMarkdown: "Root modulus."
+          },
+          {
+            acceptedLatex: ["\\frac{\\theta+2\\pi k}{n}"],
+            hintMarkdown: "Add full turns before dividing the argument.",
+            promptMarkdown: "Root argument."
+          }
+        ],
+        solutionLatex:
+          "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
+        solutionMarkdown: "Use $k=0,\\ldots,n-1$ to get all distinct roots."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["1"],
+        promptLatex: "(\\cos0+i\\sin0)^5",
+        promptMarkdown: "Simplify $(\\cos0+i\\sin0)^5$.",
+        solutionLatex: "1",
+        solutionMarkdown: "The base is 1, so the fifth power is 1."
+      })
+  ],
+  "A3.8": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\cos^2\\theta-\\sin^2\\theta"],
+        promptLatex: "\\cos2\\theta",
+        promptMarkdown:
+          "Type the real-part identity for $\\cos2\\theta$ obtained from complex numbers.",
+        solutionLatex: "\\cos^2\\theta-\\sin^2\\theta",
+        solutionMarkdown: "Compare real parts in $(\\cos\\theta+i\\sin\\theta)^2$."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["3\\sin\\theta-4\\sin^3\\theta"],
+        promptLatex: "\\sin3\\theta",
+        promptMarkdown:
+          "Type the identity for $\\sin3\\theta$ in terms of $\\sin\\theta$.",
+        solutionLatex: "3\\sin\\theta-4\\sin^3\\theta",
+        solutionMarkdown:
+          "Compare imaginary parts in the cube and replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Comparing real parts gives cosine identities; comparing imaginary parts gives sine identities.",
+        distractors: [
+          "Comparing real parts gives sine identities.",
+          "Complex expansions cannot produce trigonometric identities."
+        ],
+        promptLatex: "e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
+        promptMarkdown: "Choose the correct comparison principle.",
+        solutionLatex:
+          "\\operatorname{Re}\\leftrightarrow\\cos,\\quad \\operatorname{Im}\\leftrightarrow\\sin",
+        solutionMarkdown:
+          "Euler/polar form stores cosine in the real part and sine in the imaginary part."
+      })
+  ],
+  "A3.9": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["|z-(1+i)|=2"],
+        promptLatex: "|z-(1+i)|=2",
+        promptMarkdown:
+          "Type the locus equation for the circle centred at $1+i$ with radius 2.",
+        solutionLatex: "|z-(1+i)|=2",
+        solutionMarkdown: "A fixed modulus from a centre is a circle."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "|z-(1+i)|=2",
+        promptMarkdown: "For $|z-(1+i)|=2$, enter the radius.",
+        solutionLatex: "2",
+        solutionMarkdown:
+          "The number on the right side of the distance equation is the radius."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "$\\arg(z-a)=\\theta$ is a ray from $a$ in direction $\\theta$.",
+        distractors: [
+          "$\\arg(z-a)=\\theta$ is a circle centred at $a$.",
+          "$\\arg(z-a)=\\theta$ is the whole complex plane."
+        ],
+        promptLatex: "\\arg(z-a)=\\theta",
+        promptMarkdown: "Choose the correct geometric meaning of an argument locus.",
+        solutionLatex: "\\arg(z-a)=\\theta",
+        solutionMarkdown: "Argument fixes direction from the reference point."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\frac{\\pi}{4}"],
+        promptLatex: "\\arg(z-1)=\\frac{\\pi}{4}",
+        promptMarkdown: "For $\\arg(z-1)=\\frac{\\pi}{4}$, type the ray angle.",
+        solutionLatex: "\\frac{\\pi}{4}",
+        solutionMarkdown:
+          "The argument condition fixes a ray at angle $\\frac{\\pi}{4}$ from the point 1."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "|2e^{i\\pi/3}|",
+        promptMarkdown:
+          "Multiplication by $2e^{i\\pi/3}$ scales moduli by what factor?",
+        solutionLatex: "2",
+        solutionMarkdown: "The modulus of the multiplier is 2."
+      })
+  ],
+  "A3.10": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["(z-i)(z+i)"],
+        promptLatex: "z^2+1",
+        promptMarkdown: "Factor $z^2+1$ over $\\mathbb{C}$.",
+        solutionLatex: "(z-i)(z+i)",
+        solutionMarkdown:
+          "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["z^2-4z+13"],
+        promptLatex: "(z-(2+3i))(z-(2-3i))",
+        promptMarkdown: "Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
+        solutionLatex: "z^2-4z+13",
+        solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "For real-coefficient polynomials, non-real roots occur in conjugate pairs.",
+        distractors: [
+          "For real-coefficient polynomials, non-real roots occur without restrictions.",
+          "The conjugate-root theorem applies only to real roots."
+        ],
+        promptLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
+        promptMarkdown: "Choose the correct conjugate-root theorem statement.",
+        solutionLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
+        solutionMarkdown:
+          "Real coefficients make conjugation preserve the equation $p(z)=0$."
+      }),
+    (entry) =>
+      a3Step({
+        entry,
+        promptLatex: "p(\\alpha)=0\\iff z-\\alpha\\mid p(z)",
+        promptMarkdown: "Fill the factor theorem statement.",
+        steps: [
+          {
+            acceptedLatex: ["p(\\alpha)=0"],
+            hintMarkdown: "A root makes the polynomial value zero.",
+            promptMarkdown: "Root condition."
+          },
+          {
+            acceptedLatex: ["z-\\alpha"],
+            hintMarkdown: "The corresponding linear factor subtracts the root.",
+            promptMarkdown: "Corresponding factor."
+          }
+        ],
+        solutionLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\mid p(z)",
+        solutionMarkdown:
+          "The factor theorem turns roots into linear factors and back again."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 4,
+        promptLatex: "z^2-4z+13",
+        promptMarkdown:
+          "The real quadratic factor from roots $2\\pm3i$ has middle coefficient $-4$. Enter $2\\operatorname{Re}(2+3i)$.",
+        solutionLatex: "4",
+        solutionMarkdown:
+          "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$."
+      })
+  ],
+  "A3.11": [
+    (entry) =>
+      a3Step({
+        entry,
+        promptLatex: "P(1),\\ P(k)\\Rightarrow P(k+1)",
+        promptMarkdown: "Fill the two logical parts after the base case in induction.",
+        steps: [
+          {
+            acceptedLatex: ["P(k)"],
+            hintMarkdown: "Assume the statement at a general integer $k$.",
+            promptMarkdown: "Induction hypothesis."
+          },
+          {
+            acceptedLatex: ["P(k+1)"],
+            hintMarkdown: "Prove the next case using the hypothesis.",
+            promptMarkdown: "Induction step target."
+          }
+        ],
+        solutionLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
+        solutionMarkdown: "Base case, hypothesis, and induction step form the proof."
+      }),
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\frac{(k+1)(k+2)}{2}"],
+        promptLatex: "\\frac{k(k+1)}{2}+(k+1)",
+        promptMarkdown:
+          "Simplify $\\frac{k(k+1)}{2}+(k+1)$ for the induction step of the sum formula.",
+        solutionLatex: "\\frac{(k+1)(k+2)}{2}",
+        solutionMarkdown: "Factor $k+1$ to get $(k+1)(k+2)/2$."
+      })
+  ],
+  "A3.12": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r"],
+        promptLatex: "(a+b)^n",
+        promptMarkdown:
+          "Type the summation side of the binomial theorem for $(a+b)^n$.",
+        solutionLatex: "\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r",
+        solutionMarkdown:
+          "The binomial theorem expands by choosing $r$ copies of the second term."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 10,
+        promptLatex: "\\binom{5}{3}",
+        promptMarkdown: "Enter the coefficient of $x^2y^3$ in $(x+y)^5$.",
+        solutionLatex: "10",
+        solutionMarkdown: "The coefficient is $\\binom{5}{3}=10$."
+      })
+  ],
+  "A3.13": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["14-5i"],
+        promptLatex: "(2+3i)(1-4i)",
+        promptMarkdown:
+          "A Maple-style complex arithmetic check for $(2+3i)(1-4i)$ should return what standard form?",
+        solutionLatex: "14-5i",
+        solutionMarkdown:
+          "The mathematical product is $14-5i$; software should confirm this value."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "|2e^{i\\theta}|",
+        promptMarkdown:
+          "A polar-form software check shows modulus $2$. Enter the modulus.",
+        solutionLatex: "2",
+        solutionMarkdown: "The modulus is the radial scale in polar form."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use software to check arithmetic after choosing standard, polar, root, or locus form.",
+        distractors: [
+          "Use software before deciding whether a problem is standard, polar, or geometric.",
+          "Use software output without converting it to the requested form."
+        ],
+        promptLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
+        promptMarkdown: "Choose the correct role of Maple-style support in A3.",
+        solutionLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
+        solutionMarkdown:
+          "The exam skill is choosing and explaining the form; software checks arithmetic."
+      })
+  ],
+  "A3.P": [
+    (entry) =>
+      a3Latex({
+        entry,
+        acceptedLatex: ["z=r(\\cos\\theta+i\\sin\\theta)"],
+        promptLatex: "z^n",
+        promptMarkdown:
+          "Type the form you should usually use before finding powers or roots of a complex number.",
+        solutionLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
+        solutionMarkdown:
+          "Polar form turns powers and roots into modulus and argument operations."
+      }),
+    (entry) =>
+      a3Numeric({
+        entry,
+        expected: 4,
+        promptLatex: "z^4=w",
+        promptMarkdown: "How many fourth roots does a non-zero complex number have?",
+        solutionLatex: "4",
+        solutionMarkdown: "A non-zero complex number has exactly 4 fourth roots."
+      }),
+    (entry, id) =>
+      a3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use standard form for arithmetic, polar form for powers/roots, Argand form for loci, and factor form for polynomials.",
+        distractors: [
+          "Use standard form for every complex-number problem.",
+          "Use polar form for polynomial factor theorem questions first."
+        ],
+        promptLatex: "a+bi,\\quad r(\\cos\\theta+i\\sin\\theta)",
+        promptMarkdown: "Choose the best A3 form-selection summary.",
+        solutionLatex: "\\text{choose the form to match the task}",
+        solutionMarkdown: "A3 exam performance depends on switching forms deliberately."
+      })
+  ]
+};
 
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
@@ -1327,6 +2046,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildA2Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "A3") {
+    return buildA3Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -1439,6 +2162,19 @@ function buildA2Question(entry, id, entryIndex, questionIndex) {
   });
 }
 
+function buildA3Question(entry, id, entryIndex, questionIndex) {
+  const scenario = a3QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-a3-practice",
+    titleSuffix: "A3 answer help"
+  });
+}
+
 function buildAuthoredChapterQuestion({
   entry,
   entryIndex,
@@ -1499,6 +2235,12 @@ function a1QuestionScenario(entry, id, questionIndex) {
 function a2QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     A2_QUESTION_SCENARIOS[entry.sectionCode] ?? A2_QUESTION_SCENARIOS["A2.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function a3QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    A3_QUESTION_SCENARIOS[entry.sectionCode] ?? A3_QUESTION_SCENARIOS["A3.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -1786,6 +2528,125 @@ function a2Step({
   };
 }
 
+function a3Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: a3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a3Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a3Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: a3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a3Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: a3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -1804,8 +2665,15 @@ function a2Hints(entry) {
   ];
 }
 
+function a3Hints(entry) {
+  return [
+    `Use the A3 method from ${entry.section}: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.`,
+    "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+  ];
+}
+
 function sectionOrder(sectionCode) {
-  const match = sectionCode.match(/^A[12]\.(\d+)/);
+  const match = sectionCode.match(/^A\d+\.(\d+)/);
   return match ? Number(match[1]) : 9;
 }
 
@@ -2284,6 +3152,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "A2" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    a3AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "A3" && entry.authoredOverlay
+    ).length,
+    a3AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "A3" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -2452,7 +3328,11 @@ ${cases}
 }
 
 function authoredOverlayFor(entry) {
-  return A1_AUTHORED_OVERLAYS[entry.leafKey] ?? A2_AUTHORED_OVERLAYS[entry.leafKey];
+  return (
+    A1_AUTHORED_OVERLAYS[entry.leafKey] ??
+    A2_AUTHORED_OVERLAYS[entry.leafKey] ??
+    A3_AUTHORED_OVERLAYS[entry.leafKey]
+  );
 }
 
 function lessonBody(entry) {

@@ -107,7 +107,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000675"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. review of number systems N, Z, Q, R, C and the motivation for extending number systems. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers."
+        "The number systems grow when old systems cannot solve natural equations. The nesting is\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}.$$\n\nComplex numbers extend real numbers so equations such as $x^2+1=0$ have solutions. In this chapter, the extension is not optional background: it lets algebra, geometry, trigonometry, and polynomials use one consistent number system."
     },
     {
       id: "00000003-0000-4000-8000-000000000069",
@@ -136,7 +136,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000685"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. nested number systems; closure motivation for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers."
+        "A number system is useful when it is closed under the operations being used. Real numbers are not closed under solving every polynomial equation, because $x^2=-1$ has no real solution. Complex numbers repair this by introducing $i$ with\n\n$$i^2=-1.$$\n\nEvery real number is also complex, since $a=a+0i$."
     },
     {
       id: "00000003-0000-4000-8000-000000000070",
@@ -165,7 +165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000695"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. imaginary unit and standard complex form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
+        "A complex number is written in standard form\n\n$$z=a+bi,$$\n\nwhere $a,b\\in\\mathbb{R}$ and $i^2=-1$. The real part is $a$ and the imaginary part is $b$. The imaginary part is the real coefficient of $i$, not the term $bi$ itself."
     },
     {
       id: "00000003-0000-4000-8000-000000000071",
@@ -194,7 +194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000705"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. i with i^2 = -1; complex number a + bi. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
+        "The imaginary unit is defined by $i^2=-1$. Powers of $i$ repeat every four powers:\n\n$$i^0=1,\\quad i^1=i,\\quad i^2=-1,\\quad i^3=-i,\\quad i^4=1.$$\n\nThis cycle is the quickest way to simplify powers of $i$."
     },
     {
       id: "00000003-0000-4000-8000-000000000072",
@@ -223,7 +223,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000715"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify real and imaginary parts; rewrite powers of i. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Introductory complex-number computations ask you to identify real and imaginary parts, rewrite powers of $i$, and express answers in $a+bi$ form. Always finish with real part first and imaginary coefficient second."
     },
     {
       id: "00000003-0000-4000-8000-000000000073",
@@ -252,7 +252,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000725"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Add and subtract complex numbers by combining real parts and imaginary parts. Multiply by expanding and using $i^2=-1$:\n\n$$(a+bi)(c+di)=(ac-bd)+(ad+bc)i.$$\n\nDivision is handled by multiplying top and bottom by the conjugate of the denominator."
     },
     {
       id: "00000003-0000-4000-8000-000000000074",
@@ -279,7 +279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000732"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. [X] addition and multiplication laws for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Complex addition and multiplication follow the familiar field laws: commutativity, associativity, distributivity, additive inverses, and multiplicative inverses for non-zero numbers. These laws justify ordinary algebraic manipulation, provided $i^2=-1$ is used whenever powers of $i$ appear."
     },
     {
       id: "00000003-0000-4000-8000-000000000075",
@@ -308,7 +308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000745"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify complex arithmetic; divide by complex numbers using conjugates. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
+        "To divide by a complex number, multiply by the conjugate of the denominator:\n\n$$\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}.$$\n\nThis makes the denominator real because $(a+bi)(a-bi)=a^2+b^2$."
     },
     {
       id: "00000003-0000-4000-8000-000000000076",
@@ -337,7 +337,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000755"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
+        "For $z=a+bi$, $\\operatorname{Re}(z)=a$, $\\operatorname{Im}(z)=b$, and the conjugate is\n\n$$\\overline{z}=a-bi.$$\n\nConjugation reflects a complex number across the real axis and satisfies $z\\overline{z}=|z|^2$."
     },
     {
       id: "00000003-0000-4000-8000-000000000077",
@@ -367,7 +367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000765"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. equality of complex numbers by equality of real and imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Two complex numbers are equal exactly when their real parts and imaginary parts match:\n\n$$a+bi=c+di\\iff a=c\\text{ and }b=d.$$\n\nThis turns complex equations into simultaneous real equations."
     },
     {
       id: "00000003-0000-4000-8000-000000000078",
@@ -396,7 +396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000775"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate conjugates; solve equations using real/imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Conjugate examples often use the identities\n\n$$\\overline{z+w}=\\overline{z}+\\overline{w},\\quad \\overline{zw}=\\overline{z}\\,\\overline{w},\\quad z\\overline{z}=|z|^2.$$\n\nThese identities simplify division, real-imaginary equations, and polynomial root arguments."
     },
     {
       id: "00000003-0000-4000-8000-000000000079",
@@ -425,7 +425,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000785"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. the Argand diagram and complex numbers as plane points/vectors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
+        "The Argand diagram represents $z=a+bi$ as the point $(a,b)$ in the plane. The horizontal axis is the real axis and the vertical axis is the imaginary axis. This lets complex arithmetic be interpreted geometrically as movement, reflection, scaling, and rotation."
     },
     {
       id: "00000003-0000-4000-8000-000000000080",
@@ -454,7 +454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000795"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. Argand diagram; real axis; imaginary axis. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
+        "The real axis consists of complex numbers with imaginary part 0. The imaginary axis consists of complex numbers with real part 0. On the Argand diagram, conjugation reflects a point across the real axis."
     },
     {
       id: "00000003-0000-4000-8000-000000000081",
@@ -484,7 +484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000805"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. plot complex numbers and geometric operations in the complex plane. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
+        "On the Argand diagram, addition acts like vector addition of points from the origin. If $z=a+bi$ and $w=c+di$, then\n\n$$z+w=(a+c)+(b+d)i.$$\n\nConjugation is reflection in the real axis, and multiplication by $i$ rotates by $90^\\circ$ anticlockwise."
     },
     {
       id: "00000003-0000-4000-8000-000000000082",
@@ -513,7 +513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000815"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers."
+        "For $z=a+bi$, the modulus is $|z|=\\sqrt{a^2+b^2}$ and an argument $\\theta$ is an angle from the positive real axis to the point. Polar form is\n\n$$z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|.$$\n\nThe principal argument is the chosen representative in the principal interval used by the course notes."
     },
     {
       id: "00000003-0000-4000-8000-000000000083",
@@ -542,7 +542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000825"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Polar conversion requires both a length and a quadrant. The equation $\\tan\\theta=\\frac{b}{a}$ gives a reference angle, but the signs of $a$ and $b$ determine the correct quadrant."
     },
     {
       id: "00000003-0000-4000-8000-000000000084",
@@ -571,7 +571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000835"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Polar form turns multiplication into multiplying moduli and adding arguments. De Moivre's theorem says\n\n$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\nFor $n$th roots, take the $n$th root of the modulus and divide all possible arguments by $n$."
     },
     {
       id: "00000003-0000-4000-8000-000000000085",
@@ -600,7 +600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000845"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers."
+        "The $n$th roots of $r(\\cos\\theta+i\\sin\\theta)$ are\n\n$$z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right),\\quad k=0,\\ldots,n-1.$$\n\nThis formula gives roots equally spaced around a circle."
     },
     {
       id: "00000003-0000-4000-8000-000000000086",
@@ -628,7 +628,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000853"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derive and use trigonometric identities from complex exponentials/polar form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Complex polar form and Euler notation connect algebra to trigonometry:\n\n$$e^{i\\theta}=\\cos\\theta+i\\sin\\theta.$$\n\nExpanding powers such as $(\\cos\\theta+i\\sin\\theta)^n$ and comparing real and imaginary parts produces multiple-angle identities."
     },
     {
       id: "00000003-0000-4000-8000-000000000087",
@@ -657,7 +657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000865"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express powers of sine/cosine; derive multiple-angle identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Trigonometric applications usually ask you to expand a complex power and compare real or imaginary parts. The real part gives cosine identities; the imaginary part gives sine identities."
     },
     {
       id: "00000003-0000-4000-8000-000000000088",
@@ -686,7 +686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000875"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. complex loci as circles, lines, rays, sectors, and regions. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Complex loci translate algebraic conditions into regions on the Argand diagram. The condition\n\n$$|z-a|=r$$\n\nis the circle with centre $a$ and radius $r$. Argument conditions describe rays or sectors, and multiplication by a complex number scales and rotates."
     },
     {
       id: "00000003-0000-4000-8000-000000000089",
@@ -715,7 +715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000885"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "A condition on $\\arg(z-a)$ describes the direction of the ray from the point $a$ to $z$. Inequalities in modulus describe inside or outside circles; inequalities in argument describe sectors. Multiplication by $re^{i\\theta}$ scales by $r$ and rotates by $\\theta$."
     },
     {
       id: "00000003-0000-4000-8000-000000000090",
@@ -745,7 +745,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000895"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots, factors, polynomial division/factorisation, and real-coefficient constraints. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "A complex number $\\alpha$ is a root of polynomial $p$ when $p(\\alpha)=0$. The factor theorem links roots and factors:\n\n$$p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z).$$\n\nOver $\\mathbb{C}$, a degree $n$ polynomial has exactly $n$ roots counting multiplicity."
     },
     {
       id: "00000003-0000-4000-8000-000000000091",
@@ -774,7 +774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000905"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots and factors of polynomials. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "When $\\alpha$ is a root, polynomial division gives $p(z)=(z-\\alpha)q(z)$. This reduces factorisation one root at a time. The remainder theorem says the remainder on division by $z-\\alpha$ is $p(\\alpha)$."
     },
     {
       id: "00000003-0000-4000-8000-000000000092",
@@ -801,7 +801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000913"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. factorisation of polynomials with real coefficients. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "For polynomials with real coefficients, non-real roots occur in conjugate pairs:\n\n$$p(a+bi)=0\\Rightarrow p(a-bi)=0.$$\n\nThis is why real polynomials factor over $\\mathbb{R}$ into real linear factors and irreducible real quadratic factors."
     },
     {
       id: "00000003-0000-4000-8000-000000000093",
@@ -830,7 +830,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000925"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "The chapter's polynomial results include the remainder theorem, factor theorem, fundamental theorem of algebra, complex factorisation, conjugate-root theorem, and real factorisation into linear and quadratic factors. Over $\\mathbb{C}$,\n\n$$p(z)=a\\prod_{k=1}^n(z-\\alpha_k)$$\n\nwhen roots are counted with multiplicity."
     },
     {
       id: "00000003-0000-4000-8000-000000000094",
@@ -859,7 +859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000935"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "For a real polynomial with non-real root $\\alpha$, the conjugate root $\\overline{\\alpha}$ gives the real quadratic factor\n\n$$z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2.$$\n\nThis is a fast way to build real factors from complex roots."
     },
     {
       id: "00000003-0000-4000-8000-000000000095",
@@ -885,7 +885,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000942"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Proof by induction has three parts: prove a base case, assume the statement for $n=k$, and prove it for $n=k+1$. The logical structure is\n\n$$P(1)\\text{ and }P(k)\\Rightarrow P(k+1).$$\n\nIn complex-number contexts, induction is often used for powers, De Moivre-type statements, or binomial expansions."
     },
     {
       id: "00000003-0000-4000-8000-000000000096",
@@ -911,7 +911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000952"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove formulae by induction. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Induction examples reward a clear structure more than a clever shortcut. Write the statement $P(n)$, verify the base case, assume $P(k)$, and transform the $k+1$ case until the induction hypothesis can be inserted."
     },
     {
       id: "00000003-0000-4000-8000-000000000097",
@@ -938,7 +938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000962"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers."
+        "For a non-negative integer $n$, the binomial theorem is\n\n$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\nIt is used in this chapter to expand complex powers and compare real and imaginary parts."
     },
     {
       id: "00000003-0000-4000-8000-000000000098",
@@ -964,7 +964,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000972"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Binomial examples ask for expansions, coefficients, or complex-number simplifications. The coefficient of $a^{n-r}b^r$ in $(a+b)^n$ is $\\binom{n}{r}$. Keep track of powers of $i$ after expanding."
     },
     {
       id: "00000003-0000-4000-8000-000000000099",
@@ -992,7 +992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000983"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for complex arithmetic, polar form, roots, and plotting. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.13 Complex numbers and Maple and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Maple-style complex-number work supports arithmetic, polar conversion, roots, and plotting. In this app the sandbox is local and math.js-backed, so the study skill is still to state the mathematical form first, then use software as an arithmetic check."
     },
     {
       id: "00000003-0000-4000-8000-000000000100",
@@ -1020,7 +1020,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000993"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.P Problems for Chapter 3 and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Chapter 3 practice mixes arithmetic, conjugates, Argand diagrams, polar form, powers and roots, trigonometric identities, loci, complex polynomials, induction, binomial theorem, and Maple checks. The main exam decision is the form: use standard form for arithmetic and conjugates, polar/exponential form for powers and roots, Argand form for geometry, and factor form for polynomials."
     }
   ],
   lessonBlocks: [
@@ -1033,10 +1033,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000068",
       inventoryCode: "A3.1-T",
       kind: "definition",
-      title: "A3.1-T Topic",
+      title: "A3.1 Number Systems and Why Complex Numbers Are Needed",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. review of number systems N, Z, Q, R, C and the motivation for extending number systems. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The number systems grow when old systems cannot solve natural equations. The nesting is\n\n$$\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}.$$\n\nComplex numbers extend real numbers so equations such as $x^2+1=0$ have solutions. In this chapter, the extension is not optional background: it lets algebra, geometry, trigonometry, and polynomials use one consistent number system.",
+      bodyLatex:
+        "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1064,10 +1065,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000069",
       inventoryCode: "A3.1-D",
       kind: "definition",
-      title: "A3.1-D Definitions",
+      title: "A3.1 Nested Number Systems and Closure",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. nested number systems; closure motivation for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A number system is useful when it is closed under the operations being used. Real numbers are not closed under solving every polynomial equation, because $x^2=-1$ has no real solution. Complex numbers repair this by introducing $i$ with\n\n$$i^2=-1.$$\n\nEvery real number is also complex, since $a=a+0i$.",
+      bodyLatex: "i^2=-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1095,10 +1096,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000070",
       inventoryCode: "A3.2-T",
       kind: "definition",
-      title: "A3.2-T Topic",
+      title: "A3.2 The Imaginary Unit and Standard Form",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. imaginary unit and standard complex form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A complex number is written in standard form\n\n$$z=a+bi,$$\n\nwhere $a,b\\in\\mathbb{R}$ and $i^2=-1$. The real part is $a$ and the imaginary part is $b$. The imaginary part is the real coefficient of $i$, not the term $bi$ itself.",
+      bodyLatex: "z=a+bi",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1126,10 +1127,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000071",
       inventoryCode: "A3.2-D",
       kind: "definition",
-      title: "A3.2-D Definitions",
+      title: "A3.2 Definitions of $i$ and $a+bi$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. i with i^2 = -1; complex number a + bi. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The imaginary unit is defined by $i^2=-1$. Powers of $i$ repeat every four powers:\n\n$$i^0=1,\\quad i^1=i,\\quad i^2=-1,\\quad i^3=-i,\\quad i^4=1.$$\n\nThis cycle is the quickest way to simplify powers of $i$.",
+      bodyLatex: "i^2=-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1157,10 +1158,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000072",
       inventoryCode: "A3.2-C",
       kind: "computation",
-      title: "A3.2-C Worked examples",
+      title: "A3.2 Standard Form Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify real and imaginary parts; rewrite powers of i. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "Introductory complex-number computations ask you to identify real and imaginary parts, rewrite powers of $i$, and express answers in $a+bi$ form. Always finish with real part first and imaginary coefficient second.",
+      bodyLatex: "i^4=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1188,10 +1189,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000073",
       inventoryCode: "A3.3-T",
       kind: "definition",
-      title: "A3.3-T Topic",
+      title: "A3.3 Complex Arithmetic Rules",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "Add and subtract complex numbers by combining real parts and imaginary parts. Multiply by expanding and using $i^2=-1$:\n\n$$(a+bi)(c+di)=(ac-bd)+(ad+bc)i.$$\n\nDivision is handled by multiplying top and bottom by the conjugate of the denominator.",
+      bodyLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1219,10 +1220,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000074",
       inventoryCode: "A3.3-H",
       kind: "theorem",
-      title: "A3.3-H Theorem/proposition family",
+      title: "A3.3 Arithmetic Laws for Complex Numbers",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. [X] addition and multiplication laws for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "P\\Rightarrow Q",
+        "Complex addition and multiplication follow the familiar field laws: commutativity, associativity, distributivity, additive inverses, and multiplicative inverses for non-zero numbers. These laws justify ordinary algebraic manipulation, provided $i^2=-1$ is used whenever powers of $i$ appear.",
+      bodyLatex: "z+w=w+z",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1247,10 +1248,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000075",
       inventoryCode: "A3.3-C",
       kind: "computation",
-      title: "A3.3-C Worked examples",
+      title: "A3.3 Arithmetic and Division Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify complex arithmetic; divide by complex numbers using conjugates. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "To divide by a complex number, multiply by the conjugate of the denominator:\n\n$$\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}.$$\n\nThis makes the denominator real because $(a+bi)(a-bi)=a^2+b^2$.",
+      bodyLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1278,10 +1279,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000076",
       inventoryCode: "A3.4-D",
       kind: "definition",
-      title: "A3.4-D Definitions",
+      title: "A3.4 Real Part, Imaginary Part, and Conjugate",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "For $z=a+bi$, $\\operatorname{Re}(z)=a$, $\\operatorname{Im}(z)=b$, and the conjugate is\n\n$$\\overline{z}=a-bi.$$\n\nConjugation reflects a complex number across the real axis and satisfies $z\\overline{z}=|z|^2$.",
+      bodyLatex: "\\overline{a+bi}=a-bi",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1309,10 +1310,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000077",
       inventoryCode: "A3.4-H",
       kind: "theorem",
-      title: "A3.4-H Theorem/proposition family",
+      title: "A3.4 Equality by Real and Imaginary Parts",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. equality of complex numbers by equality of real and imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "P\\Rightarrow Q",
+        "Two complex numbers are equal exactly when their real parts and imaginary parts match:\n\n$$a+bi=c+di\\iff a=c\\text{ and }b=d.$$\n\nThis turns complex equations into simultaneous real equations.",
+      bodyLatex: "a+bi=c+di\\iff a=c\\text{ and }b=d",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1340,10 +1341,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000078",
       inventoryCode: "A3.4-C",
       kind: "computation",
-      title: "A3.4-C Worked examples",
+      title: "A3.4 Conjugate Manipulation Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate conjugates; solve equations using real/imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "Conjugate examples often use the identities\n\n$$\\overline{z+w}=\\overline{z}+\\overline{w},\\quad \\overline{zw}=\\overline{z}\\,\\overline{w},\\quad z\\overline{z}=|z|^2.$$\n\nThese identities simplify division, real-imaginary equations, and polynomial root arguments.",
+      bodyLatex: "\\overline{zw}=\\overline{z}\\,\\overline{w}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1371,10 +1372,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000079",
       inventoryCode: "A3.5-T",
       kind: "definition",
-      title: "A3.5-T Topic",
+      title: "A3.5 Argand Diagram",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. the Argand diagram and complex numbers as plane points/vectors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The Argand diagram represents $z=a+bi$ as the point $(a,b)$ in the plane. The horizontal axis is the real axis and the vertical axis is the imaginary axis. This lets complex arithmetic be interpreted geometrically as movement, reflection, scaling, and rotation.",
+      bodyLatex: "z=a+bi\\leftrightarrow(a,b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1402,10 +1403,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000080",
       inventoryCode: "A3.5-D",
       kind: "definition",
-      title: "A3.5-D Definitions",
+      title: "A3.5 Real and Imaginary Axes",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. Argand diagram; real axis; imaginary axis. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The real axis consists of complex numbers with imaginary part 0. The imaginary axis consists of complex numbers with real part 0. On the Argand diagram, conjugation reflects a point across the real axis.",
+      bodyLatex: "\\operatorname{Im}(z)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1433,10 +1434,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000081",
       inventoryCode: "A3.5-C",
       kind: "computation",
-      title: "A3.5-C Worked examples",
+      title: "A3.5 Argand Diagram Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. plot complex numbers and geometric operations in the complex plane. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "On the Argand diagram, addition acts like vector addition of points from the origin. If $z=a+bi$ and $w=c+di$, then\n\n$$z+w=(a+c)+(b+d)i.$$\n\nConjugation is reflection in the real axis, and multiplication by $i$ rotates by $90^\\circ$ anticlockwise.",
+      bodyLatex: "z+w\\leftrightarrow(a+c,b+d)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1464,10 +1465,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000082",
       inventoryCode: "A3.6-D",
       kind: "definition",
-      title: "A3.6-D Definitions",
+      title: "A3.6 Modulus, Argument, and Polar Form",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "For $z=a+bi$, the modulus is $|z|=\\sqrt{a^2+b^2}$ and an argument $\\theta$ is an angle from the positive real axis to the point. Polar form is\n\n$$z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|.$$\n\nThe principal argument is the chosen representative in the principal interval used by the course notes.",
+      bodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1495,10 +1496,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000083",
       inventoryCode: "A3.6-C",
       kind: "computation",
-      title: "A3.6-C Worked examples",
+      title: "A3.6 Polar Conversion Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "Polar conversion requires both a length and a quadrant. The equation $\\tan\\theta=\\frac{b}{a}$ gives a reference angle, but the signs of $a$ and $b$ determine the correct quadrant.",
+      bodyLatex: "\\tan\\theta=\\frac{b}{a}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1526,10 +1527,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000084",
       inventoryCode: "A3.7-H",
       kind: "theorem",
-      title: "A3.7-H Theorem/formula family",
+      title: "A3.7 Polar Arithmetic, De Moivre, and Roots",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "P\\Rightarrow Q",
+        "Polar form turns multiplication into multiplying moduli and adding arguments. De Moivre's theorem says\n\n$$\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta).$$\n\nFor $n$th roots, take the $n$th root of the modulus and divide all possible arguments by $n$.",
+      bodyLatex:
+        "\\left(r(\\cos\\theta+i\\sin\\theta)\\right)^n=r^n(\\cos n\\theta+i\\sin n\\theta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1557,10 +1559,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000085",
       inventoryCode: "A3.7-C",
       kind: "computation",
-      title: "A3.7-C Worked examples",
+      title: "A3.7 Powers and Roots Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "The $n$th roots of $r(\\cos\\theta+i\\sin\\theta)$ are\n\n$$z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right),\\quad k=0,\\ldots,n-1.$$\n\nThis formula gives roots equally spaced around a circle.",
+      bodyLatex:
+        "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1588,10 +1591,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000086",
       inventoryCode: "A3.8-A",
       kind: "application",
-      title: "A3.8-A Application",
+      title: "A3.8 Trigonometric Identities from Complex Numbers",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derive and use trigonometric identities from complex exponentials/polar form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "model\\to result",
+        "Complex polar form and Euler notation connect algebra to trigonometry:\n\n$$e^{i\\theta}=\\cos\\theta+i\\sin\\theta.$$\n\nExpanding powers such as $(\\cos\\theta+i\\sin\\theta)^n$ and comparing real and imaginary parts produces multiple-angle identities.",
+      bodyLatex: "e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1617,10 +1620,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000087",
       inventoryCode: "A3.8-C",
       kind: "computation",
-      title: "A3.8-C Worked examples",
+      title: "A3.8 Trigonometric Computation Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express powers of sine/cosine; derive multiple-angle identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "Trigonometric applications usually ask you to expand a complex power and compare real or imaginary parts. The real part gives cosine identities; the imaginary part gives sine identities.",
+      bodyLatex: "\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1648,10 +1651,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000088",
       inventoryCode: "A3.9-A",
       kind: "application",
-      title: "A3.9-A Application",
+      title: "A3.9 Complex Loci and Geometric Operations",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. complex loci as circles, lines, rays, sectors, and regions. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "model\\to result",
+        "Complex loci translate algebraic conditions into regions on the Argand diagram. The condition\n\n$$|z-a|=r$$\n\nis the circle with centre $a$ and radius $r$. Argument conditions describe rays or sectors, and multiplication by a complex number scales and rotates.",
+      bodyLatex: "|z-a|=r",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1679,10 +1682,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000089",
       inventoryCode: "A3.9-C",
       kind: "computation",
-      title: "A3.9-C Worked examples",
+      title: "A3.9 Loci and Rotation Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "A condition on $\\arg(z-a)$ describes the direction of the ray from the point $a$ to $z$. Inequalities in modulus describe inside or outside circles; inequalities in argument describe sectors. Multiplication by $re^{i\\theta}$ scales by $r$ and rotates by $\\theta$.",
+      bodyLatex: "\\arg(z-a)=\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1710,10 +1713,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000090",
       inventoryCode: "A3.10-T",
       kind: "definition",
-      title: "A3.10-T Topic",
+      title: "A3.10 Complex Polynomial Roots and Factors",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots, factors, polynomial division/factorisation, and real-coefficient constraints. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A complex number $\\alpha$ is a root of polynomial $p$ when $p(\\alpha)=0$. The factor theorem links roots and factors:\n\n$$p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z).$$\n\nOver $\\mathbb{C}$, a degree $n$ polynomial has exactly $n$ roots counting multiplicity.",
+      bodyLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\text{ is a factor of }p(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1741,10 +1744,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000091",
       inventoryCode: "A3.10-T",
       kind: "definition",
-      title: "A3.10-T Subtopic",
+      title: "A3.10 Roots and Factors",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots and factors of polynomials. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "When $\\alpha$ is a root, polynomial division gives $p(z)=(z-\\alpha)q(z)$. This reduces factorisation one root at a time. The remainder theorem says the remainder on division by $z-\\alpha$ is $p(\\alpha)$.",
+      bodyLatex: "p(z)=(z-\\alpha)q(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1772,10 +1775,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000092",
       inventoryCode: "A3.10-T",
       kind: "theorem",
-      title: "A3.10-T Subtopic",
+      title: "A3.10 Real-Coefficient Factorisation",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. factorisation of polynomials with real coefficients. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "P\\Rightarrow Q",
+        "For polynomials with real coefficients, non-real roots occur in conjugate pairs:\n\n$$p(a+bi)=0\\Rightarrow p(a-bi)=0.$$\n\nThis is why real polynomials factor over $\\mathbb{R}$ into real linear factors and irreducible real quadratic factors.",
+      bodyLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1801,10 +1804,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000093",
       inventoryCode: "A3.10-H",
       kind: "theorem",
-      title: "A3.10-H Theorem/proposition family",
+      title: "A3.10 Polynomial Theorem Family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The chapter's polynomial results include the remainder theorem, factor theorem, fundamental theorem of algebra, complex factorisation, conjugate-root theorem, and real factorisation into linear and quadratic factors. Over $\\mathbb{C}$,\n\n$$p(z)=a\\prod_{k=1}^n(z-\\alpha_k)$$\n\nwhen roots are counted with multiplicity.",
+      bodyLatex: "p(z)=a\\prod_{k=1}^n(z-\\alpha_k)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1832,10 +1835,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000094",
       inventoryCode: "A3.10-C",
       kind: "computation",
-      title: "A3.10-C Worked examples",
+      title: "A3.10 Polynomial Computation Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "For a real polynomial with non-real root $\\alpha$, the conjugate root $\\overline{\\alpha}$ gives the real quadratic factor\n\n$$z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2.$$\n\nThis is a fast way to build real factors from complex roots.",
+      bodyLatex: "z^2-2\\operatorname{Re}(\\alpha)z+|\\alpha|^2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1863,10 +1866,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000095",
       inventoryCode: "A3.11-P",
       kind: "proof",
-      title: "A3.11-P Proof topic",
+      title: "A3.11 Proof by Induction",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "\\therefore Q",
+        "Proof by induction has three parts: prove a base case, assume the statement for $n=k$, and prove it for $n=k+1$. The logical structure is\n\n$$P(1)\\text{ and }P(k)\\Rightarrow P(k+1).$$\n\nIn complex-number contexts, induction is often used for powers, De Moivre-type statements, or binomial expansions.",
+      bodyLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1891,10 +1894,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000096",
       inventoryCode: "A3.11-C",
       kind: "computation",
-      title: "A3.11-C Worked examples",
+      title: "A3.11 Induction Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove formulae by induction. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "Induction examples reward a clear structure more than a clever shortcut. Write the statement $P(n)$, verify the base case, assume $P(k)$, and transform the $k+1$ case until the induction hypothesis can be inserted.",
+      bodyLatex: "\\sum_{r=1}^n r=\\frac{n(n+1)}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1919,10 +1922,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000097",
       inventoryCode: "A3.12-H",
       kind: "theorem",
-      title: "A3.12-H Theorem",
+      title: "A3.12 Binomial Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "P\\Rightarrow Q",
+        "For a non-negative integer $n$, the binomial theorem is\n\n$$(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r.$$\n\nIt is used in this chapter to expand complex powers and compare real and imaginary parts.",
+      bodyLatex: "(a+b)^n=\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1947,10 +1950,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000098",
       inventoryCode: "A3.12-C",
       kind: "computation",
-      title: "A3.12-C Worked examples",
+      title: "A3.12 Binomial Computation Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "Binomial examples ask for expansions, coefficients, or complex-number simplifications. The coefficient of $a^{n-r}b^r$ in $(a+b)^n$ is $\\binom{n}{r}$. Keep track of powers of $i$ after expanding.",
+      bodyLatex: "\\binom{n}{r}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1975,10 +1978,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000099",
       inventoryCode: "A3.13-A",
       kind: "application",
-      title: "A3.13-A Application",
+      title: "A3.13 Maple-Style Complex Number Workflow",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for complex arithmetic, polar form, roots, and plotting. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.13 Complex numbers and Maple and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "model\\to result",
+        "Maple-style complex-number work supports arithmetic, polar conversion, roots, and plotting. In this app the sandbox is local and math.js-backed, so the study skill is still to state the mathematical form first, then use software as an arithmetic check.",
+      bodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2004,10 +2007,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000100",
       inventoryCode: "A3.P-Q",
       kind: "computation",
-      title: "A3.P-Q Practice categories",
+      title: "A3 Practice Strategy",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.P Problems for Chapter 3 and is included as an exam-ready study unit for A3. Complex Numbers.",
-      bodyLatex: "answer",
+        "Chapter 3 practice mixes arithmetic, conjugates, Argand diagrams, polar form, powers and roots, trigonometric identities, loci, complex polynomials, induction, binomial theorem, and Maple checks. The main exam decision is the form: use standard form for arithmetic and conjugates, polar/exponential form for powers and roots, Argand form for geometry, and factor form for polynomials.",
+      bodyLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2034,18 +2037,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000068",
       inventoryCode: "A3.1-T",
-      title: "Worked example for A3.1-T",
+      title: "Classify numbers by system",
       promptMarkdown:
-        "Use the notes' topic material to handle: review of number systems N, Z, Q, R, C and the motivation for extending number systems.",
+        "Classify $-3$, $\\frac{2}{5}$, $\\sqrt{2}$, and $2+3i$ by the smallest usual number system containing each.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.1 Number systems.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "$-3$ is an integer, so it is in $\\mathbb{Z}$.",
+        "$\\frac{2}{5}$ is rational, so it is in $\\mathbb{Q}$.",
+        "$\\sqrt2$ is real but not rational, so it is in $\\mathbb{R}$.",
+        "$2+3i$ is complex and non-real, so it is in $\\mathbb{C}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to identify the smallest useful system, then use the larger nesting only when needed.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2063,18 +2065,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000069",
       inventoryCode: "A3.1-D",
-      title: "Worked example for A3.1-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: nested number systems; closure motivation for complex numbers.",
+      title: "Explain the closure motivation",
+      promptMarkdown: "Why does $x^2+1=0$ motivate the complex numbers?",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.1 Number systems.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Rewrite the equation as $x^2=-1$.",
+        "No real number has square $-1$.",
+        "Introduce $i$ with $i^2=-1$.",
+        "Then $x=i$ and $x=-i$ solve the equation in $\\mathbb{C}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Complex numbers are introduced so algebraic equations that fail over $\\mathbb{R}$ can be solved.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2092,18 +2092,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000070",
       inventoryCode: "A3.2-T",
-      title: "Worked example for A3.2-T",
+      title: "Read real and imaginary parts",
       promptMarkdown:
-        "Use the notes' topic material to handle: imaginary unit and standard complex form.",
+        "For $z=-4+7i$, identify $\\operatorname{Re}(z)$ and $\\operatorname{Im}(z)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.2 Introduction to complex numbers.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Compare $z=-4+7i$ with $a+bi$.",
+        "The real part is $a=-4$.",
+        "The imaginary part is $b=7$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\operatorname{Im}(z)=7$, not $7i$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2121,18 +2118,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000071",
       inventoryCode: "A3.2-D",
-      title: "Worked example for A3.2-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: i with i^2 = -1; complex number a + bi.",
+      title: "Simplify a power of $i$",
+      promptMarkdown: "Simplify $i^{37}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.2 Introduction to complex numbers.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Powers of $i$ repeat modulo 4.",
+        "Since $37=4\\cdot9+1$, $i^{37}=i^1$.",
+        "Therefore $i^{37}=i$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Reduce the exponent modulo 4 before simplifying.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2150,18 +2143,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000072",
       inventoryCode: "A3.2-C",
-      title: "Worked example for A3.2-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: identify real and imaginary parts; rewrite powers of i.",
+      title: "Rewrite in standard form",
+      promptMarkdown: "Simplify $3i^2-2i^3+5$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.2 Introduction to complex numbers.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Use $i^2=-1$ and $i^3=-i$.",
+        "$3i^2-2i^3+5=3(-1)-2(-i)+5$.",
+        "This becomes $2+2i$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The final standard form is $2+2i$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2179,18 +2168,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000073",
       inventoryCode: "A3.3-T",
-      title: "Worked example for A3.3-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules.",
+      title: "Multiply complex numbers",
+      promptMarkdown: "Compute $(2+3i)(1-4i)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.3 Arithmetic rules.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Expand: $2-8i+3i-12i^2$.",
+        "Use $i^2=-1$, so $-12i^2=12$.",
+        "Combine real and imaginary parts to get $14-5i$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The standard-form answer is $14-5i$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2208,18 +2193,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000074",
       inventoryCode: "A3.3-H",
-      title: "Worked example for A3.3-H",
-      promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: [X] addition and multiplication laws for complex numbers.",
+      title: "Use distributivity",
+      promptMarkdown: "Explain why $z(w+u)=zw+zu$ can be used for complex numbers.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A3.3 Arithmetic rules.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Write $z$, $w$, and $u$ in standard form.",
+        "Complex multiplication is defined by real arithmetic plus $i^2=-1$.",
+        "Real-number distributivity applies to the expanded components.",
+        "Therefore the complex distributive law holds."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The extension to complex numbers preserves the algebraic laws used in polynomial work.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2237,18 +2220,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000075",
       inventoryCode: "A3.3-C",
-      title: "Worked example for A3.3-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: simplify complex arithmetic; divide by complex numbers using conjugates.",
+      title: "Divide complex numbers",
+      promptMarkdown: "Write $\\frac{3+2i}{1-i}$ in standard form.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.3 Arithmetic rules.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Multiply numerator and denominator by $1+i$.",
+        "$\\frac{3+2i}{1-i}=\\frac{(3+2i)(1+i)}{(1-i)(1+i)}$.",
+        "The numerator is $1+5i$ and the denominator is $2$.",
+        "So the answer is $\\frac12+\\frac52 i$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Use the conjugate to force a real denominator.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2266,18 +2246,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000076",
       inventoryCode: "A3.4-D",
-      title: "Worked example for A3.4-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities.",
+      title: "Compute a conjugate product",
+      promptMarkdown: "For $z=3-4i$, find $\\overline{z}$ and $z\\overline{z}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "$\\overline{z}=3+4i$.",
+        "$z\\overline{z}=(3-4i)(3+4i)$.",
+        "This equals $3^2+4^2=25$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Conjugate products are real and non-negative.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2295,18 +2271,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000077",
       inventoryCode: "A3.4-H",
-      title: "Worked example for A3.4-H",
-      promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: equality of complex numbers by equality of real and imaginary parts.",
+      title: "Solve using real and imaginary parts",
+      promptMarkdown: "If $x+2i=3+yi$, find $x$ and $y$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Match real parts: $x=3$.",
+        "Match imaginary parts: $2=y$.",
+        "Therefore $x=3$ and $y=2$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Matching components is the complex-number version of vector equality.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2324,18 +2297,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000078",
       inventoryCode: "A3.4-C",
-      title: "Worked example for A3.4-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: manipulate conjugates; solve equations using real/imaginary parts.",
+      title: "Use conjugates in an equation",
+      promptMarkdown: "Solve $z+overline{z}=6$ for the real part of $z$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Let $z=a+bi$.",
+        "Then $z+overline{z}=(a+bi)+(a-bi)=2a$.",
+        "Set $2a=6$.",
+        "Thus $a=3$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The equation determines $\\operatorname{Re}(z)=3$ but leaves the imaginary part free.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2353,18 +2324,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000079",
       inventoryCode: "A3.5-T",
-      title: "Worked example for A3.5-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: the Argand diagram and complex numbers as plane points/vectors.",
+      title: "Plot a complex number",
+      promptMarkdown: "Describe where $-2+3i$ lies on the Argand diagram.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.5 Argand diagram.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "The real part is $-2$, so move 2 units left.",
+        "The imaginary part is $3$, so move 3 units up.",
+        "The point is $(-2,3)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Argand coordinates are $(\\operatorname{Re}z,\\operatorname{Im}z)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2382,18 +2350,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000080",
       inventoryCode: "A3.5-D",
-      title: "Worked example for A3.5-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: Argand diagram; real axis; imaginary axis.",
+      title: "Recognise an axis",
+      promptMarkdown: "Which axis contains $-5i$?",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.5 Argand diagram.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "$-5i=0-5i$.",
+        "Its real part is 0.",
+        "Therefore it lies on the imaginary axis."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Pure imaginary numbers lie on the imaginary axis.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2411,18 +2375,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000081",
       inventoryCode: "A3.5-C",
-      title: "Worked example for A3.5-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: plot complex numbers and geometric operations in the complex plane.",
+      title: "Interpret multiplication by $i$",
+      promptMarkdown: "Find $i(2+i)$ and describe the Argand movement.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.5 Argand diagram.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Compute $i(2+i)=2i+i^2$.",
+        "Use $i^2=-1$ to get $-1+2i$.",
+        "The point $(2,1)$ rotates to $(-1,2)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Multiplication by $i$ is a $90^\\circ$ anticlockwise rotation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2440,18 +2401,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000082",
       inventoryCode: "A3.6-D",
-      title: "Worked example for A3.6-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument.",
+      title: "Convert to polar form",
+      promptMarkdown: "Write $1+i$ in polar form.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.6 Polar form, modulus and argument.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "The modulus is $r=\\sqrt{1^2+1^2}=\\sqrt2$.",
+        "The argument is $\\theta=\\frac{\\pi}{4}$.",
+        "Thus $1+i=\\sqrt2\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Check the quadrant before choosing the argument.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2469,18 +2426,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000083",
       inventoryCode: "A3.6-C",
-      title: "Worked example for A3.6-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices.",
+      title: "Handle a quadrant choice",
+      promptMarkdown: "Find a polar form for $-1+i$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.6 Polar form, modulus and argument.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "The modulus is $\\sqrt2$.",
+        "The point $(-1,1)$ is in quadrant II.",
+        "The argument is $\\frac{3\\pi}{4}$.",
+        "So $-1+i=\\sqrt2\\left(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4}\\right)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The reference angle is $\\frac{\\pi}{4}$, but the quadrant changes the argument.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2498,18 +2453,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000084",
       inventoryCode: "A3.7-H",
-      title: "Worked example for A3.7-H",
-      promptMarkdown:
-        "Use the notes' theorem/formula family material to handle: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity.",
+      title: "Use De Moivre's theorem",
+      promptMarkdown: "Compute $(\\cos\\theta+i\\sin\\theta)^3$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A3.7 Properties and applications of polar form.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Use De Moivre with $r=1$ and $n=3$.",
+        "$(\\cos\\theta+i\\sin\\theta)^3=\\cos3\\theta+i\\sin3\\theta$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Powers multiply arguments; roots split arguments into several possibilities.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2527,18 +2478,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000085",
       inventoryCode: "A3.7-C",
-      title: "Worked example for A3.7-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots.",
+      title: "Find cube roots of 1",
+      promptMarkdown: "Find the cube roots of $1$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.7 Properties and applications of polar form.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Write $1=\\cos0+i\\sin0$.",
+        "The roots have arguments $\\frac{0+2\\pi k}{3}$ for $k=0,1,2$.",
+        "The roots are $1$, $\\cos\\frac{2\\pi}{3}+i\\sin\\frac{2\\pi}{3}$, and $\\cos\\frac{4\\pi}{3}+i\\sin\\frac{4\\pi}{3}$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Roots of unity are evenly spaced on the unit circle.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2556,18 +2503,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000086",
       inventoryCode: "A3.8-A",
-      title: "Worked example for A3.8-A",
+      title: "Recover a double-angle identity",
       promptMarkdown:
-        "Use the notes' application material to handle: derive and use trigonometric identities from complex exponentials/polar form.",
+        "Use $(\\cos\\theta+i\\sin\\theta)^2$ to identify $\\cos2\\theta$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A3.8 Trigonometric applications.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "By De Moivre, $(\\cos\\theta+i\\sin\\theta)^2=\\cos2\\theta+i\\sin2\\theta$.",
+        "Expanding gives $\\cos^2\\theta-\\sin^2\\theta+2i\\sin\\theta\\cos\\theta$.",
+        "Compare real parts."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$\\cos2\\theta=\\cos^2\\theta-\\sin^2\\theta$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2585,18 +2529,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000087",
       inventoryCode: "A3.8-C",
-      title: "Worked example for A3.8-C",
+      title: "Find a triple-angle sine identity",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: express powers of sine/cosine; derive multiple-angle identities.",
+        "Use De Moivre to state $\\sin3\\theta$ in terms of $\\sin\\theta$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.8 Trigonometric applications.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Expand $(\\cos\\theta+i\\sin\\theta)^3$.",
+        "Compare the imaginary part with $\\sin3\\theta$.",
+        "The identity is $\\sin3\\theta=3\\sin\\theta\\cos^2\\theta-\\sin^3\\theta$.",
+        "Using $\\cos^2\\theta=1-\\sin^2\\theta$ gives $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Complex-number expansions can generate standard trigonometric identities systematically.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2614,18 +2557,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000088",
       inventoryCode: "A3.9-A",
-      title: "Worked example for A3.9-A",
-      promptMarkdown:
-        "Use the notes' application material to handle: complex loci as circles, lines, rays, sectors, and regions.",
+      title: "Interpret a circular locus",
+      promptMarkdown: "Describe the locus $|z-(1+i)|=2$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A3.9 Geometric applications.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "The expression $z-(1+i)$ measures distance from $1+i$.",
+        "The modulus is fixed at 2.",
+        "The locus is a circle centred at $(1,1)$ with radius 2."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Modulus-from-a-point equations are distance equations.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2643,18 +2582,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000089",
       inventoryCode: "A3.9-C",
-      title: "Worked example for A3.9-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling.",
+      title: "Interpret a ray",
+      promptMarkdown: "Describe $\\arg(z-1)=\\frac{\\pi}{4}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.9 Geometric applications.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Subtracting 1 shifts the reference point to $1+0i$.",
+        "Argument $\\frac{\\pi}{4}$ means direction $45^\\circ$ above the positive real axis.",
+        "The locus is a ray starting at $1$ with angle $\\frac{\\pi}{4}$, excluding the starting point if argument is undefined there."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Always identify the reference point before sketching an argument locus.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2672,18 +2608,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000090",
       inventoryCode: "A3.10-T",
-      title: "Worked example for A3.10-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: roots, factors, polynomial division/factorisation, and real-coefficient constraints.",
+      title: "Use the factor theorem",
+      promptMarkdown: "Show that $z=i$ is a root of $z^2+1$ and state a factor.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Evaluate $p(i)=i^2+1=-1+1=0$.",
+        "Therefore $i$ is a root.",
+        "By the factor theorem, $z-i$ is a factor."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "A root gives a linear factor over $\\mathbb{C}$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2701,18 +2633,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000091",
       inventoryCode: "A3.10-T",
-      title: "Worked example for A3.10-T",
+      title: "Use a known root",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: roots and factors of polynomials.",
+        "If $2$ is a root of $p(z)=z^3-3z^2+4$, what factor must divide $p(z)$?",
       stepsMarkdown: [
-        "Identify the item as a definition task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "A root $\\alpha$ gives factor $z-\\alpha$.",
+        "Here $\\alpha=2$.",
+        "Therefore $z-2$ divides $p(z)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Known roots are usually used to begin factorisation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2730,18 +2659,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000092",
       inventoryCode: "A3.10-T",
-      title: "Worked example for A3.10-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: factorisation of polynomials with real coefficients.",
+      title: "Build a real quadratic from conjugate roots",
+      promptMarkdown: "Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Multiply $(z-(2+3i))(z-(2-3i))$.",
+        "This is $((z-2)-3i)((z-2)+3i)$.",
+        "Use difference of squares: $(z-2)^2+9$.",
+        "Expand to $z^2-4z+13$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Conjugate pairs combine to real quadratic factors.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2759,18 +2685,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000093",
       inventoryCode: "A3.10-H",
-      title: "Worked example for A3.10-H",
-      promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors.",
+      title: "Factor over $\\mathbb{C}$",
+      promptMarkdown: "Factor $z^2+1$ over $\\mathbb{C}$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "The roots are $i$ and $-i$.",
+        "Use the factor theorem.",
+        "$z^2+1=(z-i)(z+i)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Over $\\mathbb{C}$, quadratic irreducibility over $\\mathbb{R}$ no longer blocks factorisation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2788,18 +2711,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000094",
       inventoryCode: "A3.10-C",
-      title: "Worked example for A3.10-C",
+      title: "Use a conjugate-root pair",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs.",
+        "A real polynomial has root $1-2i$. Give the corresponding real quadratic factor.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "The conjugate root is $1+2i$.",
+        "The factor is $(z-(1-2i))(z-(1+2i))$.",
+        "This is $(z-1)^2+4$.",
+        "Expanded, the factor is $z^2-2z+5$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A non-real root of a real polynomial always brings its conjugate.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2817,18 +2739,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000095",
       inventoryCode: "A3.11-P",
-      title: "Worked example for A3.11-P",
+      title: "Set up an induction proof",
       promptMarkdown:
-        "Use the notes' proof topic material to handle: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns.",
+        "State the induction structure for proving a formula for all positive integers $n$.",
       stepsMarkdown: [
-        "Identify the item as a proof task from A3.11 Proof by induction.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Prove the base case, usually $n=1$.",
+        "Assume the formula is true for $n=k$.",
+        "Use that assumption to prove the formula for $n=k+1$.",
+        "Conclude the formula holds for all positive integers."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant proof, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The induction hypothesis must be used in the induction step.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2846,18 +2767,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000096",
       inventoryCode: "A3.11-C",
-      title: "Worked example for A3.11-C",
+      title: "Prove a sum formula by induction",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: prove formulae by induction.",
+        "Outline the induction step for $1+2+\\cdots+n=\\frac{n(n+1)}{2}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.11 Proof by induction.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Assume $1+2+\\cdots+k=\\frac{k(k+1)}{2}$.",
+        "Then $1+2+\\cdots+k+(k+1)=\\frac{k(k+1)}{2}+(k+1)$.",
+        "Factor to get $(k+1)\\left(\\frac{k}{2}+1\\right)$.",
+        "This equals $\\frac{(k+1)(k+2)}{2}$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "That is the required formula with $n=k+1$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2875,18 +2794,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000097",
       inventoryCode: "A3.12-H",
-      title: "Worked example for A3.12-H",
-      promptMarkdown:
-        "Use the notes' theorem material to handle: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use.",
+      title: "Expand a binomial",
+      promptMarkdown: "Expand $(1+i)^3$ using the binomial theorem.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A3.12 Binomial theorem.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "$(1+i)^3=1+3i+3i^2+i^3$.",
+        "Use $i^2=-1$ and $i^3=-i$.",
+        "The result is $1+3i-3-i=-2+2i$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The binomial theorem works with complex terms, then powers of $i$ simplify the result.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2904,18 +2820,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000098",
       inventoryCode: "A3.12-C",
-      title: "Worked example for A3.12-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: expand binomials; identify coefficients; use binomial theorem in complex-number calculations.",
+      title: "Find a coefficient",
+      promptMarkdown: "Find the coefficient of $x^2y^3$ in $(x+y)^5$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.12 Binomial theorem.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Here $n=5$ and the power of $y$ is $r=3$.",
+        "The coefficient is $\\binom{5}{3}$.",
+        "$\\binom{5}{3}=10$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Match the power of the second term to the binomial index $r$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2933,18 +2846,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000099",
       inventoryCode: "A3.13-A",
-      title: "Worked example for A3.13-A",
-      promptMarkdown:
-        "Use the notes' application material to handle: Maple syntax for complex arithmetic, polar form, roots, and plotting.",
+      title: "Check a complex product with software",
+      promptMarkdown: "Use a Maple-style workflow to check $(2+3i)(1-4i)$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A3.13 Complex numbers and Maple.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Set up the product mathematically.",
+        "Expand and simplify by hand to get $14-5i$.",
+        "Use software to confirm the arithmetic, then interpret the result in standard form."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Software checks computation; it does not replace the choice of standard, polar, or geometric form.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2962,18 +2872,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000100",
       inventoryCode: "A3.P-Q",
-      title: "Worked example for A3.P-Q",
+      title: "Choose the right A3 form",
       promptMarkdown:
-        "Use the notes' practice categories material to handle: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple.",
+        "A problem asks for all fourth roots of a complex number. Which form should you use?",
       stepsMarkdown: [
-        "Identify the item as a computation task from A3.P Problems for Chapter 3.",
-        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
-        "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Convert to polar/exponential form for powers, roots, and loci."
+        "Convert the number to polar form.",
+        "Take the fourth root of the modulus.",
+        "Divide the arguments $\\theta+2\\pi k$ by 4 for $k=0,1,2,3$.",
+        "Write the four roots in polar or standard form as requested."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Root problems are polar-form problems unless the number is already a simple root of unity.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3831,20 +3740,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.1-T: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.1-T: Type the smallest usual number system that must contain $2+3i$.",
+      promptLatex:
+        "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbb{C}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "$2+3i$ has non-zero imaginary part, so it is a complex non-real number.",
+      solutionLatex: "\\mathbb{C}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3853,7 +3763,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-T"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -3865,20 +3782,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. A3.1-T: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+        "A3.1-T: How many complex roots does $x^2+1=0$ have? Enter the count.",
+      promptLatex: "x^2+1=0",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "The roots are $i$ and $-i$, so there are 2 complex roots.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3887,7 +3803,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-T"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -3899,39 +3822,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A3.1-T: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A3.1-T: Choose the correct reason for introducing complex numbers.",
+      promptLatex: "i^2=-1",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000673-3",
+          id: "00000007-0000-4000-8000-000000000673-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Complex numbers extend the real numbers so equations such as $x^2+1=0$ have solutions."
         },
         {
-          id: "00000007-0000-4000-8000-000000000673-4",
+          id: "00000007-0000-4000-8000-000000000673-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Complex numbers remove real numbers from the number system."
         },
         {
-          id: "00000007-0000-4000-8000-000000000673-5",
+          id: "00000007-0000-4000-8000-000000000673-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Complex numbers are used only for plotting and not for algebra."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000673-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000673-a"]
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The imaginary unit gives solutions to equations that have no real solution.",
+      solutionLatex: "i^2=-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3940,7 +3862,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-T"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -3952,20 +3881,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.1-T: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.1-T: Type the two complex solutions of $x^2=-1$, separated by a comma.",
+      promptLatex: "x^2=-1",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["i,-i", "-i,i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "By definition $i^2=-1$, and $(-i)^2=-1$ as well.",
+      solutionLatex: "i,-i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3974,7 +3902,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-T"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -3986,20 +3921,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.1-T: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.1-T: Type a real number $a$ as a complex number in $a+bi$ form.",
+      promptLatex: "a\\in\\mathbb{R}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["a+0i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Every real number is complex with imaginary coefficient 0.",
+      solutionLatex: "a+0i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4008,7 +3942,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-T"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4020,20 +3961,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.1-D: nested number systems; closure motivation for complex numbers. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.1-D: Type the smallest usual number system that must contain $2+3i$.",
+      promptLatex:
+        "\\mathbb{N}\\subset\\mathbb{Z}\\subset\\mathbb{Q}\\subset\\mathbb{R}\\subset\\mathbb{C}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbb{C}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "$2+3i$ has non-zero imaginary part, so it is a complex non-real number.",
+      solutionLatex: "\\mathbb{C}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4042,7 +3984,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-D"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4054,20 +4003,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. A3.1-D: nested number systems; closure motivation for complex numbers. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+        "A3.1-D: How many complex roots does $x^2+1=0$ have? Enter the count.",
+      promptLatex: "x^2+1=0",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "The roots are $i$ and $-i$, so there are 2 complex roots.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4076,7 +4024,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-D"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4088,39 +4043,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A3.1-D: nested number systems; closure motivation for complex numbers. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A3.1-D: Choose the correct reason for introducing complex numbers.",
+      promptLatex: "i^2=-1",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000683-3",
+          id: "00000007-0000-4000-8000-000000000683-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Complex numbers extend the real numbers so equations such as $x^2+1=0$ have solutions."
         },
         {
-          id: "00000007-0000-4000-8000-000000000683-4",
+          id: "00000007-0000-4000-8000-000000000683-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Complex numbers remove real numbers from the number system."
         },
         {
-          id: "00000007-0000-4000-8000-000000000683-5",
+          id: "00000007-0000-4000-8000-000000000683-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Complex numbers are used only for plotting and not for algebra."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000683-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000683-a"]
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The imaginary unit gives solutions to equations that have no real solution.",
+      solutionLatex: "i^2=-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4129,7 +4083,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-D"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4141,20 +4102,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.1-D: nested number systems; closure motivation for complex numbers. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.1-D: Type the two complex solutions of $x^2=-1$, separated by a comma.",
+      promptLatex: "x^2=-1",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["i,-i", "-i,i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "By definition $i^2=-1$, and $(-i)^2=-1$ as well.",
+      solutionLatex: "i,-i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4163,7 +4123,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-D"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4175,20 +4142,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.1-D: nested number systems; closure motivation for complex numbers. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.1-D: Type a real number $a$ as a complex number in $a+bi$ form.",
+      promptLatex: "a\\in\\mathbb{R}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["a+0i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.1 Number systems.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Every real number is complex with imaginary coefficient 0.",
+      solutionLatex: "a+0i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4197,7 +4163,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.1-D"
         }
       ],
-      tags: ["A3", "A3.1", "definition", "A3.1-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.1",
+        "definition",
+        "A3.1-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4208,21 +4181,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000070",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.2-T: imaginary unit and standard complex form. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.2-T: Simplify $3i^2-2i^3+5$ in standard form.",
+      promptLatex: "3i^2-2i^3+5",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Use $i^2=-1$ and $i^3=-i$: $3(-1)-2(-i)+5=2+2i$.",
+      solutionLatex: "2+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4231,7 +4202,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-T"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4242,21 +4220,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000070",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.2-T: imaginary unit and standard complex form. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.2-T: Enter $\\operatorname{Im}(-4+7i)$.",
+      promptLatex: "\\operatorname{Im}(-4+7i)",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "The imaginary part is the coefficient of $i$, so it is 7.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4265,7 +4241,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-T"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4276,40 +4259,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000070",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.2-T: imaginary unit and standard complex form. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.2-T: Choose the correct definition of imaginary part.",
+      promptLatex: "z=a+bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000693-3",
+          id: "00000007-0000-4000-8000-000000000693-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $b$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000693-4",
+          id: "00000007-0000-4000-8000-000000000693-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $bi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000693-5",
+          id: "00000007-0000-4000-8000-000000000693-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $a$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000693-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000693-a"]
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The imaginary part is a real coefficient, not the whole imaginary term.",
+      solutionLatex: "\\operatorname{Im}(a+bi)=b",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4318,7 +4297,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-T"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4327,23 +4313,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000070",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.2-T: imaginary unit and standard complex form. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.2-T: Reduce the exponent of $i^{37}$ modulo 4. Enter the remainder.",
+      promptLatex: "i^{37}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 1,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Since $37=4\\cdot9+1$, $i^{37}=i^1=i$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4352,7 +4337,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-T"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4363,21 +4355,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000070",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.2-T: imaginary unit and standard complex form. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.2-T: Simplify $i^{27}$.",
+      promptLatex: "i^{27}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["-i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Since $27\\equiv3\\pmod4$, $i^{27}=i^3=-i$.",
+      solutionLatex: "-i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4386,7 +4376,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-T"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4397,21 +4394,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000071",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.2-D: i with i^2 = -1; complex number a + bi. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.2-D: Simplify $3i^2-2i^3+5$ in standard form.",
+      promptLatex: "3i^2-2i^3+5",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Use $i^2=-1$ and $i^3=-i$: $3(-1)-2(-i)+5=2+2i$.",
+      solutionLatex: "2+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4420,7 +4415,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-D"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4431,21 +4433,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000071",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.2-D: i with i^2 = -1; complex number a + bi. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.2-D: Enter $\\operatorname{Im}(-4+7i)$.",
+      promptLatex: "\\operatorname{Im}(-4+7i)",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "The imaginary part is the coefficient of $i$, so it is 7.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4454,7 +4454,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-D"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4465,40 +4472,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000071",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.2-D: i with i^2 = -1; complex number a + bi. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.2-D: Choose the correct definition of imaginary part.",
+      promptLatex: "z=a+bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000703-3",
+          id: "00000007-0000-4000-8000-000000000703-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $b$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000703-4",
+          id: "00000007-0000-4000-8000-000000000703-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $bi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000703-5",
+          id: "00000007-0000-4000-8000-000000000703-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $a$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000703-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000703-a"]
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The imaginary part is a real coefficient, not the whole imaginary term.",
+      solutionLatex: "\\operatorname{Im}(a+bi)=b",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4507,7 +4510,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-D"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4516,23 +4526,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000071",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.2-D: i with i^2 = -1; complex number a + bi. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.2-D: Reduce the exponent of $i^{37}$ modulo 4. Enter the remainder.",
+      promptLatex: "i^{37}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 1,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Since $37=4\\cdot9+1$, $i^{37}=i^1=i$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4541,7 +4550,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-D"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4552,21 +4568,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000071",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.2-D: i with i^2 = -1; complex number a + bi. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.2-D: Simplify $i^{27}$.",
+      promptLatex: "i^{27}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["-i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Since $27\\equiv3\\pmod4$, $i^{27}=i^3=-i$.",
+      solutionLatex: "-i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4575,7 +4589,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-D"
         }
       ],
-      tags: ["A3", "A3.2", "definition", "A3.2-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "definition",
+        "A3.2-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4586,21 +4607,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000072",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.2-C: identify real and imaginary parts; rewrite powers of i. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.2-C: Simplify $3i^2-2i^3+5$ in standard form.",
+      promptLatex: "3i^2-2i^3+5",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Use $i^2=-1$ and $i^3=-i$: $3(-1)-2(-i)+5=2+2i$.",
+      solutionLatex: "2+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4609,7 +4628,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-C"
         }
       ],
-      tags: ["A3", "A3.2", "computation", "A3.2-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "computation",
+        "A3.2-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4620,21 +4646,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000072",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.2-C: identify real and imaginary parts; rewrite powers of i. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.2-C: Enter $\\operatorname{Im}(-4+7i)$.",
+      promptLatex: "\\operatorname{Im}(-4+7i)",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "The imaginary part is the coefficient of $i$, so it is 7.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4643,7 +4667,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-C"
         }
       ],
-      tags: ["A3", "A3.2", "computation", "A3.2-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "computation",
+        "A3.2-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4654,40 +4685,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000072",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.2-C: identify real and imaginary parts; rewrite powers of i. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.2-C: Choose the correct definition of imaginary part.",
+      promptLatex: "z=a+bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000713-3",
+          id: "00000007-0000-4000-8000-000000000713-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $b$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000713-4",
+          id: "00000007-0000-4000-8000-000000000713-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $bi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000713-5",
+          id: "00000007-0000-4000-8000-000000000713-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The imaginary part of $a+bi$ is $a$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000713-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000713-a"]
       },
       hints: [
-        "Use the computation role and the section A3.2 Introduction to complex numbers.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The imaginary part is a real coefficient, not the whole imaginary term.",
+      solutionLatex: "\\operatorname{Im}(a+bi)=b",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4696,7 +4723,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-C"
         }
       ],
-      tags: ["A3", "A3.2", "computation", "A3.2-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "computation",
+        "A3.2-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4705,23 +4739,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000072",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.2-C: identify real and imaginary parts; rewrite powers of i. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.2-C: Reduce the exponent of $i^{37}$ modulo 4. Enter the remainder.",
+      promptLatex: "i^{37}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 1,
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Since $37=4\\cdot9+1$, $i^{37}=i^1=i$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4730,7 +4763,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-C"
         }
       ],
-      tags: ["A3", "A3.2", "computation", "A3.2-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "computation",
+        "A3.2-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4741,21 +4781,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000072",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.2-C: identify real and imaginary parts; rewrite powers of i. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.2-C: Simplify $i^{27}$.",
+      promptLatex: "i^{27}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["-i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.2 Introduction to complex numbers.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Since $27\\equiv3\\pmod4$, $i^{27}=i^3=-i$.",
+      solutionLatex: "-i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4764,7 +4802,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.2-C"
         }
       ],
-      tags: ["A3", "A3.2", "computation", "A3.2-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.2",
+        "computation",
+        "A3.2-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4775,21 +4820,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000073",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.3-T: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.3-T: Compute $(2+3i)(1-4i)$ in standard form.",
+      promptLatex: "(2+3i)(1-4i)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["14-5i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Expand and use $i^2=-1$: $2-8i+3i-12i^2=14-5i$.",
+      solutionLatex: "14-5i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4798,7 +4841,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-T"
         }
       ],
-      tags: ["A3", "A3.3", "definition", "A3.3-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "definition",
+        "A3.3-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4807,23 +4857,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000073",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.3-T: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.3-T: Write $\\frac{3+2i}{1-i}$ in standard form.",
+      promptLatex: "\\frac{3+2i}{1-i}",
       validation: {
-        kind: "numeric",
-        expected: 6,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["\\frac{1}{2}+\\frac{5}{2}i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+        "Multiply by $1+i$ over $1+i$ to get $\\frac{1+5i}{2}=\\frac12+\\frac52 i$.",
+      solutionLatex: "\\frac{1}{2}+\\frac{5}{2}i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4832,7 +4881,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-T"
         }
       ],
-      tags: ["A3", "A3.3", "definition", "A3.3-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "definition",
+        "A3.3-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4843,40 +4899,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000073",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.3-T: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.3-T: Choose the correct complex-division move.",
+      promptLatex: "\\overline{a+bi}=a-bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000723-3",
+          id: "00000007-0000-4000-8000-000000000723-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "To divide by $a+bi$, multiply numerator and denominator by $a-bi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000723-4",
+          id: "00000007-0000-4000-8000-000000000723-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "To divide by $a+bi$, multiply numerator and denominator by $a+bi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000723-5",
+          id: "00000007-0000-4000-8000-000000000723-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To divide complex numbers, divide real parts and imaginary parts separately."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000723-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000723-a"]
       },
       hints: [
-        "Use the definition role and the section A3.3 Arithmetic rules.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The conjugate makes the denominator real.",
+      solutionLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4885,7 +4939,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-T"
         }
       ],
-      tags: ["A3", "A3.3", "definition", "A3.3-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "definition",
+        "A3.3-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4894,23 +4955,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000073",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.3-T: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.3-T: Fill the multiplication formula for complex numbers.",
+      promptLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000007331",
+            promptMarkdown: "Real part of $(a+bi)(c+di)$.",
+            acceptedLatex: ["ac-bd"],
+            hintMarkdown: "Use $i^2=-1$ for the real part."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000007332",
+            promptMarkdown: "Imaginary coefficient of $(a+bi)(c+di)$.",
+            acceptedLatex: ["ad+bc"],
+            hintMarkdown: "Collect the coefficient of $i$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Expand, replace $i^2$ by $-1$, then collect real and imaginary terms.",
+      solutionLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4919,7 +4991,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-T"
         }
       ],
-      tags: ["A3", "A3.3", "definition", "A3.3-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "definition",
+        "A3.3-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4930,21 +5009,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000073",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.3-T: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.3-T: Compute $(1+5i)+(3-3i)$.",
+      promptLatex: "(1+5i)+(3-3i)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["4+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Add real parts and imaginary coefficients separately.",
+      solutionLatex: "4+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4953,7 +5030,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-T"
         }
       ],
-      tags: ["A3", "A3.3", "definition", "A3.3-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "definition",
+        "A3.3-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -4964,21 +5048,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000074",
       kind: "free-form-latex",
       difficulty: 3,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.3-H: [X] addition and multiplication laws for complex numbers. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.3-H: Compute $(2+3i)(1-4i)$ in standard form.",
+      promptLatex: "(2+3i)(1-4i)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["14-5i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.3-H as a theorem study unit: [X] addition and multiplication laws for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Expand and use $i^2=-1$: $2-8i+3i-12i^2=14-5i$.",
+      solutionLatex: "14-5i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4987,7 +5069,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-H"
         }
       ],
-      tags: ["A3", "A3.3", "theorem", "A3.3-H", "exam-style"],
+      tags: ["A3", "A3.3", "theorem", "A3.3-H", "exam-style", "authored-a3-practice"],
       isExtension: true
     },
     {
@@ -4996,23 +5078,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000074",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 3,
-      promptMarkdown:
-        "Exam-style computation. A3.3-H: [X] addition and multiplication laws for complex numbers. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "8",
+      promptMarkdown: "A3.3-H: Write $\\frac{3+2i}{1-i}$ in standard form.",
+      promptLatex: "\\frac{3+2i}{1-i}",
       validation: {
-        kind: "numeric",
-        expected: 8,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["\\frac{1}{2}+\\frac{5}{2}i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.3-H as a theorem study unit: [X] addition and multiplication laws for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "8",
+        "Multiply by $1+i$ over $1+i$ to get $\\frac{1+5i}{2}=\\frac12+\\frac52 i$.",
+      solutionLatex: "\\frac{1}{2}+\\frac{5}{2}i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5021,7 +5102,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-H"
         }
       ],
-      tags: ["A3", "A3.3", "theorem", "A3.3-H", "exam-style"],
+      tags: ["A3", "A3.3", "theorem", "A3.3-H", "exam-style", "authored-a3-practice"],
       isExtension: true
     },
     {
@@ -5032,21 +5113,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000075",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.3-C: simplify complex arithmetic; divide by complex numbers using conjugates. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.3-C: Compute $(2+3i)(1-4i)$ in standard form.",
+      promptLatex: "(2+3i)(1-4i)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["14-5i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Expand and use $i^2=-1$: $2-8i+3i-12i^2=14-5i$.",
+      solutionLatex: "14-5i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5055,7 +5134,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-C"
         }
       ],
-      tags: ["A3", "A3.3", "computation", "A3.3-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "computation",
+        "A3.3-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5064,23 +5150,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000075",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.3-C: simplify complex arithmetic; divide by complex numbers using conjugates. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.3-C: Write $\\frac{3+2i}{1-i}$ in standard form.",
+      promptLatex: "\\frac{3+2i}{1-i}",
       validation: {
-        kind: "numeric",
-        expected: 6,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["\\frac{1}{2}+\\frac{5}{2}i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+        "Multiply by $1+i$ over $1+i$ to get $\\frac{1+5i}{2}=\\frac12+\\frac52 i$.",
+      solutionLatex: "\\frac{1}{2}+\\frac{5}{2}i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5089,7 +5174,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-C"
         }
       ],
-      tags: ["A3", "A3.3", "computation", "A3.3-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "computation",
+        "A3.3-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5100,40 +5192,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000075",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.3-C: simplify complex arithmetic; divide by complex numbers using conjugates. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.3-C: Choose the correct complex-division move.",
+      promptLatex: "\\overline{a+bi}=a-bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000743-3",
+          id: "00000007-0000-4000-8000-000000000743-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "To divide by $a+bi$, multiply numerator and denominator by $a-bi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000743-4",
+          id: "00000007-0000-4000-8000-000000000743-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "To divide by $a+bi$, multiply numerator and denominator by $a+bi$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000743-5",
+          id: "00000007-0000-4000-8000-000000000743-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To divide complex numbers, divide real parts and imaginary parts separately."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000743-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000743-a"]
       },
       hints: [
-        "Use the computation role and the section A3.3 Arithmetic rules.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The conjugate makes the denominator real.",
+      solutionLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5142,7 +5232,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-C"
         }
       ],
-      tags: ["A3", "A3.3", "computation", "A3.3-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "computation",
+        "A3.3-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5151,23 +5248,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000075",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.3-C: simplify complex arithmetic; divide by complex numbers using conjugates. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.3-C: Fill the multiplication formula for complex numbers.",
+      promptLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000007531",
+            promptMarkdown: "Real part of $(a+bi)(c+di)$.",
+            acceptedLatex: ["ac-bd"],
+            hintMarkdown: "Use $i^2=-1$ for the real part."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000007532",
+            promptMarkdown: "Imaginary coefficient of $(a+bi)(c+di)$.",
+            acceptedLatex: ["ad+bc"],
+            hintMarkdown: "Collect the coefficient of $i$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Expand, replace $i^2$ by $-1$, then collect real and imaginary terms.",
+      solutionLatex: "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5176,7 +5284,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-C"
         }
       ],
-      tags: ["A3", "A3.3", "computation", "A3.3-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "computation",
+        "A3.3-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5187,21 +5302,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000075",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.3-C: simplify complex arithmetic; divide by complex numbers using conjugates. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.3-C: Compute $(1+5i)+(3-3i)$.",
+      promptLatex: "(1+5i)+(3-3i)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["4+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.3 Arithmetic rules.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Add real parts and imaginary coefficients separately.",
+      solutionLatex: "4+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5210,7 +5323,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.3-C"
         }
       ],
-      tags: ["A3", "A3.3", "computation", "A3.3-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.3",
+        "computation",
+        "A3.3-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5221,21 +5341,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000076",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-D: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-D: Find $\\overline{3-4i}$.",
+      promptLatex: "\\overline{3-4i}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3+4i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Conjugation changes the sign of the imaginary part.",
+      solutionLatex: "3+4i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5244,7 +5362,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-D"
         }
       ],
-      tags: ["A3", "A3.4", "definition", "A3.4-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "definition",
+        "A3.4-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5255,21 +5380,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000076",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.4-D: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.4-D: Compute $(3-4i)(3+4i)$.",
+      promptLatex: "(3-4i)(3+4i)",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 25,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "This is $3^2+4^2=25$.",
+      solutionLatex: "25",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5278,7 +5401,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-D"
         }
       ],
-      tags: ["A3", "A3.4", "definition", "A3.4-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "definition",
+        "A3.4-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5289,40 +5419,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000076",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.4-D: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.4-D: Choose the correct complex equality test.",
+      promptLatex: "a+bi=c+di",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000753-3",
+          id: "00000007-0000-4000-8000-000000000753-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Two complex numbers are equal exactly when their real parts and imaginary parts match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000753-4",
+          id: "00000007-0000-4000-8000-000000000753-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Two complex numbers are equal when their moduli match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000753-5",
+          id: "00000007-0000-4000-8000-000000000753-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Two complex numbers are equal when their imaginary parts match only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000753-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000753-a"]
       },
       hints: [
-        "Use the definition role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Equality in standard form is component equality.",
+      solutionLatex: "a=c\\text{ and }b=d",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5331,7 +5458,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-D"
         }
       ],
-      tags: ["A3", "A3.4", "definition", "A3.4-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "definition",
+        "A3.4-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5340,23 +5474,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000076",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-D: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-D: Fill the real-part identity for $z=a+bi$.",
+      promptLatex: "z+\\overline{z}=2\\operatorname{Re}(z)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000007641",
+            promptMarkdown: "Conjugate of $a+bi$.",
+            acceptedLatex: ["a-bi"],
+            hintMarkdown: "Conjugation changes the sign on $bi$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000007642",
+            promptMarkdown: "Value of $z+\\overline{z}$.",
+            acceptedLatex: ["2a"],
+            hintMarkdown: "Add $a+bi$ and $a-bi$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The imaginary parts cancel, leaving twice the real part.",
+      solutionLatex: "z+\\overline{z}=2a=2\\operatorname{Re}(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5365,7 +5509,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-D"
         }
       ],
-      tags: ["A3", "A3.4", "definition", "A3.4-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "definition",
+        "A3.4-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5374,23 +5525,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000076",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-D: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-D: If $z+\\overline{z}=6$, enter $\\operatorname{Re}(z)$.",
+      promptLatex: "z+\\overline{z}=6",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 3,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Since $z+\\overline{z}=2\\operatorname{Re}(z)$, the real part is 3.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5399,7 +5549,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-D"
         }
       ],
-      tags: ["A3", "A3.4", "definition", "A3.4-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "definition",
+        "A3.4-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5410,21 +5567,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000077",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-H: equality of complex numbers by equality of real and imaginary parts. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-H: Find $\\overline{3-4i}$.",
+      promptLatex: "\\overline{3-4i}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3+4i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Conjugation changes the sign of the imaginary part.",
+      solutionLatex: "3+4i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5433,7 +5588,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-H"
         }
       ],
-      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style"],
+      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -5444,21 +5599,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000077",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.4-H: equality of complex numbers by equality of real and imaginary parts. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.4-H: Compute $(3-4i)(3+4i)$.",
+      promptLatex: "(3-4i)(3+4i)",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 25,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "This is $3^2+4^2=25$.",
+      solutionLatex: "25",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5467,7 +5620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-H"
         }
       ],
-      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style"],
+      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -5478,40 +5631,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000077",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.4-H: equality of complex numbers by equality of real and imaginary parts. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A3.4-H: Choose the correct complex equality test.",
+      promptLatex: "a+bi=c+di",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000763-3",
+          id: "00000007-0000-4000-8000-000000000763-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Two complex numbers are equal exactly when their real parts and imaginary parts match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000763-4",
+          id: "00000007-0000-4000-8000-000000000763-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Two complex numbers are equal when their moduli match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000763-5",
+          id: "00000007-0000-4000-8000-000000000763-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Two complex numbers are equal when their imaginary parts match only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000763-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000763-a"]
       },
       hints: [
-        "Use the theorem role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Equality in standard form is component equality.",
+      solutionLatex: "a=c\\text{ and }b=d",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5520,7 +5670,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-H"
         }
       ],
-      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style"],
+      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -5529,23 +5679,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000077",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-H: equality of complex numbers by equality of real and imaginary parts. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-H: Fill the real-part identity for $z=a+bi$.",
+      promptLatex: "z+\\overline{z}=2\\operatorname{Re}(z)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000007741",
+            promptMarkdown: "Conjugate of $a+bi$.",
+            acceptedLatex: ["a-bi"],
+            hintMarkdown: "Conjugation changes the sign on $bi$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000007742",
+            promptMarkdown: "Value of $z+\\overline{z}$.",
+            acceptedLatex: ["2a"],
+            hintMarkdown: "Add $a+bi$ and $a-bi$."
+          }
+        ]
       },
       hints: [
-        "Use the theorem role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The imaginary parts cancel, leaving twice the real part.",
+      solutionLatex: "z+\\overline{z}=2a=2\\operatorname{Re}(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5554,7 +5714,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-H"
         }
       ],
-      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style"],
+      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -5563,23 +5723,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000077",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-H: equality of complex numbers by equality of real and imaginary parts. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-H: If $z+\\overline{z}=6$, enter $\\operatorname{Re}(z)$.",
+      promptLatex: "z+\\overline{z}=6",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 3,
+        tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Since $z+\\overline{z}=2\\operatorname{Re}(z)$, the real part is 3.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5588,7 +5747,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-H"
         }
       ],
-      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style"],
+      tags: ["A3", "A3.4", "theorem", "A3.4-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -5599,21 +5758,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000078",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-C: manipulate conjugates; solve equations using real/imaginary parts. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-C: Find $\\overline{3-4i}$.",
+      promptLatex: "\\overline{3-4i}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3+4i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Conjugation changes the sign of the imaginary part.",
+      solutionLatex: "3+4i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5622,7 +5779,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-C"
         }
       ],
-      tags: ["A3", "A3.4", "computation", "A3.4-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "computation",
+        "A3.4-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5633,21 +5797,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000078",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.4-C: manipulate conjugates; solve equations using real/imaginary parts. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.4-C: Compute $(3-4i)(3+4i)$.",
+      promptLatex: "(3-4i)(3+4i)",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 25,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "This is $3^2+4^2=25$.",
+      solutionLatex: "25",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5656,7 +5818,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-C"
         }
       ],
-      tags: ["A3", "A3.4", "computation", "A3.4-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "computation",
+        "A3.4-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5667,40 +5836,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000078",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.4-C: manipulate conjugates; solve equations using real/imaginary parts. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.4-C: Choose the correct complex equality test.",
+      promptLatex: "a+bi=c+di",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000773-3",
+          id: "00000007-0000-4000-8000-000000000773-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Two complex numbers are equal exactly when their real parts and imaginary parts match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000773-4",
+          id: "00000007-0000-4000-8000-000000000773-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Two complex numbers are equal when their moduli match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000773-5",
+          id: "00000007-0000-4000-8000-000000000773-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Two complex numbers are equal when their imaginary parts match only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000773-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000773-a"]
       },
       hints: [
-        "Use the computation role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Equality in standard form is component equality.",
+      solutionLatex: "a=c\\text{ and }b=d",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5709,7 +5875,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-C"
         }
       ],
-      tags: ["A3", "A3.4", "computation", "A3.4-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "computation",
+        "A3.4-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5718,23 +5891,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000078",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-C: manipulate conjugates; solve equations using real/imaginary parts. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-C: Fill the real-part identity for $z=a+bi$.",
+      promptLatex: "z+\\overline{z}=2\\operatorname{Re}(z)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000007841",
+            promptMarkdown: "Conjugate of $a+bi$.",
+            acceptedLatex: ["a-bi"],
+            hintMarkdown: "Conjugation changes the sign on $bi$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000007842",
+            promptMarkdown: "Value of $z+\\overline{z}$.",
+            acceptedLatex: ["2a"],
+            hintMarkdown: "Add $a+bi$ and $a-bi$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The imaginary parts cancel, leaving twice the real part.",
+      solutionLatex: "z+\\overline{z}=2a=2\\operatorname{Re}(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5743,7 +5926,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-C"
         }
       ],
-      tags: ["A3", "A3.4", "computation", "A3.4-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "computation",
+        "A3.4-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5752,23 +5942,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000078",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.4-C: manipulate conjugates; solve equations using real/imaginary parts. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.4-C: If $z+\\overline{z}=6$, enter $\\operatorname{Re}(z)$.",
+      promptLatex: "z+\\overline{z}=6",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 3,
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Since $z+\\overline{z}=2\\operatorname{Re}(z)$, the real part is 3.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5777,7 +5966,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.4-C"
         }
       ],
-      tags: ["A3", "A3.4", "computation", "A3.4-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.4",
+        "computation",
+        "A3.4-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5788,21 +5984,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000079",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.5-T: the Argand diagram and complex numbers as plane points/vectors. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.5-T: Type the Argand point for $-2+3i$ as an ordered pair.",
+      promptLatex: "-2+3i",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-2,3)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The Argand point is $(\\operatorname{Re}z,\\operatorname{Im}z)=(-2,3)$.",
+      solutionLatex: "(-2,3)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5811,7 +6006,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-T"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5820,23 +6022,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000079",
-      kind: "vector",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.5-T: the Argand diagram and complex numbers as plane points/vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.5-T: Compute $i(2+i)$.",
+      promptLatex: "i(2+i)",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 4],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["-1+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,4)",
+      solutionMarkdown: "$i(2+i)=2i+i^2=-1+2i$, a $90^\\circ$ rotation of $(2,1)$.",
+      solutionLatex: "-1+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5845,7 +6045,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-T"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5856,40 +6063,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000079",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.5-T: the Argand diagram and complex numbers as plane points/vectors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.5-T: Choose the Argand-diagram meaning of conjugation.",
+      promptLatex: "\\overline{a+bi}=a-bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000783-3",
+          id: "00000007-0000-4000-8000-000000000783-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Conjugation reflects a point in the real axis on the Argand diagram."
         },
         {
-          id: "00000007-0000-4000-8000-000000000783-4",
+          id: "00000007-0000-4000-8000-000000000783-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Conjugation reflects a point in the imaginary axis."
         },
         {
-          id: "00000007-0000-4000-8000-000000000783-5",
+          id: "00000007-0000-4000-8000-000000000783-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Conjugation rotates every point by $90^\\circ$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000783-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000783-a"]
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The real coordinate stays fixed and the imaginary coordinate changes sign.",
+      solutionLatex: "(a,b)\\mapsto(a,-b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5898,7 +6102,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-T"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5907,23 +6118,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000079",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.5-T: the Argand diagram and complex numbers as plane points/vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.5-T: Enter the distance of $3+4i$ from the origin.",
+      promptLatex: "|3+4i|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 4],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,4)",
+      solutionMarkdown: "The Argand distance from the origin is $\\sqrt{3^2+4^2}=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5932,7 +6141,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-T"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5941,23 +6157,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000079",
-      kind: "vector",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.5-T: the Argand diagram and complex numbers as plane points/vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.5-T: Type the Argand point for $(1+5i)+(3-3i)$.",
+      promptLatex: "(1+5i)+(3-3i)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 4],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["(4,2)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,4)",
+      solutionMarkdown: "The sum is $4+2i$, which corresponds to $(4,2)$.",
+      solutionLatex: "(4,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5966,7 +6180,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-T"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -5977,21 +6198,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000080",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.5-D: Argand diagram; real axis; imaginary axis. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.5-D: Type the Argand point for $-2+3i$ as an ordered pair.",
+      promptLatex: "-2+3i",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-2,3)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The Argand point is $(\\operatorname{Re}z,\\operatorname{Im}z)=(-2,3)$.",
+      solutionLatex: "(-2,3)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6000,7 +6220,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-D"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6009,23 +6236,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000080",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.5-D: Argand diagram; real axis; imaginary axis. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.5-D: Compute $i(2+i)$.",
+      promptLatex: "i(2+i)",
       validation: {
-        kind: "numeric",
-        expected: 6,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["-1+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "$i(2+i)=2i+i^2=-1+2i$, a $90^\\circ$ rotation of $(2,1)$.",
+      solutionLatex: "-1+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6034,7 +6259,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-D"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6045,40 +6277,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000080",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.5-D: Argand diagram; real axis; imaginary axis. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.5-D: Choose the Argand-diagram meaning of conjugation.",
+      promptLatex: "\\overline{a+bi}=a-bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000793-3",
+          id: "00000007-0000-4000-8000-000000000793-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Conjugation reflects a point in the real axis on the Argand diagram."
         },
         {
-          id: "00000007-0000-4000-8000-000000000793-4",
+          id: "00000007-0000-4000-8000-000000000793-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Conjugation reflects a point in the imaginary axis."
         },
         {
-          id: "00000007-0000-4000-8000-000000000793-5",
+          id: "00000007-0000-4000-8000-000000000793-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Conjugation rotates every point by $90^\\circ$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000793-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000793-a"]
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The real coordinate stays fixed and the imaginary coordinate changes sign.",
+      solutionLatex: "(a,b)\\mapsto(a,-b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6087,7 +6316,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-D"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6096,23 +6332,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000080",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.5-D: Argand diagram; real axis; imaginary axis. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.5-D: Enter the distance of $3+4i$ from the origin.",
+      promptLatex: "|3+4i|",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 5,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The Argand distance from the origin is $\\sqrt{3^2+4^2}=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6121,7 +6355,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-D"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6132,21 +6373,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000080",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.5-D: Argand diagram; real axis; imaginary axis. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.5-D: Type the Argand point for $(1+5i)+(3-3i)$.",
+      promptLatex: "(1+5i)+(3-3i)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(4,2)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The sum is $4+2i$, which corresponds to $(4,2)$.",
+      solutionLatex: "(4,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6155,7 +6394,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-D"
         }
       ],
-      tags: ["A3", "A3.5", "definition", "A3.5-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "definition",
+        "A3.5-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6166,21 +6412,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000081",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.5-C: plot complex numbers and geometric operations in the complex plane. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.5-C: Type the Argand point for $-2+3i$ as an ordered pair.",
+      promptLatex: "-2+3i",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-2,3)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The Argand point is $(\\operatorname{Re}z,\\operatorname{Im}z)=(-2,3)$.",
+      solutionLatex: "(-2,3)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6189,7 +6434,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-C"
         }
       ],
-      tags: ["A3", "A3.5", "computation", "A3.5-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "computation",
+        "A3.5-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6198,23 +6450,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000081",
-      kind: "vector",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.5-C: plot complex numbers and geometric operations in the complex plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.5-C: Compute $i(2+i)$.",
+      promptLatex: "i(2+i)",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 4],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["-1+2i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,4)",
+      solutionMarkdown: "$i(2+i)=2i+i^2=-1+2i$, a $90^\\circ$ rotation of $(2,1)$.",
+      solutionLatex: "-1+2i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6223,7 +6473,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-C"
         }
       ],
-      tags: ["A3", "A3.5", "computation", "A3.5-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "computation",
+        "A3.5-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6234,40 +6491,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000081",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.5-C: plot complex numbers and geometric operations in the complex plane. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.5-C: Choose the Argand-diagram meaning of conjugation.",
+      promptLatex: "\\overline{a+bi}=a-bi",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000803-3",
+          id: "00000007-0000-4000-8000-000000000803-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Conjugation reflects a point in the real axis on the Argand diagram."
         },
         {
-          id: "00000007-0000-4000-8000-000000000803-4",
+          id: "00000007-0000-4000-8000-000000000803-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Conjugation reflects a point in the imaginary axis."
         },
         {
-          id: "00000007-0000-4000-8000-000000000803-5",
+          id: "00000007-0000-4000-8000-000000000803-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Conjugation rotates every point by $90^\\circ$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000803-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000803-a"]
       },
       hints: [
-        "Use the computation role and the section A3.5 Argand diagram.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The real coordinate stays fixed and the imaginary coordinate changes sign.",
+      solutionLatex: "(a,b)\\mapsto(a,-b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6276,7 +6530,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-C"
         }
       ],
-      tags: ["A3", "A3.5", "computation", "A3.5-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "computation",
+        "A3.5-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6285,23 +6546,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000081",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.5-C: plot complex numbers and geometric operations in the complex plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.5-C: Enter the distance of $3+4i$ from the origin.",
+      promptLatex: "|3+4i|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 4],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,4)",
+      solutionMarkdown: "The Argand distance from the origin is $\\sqrt{3^2+4^2}=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6310,7 +6569,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-C"
         }
       ],
-      tags: ["A3", "A3.5", "computation", "A3.5-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "computation",
+        "A3.5-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6319,23 +6585,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000081",
-      kind: "vector",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.5-C: plot complex numbers and geometric operations in the complex plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.5-C: Type the Argand point for $(1+5i)+(3-3i)$.",
+      promptLatex: "(1+5i)+(3-3i)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 4],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["(4,2)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.5 Argand diagram.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,4)",
+      solutionMarkdown: "The sum is $4+2i$, which corresponds to $(4,2)$.",
+      solutionLatex: "(4,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6344,7 +6608,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.5-C"
         }
       ],
-      tags: ["A3", "A3.5", "computation", "A3.5-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.5",
+        "computation",
+        "A3.5-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6355,21 +6626,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000082",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.6-D: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.6-D: Type a polar form for $1+i$.",
+      promptLatex: "1+i",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sqrt{2}(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The modulus is $\\sqrt2$ and the argument is $\\frac{\\pi}{4}$.",
+      solutionLatex: "\\sqrt{2}(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6378,7 +6648,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-D"
         }
       ],
-      tags: ["A3", "A3.6", "definition", "A3.6-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "definition",
+        "A3.6-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6389,21 +6666,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000082",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.6-D: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.6-D: Enter $|1+i|$ as a decimal.",
+      promptLatex: "|1+i|",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 1.414213562,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "$|1+i|=\\sqrt{1^2+1^2}=\\sqrt2$.",
+      solutionLatex: "\\sqrt{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6412,7 +6687,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-D"
         }
       ],
-      tags: ["A3", "A3.6", "definition", "A3.6-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "definition",
+        "A3.6-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6424,39 +6706,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A3.6-D: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A3.6-D: Choose the correct warning when converting to polar form.",
+      promptLatex: "\\tan\\theta=\\frac{b}{a}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000813-3",
+          id: "00000007-0000-4000-8000-000000000813-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "The signs of real and imaginary parts determine the correct argument quadrant."
         },
         {
-          id: "00000007-0000-4000-8000-000000000813-4",
+          id: "00000007-0000-4000-8000-000000000813-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The equation $\\tan\\theta=b/a$ always gives the final principal argument without quadrant checks."
         },
         {
-          id: "00000007-0000-4000-8000-000000000813-5",
+          id: "00000007-0000-4000-8000-000000000813-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The modulus determines the argument."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000813-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000813-a"]
       },
       hints: [
-        "Use the definition role and the section A3.6 Polar form, modulus and argument.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The tangent ratio gives a reference angle; the point decides the quadrant.",
+      solutionLatex: "\\theta\\text{ must be in the correct quadrant}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6465,7 +6746,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-D"
         }
       ],
-      tags: ["A3", "A3.6", "definition", "A3.6-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "definition",
+        "A3.6-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6476,21 +6764,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000082",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.6-D: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.6-D: Type a polar form for $-1+i$.",
+      promptLatex: "-1+i",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sqrt{2}(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The point is in quadrant II, so the argument is $\\frac{3\\pi}{4}$.",
+      solutionLatex: "\\sqrt{2}(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6499,7 +6786,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-D"
         }
       ],
-      tags: ["A3", "A3.6", "definition", "A3.6-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "definition",
+        "A3.6-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6508,23 +6802,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000082",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.6-D: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.6-D: Enter $|-2i|$.",
+      promptLatex: "|-2i|",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 2,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The modulus of $0-2i$ is $\\sqrt{0^2+(-2)^2}=2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6533,7 +6825,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-D"
         }
       ],
-      tags: ["A3", "A3.6", "definition", "A3.6-D", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "definition",
+        "A3.6-D",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6544,21 +6843,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000083",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.6-C: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.6-C: Type a polar form for $1+i$.",
+      promptLatex: "1+i",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sqrt{2}(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The modulus is $\\sqrt2$ and the argument is $\\frac{\\pi}{4}$.",
+      solutionLatex: "\\sqrt{2}(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6567,7 +6865,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-C"
         }
       ],
-      tags: ["A3", "A3.6", "computation", "A3.6-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "computation",
+        "A3.6-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6578,21 +6883,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000083",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.6-C: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.6-C: Enter $|1+i|$ as a decimal.",
+      promptLatex: "|1+i|",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 1.414213562,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "$|1+i|=\\sqrt{1^2+1^2}=\\sqrt2$.",
+      solutionLatex: "\\sqrt{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6601,7 +6904,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-C"
         }
       ],
-      tags: ["A3", "A3.6", "computation", "A3.6-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "computation",
+        "A3.6-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6613,39 +6923,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A3.6-C: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A3.6-C: Choose the correct warning when converting to polar form.",
+      promptLatex: "\\tan\\theta=\\frac{b}{a}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000823-3",
+          id: "00000007-0000-4000-8000-000000000823-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "The signs of real and imaginary parts determine the correct argument quadrant."
         },
         {
-          id: "00000007-0000-4000-8000-000000000823-4",
+          id: "00000007-0000-4000-8000-000000000823-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The equation $\\tan\\theta=b/a$ always gives the final principal argument without quadrant checks."
         },
         {
-          id: "00000007-0000-4000-8000-000000000823-5",
+          id: "00000007-0000-4000-8000-000000000823-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The modulus determines the argument."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000823-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000823-a"]
       },
       hints: [
-        "Use the computation role and the section A3.6 Polar form, modulus and argument.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The tangent ratio gives a reference angle; the point decides the quadrant.",
+      solutionLatex: "\\theta\\text{ must be in the correct quadrant}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6654,7 +6963,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-C"
         }
       ],
-      tags: ["A3", "A3.6", "computation", "A3.6-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "computation",
+        "A3.6-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6665,21 +6981,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000083",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.6-C: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.6-C: Type a polar form for $-1+i$.",
+      promptLatex: "-1+i",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sqrt{2}(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The point is in quadrant II, so the argument is $\\frac{3\\pi}{4}$.",
+      solutionLatex: "\\sqrt{2}(\\cos\\frac{3\\pi}{4}+i\\sin\\frac{3\\pi}{4})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6688,7 +7003,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-C"
         }
       ],
-      tags: ["A3", "A3.6", "computation", "A3.6-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "computation",
+        "A3.6-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6697,23 +7019,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000083",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.6-C: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.6-C: Enter $|-2i|$.",
+      promptLatex: "|-2i|",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 2,
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.6 Polar form, modulus and argument.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The modulus of $0-2i$ is $\\sqrt{0^2+(-2)^2}=2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6722,7 +7042,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.6-C"
         }
       ],
-      tags: ["A3", "A3.6", "computation", "A3.6-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.6",
+        "computation",
+        "A3.6-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6734,20 +7061,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.7-H: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.7-H: Use De Moivre's theorem to simplify $(\\cos\\theta+i\\sin\\theta)^3$.",
+      promptLatex: "(\\cos\\theta+i\\sin\\theta)^3",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\cos3\\theta+i\\sin3\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "De Moivre multiplies the argument by 3.",
+      solutionLatex: "\\cos3\\theta+i\\sin3\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6756,7 +7082,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-H"
         }
       ],
-      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style"],
+      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -6767,21 +7093,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000084",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.7-H: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.7-H: How many cube roots of unity are there?",
+      promptLatex: "z^3=1",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "A non-zero complex number has 3 distinct cube roots.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6790,7 +7114,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-H"
         }
       ],
-      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style"],
+      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -6801,40 +7125,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000084",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.7-H: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A3.7-H: Choose the correct polar multiplication rule.",
+      promptLatex: "r_1e^{i\\theta_1}r_2e^{i\\theta_2}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000833-3",
+          id: "00000007-0000-4000-8000-000000000833-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+          bodyMarkdown: "In polar multiplication, moduli multiply and arguments add."
         },
         {
-          id: "00000007-0000-4000-8000-000000000833-4",
+          id: "00000007-0000-4000-8000-000000000833-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "In polar multiplication, moduli add and arguments multiply."
         },
         {
-          id: "00000007-0000-4000-8000-000000000833-5",
+          id: "00000007-0000-4000-8000-000000000833-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "In polar multiplication, both moduli and arguments are squared."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000833-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000833-a"]
       },
       hints: [
-        "Use the theorem role and the section A3.7 Properties and applications of polar form.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "This is why polar form is preferred for powers and roots.",
+      solutionLatex: "r_1r_2e^{i(\\theta_1+\\theta_2)}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6843,7 +7163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-H"
         }
       ],
-      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style"],
+      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -6854,33 +7174,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000084",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. A3.7-H: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A3.7-H: Fill the root formula for $n$th roots in polar form.",
+      promptLatex:
+        "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000004031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000008471",
+            promptMarkdown: "Root modulus.",
+            acceptedLatex: ["r^{1/n}"],
+            hintMarkdown: "Take the $n$th root of the modulus."
           },
           {
-            id: "00000012-0000-4000-8000-000000004032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000008472",
+            promptMarkdown: "Root argument.",
+            acceptedLatex: ["\\frac{\\theta+2\\pi k}{n}"],
+            hintMarkdown: "Add full turns before dividing the argument."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Use $k=0,\\ldots,n-1$ to get all distinct roots.",
+      solutionLatex:
+        "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6889,7 +7209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-H"
         }
       ],
-      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style"],
+      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -6898,35 +7218,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000084",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. A3.7-H: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A3.7-H: Simplify $(\\cos0+i\\sin0)^5$.",
+      promptLatex: "(\\cos0+i\\sin0)^5",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000004041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000004042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The base is 1, so the fifth power is 1.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6935,7 +7241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-H"
         }
       ],
-      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style"],
+      tags: ["A3", "A3.7", "theorem", "A3.7-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -6947,20 +7253,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.7-C: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.7-C: Use De Moivre's theorem to simplify $(\\cos\\theta+i\\sin\\theta)^3$.",
+      promptLatex: "(\\cos\\theta+i\\sin\\theta)^3",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\cos3\\theta+i\\sin3\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "De Moivre multiplies the argument by 3.",
+      solutionLatex: "\\cos3\\theta+i\\sin3\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6969,7 +7274,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-C"
         }
       ],
-      tags: ["A3", "A3.7", "computation", "A3.7-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.7",
+        "computation",
+        "A3.7-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -6980,21 +7292,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000085",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.7-C: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.7-C: How many cube roots of unity are there?",
+      promptLatex: "z^3=1",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "A non-zero complex number has 3 distinct cube roots.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7003,7 +7313,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-C"
         }
       ],
-      tags: ["A3", "A3.7", "computation", "A3.7-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.7",
+        "computation",
+        "A3.7-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7014,40 +7331,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000085",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.7-C: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.7-C: Choose the correct polar multiplication rule.",
+      promptLatex: "r_1e^{i\\theta_1}r_2e^{i\\theta_2}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000843-3",
+          id: "00000007-0000-4000-8000-000000000843-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+          bodyMarkdown: "In polar multiplication, moduli multiply and arguments add."
         },
         {
-          id: "00000007-0000-4000-8000-000000000843-4",
+          id: "00000007-0000-4000-8000-000000000843-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "In polar multiplication, moduli add and arguments multiply."
         },
         {
-          id: "00000007-0000-4000-8000-000000000843-5",
+          id: "00000007-0000-4000-8000-000000000843-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "In polar multiplication, both moduli and arguments are squared."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000843-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000843-a"]
       },
       hints: [
-        "Use the computation role and the section A3.7 Properties and applications of polar form.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "This is why polar form is preferred for powers and roots.",
+      solutionLatex: "r_1r_2e^{i(\\theta_1+\\theta_2)}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7056,7 +7369,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-C"
         }
       ],
-      tags: ["A3", "A3.7", "computation", "A3.7-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.7",
+        "computation",
+        "A3.7-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7065,23 +7385,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000085",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.7-C: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.7-C: Fill the root formula for $n$th roots in polar form.",
+      promptLatex:
+        "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000008571",
+            promptMarkdown: "Root modulus.",
+            acceptedLatex: ["r^{1/n}"],
+            hintMarkdown: "Take the $n$th root of the modulus."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000008572",
+            promptMarkdown: "Root argument.",
+            acceptedLatex: ["\\frac{\\theta+2\\pi k}{n}"],
+            hintMarkdown: "Add full turns before dividing the argument."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Use $k=0,\\ldots,n-1$ to get all distinct roots.",
+      solutionLatex:
+        "z_k=r^{1/n}\\left(\\cos\\frac{\\theta+2\\pi k}{n}+i\\sin\\frac{\\theta+2\\pi k}{n}\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7090,7 +7422,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-C"
         }
       ],
-      tags: ["A3", "A3.7", "computation", "A3.7-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.7",
+        "computation",
+        "A3.7-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7101,21 +7440,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000085",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.7-C: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.7-C: Simplify $(\\cos0+i\\sin0)^5$.",
+      promptLatex: "(\\cos0+i\\sin0)^5",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.7 Properties and applications of polar form.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The base is 1, so the fifth power is 1.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7124,7 +7461,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.7-C"
         }
       ],
-      tags: ["A3", "A3.7", "computation", "A3.7-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.7",
+        "computation",
+        "A3.7-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7136,20 +7480,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A3.8-A: derive and use trigonometric identities from complex exponentials/polar form. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.8-A: Type the real-part identity for $\\cos2\\theta$ obtained from complex numbers.",
+      promptLatex: "\\cos2\\theta",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\cos^2\\theta-\\sin^2\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A3.8 Trigonometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Compare real parts in $(\\cos\\theta+i\\sin\\theta)^2$.",
+      solutionLatex: "\\cos^2\\theta-\\sin^2\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7158,7 +7501,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-A"
         }
       ],
-      tags: ["A3", "A3.8", "application", "A3.8-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "application",
+        "A3.8-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7167,23 +7517,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000086",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. A3.8-A: derive and use trigonometric identities from complex exponentials/polar form. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "7",
+        "A3.8-A: Type the identity for $\\sin3\\theta$ in terms of $\\sin\\theta$.",
+      promptLatex: "\\sin3\\theta",
       validation: {
-        kind: "numeric",
-        expected: 7,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["3\\sin\\theta-4\\sin^3\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A3.8 Trigonometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "7",
+        "Compare imaginary parts in the cube and replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$.",
+      solutionLatex: "3\\sin\\theta-4\\sin^3\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7192,7 +7542,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-A"
         }
       ],
-      tags: ["A3", "A3.8", "application", "A3.8-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "application",
+        "A3.8-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7203,40 +7560,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000086",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A3.8-A: derive and use trigonometric identities from complex exponentials/polar form. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "A3.8-A: Choose the correct comparison principle.",
+      promptLatex: "e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000853-3",
+          id: "00000007-0000-4000-8000-000000000853-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Comparing real parts gives cosine identities; comparing imaginary parts gives sine identities."
         },
         {
-          id: "00000007-0000-4000-8000-000000000853-4",
+          id: "00000007-0000-4000-8000-000000000853-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Comparing real parts gives sine identities."
         },
         {
-          id: "00000007-0000-4000-8000-000000000853-5",
+          id: "00000007-0000-4000-8000-000000000853-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Complex expansions cannot produce trigonometric identities."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000853-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000853-a"]
       },
       hints: [
-        "Use the application role and the section A3.8 Trigonometric applications.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Euler/polar form stores cosine in the real part and sine in the imaginary part.",
+      solutionLatex:
+        "\\operatorname{Re}\\leftrightarrow\\cos,\\quad \\operatorname{Im}\\leftrightarrow\\sin",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7245,7 +7600,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-A"
         }
       ],
-      tags: ["A3", "A3.8", "application", "A3.8-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "application",
+        "A3.8-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7257,20 +7619,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.8-C: express powers of sine/cosine; derive multiple-angle identities. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.8-C: Type the real-part identity for $\\cos2\\theta$ obtained from complex numbers.",
+      promptLatex: "\\cos2\\theta",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\cos^2\\theta-\\sin^2\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.8 Trigonometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Compare real parts in $(\\cos\\theta+i\\sin\\theta)^2$.",
+      solutionLatex: "\\cos^2\\theta-\\sin^2\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7279,7 +7640,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-C"
         }
       ],
-      tags: ["A3", "A3.8", "computation", "A3.8-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "computation",
+        "A3.8-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7288,23 +7656,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000087",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. A3.8-C: express powers of sine/cosine; derive multiple-angle identities. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+        "A3.8-C: Type the identity for $\\sin3\\theta$ in terms of $\\sin\\theta$.",
+      promptLatex: "\\sin3\\theta",
       validation: {
-        kind: "numeric",
-        expected: 6,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["3\\sin\\theta-4\\sin^3\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.8 Trigonometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+        "Compare imaginary parts in the cube and replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$.",
+      solutionLatex: "3\\sin\\theta-4\\sin^3\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7313,7 +7681,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-C"
         }
       ],
-      tags: ["A3", "A3.8", "computation", "A3.8-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "computation",
+        "A3.8-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7324,40 +7699,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000087",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.8-C: express powers of sine/cosine; derive multiple-angle identities. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.8-C: Choose the correct comparison principle.",
+      promptLatex: "e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000863-3",
+          id: "00000007-0000-4000-8000-000000000863-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Comparing real parts gives cosine identities; comparing imaginary parts gives sine identities."
         },
         {
-          id: "00000007-0000-4000-8000-000000000863-4",
+          id: "00000007-0000-4000-8000-000000000863-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Comparing real parts gives sine identities."
         },
         {
-          id: "00000007-0000-4000-8000-000000000863-5",
+          id: "00000007-0000-4000-8000-000000000863-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Complex expansions cannot produce trigonometric identities."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000863-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000863-a"]
       },
       hints: [
-        "Use the computation role and the section A3.8 Trigonometric applications.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Euler/polar form stores cosine in the real part and sine in the imaginary part.",
+      solutionLatex:
+        "\\operatorname{Re}\\leftrightarrow\\cos,\\quad \\operatorname{Im}\\leftrightarrow\\sin",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7366,7 +7739,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-C"
         }
       ],
-      tags: ["A3", "A3.8", "computation", "A3.8-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "computation",
+        "A3.8-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7378,20 +7758,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.8-C: express powers of sine/cosine; derive multiple-angle identities. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.8-C: Type the real-part identity for $\\cos2\\theta$ obtained from complex numbers.",
+      promptLatex: "\\cos2\\theta",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\cos^2\\theta-\\sin^2\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.8 Trigonometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Compare real parts in $(\\cos\\theta+i\\sin\\theta)^2$.",
+      solutionLatex: "\\cos^2\\theta-\\sin^2\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7400,7 +7779,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-C"
         }
       ],
-      tags: ["A3", "A3.8", "computation", "A3.8-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "computation",
+        "A3.8-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7412,20 +7798,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.8-C: express powers of sine/cosine; derive multiple-angle identities. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.8-C: Type the identity for $\\sin3\\theta$ in terms of $\\sin\\theta$.",
+      promptLatex: "\\sin3\\theta",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3\\sin\\theta-4\\sin^3\\theta"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.8 Trigonometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Compare imaginary parts in the cube and replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$.",
+      solutionLatex: "3\\sin\\theta-4\\sin^3\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7434,7 +7820,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.8-C"
         }
       ],
-      tags: ["A3", "A3.8", "computation", "A3.8-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.8",
+        "computation",
+        "A3.8-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7446,20 +7839,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.9-A: complex loci as circles, lines, rays, sectors, and regions. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.9-A: Type the locus equation for the circle centred at $1+i$ with radius 2.",
+      promptLatex: "|z-(1+i)|=2",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|z-(1+i)|=2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "A fixed modulus from a centre is a circle.",
+      solutionLatex: "|z-(1+i)|=2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7468,7 +7860,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-A"
         }
       ],
-      tags: ["A3", "A3.9", "application", "A3.9-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "application",
+        "A3.9-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7477,23 +7876,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000088",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.9-A: complex loci as circles, lines, rays, sectors, and regions. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.9-A: For $|z-(1+i)|=2$, enter the radius.",
+      promptLatex: "|z-(1+i)|=2",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 4],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,4)",
+        "The number on the right side of the distance equation is the radius.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7502,7 +7900,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-A"
         }
       ],
-      tags: ["A3", "A3.9", "application", "A3.9-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "application",
+        "A3.9-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7514,39 +7919,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A3.9-A: complex loci as circles, lines, rays, sectors, and regions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+        "A3.9-A: Choose the correct geometric meaning of an argument locus.",
+      promptLatex: "\\arg(z-a)=\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000873-3",
+          id: "00000007-0000-4000-8000-000000000873-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+          bodyMarkdown: "$\\arg(z-a)=\\theta$ is a ray from $a$ in direction $\\theta$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000873-4",
+          id: "00000007-0000-4000-8000-000000000873-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\arg(z-a)=\\theta$ is a circle centred at $a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000873-5",
+          id: "00000007-0000-4000-8000-000000000873-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\arg(z-a)=\\theta$ is the whole complex plane."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000873-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000873-a"]
       },
       hints: [
-        "Use the application role and the section A3.9 Geometric applications.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Argument fixes direction from the reference point.",
+      solutionLatex: "\\arg(z-a)=\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7555,7 +7956,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-A"
         }
       ],
-      tags: ["A3", "A3.9", "application", "A3.9-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "application",
+        "A3.9-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7564,23 +7972,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000088",
-      kind: "vector",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A3.9-A: complex loci as circles, lines, rays, sectors, and regions. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A3.9-A: For $\\arg(z-1)=\\frac{\\pi}{4}$, type the ray angle.",
+      promptLatex: "\\arg(z-1)=\\frac{\\pi}{4}",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 4],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["\\frac{\\pi}{4}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,4)",
+        "The argument condition fixes a ray at angle $\\frac{\\pi}{4}$ from the point 1.",
+      solutionLatex: "\\frac{\\pi}{4}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7589,7 +7996,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-A"
         }
       ],
-      tags: ["A3", "A3.9", "application", "A3.9-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "application",
+        "A3.9-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7598,23 +8012,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000088",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A3.9-A: complex loci as circles, lines, rays, sectors, and regions. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A3.9-A: Multiplication by $2e^{i\\pi/3}$ scales moduli by what factor?",
+      promptLatex: "|2e^{i\\pi/3}|",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 4],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,4)",
+      solutionMarkdown: "The modulus of the multiplier is 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7623,7 +8036,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-A"
         }
       ],
-      tags: ["A3", "A3.9", "application", "A3.9-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "application",
+        "A3.9-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7635,20 +8055,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.9-C: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.9-C: Type the locus equation for the circle centred at $1+i$ with radius 2.",
+      promptLatex: "|z-(1+i)|=2",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|z-(1+i)|=2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "A fixed modulus from a centre is a circle.",
+      solutionLatex: "|z-(1+i)|=2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7657,7 +8076,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-C"
         }
       ],
-      tags: ["A3", "A3.9", "computation", "A3.9-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "computation",
+        "A3.9-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7668,21 +8094,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000089",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. A3.9-C: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+      promptMarkdown: "A3.9-C: For $|z-(1+i)|=2$, enter the radius.",
+      promptLatex: "|z-(1+i)|=2",
       validation: {
         kind: "numeric",
-        expected: 6,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+        "The number on the right side of the distance equation is the radius.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7691,7 +8116,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-C"
         }
       ],
-      tags: ["A3", "A3.9", "computation", "A3.9-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "computation",
+        "A3.9-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7703,39 +8135,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A3.9-C: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A3.9-C: Choose the correct geometric meaning of an argument locus.",
+      promptLatex: "\\arg(z-a)=\\theta",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000883-3",
+          id: "00000007-0000-4000-8000-000000000883-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+          bodyMarkdown: "$\\arg(z-a)=\\theta$ is a ray from $a$ in direction $\\theta$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000883-4",
+          id: "00000007-0000-4000-8000-000000000883-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$\\arg(z-a)=\\theta$ is a circle centred at $a$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000883-5",
+          id: "00000007-0000-4000-8000-000000000883-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$\\arg(z-a)=\\theta$ is the whole complex plane."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000883-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000883-a"]
       },
       hints: [
-        "Use the computation role and the section A3.9 Geometric applications.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Argument fixes direction from the reference point.",
+      solutionLatex: "\\arg(z-a)=\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7744,7 +8172,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-C"
         }
       ],
-      tags: ["A3", "A3.9", "computation", "A3.9-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "computation",
+        "A3.9-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7755,21 +8190,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000089",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.9-C: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.9-C: For $\\arg(z-1)=\\frac{\\pi}{4}$, type the ray angle.",
+      promptLatex: "\\arg(z-1)=\\frac{\\pi}{4}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{\\pi}{4}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The argument condition fixes a ray at angle $\\frac{\\pi}{4}$ from the point 1.",
+      solutionLatex: "\\frac{\\pi}{4}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7778,7 +8212,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-C"
         }
       ],
-      tags: ["A3", "A3.9", "computation", "A3.9-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "computation",
+        "A3.9-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7787,23 +8228,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000089",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.9-C: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.9-C: Multiplication by $2e^{i\\pi/3}$ scales moduli by what factor?",
+      promptLatex: "|2e^{i\\pi/3}|",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 2,
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.9 Geometric applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "The modulus of the multiplier is 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7812,7 +8252,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.9-C"
         }
       ],
-      tags: ["A3", "A3.9", "computation", "A3.9-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.9",
+        "computation",
+        "A3.9-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7823,21 +8270,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000090",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-T: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-T: Factor $z^2+1$ over $\\mathbb{C}$.",
+      promptLatex: "z^2+1",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(z-i)(z+i)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
+      solutionLatex: "(z-i)(z+i)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7846,7 +8292,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7855,23 +8308,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000090",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. A3.10-T: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+        "A3.10-T: Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
+      promptLatex: "(z-(2+3i))(z-(2-3i))",
       validation: {
-        kind: "numeric",
-        expected: 6,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["z^2-4z+13"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
+      solutionLatex: "z^2-4z+13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7880,7 +8332,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7891,40 +8350,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000090",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.10-T: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.10-T: Choose the correct conjugate-root theorem statement.",
+      promptLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000893-3",
+          id: "00000007-0000-4000-8000-000000000893-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "For real-coefficient polynomials, non-real roots occur in conjugate pairs."
         },
         {
-          id: "00000007-0000-4000-8000-000000000893-4",
+          id: "00000007-0000-4000-8000-000000000893-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "For real-coefficient polynomials, non-real roots occur without restrictions."
         },
         {
-          id: "00000007-0000-4000-8000-000000000893-5",
+          id: "00000007-0000-4000-8000-000000000893-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The conjugate-root theorem applies only to real roots."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000893-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000893-a"]
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Real coefficients make conjugation preserve the equation $p(z)=0$.",
+      solutionLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7933,7 +8390,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7942,23 +8406,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000090",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-T: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-T: Fill the factor theorem statement.",
+      promptLatex: "p(\\alpha)=0\\iff z-\\alpha\\mid p(z)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000009101",
+            promptMarkdown: "Root condition.",
+            acceptedLatex: ["p(\\alpha)=0"],
+            hintMarkdown: "A root makes the polynomial value zero."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000009102",
+            promptMarkdown: "Corresponding factor.",
+            acceptedLatex: ["z-\\alpha"],
+            hintMarkdown: "The corresponding linear factor subtracts the root."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The factor theorem turns roots into linear factors and back again.",
+      solutionLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\mid p(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7967,7 +8442,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -7976,23 +8458,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000090",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.10-T: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.10-T: The real quadratic factor from roots $2\\pm3i$ has middle coefficient $-4$. Enter $2\\operatorname{Re}(2+3i)$.",
+      promptLatex: "z^2-4z+13",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 4,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
+      solutionLatex: "4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8001,7 +8482,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8012,21 +8500,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000091",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-T: roots and factors of polynomials. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-T: Factor $z^2+1$ over $\\mathbb{C}$.",
+      promptLatex: "z^2+1",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(z-i)(z+i)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
+      solutionLatex: "(z-i)(z+i)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8035,7 +8522,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8044,23 +8538,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000091",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. A3.10-T: roots and factors of polynomials. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+        "A3.10-T: Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
+      promptLatex: "(z-(2+3i))(z-(2-3i))",
       validation: {
-        kind: "numeric",
-        expected: 6,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["z^2-4z+13"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
+      solutionLatex: "z^2-4z+13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8069,7 +8562,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8080,40 +8580,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000091",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.10-T: roots and factors of polynomials. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A3.10-T: Choose the correct conjugate-root theorem statement.",
+      promptLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000903-3",
+          id: "00000007-0000-4000-8000-000000000903-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "For real-coefficient polynomials, non-real roots occur in conjugate pairs."
         },
         {
-          id: "00000007-0000-4000-8000-000000000903-4",
+          id: "00000007-0000-4000-8000-000000000903-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "For real-coefficient polynomials, non-real roots occur without restrictions."
         },
         {
-          id: "00000007-0000-4000-8000-000000000903-5",
+          id: "00000007-0000-4000-8000-000000000903-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The conjugate-root theorem applies only to real roots."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000903-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000903-a"]
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Real coefficients make conjugation preserve the equation $p(z)=0$.",
+      solutionLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8122,7 +8620,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8131,23 +8636,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000091",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-T: roots and factors of polynomials. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-T: Fill the factor theorem statement.",
+      promptLatex: "p(\\alpha)=0\\iff z-\\alpha\\mid p(z)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000009201",
+            promptMarkdown: "Root condition.",
+            acceptedLatex: ["p(\\alpha)=0"],
+            hintMarkdown: "A root makes the polynomial value zero."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000009202",
+            promptMarkdown: "Corresponding factor.",
+            acceptedLatex: ["z-\\alpha"],
+            hintMarkdown: "The corresponding linear factor subtracts the root."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The factor theorem turns roots into linear factors and back again.",
+      solutionLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\mid p(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8156,7 +8672,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8165,23 +8688,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000091",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.10-T: roots and factors of polynomials. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.10-T: The real quadratic factor from roots $2\\pm3i$ has middle coefficient $-4$. Enter $2\\operatorname{Re}(2+3i)$.",
+      promptLatex: "z^2-4z+13",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 4,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
+      solutionLatex: "4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8190,7 +8712,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "definition", "A3.10-T", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "definition",
+        "A3.10-T",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8201,21 +8730,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000092",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-T: factorisation of polynomials with real coefficients. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-T: Factor $z^2+1$ over $\\mathbb{C}$.",
+      promptLatex: "z^2+1",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(z-i)(z+i)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
+      solutionLatex: "(z-i)(z+i)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8224,7 +8752,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-T", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-T", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8233,23 +8761,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000092",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. A3.10-T: factorisation of polynomials with real coefficients. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "7",
+        "A3.10-T: Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
+      promptLatex: "(z-(2+3i))(z-(2-3i))",
       validation: {
-        kind: "numeric",
-        expected: 7,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["z^2-4z+13"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "7",
+      solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
+      solutionLatex: "z^2-4z+13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8258,7 +8785,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-T", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-T", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8269,40 +8796,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000092",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A3.10-T: factorisation of polynomials with real coefficients. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A3.10-T: Choose the correct conjugate-root theorem statement.",
+      promptLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000913-3",
+          id: "00000007-0000-4000-8000-000000000913-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "For real-coefficient polynomials, non-real roots occur in conjugate pairs."
         },
         {
-          id: "00000007-0000-4000-8000-000000000913-4",
+          id: "00000007-0000-4000-8000-000000000913-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "For real-coefficient polynomials, non-real roots occur without restrictions."
         },
         {
-          id: "00000007-0000-4000-8000-000000000913-5",
+          id: "00000007-0000-4000-8000-000000000913-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The conjugate-root theorem applies only to real roots."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000913-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000913-a"]
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Real coefficients make conjugation preserve the equation $p(z)=0$.",
+      solutionLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8311,7 +8836,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-T"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-T", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-T", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8322,21 +8847,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000093",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-H: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-H: Factor $z^2+1$ over $\\mathbb{C}$.",
+      promptLatex: "z^2+1",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(z-i)(z+i)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
+      solutionLatex: "(z-i)(z+i)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8345,7 +8869,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-H"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8354,23 +8878,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000093",
-      kind: "vector",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A3.10-H: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A3.10-H: Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
+      promptLatex: "(z-(2+3i))(z-(2-3i))",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 4],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["z^2-4z+13"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,4)",
+      solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
+      solutionLatex: "z^2-4z+13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8379,7 +8902,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-H"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8390,40 +8913,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000093",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.10-H: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A3.10-H: Choose the correct conjugate-root theorem statement.",
+      promptLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000923-3",
+          id: "00000007-0000-4000-8000-000000000923-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "For real-coefficient polynomials, non-real roots occur in conjugate pairs."
         },
         {
-          id: "00000007-0000-4000-8000-000000000923-4",
+          id: "00000007-0000-4000-8000-000000000923-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "For real-coefficient polynomials, non-real roots occur without restrictions."
         },
         {
-          id: "00000007-0000-4000-8000-000000000923-5",
+          id: "00000007-0000-4000-8000-000000000923-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The conjugate-root theorem applies only to real roots."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000923-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000923-a"]
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Real coefficients make conjugation preserve the equation $p(z)=0$.",
+      solutionLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8432,7 +8953,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-H"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8443,33 +8964,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000093",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. A3.10-H: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A3.10-H: Fill the factor theorem statement.",
+      promptLatex: "p(\\alpha)=0\\iff z-\\alpha\\mid p(z)",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000004031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000009401",
+            promptMarkdown: "Root condition.",
+            acceptedLatex: ["p(\\alpha)=0"],
+            hintMarkdown: "A root makes the polynomial value zero."
           },
           {
-            id: "00000012-0000-4000-8000-000000004032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000009402",
+            promptMarkdown: "Corresponding factor.",
+            acceptedLatex: ["z-\\alpha"],
+            hintMarkdown: "The corresponding linear factor subtracts the root."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "The factor theorem turns roots into linear factors and back again.",
+      solutionLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\mid p(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8478,7 +8998,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-H"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8487,35 +9007,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000093",
-      kind: "step-derivation",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. A3.10-H: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "A3.10-H: The real quadratic factor from roots $2\\pm3i$ has middle coefficient $-4$. Enter $2\\operatorname{Re}(2+3i)$.",
+      promptLatex: "z^2-4z+13",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000004041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000004042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "numeric",
+        expected: 4,
+        tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
+      solutionLatex: "4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8524,7 +9031,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-H"
         }
       ],
-      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style"],
+      tags: ["A3", "A3.10", "theorem", "A3.10-H", "exam-style", "authored-a3-practice"],
       isExtension: false
     },
     {
@@ -8535,21 +9042,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000094",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-C: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-C: Factor $z^2+1$ over $\\mathbb{C}$.",
+      promptLatex: "z^2+1",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(z-i)(z+i)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
+      solutionLatex: "(z-i)(z+i)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8558,7 +9064,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-C"
         }
       ],
-      tags: ["A3", "A3.10", "computation", "A3.10-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "computation",
+        "A3.10-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8567,23 +9080,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000094",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. A3.10-C: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "6",
+        "A3.10-C: Find the real quadratic factor with roots $2+3i$ and $2-3i$.",
+      promptLatex: "(z-(2+3i))(z-(2-3i))",
       validation: {
-        kind: "numeric",
-        expected: 6,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["z^2-4z+13"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "6",
+      solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
+      solutionLatex: "z^2-4z+13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8592,7 +9104,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-C"
         }
       ],
-      tags: ["A3", "A3.10", "computation", "A3.10-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "computation",
+        "A3.10-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8603,40 +9122,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000094",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A3.10-C: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.10-C: Choose the correct conjugate-root theorem statement.",
+      promptLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000933-3",
+          id: "00000007-0000-4000-8000-000000000933-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "For real-coefficient polynomials, non-real roots occur in conjugate pairs."
         },
         {
-          id: "00000007-0000-4000-8000-000000000933-4",
+          id: "00000007-0000-4000-8000-000000000933-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "For real-coefficient polynomials, non-real roots occur without restrictions."
         },
         {
-          id: "00000007-0000-4000-8000-000000000933-5",
+          id: "00000007-0000-4000-8000-000000000933-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The conjugate-root theorem applies only to real roots."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000933-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000933-a"]
       },
       hints: [
-        "Use the computation role and the section A3.10 Complex polynomials.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Real coefficients make conjugation preserve the equation $p(z)=0$.",
+      solutionLatex: "p(a+bi)=0\\Rightarrow p(a-bi)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8645,7 +9162,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-C"
         }
       ],
-      tags: ["A3", "A3.10", "computation", "A3.10-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "computation",
+        "A3.10-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8654,23 +9178,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000094",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A3.10-C: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+      promptMarkdown: "A3.10-C: Fill the factor theorem statement.",
+      promptLatex: "p(\\alpha)=0\\iff z-\\alpha\\mid p(z)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000009501",
+            promptMarkdown: "Root condition.",
+            acceptedLatex: ["p(\\alpha)=0"],
+            hintMarkdown: "A root makes the polynomial value zero."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000009502",
+            promptMarkdown: "Corresponding factor.",
+            acceptedLatex: ["z-\\alpha"],
+            hintMarkdown: "The corresponding linear factor subtracts the root."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The factor theorem turns roots into linear factors and back again.",
+      solutionLatex: "p(\\alpha)=0\\iff (z-\\alpha)\\mid p(z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8679,7 +9214,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-C"
         }
       ],
-      tags: ["A3", "A3.10", "computation", "A3.10-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "computation",
+        "A3.10-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8688,23 +9230,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000094",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A3.10-C: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.10-C: The real quadratic factor from roots $2\\pm3i$ has middle coefficient $-4$. Enter $2\\operatorname{Re}(2+3i)$.",
+      promptLatex: "z^2-4z+13",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 4,
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.10 Complex polynomials.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
+      solutionLatex: "4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8713,7 +9254,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.10-C"
         }
       ],
-      tags: ["A3", "A3.10", "computation", "A3.10-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.10",
+        "computation",
+        "A3.10-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -8722,23 +9270,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000095",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 3,
       promptMarkdown:
-        "Typed LaTeX answer. A3.11-P: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.11-P: Fill the two logical parts after the base case in induction.",
+      promptLatex: "P(1),\\ P(k)\\Rightarrow P(k+1)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000009611",
+            promptMarkdown: "Induction hypothesis.",
+            acceptedLatex: ["P(k)"],
+            hintMarkdown: "Assume the statement at a general integer $k$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000009612",
+            promptMarkdown: "Induction step target.",
+            acceptedLatex: ["P(k+1)"],
+            hintMarkdown: "Prove the next case using the hypothesis."
+          }
+        ]
       },
       hints: [
-        "Use the proof role and the section A3.11 Proof by induction.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.11-P as a proof study unit: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Base case, hypothesis, and induction step form the proof.",
+      solutionLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8747,7 +9306,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.11-P"
         }
       ],
-      tags: ["A3", "A3.11", "proof", "A3.11-P", "exam-style"],
+      tags: ["A3", "A3.11", "proof", "A3.11-P", "exam-style", "authored-a3-practice"],
       isExtension: true
     },
     {
@@ -8756,23 +9315,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000095",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 3,
       promptMarkdown:
-        "Exam-style computation. A3.11-P: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "8",
+        "A3.11-P: Simplify $\\frac{k(k+1)}{2}+(k+1)$ for the induction step of the sum formula.",
+      promptLatex: "\\frac{k(k+1)}{2}+(k+1)",
       validation: {
-        kind: "numeric",
-        expected: 8,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["\\frac{(k+1)(k+2)}{2}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the proof role and the section A3.11 Proof by induction.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.11-P as a proof study unit: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "8",
+      solutionMarkdown: "Factor $k+1$ to get $(k+1)(k+2)/2$.",
+      solutionLatex: "\\frac{(k+1)(k+2)}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8781,7 +9339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.11-P"
         }
       ],
-      tags: ["A3", "A3.11", "proof", "A3.11-P", "exam-style"],
+      tags: ["A3", "A3.11", "proof", "A3.11-P", "exam-style", "authored-a3-practice"],
       isExtension: true
     },
     {
@@ -8790,23 +9348,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000096",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 3,
       promptMarkdown:
-        "Typed LaTeX answer. A3.11-C: prove formulae by induction. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.11-C: Fill the two logical parts after the base case in induction.",
+      promptLatex: "P(1),\\ P(k)\\Rightarrow P(k+1)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000009711",
+            promptMarkdown: "Induction hypothesis.",
+            acceptedLatex: ["P(k)"],
+            hintMarkdown: "Assume the statement at a general integer $k$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000009712",
+            promptMarkdown: "Induction step target.",
+            acceptedLatex: ["P(k+1)"],
+            hintMarkdown: "Prove the next case using the hypothesis."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A3.11 Proof by induction.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.11-C as a computation study unit: prove formulae by induction. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "Base case, hypothesis, and induction step form the proof.",
+      solutionLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8815,7 +9384,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.11-C"
         }
       ],
-      tags: ["A3", "A3.11", "computation", "A3.11-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.11",
+        "computation",
+        "A3.11-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: true
     },
     {
@@ -8824,23 +9400,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000004",
       subTopicId: "00000003-0000-4000-8000-000000000096",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 3,
       promptMarkdown:
-        "Exam-style computation. A3.11-C: prove formulae by induction. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "8",
+        "A3.11-C: Simplify $\\frac{k(k+1)}{2}+(k+1)$ for the induction step of the sum formula.",
+      promptLatex: "\\frac{k(k+1)}{2}+(k+1)",
       validation: {
-        kind: "numeric",
-        expected: 8,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["\\frac{(k+1)(k+2)}{2}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.11 Proof by induction.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.11-C as a computation study unit: prove formulae by induction. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "8",
+      solutionMarkdown: "Factor $k+1$ to get $(k+1)(k+2)/2$.",
+      solutionLatex: "\\frac{(k+1)(k+2)}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8849,7 +9424,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.11-C"
         }
       ],
-      tags: ["A3", "A3.11", "computation", "A3.11-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.11",
+        "computation",
+        "A3.11-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: true
     },
     {
@@ -8861,20 +9443,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 3,
       promptMarkdown:
-        "Typed LaTeX answer. A3.12-H: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.12-H: Type the summation side of the binomial theorem for $(a+b)^n$.",
+      promptLatex: "(a+b)^n",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A3.12 Binomial theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.12-H as a theorem study unit: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The binomial theorem expands by choosing $r$ copies of the second term.",
+      solutionLatex: "\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8883,7 +9465,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.12-H"
         }
       ],
-      tags: ["A3", "A3.12", "theorem", "A3.12-H", "exam-style"],
+      tags: ["A3", "A3.12", "theorem", "A3.12-H", "exam-style", "authored-a3-practice"],
       isExtension: true
     },
     {
@@ -8894,21 +9476,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000097",
       kind: "numeric",
       difficulty: 3,
-      promptMarkdown:
-        "Exam-style computation. A3.12-H: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "8",
+      promptMarkdown: "A3.12-H: Enter the coefficient of $x^2y^3$ in $(x+y)^5$.",
+      promptLatex: "\\binom{5}{3}",
       validation: {
         kind: "numeric",
-        expected: 8,
+        expected: 10,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A3.12 Binomial theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.12-H as a theorem study unit: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "8",
+      solutionMarkdown: "The coefficient is $\\binom{5}{3}=10$.",
+      solutionLatex: "10",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8917,7 +9497,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.12-H"
         }
       ],
-      tags: ["A3", "A3.12", "theorem", "A3.12-H", "exam-style"],
+      tags: ["A3", "A3.12", "theorem", "A3.12-H", "exam-style", "authored-a3-practice"],
       isExtension: true
     },
     {
@@ -8929,20 +9509,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 3,
       promptMarkdown:
-        "Typed LaTeX answer. A3.12-C: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.12-C: Type the summation side of the binomial theorem for $(a+b)^n$.",
+      promptLatex: "(a+b)^n",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.12 Binomial theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.12-C as a computation study unit: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The binomial theorem expands by choosing $r$ copies of the second term.",
+      solutionLatex: "\\sum_{r=0}^n\\binom{n}{r}a^{n-r}b^r",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8951,7 +9531,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.12-C"
         }
       ],
-      tags: ["A3", "A3.12", "computation", "A3.12-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.12",
+        "computation",
+        "A3.12-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: true
     },
     {
@@ -8962,21 +9549,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000098",
       kind: "numeric",
       difficulty: 3,
-      promptMarkdown:
-        "Exam-style computation. A3.12-C: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "8",
+      promptMarkdown: "A3.12-C: Enter the coefficient of $x^2y^3$ in $(x+y)^5$.",
+      promptLatex: "\\binom{5}{3}",
       validation: {
         kind: "numeric",
-        expected: 8,
+        expected: 10,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.12 Binomial theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.12-C as a computation study unit: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "8",
+      solutionMarkdown: "The coefficient is $\\binom{5}{3}=10$.",
+      solutionLatex: "10",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8985,7 +9570,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.12-C"
         }
       ],
-      tags: ["A3", "A3.12", "computation", "A3.12-C", "exam-style"],
+      tags: [
+        "A3",
+        "A3.12",
+        "computation",
+        "A3.12-C",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: true
     },
     {
@@ -8997,20 +9589,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A3.13-A: Maple syntax for complex arithmetic, polar form, roots, and plotting. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.13-A: A Maple-style complex arithmetic check for $(2+3i)(1-4i)$ should return what standard form?",
+      promptLatex: "(2+3i)(1-4i)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["14-5i"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A3.13 Complex numbers and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.13 Complex numbers and Maple: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The mathematical product is $14-5i$; software should confirm this value.",
+      solutionLatex: "14-5i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9019,7 +9611,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.13-A"
         }
       ],
-      tags: ["A3", "A3.13", "application", "A3.13-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.13",
+        "application",
+        "A3.13-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -9031,20 +9630,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. A3.13-A: Maple syntax for complex arithmetic, polar form, roots, and plotting. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "7",
+        "A3.13-A: A polar-form software check shows modulus $2$. Enter the modulus.",
+      promptLatex: "|2e^{i\\theta}|",
       validation: {
         kind: "numeric",
-        expected: 7,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A3.13 Complex numbers and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.13 Complex numbers and Maple: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "7",
+      solutionMarkdown: "The modulus is the radial scale in polar form.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9053,7 +9651,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.13-A"
         }
       ],
-      tags: ["A3", "A3.13", "application", "A3.13-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.13",
+        "application",
+        "A3.13-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -9064,40 +9669,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000099",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A3.13-A: Maple syntax for complex arithmetic, polar form, roots, and plotting. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "A3.13-A: Choose the correct role of Maple-style support in A3.",
+      promptLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000983-3",
+          id: "00000007-0000-4000-8000-000000000983-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Use software to check arithmetic after choosing standard, polar, root, or locus form."
         },
         {
-          id: "00000007-0000-4000-8000-000000000983-4",
+          id: "00000007-0000-4000-8000-000000000983-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Use software before deciding whether a problem is standard, polar, or geometric."
         },
         {
-          id: "00000007-0000-4000-8000-000000000983-5",
+          id: "00000007-0000-4000-8000-000000000983-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Use software output without converting it to the requested form."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000983-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000983-a"]
       },
       hints: [
-        "Use the application role and the section A3.13 Complex numbers and Maple.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.13 Complex numbers and Maple: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "The exam skill is choosing and explaining the form; software checks arithmetic.",
+      solutionLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9106,7 +9710,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.13-A"
         }
       ],
-      tags: ["A3", "A3.13", "application", "A3.13-A", "exam-style"],
+      tags: [
+        "A3",
+        "A3.13",
+        "application",
+        "A3.13-A",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -9118,20 +9729,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A3.P-Q: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Convert to polar/exponential form for powers, roots, and loci.",
-      promptLatex: "z=re^{i\\theta}",
+        "A3.P-Q: Type the form you should usually use before finding powers or roots of a complex number.",
+      promptLatex: "z^n",
       validation: {
         kind: "latex",
-        acceptedLatex: ["r(\\cos\\theta+i\\sin\\theta)", "re^{i\\theta}"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["z=r(\\cos\\theta+i\\sin\\theta)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A3.P Problems for Chapter 3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.P Problems for Chapter 3: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
       solutionMarkdown:
-        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+        "Polar form turns powers and roots into modulus and argument operations.",
+      solutionLatex: "z=r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9140,7 +9751,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.P-Q"
         }
       ],
-      tags: ["A3", "A3.P", "computation", "A3.P-Q", "exam-style"],
+      tags: [
+        "A3",
+        "A3.P",
+        "computation",
+        "A3.P-Q",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -9152,20 +9770,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. A3.P-Q: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "7",
+        "A3.P-Q: How many fourth roots does a non-zero complex number have?",
+      promptLatex: "z^4=w",
       validation: {
         kind: "numeric",
-        expected: 7,
+        expected: 4,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A3.P Problems for Chapter 3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A3 method from A3.P Problems for Chapter 3: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "7",
+      solutionMarkdown: "A non-zero complex number has exactly 4 fourth roots.",
+      solutionLatex: "4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9174,7 +9791,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.P-Q"
         }
       ],
-      tags: ["A3", "A3.P", "computation", "A3.P-Q", "exam-style"],
+      tags: [
+        "A3",
+        "A3.P",
+        "computation",
+        "A3.P-Q",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     },
     {
@@ -9185,40 +9809,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000100",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A3.P-Q: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A3.P-Q: Choose the best A3 form-selection summary.",
+      promptLatex: "a+bi,\\quad r(\\cos\\theta+i\\sin\\theta)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000993-3",
+          id: "00000007-0000-4000-8000-000000000993-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding."
+            "Use standard form for arithmetic, polar form for powers/roots, Argand form for loci, and factor form for polynomials."
         },
         {
-          id: "00000007-0000-4000-8000-000000000993-4",
+          id: "00000007-0000-4000-8000-000000000993-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Use standard form for every complex-number problem."
         },
         {
-          id: "00000007-0000-4000-8000-000000000993-5",
+          id: "00000007-0000-4000-8000-000000000993-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Use polar form for polynomial factor theorem questions first."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000993-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000993-a"]
       },
       hints: [
-        "Use the computation role and the section A3.P Problems for Chapter 3.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A3 method from A3.P Problems for Chapter 3: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
+        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
       ],
-      solutionMarkdown:
-        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
+      solutionMarkdown: "A3 exam performance depends on switching forms deliberately.",
+      solutionLatex: "\\text{choose the form to match the task}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9227,7 +9847,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A3.P-Q"
         }
       ],
-      tags: ["A3", "A3.P", "computation", "A3.P-Q", "exam-style"],
+      tags: [
+        "A3",
+        "A3.P",
+        "computation",
+        "A3.P-Q",
+        "exam-style",
+        "authored-a3-practice"
+      ],
       isExtension: false
     }
   ],
@@ -9378,7 +10005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000671",
-      title: "A3.1-T answer help",
+      title: "A3.1-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9399,7 +10026,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000672",
-      title: "A3.1-T answer help",
+      title: "A3.1-T A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9419,7 +10046,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000673",
-      title: "A3.1-T answer help",
+      title: "A3.1-T A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9439,7 +10066,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000674",
-      title: "A3.1-T answer help",
+      title: "A3.1-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9460,7 +10087,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000675",
-      title: "A3.1-T answer help",
+      title: "A3.1-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9481,7 +10108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000681",
-      title: "A3.1-D answer help",
+      title: "A3.1-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9502,7 +10129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000682",
-      title: "A3.1-D answer help",
+      title: "A3.1-D A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9522,7 +10149,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000683",
-      title: "A3.1-D answer help",
+      title: "A3.1-D A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9542,7 +10169,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000684",
-      title: "A3.1-D answer help",
+      title: "A3.1-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9563,7 +10190,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000685",
-      title: "A3.1-D answer help",
+      title: "A3.1-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9584,7 +10211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000691",
-      title: "A3.2-T answer help",
+      title: "A3.2-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9605,7 +10232,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000692",
-      title: "A3.2-T answer help",
+      title: "A3.2-T A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9625,7 +10252,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000693",
-      title: "A3.2-T answer help",
+      title: "A3.2-T A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9645,12 +10272,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000694",
-      title: "A3.2-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.2-T A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -9666,7 +10292,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000695",
-      title: "A3.2-T answer help",
+      title: "A3.2-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9687,7 +10313,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000701",
-      title: "A3.2-D answer help",
+      title: "A3.2-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9708,7 +10334,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000702",
-      title: "A3.2-D answer help",
+      title: "A3.2-D A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9728,7 +10354,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000703",
-      title: "A3.2-D answer help",
+      title: "A3.2-D A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9748,12 +10374,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000704",
-      title: "A3.2-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.2-D A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -9769,7 +10394,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000705",
-      title: "A3.2-D answer help",
+      title: "A3.2-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9790,7 +10415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000711",
-      title: "A3.2-C answer help",
+      title: "A3.2-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9811,7 +10436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000712",
-      title: "A3.2-C answer help",
+      title: "A3.2-C A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9831,7 +10456,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000713",
-      title: "A3.2-C answer help",
+      title: "A3.2-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9851,12 +10476,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000714",
-      title: "A3.2-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.2-C A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -9872,7 +10496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000715",
-      title: "A3.2-C answer help",
+      title: "A3.2-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9893,7 +10517,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000721",
-      title: "A3.3-T answer help",
+      title: "A3.3-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9914,11 +10538,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000722",
-      title: "A3.3-T answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.3-T A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -9934,7 +10559,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000723",
-      title: "A3.3-T answer help",
+      title: "A3.3-T A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9954,12 +10579,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000724",
-      title: "A3.3-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.3-T A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -9975,7 +10599,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000725",
-      title: "A3.3-T answer help",
+      title: "A3.3-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9996,7 +10620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000731",
-      title: "A3.3-H answer help",
+      title: "A3.3-H A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10017,11 +10641,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000732",
-      title: "A3.3-H answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.3-H A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -10037,7 +10662,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000741",
-      title: "A3.3-C answer help",
+      title: "A3.3-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10058,11 +10683,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000742",
-      title: "A3.3-C answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.3-C A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -10078,7 +10704,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000743",
-      title: "A3.3-C answer help",
+      title: "A3.3-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10098,12 +10724,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000744",
-      title: "A3.3-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.3-C A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10119,7 +10744,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000745",
-      title: "A3.3-C answer help",
+      title: "A3.3-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10140,7 +10765,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000751",
-      title: "A3.4-D answer help",
+      title: "A3.4-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10161,7 +10786,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000752",
-      title: "A3.4-D answer help",
+      title: "A3.4-D A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10181,7 +10806,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000753",
-      title: "A3.4-D answer help",
+      title: "A3.4-D A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10201,12 +10826,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000754",
-      title: "A3.4-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.4-D A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10222,12 +10846,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000755",
-      title: "A3.4-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.4-D A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10243,7 +10866,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000761",
-      title: "A3.4-H answer help",
+      title: "A3.4-H A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10264,7 +10887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000762",
-      title: "A3.4-H answer help",
+      title: "A3.4-H A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10284,7 +10907,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000763",
-      title: "A3.4-H answer help",
+      title: "A3.4-H A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10304,12 +10927,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000764",
-      title: "A3.4-H answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.4-H A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10325,12 +10947,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000765",
-      title: "A3.4-H answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.4-H A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10346,7 +10967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000771",
-      title: "A3.4-C answer help",
+      title: "A3.4-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10367,7 +10988,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000772",
-      title: "A3.4-C answer help",
+      title: "A3.4-C A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10387,7 +11008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000773",
-      title: "A3.4-C answer help",
+      title: "A3.4-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10407,12 +11028,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000774",
-      title: "A3.4-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.4-C A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10428,12 +11048,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000775",
-      title: "A3.4-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.4-C A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10449,7 +11068,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000781",
-      title: "A3.5-T answer help",
+      title: "A3.5-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10471,11 +11090,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000782",
-      title: "A3.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.5-T A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -10492,7 +11112,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000783",
-      title: "A3.5-T answer help",
+      title: "A3.5-T A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10513,8 +11133,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000784",
-      title: "A3.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.5-T A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10534,11 +11154,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000785",
-      title: "A3.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.5-T A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -10555,7 +11176,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000791",
-      title: "A3.5-D answer help",
+      title: "A3.5-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10576,11 +11197,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000792",
-      title: "A3.5-D answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.5-D A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -10596,7 +11218,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000793",
-      title: "A3.5-D answer help",
+      title: "A3.5-D A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10616,12 +11238,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000794",
-      title: "A3.5-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.5-D A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10637,7 +11258,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000795",
-      title: "A3.5-D answer help",
+      title: "A3.5-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10658,7 +11279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000801",
-      title: "A3.5-C answer help",
+      title: "A3.5-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10680,11 +11301,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000802",
-      title: "A3.5-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.5-C A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -10701,7 +11323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000803",
-      title: "A3.5-C answer help",
+      title: "A3.5-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10722,8 +11344,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000804",
-      title: "A3.5-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.5-C A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10743,11 +11365,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000805",
-      title: "A3.5-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.5-C A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -10764,7 +11387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000811",
-      title: "A3.6-D answer help",
+      title: "A3.6-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10785,7 +11408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000812",
-      title: "A3.6-D answer help",
+      title: "A3.6-D A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10805,7 +11428,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000813",
-      title: "A3.6-D answer help",
+      title: "A3.6-D A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10825,7 +11448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000814",
-      title: "A3.6-D answer help",
+      title: "A3.6-D A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10846,12 +11469,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000815",
-      title: "A3.6-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.6-D A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10867,7 +11489,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000821",
-      title: "A3.6-C answer help",
+      title: "A3.6-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10888,7 +11510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000822",
-      title: "A3.6-C answer help",
+      title: "A3.6-C A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10908,7 +11530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000823",
-      title: "A3.6-C answer help",
+      title: "A3.6-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10928,7 +11550,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000824",
-      title: "A3.6-C answer help",
+      title: "A3.6-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10949,12 +11571,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000825",
-      title: "A3.6-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.6-C A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -10970,7 +11591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000831",
-      title: "A3.7-H answer help",
+      title: "A3.7-H A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10991,7 +11612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000832",
-      title: "A3.7-H answer help",
+      title: "A3.7-H A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11011,7 +11632,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000833",
-      title: "A3.7-H answer help",
+      title: "A3.7-H A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11031,7 +11652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000834",
-      title: "A3.7-H answer help",
+      title: "A3.7-H A3 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11051,11 +11672,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000835",
-      title: "A3.7-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "A3.7-H A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -11071,7 +11693,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000841",
-      title: "A3.7-C answer help",
+      title: "A3.7-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11092,7 +11714,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000842",
-      title: "A3.7-C answer help",
+      title: "A3.7-C A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11112,7 +11734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000843",
-      title: "A3.7-C answer help",
+      title: "A3.7-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11132,12 +11754,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000844",
-      title: "A3.7-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.7-C A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -11153,7 +11774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000845",
-      title: "A3.7-C answer help",
+      title: "A3.7-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11174,7 +11795,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000851",
-      title: "A3.8-A answer help",
+      title: "A3.8-A A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11195,11 +11816,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000852",
-      title: "A3.8-A answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.8-A A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -11215,7 +11837,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000853",
-      title: "A3.8-A answer help",
+      title: "A3.8-A A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11235,7 +11857,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000861",
-      title: "A3.8-C answer help",
+      title: "A3.8-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11256,11 +11878,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000862",
-      title: "A3.8-C answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.8-C A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -11276,7 +11899,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000863",
-      title: "A3.8-C answer help",
+      title: "A3.8-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11296,7 +11919,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000864",
-      title: "A3.8-C answer help",
+      title: "A3.8-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11317,7 +11940,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000865",
-      title: "A3.8-C answer help",
+      title: "A3.8-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11338,7 +11961,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000871",
-      title: "A3.9-A answer help",
+      title: "A3.9-A A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11360,8 +11983,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000872",
-      title: "A3.9-A answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.9-A A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11381,7 +12004,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000873",
-      title: "A3.9-A answer help",
+      title: "A3.9-A A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11402,11 +12025,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000874",
-      title: "A3.9-A answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.9-A A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11423,8 +12047,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000875",
-      title: "A3.9-A answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.9-A A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11444,7 +12068,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000881",
-      title: "A3.9-C answer help",
+      title: "A3.9-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11465,7 +12089,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000882",
-      title: "A3.9-C answer help",
+      title: "A3.9-C A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11485,7 +12109,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000883",
-      title: "A3.9-C answer help",
+      title: "A3.9-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11505,7 +12129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000884",
-      title: "A3.9-C answer help",
+      title: "A3.9-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11526,12 +12150,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000885",
-      title: "A3.9-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.9-C A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -11547,7 +12170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000891",
-      title: "A3.10-T answer help",
+      title: "A3.10-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11568,11 +12191,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000892",
-      title: "A3.10-T answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.10-T A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -11588,7 +12212,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000893",
-      title: "A3.10-T answer help",
+      title: "A3.10-T A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11608,12 +12232,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000894",
-      title: "A3.10-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.10-T A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -11629,12 +12252,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000895",
-      title: "A3.10-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.10-T A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -11650,7 +12272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000901",
-      title: "A3.10-T answer help",
+      title: "A3.10-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11671,11 +12293,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000902",
-      title: "A3.10-T answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.10-T A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -11691,7 +12314,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000903",
-      title: "A3.10-T answer help",
+      title: "A3.10-T A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11711,12 +12334,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000904",
-      title: "A3.10-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.10-T A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -11732,12 +12354,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000905",
-      title: "A3.10-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.10-T A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -11753,7 +12374,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000911",
-      title: "A3.10-T answer help",
+      title: "A3.10-T A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11774,11 +12395,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000912",
-      title: "A3.10-T answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.10-T A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -11794,7 +12416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000913",
-      title: "A3.10-T answer help",
+      title: "A3.10-T A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11814,7 +12436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000921",
-      title: "A3.10-H answer help",
+      title: "A3.10-H A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11836,11 +12458,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000922",
-      title: "A3.10-H answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A3.10-H A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11857,7 +12480,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000923",
-      title: "A3.10-H answer help",
+      title: "A3.10-H A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11878,7 +12501,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000924",
-      title: "A3.10-H answer help",
+      title: "A3.10-H A3 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11899,8 +12522,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000925",
-      title: "A3.10-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "A3.10-H A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11920,7 +12543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000931",
-      title: "A3.10-C answer help",
+      title: "A3.10-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11941,11 +12564,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000932",
-      title: "A3.10-C answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.10-C A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -11961,7 +12585,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000933",
-      title: "A3.10-C answer help",
+      title: "A3.10-C A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11981,12 +12605,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000934",
-      title: "A3.10-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.10-C A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -12002,12 +12625,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000935",
-      title: "A3.10-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.10-C A3 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -12023,12 +12645,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000941",
-      title: "A3.11-P answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "A3.11-P A3 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -12044,11 +12665,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000942",
-      title: "A3.11-P answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "A3.11-P A3 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -12064,7 +12686,27 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000951",
-      title: "A3.11-C answer help",
+      title: "A3.11-C A3 answer help",
+      examples: ["condition then result", "P then Q"],
+      commonMistakes: [
+        "Dropping the condition or domain restriction.",
+        "Giving only a final answer without the method implied by the question."
+      ],
+      sourceRefs: [
+        {
+          sourceId: "math1a-notes",
+          sourceFile: "content/raw/math1a-course-notes.md",
+          sectionCode: "A3.11",
+          note: "A3.11-C"
+        }
+      ]
+    },
+    {
+      id: "00000010-0000-4000-8000-000000000952",
+      createdAt: "2026-05-19T00:00:00.000Z",
+      updatedAt: "2026-05-19T00:00:00.000Z",
+      questionId: "00000007-0000-4000-8000-000000000952",
+      title: "A3.11-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12081,31 +12723,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       ]
     },
     {
-      id: "00000010-0000-4000-8000-000000000952",
-      createdAt: "2026-05-19T00:00:00.000Z",
-      updatedAt: "2026-05-19T00:00:00.000Z",
-      questionId: "00000007-0000-4000-8000-000000000952",
-      title: "A3.11-C answer help",
-      examples: ["3", "-1.25", "0.001"],
-      commonMistakes: [
-        "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
-      ],
-      sourceRefs: [
-        {
-          sourceId: "math1a-notes",
-          sourceFile: "content/raw/math1a-course-notes.md",
-          sectionCode: "A3.11",
-          note: "A3.11-C"
-        }
-      ]
-    },
-    {
       id: "00000010-0000-4000-8000-000000000961",
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000961",
-      title: "A3.12-H answer help",
+      title: "A3.12-H A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12126,7 +12748,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000962",
-      title: "A3.12-H answer help",
+      title: "A3.12-H A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12146,7 +12768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000971",
-      title: "A3.12-C answer help",
+      title: "A3.12-C A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12167,7 +12789,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000972",
-      title: "A3.12-C answer help",
+      title: "A3.12-C A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12187,7 +12809,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000981",
-      title: "A3.13-A answer help",
+      title: "A3.13-A A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12208,7 +12830,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000982",
-      title: "A3.13-A answer help",
+      title: "A3.13-A A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12228,7 +12850,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000983",
-      title: "A3.13-A answer help",
+      title: "A3.13-A A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12248,7 +12870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000991",
-      title: "A3.P-Q answer help",
+      title: "A3.P-Q A3 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12269,7 +12891,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000992",
-      title: "A3.P-Q answer help",
+      title: "A3.P-Q A3 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12289,7 +12911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000993",
-      title: "A3.P-Q answer help",
+      title: "A3.P-Q A3 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12452,8 +13074,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "active-recall",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12486,8 +13109,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12515,13 +13139,14 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "numeric",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12549,13 +13174,14 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "numeric",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12583,13 +13209,14 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "numeric",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12615,22 +13242,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000721",
         "00000007-0000-4000-8000-000000000722",
         "00000007-0000-4000-8000-000000000723",
-        "00000007-0000-4000-8000-000000000724",
         "00000007-0000-4000-8000-000000000725"
       ]
     },
@@ -12644,11 +13271,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000731",
         "00000007-0000-4000-8000-000000000732"
       ],
-      questionKinds: ["free-form-latex", "numeric"],
+      questionKinds: ["free-form-latex", "free-form-latex"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 2,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -12671,22 +13299,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000741",
         "00000007-0000-4000-8000-000000000742",
         "00000007-0000-4000-8000-000000000743",
-        "00000007-0000-4000-8000-000000000744",
         "00000007-0000-4000-8000-000000000745"
       ]
     },
@@ -12707,20 +13335,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
-        "free-form-latex"
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000751",
         "00000007-0000-4000-8000-000000000752",
         "00000007-0000-4000-8000-000000000753",
-        "00000007-0000-4000-8000-000000000754",
         "00000007-0000-4000-8000-000000000755"
       ]
     },
@@ -12741,20 +13369,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
-        "free-form-latex"
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000761",
         "00000007-0000-4000-8000-000000000762",
         "00000007-0000-4000-8000-000000000763",
-        "00000007-0000-4000-8000-000000000764",
         "00000007-0000-4000-8000-000000000765"
       ]
     },
@@ -12775,20 +13403,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
-        "free-form-latex"
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "active-recall",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000771",
         "00000007-0000-4000-8000-000000000772",
         "00000007-0000-4000-8000-000000000773",
-        "00000007-0000-4000-8000-000000000774",
         "00000007-0000-4000-8000-000000000775"
       ]
     },
@@ -12805,11 +13433,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000784",
         "00000007-0000-4000-8000-000000000785"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "numeric",
+        "free-form-latex"
+      ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12835,15 +13470,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "numeric",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12867,11 +13503,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000804",
         "00000007-0000-4000-8000-000000000805"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: [
+        "free-form-latex",
+        "free-form-latex",
+        "mcq",
+        "numeric",
+        "free-form-latex"
+      ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12900,12 +13543,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12934,12 +13578,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12968,18 +13613,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000831",
         "00000007-0000-4000-8000-000000000832",
-        "00000007-0000-4000-8000-000000000833"
+        "00000007-0000-4000-8000-000000000833",
+        "00000007-0000-4000-8000-000000000835"
       ]
     },
     {
@@ -12999,20 +13646,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000841",
         "00000007-0000-4000-8000-000000000842",
         "00000007-0000-4000-8000-000000000843",
-        "00000007-0000-4000-8000-000000000844",
         "00000007-0000-4000-8000-000000000845"
       ]
     },
@@ -13027,11 +13674,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000852",
         "00000007-0000-4000-8000-000000000853"
       ],
-      questionKinds: ["free-form-latex", "numeric", "mcq"],
+      questionKinds: ["free-form-latex", "free-form-latex", "mcq"],
       questionCount: 3,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13055,15 +13703,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
+        "free-form-latex",
         "mcq",
         "free-form-latex",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13087,11 +13736,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000874",
         "00000007-0000-4000-8000-000000000875"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "free-form-latex",
+        "numeric"
+      ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13120,12 +13776,13 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13151,22 +13808,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "mcq",
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000891",
         "00000007-0000-4000-8000-000000000892",
         "00000007-0000-4000-8000-000000000893",
-        "00000007-0000-4000-8000-000000000894",
         "00000007-0000-4000-8000-000000000895"
       ]
     },
@@ -13185,22 +13842,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "mcq",
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000901",
         "00000007-0000-4000-8000-000000000902",
         "00000007-0000-4000-8000-000000000903",
-        "00000007-0000-4000-8000-000000000904",
         "00000007-0000-4000-8000-000000000905"
       ]
     },
@@ -13215,11 +13872,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000912",
         "00000007-0000-4000-8000-000000000913"
       ],
-      questionKinds: ["free-form-latex", "numeric", "mcq"],
+      questionKinds: ["free-form-latex", "free-form-latex", "mcq"],
       questionCount: 3,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13243,21 +13901,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "vector",
+        "free-form-latex",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000921",
         "00000007-0000-4000-8000-000000000922",
-        "00000007-0000-4000-8000-000000000923"
+        "00000007-0000-4000-8000-000000000923",
+        "00000007-0000-4000-8000-000000000925"
       ]
     },
     {
@@ -13275,22 +13935,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "mcq",
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000931",
         "00000007-0000-4000-8000-000000000932",
         "00000007-0000-4000-8000-000000000933",
-        "00000007-0000-4000-8000-000000000934",
         "00000007-0000-4000-8000-000000000935"
       ]
     },
@@ -13304,17 +13964,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000941",
         "00000007-0000-4000-8000-000000000942"
       ],
-      questionKinds: ["free-form-latex", "numeric"],
+      questionKinds: ["step-derivation", "free-form-latex"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 2,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000000941",
-        "00000007-0000-4000-8000-000000000942"
-      ]
+      bossEligibleQuestionIds: ["00000007-0000-4000-8000-000000000942"]
     },
     {
       leafKey: "A3.11-C#096",
@@ -13326,17 +13984,15 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000951",
         "00000007-0000-4000-8000-000000000952"
       ],
-      questionKinds: ["free-form-latex", "numeric"],
+      questionKinds: ["step-derivation", "free-form-latex"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 2,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
-      bossEligibleQuestionIds: [
-        "00000007-0000-4000-8000-000000000951",
-        "00000007-0000-4000-8000-000000000952"
-      ]
+      bossEligibleQuestionIds: ["00000007-0000-4000-8000-000000000952"]
     },
     {
       leafKey: "A3.12-H#097",
@@ -13351,8 +14007,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 2,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -13373,8 +14030,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 2,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -13396,8 +14054,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13420,8 +14079,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A3 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

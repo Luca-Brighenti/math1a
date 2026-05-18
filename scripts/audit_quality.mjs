@@ -34,7 +34,8 @@ if (manifest.totals.insufficientNonMcqLeaves !== 0) {
 
 const authoredChapterLeafCounts = {
   A1: 33,
-  A2: 31
+  A2: 31,
+  A3: 33
 };
 
 for (const [chapterCode, expectedCount] of Object.entries(authoredChapterLeafCounts)) {
@@ -130,6 +131,13 @@ if (failures.length > 0) {
   process.exit(1);
 }
 
+const authoredSummary = Object.keys(authoredChapterLeafCounts)
+  .map((chapterCode) => {
+    const key = chapterCode.toLowerCase();
+    return `${manifest.totals[`${key}AuthoredLeaves`]} ${chapterCode} authored leaves, ${manifest.totals[`${key}AuthoredQuestionLeaves`]} ${chapterCode} authored-question leaves`;
+  })
+  .join(", ");
+
 console.log(
-  `Quality audit passed: ${manifest.totals.examReadyLeaves} exam-ready leaves, ${manifest.totals.reviewedReferenceLeaves} reviewed reference leaves, ${manifest.totals.a1AuthoredLeaves} A1 authored leaves, ${manifest.totals.a1AuthoredQuestionLeaves} A1 authored-question leaves, ${manifest.totals.a2AuthoredLeaves} A2 authored leaves, ${manifest.totals.a2AuthoredQuestionLeaves} A2 authored-question leaves, 0 generated exam leaves, 0 generated boss questions, 0 non-MCQ shortfalls.`
+  `Quality audit passed: ${manifest.totals.examReadyLeaves} exam-ready leaves, ${manifest.totals.reviewedReferenceLeaves} reviewed reference leaves, ${authoredSummary}, 0 generated exam leaves, 0 generated boss questions, 0 non-MCQ shortfalls.`
 );
