@@ -3,6 +3,9 @@ import type {
   Achievement,
   BossFight,
   BossFightAttempt,
+  Chapter,
+  LessonBlock,
+  PracticeSet,
   Question,
   QuestionAttempt,
   SRSCard,
@@ -11,6 +14,7 @@ import type {
   Topic,
   UserProgress,
   UUID,
+  WorkedExample,
   XPEvent
 } from "@/lib/content";
 
@@ -36,9 +40,22 @@ export const V2_STORES = {
   bossFightAttempts: "id, bossFightId, passed, scorePercent, completedAt, updatedAt"
 } as const;
 
+export const V3_STORES = {
+  ...V2_STORES,
+  chapters: "id, code, strand, updatedAt",
+  lessonBlocks:
+    "id, chapterId, topicId, subTopicId, inventoryCode, kind, coverageStatus, updatedAt",
+  workedExamples: "id, chapterId, topicId, subTopicId, inventoryCode, updatedAt",
+  practiceSets: "id, chapterId, topicId, subTopicId, inventoryCode, updatedAt"
+} as const;
+
 export class Math1ADatabase extends Dexie {
+  chapters!: Table<Chapter, UUID>;
   topics!: Table<Topic, UUID>;
   subTopics!: Table<SubTopic, UUID>;
+  lessonBlocks!: Table<LessonBlock, UUID>;
+  workedExamples!: Table<WorkedExample, UUID>;
+  practiceSets!: Table<PracticeSet, UUID>;
   questions!: Table<Question, UUID>;
   questionAttempts!: Table<QuestionAttempt, UUID>;
   userProgress!: Table<UserProgress, UUID>;
@@ -56,6 +73,11 @@ export class Math1ADatabase extends Dexie {
       .stores(V2_STORES)
       .upgrade(() => {
         // v2 adds boss-fight records; existing local progress remains valid.
+      });
+    this.version(3)
+      .stores(V3_STORES)
+      .upgrade(() => {
+        // v3 adds full-course teaching records generated from the audited notes.
       });
     this.registerFutureMigrationScaffold();
   }

@@ -9,6 +9,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "generate:content": "node scripts/generate_full_course_catalog.mjs",
     "audit:content": "python scripts/stage0_audit_inventory.py",
     "audit:coverage": "node scripts/generate_coverage_audit.mjs",
     "format": "prettier --write .",

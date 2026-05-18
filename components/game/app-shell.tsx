@@ -6,15 +6,20 @@ import * as React from "react";
 import { Math, MathBlock } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import {
-  derivativeDerivationSteps,
-  stage2Questions,
-  stage2Topics,
-  stage2WarmupCards,
-  STAGE2_TOPIC_IDS
-} from "@/lib/content/stage2Demo";
+  fullCourseBossFights,
+  fullCourseLessonBlocks,
+  fullCourseLessonBlocksByTopicId,
+  fullCoursePracticeSetsByTopicId,
+  fullCourseQuestions,
+  fullCourseQuestionsByTopicId,
+  fullCourseTopics,
+  fullCourseWorkedExamples,
+  fullCourseWorkedExamplesByTopicId
+} from "@/lib/content";
+import { derivativeDerivationSteps } from "@/lib/content/stage2Demo";
 import type { UUID } from "@/lib/content";
-import { bossFightQuestions } from "@/lib/game";
 import { useProgressStore, useSettingsStore } from "@/lib/state";
+import { CourseLearningWorkspace } from "./course-learning-workspace";
 import { SkillTree } from "./skill-tree";
 import { XPBar } from "./xp-bar";
 
@@ -49,24 +54,45 @@ const StepDerivation = dynamic(
   { loading: SectionSkeleton, ssr: false }
 );
 
+const DEFAULT_TOPIC_ID =
+  fullCourseTopics.find((topic) => topic.code === "C4")?.id ??
+  fullCourseTopics.find((topic) => topic.code === "A1")?.id ??
+  fullCourseTopics[0]?.id ??
+  "";
+
 export function AppShell() {
-  const [activeTopicId, setActiveTopicId] = React.useState<UUID>(
-    STAGE2_TOPIC_IDS.derivatives
-  );
+  const [activeTopicId, setActiveTopicId] = React.useState<UUID>(DEFAULT_TOPIC_ID);
   const [activeQuestionIndex, setActiveQuestionIndex] = React.useState(0);
   const hydrateSettings = useSettingsStore((state) => state.hydrateSettings);
   const settings = useSettingsStore((state) => state.settings);
   const setTopicMastery = useProgressStore((state) => state.setTopicMastery);
-  const activeQuestion = stage2Questions[activeQuestionIndex] ?? stage2Questions[0];
   const activeTopic =
-    stage2Topics.find((topic) => topic.id === activeTopicId) ?? stage2Topics[0];
+    fullCourseTopics.find((topic) => topic.id === activeTopicId) ?? fullCourseTopics[0];
+  const activeTopicQuestions = activeTopic
+    ? (fullCourseQuestionsByTopicId[activeTopic.id] ?? [])
+    : [];
+  const activeQuestion =
+    activeTopicQuestions[activeQuestionIndex] ??
+    activeTopicQuestions[0] ??
+    fullCourseQuestions[0];
+  const lessons = activeTopic
+    ? (fullCourseLessonBlocksByTopicId[activeTopic.id] ?? [])
+    : [];
+  const examples = activeTopic
+    ? (fullCourseWorkedExamplesByTopicId[activeTopic.id] ?? [])
+    : [];
+  const practiceSets = activeTopic
+    ? (fullCoursePracticeSetsByTopicId[activeTopic.id] ?? [])
+    : [];
 
   React.useEffect(() => {
     void hydrateSettings();
   }, [hydrateSettings]);
 
   function markDerivationComplete() {
-    setTopicMastery(STAGE2_TOPIC_IDS.derivatives, 72);
+    if (activeTopic) {
+      setTopicMastery(activeTopic.id, 72);
+    }
   }
 
   if (!activeQuestion || !activeTopic) {
@@ -99,8 +125,11 @@ export function AppShell() {
         <aside className="order-2 min-w-0 rounded-lg border border-border bg-white/72 p-3 shadow-sm lg:sticky lg:top-24 lg:order-none lg:max-h-[calc(100vh-7rem)] lg:overflow-auto">
           <SkillTree
             activeTopicId={activeTopic.id}
-            onSelectTopic={setActiveTopicId}
-            topics={stage2Topics}
+            onSelectTopic={(topicId) => {
+              setActiveTopicId(topicId);
+              setActiveQuestionIndex(0);
+            }}
+            topics={fullCourseTopics}
           />
         </aside>
 
@@ -139,6 +168,27 @@ export function AppShell() {
             </div>
           </section>
 
+          <CourseLearningWorkspace
+            activeTopic={activeTopic}
+            bossFights={fullCourseBossFights}
+            examples={examples}
+            lessons={lessons}
+            onSelectQuestionIndex={setActiveQuestionIndex}
+            onSelectTopic={(topicId) => {
+              setActiveTopicId(topicId);
+              setActiveQuestionIndex(0);
+            }}
+            practiceSets={practiceSets}
+            questions={activeTopicQuestions}
+            searchPool={{
+              lessons: fullCourseLessonBlocks,
+              questions: fullCourseQuestions,
+              topics: fullCourseTopics,
+              workedExamples: fullCourseWorkedExamples
+            }}
+            topics={fullCourseTopics}
+          />
+
           <DeferredMount fallback={<SectionSkeleton />}>
             <InteractiveLab />
           </DeferredMount>
@@ -153,7 +203,7 @@ export function AppShell() {
               role="tablist"
               aria-label="Practice questions"
             >
-              {stage2Questions.map((question, index) => (
+              {activeTopicQuestions.slice(0, 12).map((question, index) => (
                 <button
                   aria-selected={index === activeQuestionIndex}
                   className="min-h-11 shrink-0 rounded-md border border-border bg-background px-3 py-2 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-selected:border-primary aria-selected:bg-primary aria-selected:text-primary-foreground"
@@ -193,9 +243,9 @@ export function AppShell() {
         <aside className="order-3 min-w-0 rounded-lg border border-border bg-white/72 p-3 shadow-sm lg:sticky lg:top-24 lg:order-none lg:max-h-[calc(100vh-7rem)] lg:overflow-auto">
           <DeferredMount fallback={<RailSkeleton />}>
             <DailyReviewRail
-              cards={stage2WarmupCards}
-              questions={[...stage2Questions, ...bossFightQuestions]}
-              topics={stage2Topics}
+              cards={[]}
+              questions={fullCourseQuestions}
+              topics={fullCourseTopics}
             />
           </DeferredMount>
           <section className="mt-5 border-t border-border pt-4">

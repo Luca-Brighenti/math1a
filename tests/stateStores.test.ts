@@ -1,10 +1,15 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import type { BossFightAttempt, XPEvent } from "@/lib/content";
-import { V1_STORES, V2_STORES } from "@/lib/storage";
-import { LOCAL_SETTINGS_ID, STABLE_INITIAL_TIMESTAMP } from "@/lib/state/defaults";
+import type { Achievement, BossFightAttempt, XPEvent } from "@/lib/content";
+import { V1_STORES, V2_STORES, V3_STORES } from "@/lib/storage";
+import {
+  LOCAL_SETTINGS_ID,
+  STABLE_INITIAL_TIMESTAMP,
+  createDefaultUserProgress
+} from "@/lib/state/defaults";
 import { createDefaultSettings } from "@/lib/state/settingsStore";
 import { useGameStore } from "@/lib/state/gameStore";
 import { useProgressStore } from "@/lib/state/progressStore";
+import { createProgressBackup, parseProgressBackup } from "@/lib/state/backup";
 
 function makeXpEvent(overrides: Partial<XPEvent> = {}): XPEvent {
   const occurredAt = "2026-05-18T00:00:00.000Z";
@@ -88,5 +93,42 @@ describe("Stage 1 state stores", () => {
       "60000000-0000-4000-8000-000000000003"
     );
     expect(V2_STORES.bossFightAttempts).toContain("bossFightId");
+  });
+
+  it("round-trips local progress backups and exposes full-course Dexie stores", () => {
+    const progress = createDefaultUserProgress("2026-05-18T00:00:00.000Z");
+    const xpEvent = makeXpEvent();
+    const achievement: Achievement = {
+      id: "70000000-0000-4000-8000-000000000001",
+      createdAt: "2026-05-18T00:00:00.000Z",
+      updatedAt: "2026-05-18T00:00:00.000Z",
+      key: "backup-test",
+      title: "Backup Test",
+      description: "Round-trip fixture.",
+      criteria: [{ kind: "xp-total", target: 1 }],
+      state: "locked",
+      progress: 0,
+      xpReward: 0
+    };
+    const backup = createProgressBackup({
+      schemaVersion: 1,
+      exportedAt: "2026-05-18T00:00:00.000Z",
+      activeProfileId: "student-a",
+      progress,
+      attempts: [],
+      xpEvents: [xpEvent],
+      achievements: [achievement],
+      bossFightAttempts: []
+    });
+
+    expect(parseProgressBackup(backup)).toMatchObject({
+      activeProfileId: "student-a",
+      progress,
+      xpEvents: [xpEvent],
+      achievements: [achievement]
+    });
+    expect(V3_STORES.chapters).toContain("code");
+    expect(V3_STORES.lessonBlocks).toContain("inventoryCode");
+    expect(V3_STORES.practiceSets).toContain("subTopicId");
   });
 });

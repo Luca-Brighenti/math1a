@@ -43,6 +43,10 @@ const VectorPlaygroundWidget = dynamic(
   () => import("./vector-playground").then((module) => module.VectorPlaygroundWidget),
   { loading: LoadingWidget, ssr: false }
 );
+const FullCourseTopicWidget = dynamic(
+  () => import("./full-course-topic").then((module) => module.FullCourseTopicWidget),
+  { loading: LoadingWidget, ssr: false }
+);
 
 type WidgetKey =
   | "complex"
@@ -53,7 +57,19 @@ type WidgetKey =
   | "secant"
   | "riemann"
   | "implicit"
-  | "rates";
+  | "rates"
+  | "line-plane-explorer"
+  | "complex-roots-loci"
+  | "matrix-inverse-determinant"
+  | "function-inequality-refresher"
+  | "continuity-ivt"
+  | "mvt-optimization"
+  | "inverse-function"
+  | "curve-sketching"
+  | "integration-technique"
+  | "log-exp"
+  | "hyperbolic"
+  | "maple-sandbox";
 
 interface WidgetDefinition {
   key: WidgetKey;
@@ -124,6 +140,78 @@ const WIDGETS: WidgetDefinition[] = [
     label: "Related rates",
     strand: "Calculus",
     render: () => <RelatedRatesWidget />
+  },
+  {
+    key: "line-plane-explorer",
+    label: "Lines/planes",
+    strand: "Algebra",
+    render: () => <FullCourseTopicWidget widgetKey="line-plane-explorer" />
+  },
+  {
+    key: "complex-roots-loci",
+    label: "Roots/loci",
+    strand: "Algebra",
+    render: () => <FullCourseTopicWidget widgetKey="complex-roots-loci" />
+  },
+  {
+    key: "matrix-inverse-determinant",
+    label: "Inverse/det",
+    strand: "Algebra",
+    render: () => <FullCourseTopicWidget widgetKey="matrix-inverse-determinant" />
+  },
+  {
+    key: "function-inequality-refresher",
+    label: "Functions",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="function-inequality-refresher" />
+  },
+  {
+    key: "continuity-ivt",
+    label: "Continuity",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="continuity-ivt" />
+  },
+  {
+    key: "mvt-optimization",
+    label: "MVT",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="mvt-optimization" />
+  },
+  {
+    key: "inverse-function",
+    label: "Inverses",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="inverse-function" />
+  },
+  {
+    key: "curve-sketching",
+    label: "Curves",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="curve-sketching" />
+  },
+  {
+    key: "integration-technique",
+    label: "Integration",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="integration-technique" />
+  },
+  {
+    key: "log-exp",
+    label: "Log/exp",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="log-exp" />
+  },
+  {
+    key: "hyperbolic",
+    label: "Hyperbolic",
+    strand: "Calculus",
+    render: () => <FullCourseTopicWidget widgetKey="hyperbolic" />
+  },
+  {
+    key: "maple-sandbox",
+    label: "Maple sandbox",
+    strand: "Algebra",
+    render: () => <FullCourseTopicWidget widgetKey="maple-sandbox" />
   }
 ];
 

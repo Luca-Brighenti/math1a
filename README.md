@@ -9,9 +9,10 @@ Gamified, local-first study app for UNSW MATH1A algebra and calculus. The app is
 - Stage 2: responsive shell, KaTeX math components, step derivations, and question runner.
 - Stage 3: algebra and calculus widgets for complex numbers, vectors, matrices, systems, limits, secants, Riemann sums, implicit differentiation, and related rates.
 - Stage 4: skill tree gating, boss fights, achievements, and daily warmup.
+- Full product catalog: 357 inventory leaves generate chapter lessons, worked examples, practice sets, SRS-eligible questions, widgets, and boss fights.
 - Stage 5: tests, coverage audit, README, deployment notes, and Lighthouse verification.
 
-The current audit is intentionally strict. `coverage_audit.md` maps every inventory leaf to current UI/widget/question coverage and flags remaining gaps.
+The current audit is intentionally strict. `coverage_audit.md` maps every inventory leaf to generated UI/widget/question coverage and currently reports `357 covered, 0 partial, 0 gaps`.
 
 ## Setup
 
@@ -35,6 +36,7 @@ Quality checks:
 ```powershell
 npm run typecheck
 npm run lint
+npm run format:check
 npm test
 npm run build
 npm run audit:content
@@ -48,7 +50,9 @@ flowchart TD
   PDFs["Course PDFs"] --> Ingest["scripts/stage0_ingest_notes.py"]
   Ingest --> RawNotes["content/raw/math1a-course-notes.md"]
   RawNotes --> Inventory["content_inventory.md"]
-  Inventory --> Coverage["coverage_audit.md"]
+  Inventory --> CatalogGen["scripts/generate_full_course_catalog.mjs"]
+  CatalogGen --> Catalog["lib/content/fullCourseCatalog.ts"]
+  Catalog --> Coverage["coverage_audit.md"]
 
   Content["lib/content"] --> AppShell["components/game/AppShell"]
   Content --> Questions["QuestionRunner"]
@@ -77,8 +81,8 @@ Key design constraints:
 - `components/ui`: local shadcn-style primitives.
 - `components/math`: KaTeX wrappers and math error boundaries.
 - `components/widgets`: interactive topic widgets, one folder per widget.
-- `components/game`: XP bar, skill tree, achievements, daily review, boss fights, shell.
-- `lib/content`: typed topics, questions, inventory parser, and demo content.
+- `components/game`: XP bar, skill tree, achievements, daily review, boss fights, course learning workspace, shell.
+- `lib/content`: typed topics, questions, inventory parser, and generated full-course catalog.
 - `lib/game`: XP formulae, achievements, boss fights, daily warmup planning.
 - `lib/srs`: SM-2 scheduling.
 - `lib/state`: Zustand stores.
@@ -97,17 +101,25 @@ Key design constraints:
 { contentType: "definition" | "theorem" | "proof" | "computation" | "application", interactivityCandidate: "drag" | "step-fill" | "plot" | "match" | "compute" | "none", priority: 1-3 }
 ```
 
-4. Add typed content records in `lib/content`, keeping IDs stable and records JSON-serialisable.
-5. Add questions with validation rules, hints, source refs, and difficulty.
+4. Regenerate the canonical catalog:
+
+```powershell
+npm run generate:content
+```
+
+5. Add bespoke widgets or richer question types where a topic needs more than the generated active-recall scaffold.
 6. Run:
 
 ```powershell
+npm run typecheck
+npm run lint
+npm run format:check
 npm run audit:content
 npm run audit:coverage
 npm test
 ```
 
-The coverage audit should be treated as the source of truth for what still needs app-level teaching or practice coverage.
+The coverage audit should stay at `357 covered, 0 partial, 0 gaps`. The generated catalog handles repeated inventory codes by stable leaf keys, so every leaf gets its own records and question IDs.
 
 ## Adding Widgets
 
@@ -146,6 +158,6 @@ User progress will remain browser-local because it lives in IndexedDB. A Vercel 
 
 ## Notes For Future Stages
 
-- The strict coverage audit currently reports gaps. Close those by adding topic lessons, widgets, and generated question banks, not by loosening the audit.
-- Maple-style commands are intentionally left as a stretch goal.
+- The generated catalog is complete for coverage, but high-value topics can still be upgraded from active-recall scaffolds into richer bespoke lessons and widgets.
+- Maple-style commands are local and math.js-backed only; do not add external CAS or AI services.
 - Multi-device sync is intentionally excluded until a backend decision is made.

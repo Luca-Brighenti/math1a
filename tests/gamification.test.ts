@@ -76,7 +76,10 @@ describe("Stage 4 gamification rules", () => {
     const attempt = scoreBossFight(fight, correctQuestionIds, now, now);
 
     expect(fight.questionIds).toHaveLength(10);
-    expect(bossFightQuestions).toHaveLength(40);
+    expect(bossFightQuestions).toHaveLength(1640);
+    expect(bossFights.every((bossFight) => bossFight.questionIds.length === 10)).toBe(
+      true
+    );
     expect(attempt).toMatchObject({
       scorePercent: 70,
       passed: true

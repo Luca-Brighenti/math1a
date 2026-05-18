@@ -19,7 +19,11 @@ export {
   completedWidgetIdsFromXpEvents,
   evaluateAchievements
 } from "./achievements";
-export { bossFightQuestions, bossFights, scoreBossFight } from "./bossFights";
+export { scoreBossFight } from "./bossFights";
+export {
+  fullCourseBossFights as bossFights,
+  fullCourseQuestions as bossFightQuestions
+} from "@/lib/content";
 export {
   buildDailyWarmupPlan,
   pickUnsolvedQuestionFromMasteredTopic

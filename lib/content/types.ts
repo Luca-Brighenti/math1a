@@ -38,6 +38,15 @@ export type QuestionKind =
   | "matrix"
   | "step-derivation";
 
+export type CoverageStatus = "covered" | "partial" | "gap";
+export type LessonBlockKind =
+  | "concept"
+  | "definition"
+  | "theorem"
+  | "proof"
+  | "computation"
+  | "application";
+
 export type AttemptResult = "correct" | "incorrect" | "solution-shown";
 export type AchievementState = "locked" | "in-progress" | "unlocked";
 export type SRSCardState = "new" | "learning" | "review" | "relearning";
@@ -82,6 +91,16 @@ export interface Topic extends SyncedRecord {
   isExtension: boolean;
 }
 
+export interface Chapter extends SyncedRecord {
+  code: string;
+  strand: CourseStrand;
+  title: string;
+  order: number;
+  topicIds: UUID[];
+  sourceRefs: SourceRef[];
+  summary: string;
+}
+
 export interface SubTopic extends SyncedRecord {
   topicId: UUID;
   code: string;
@@ -93,6 +112,44 @@ export interface SubTopic extends SyncedRecord {
   sourceRefs: SourceRef[];
   questionIds: UUID[];
   lessonMarkdown?: string;
+}
+
+export interface LessonBlock extends SyncedRecord {
+  chapterId: UUID;
+  topicId: UUID;
+  subTopicId: UUID;
+  inventoryCode: string;
+  kind: LessonBlockKind;
+  title: string;
+  bodyMarkdown: string;
+  bodyLatex?: string;
+  sourceRefs: SourceRef[];
+  coverageStatus: CoverageStatus;
+  widgetKey?: string;
+  questionIds: UUID[];
+}
+
+export interface WorkedExample extends SyncedRecord {
+  chapterId: UUID;
+  topicId: UUID;
+  subTopicId: UUID;
+  inventoryCode: string;
+  title: string;
+  promptMarkdown: string;
+  stepsMarkdown: string[];
+  conclusionMarkdown: string;
+  sourceRefs: SourceRef[];
+}
+
+export interface PracticeSet extends SyncedRecord {
+  chapterId: UUID;
+  topicId: UUID;
+  subTopicId: UUID;
+  inventoryCode: string;
+  title: string;
+  questionIds: UUID[];
+  srsEligible: boolean;
+  sourceRefs: SourceRef[];
 }
 
 export interface MultipleChoiceOption {

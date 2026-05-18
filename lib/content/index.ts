@@ -1,5 +1,21 @@
 export type { ContentInventoryEntry, ContentInventorySummary } from "./inventoryParser";
 export { parseContentInventory, summarizeContentInventory } from "./inventoryParser";
+export {
+  fullCourseBossFights,
+  fullCourseChapters,
+  fullCourseInventoryEntries,
+  fullCourseLessonBlocks,
+  fullCourseLessonBlocksByTopicId,
+  fullCoursePracticeSets,
+  fullCoursePracticeSetsByTopicId,
+  fullCourseQuestions,
+  fullCourseQuestionsByTopicId,
+  fullCourseSubTopics,
+  fullCourseTopics,
+  fullCourseWorkedExamples,
+  fullCourseWorkedExamplesByTopicId
+} from "./fullCourseCatalog";
+export type { FullCourseInventoryEntry } from "./fullCourseCatalog";
 export type {
   Achievement,
   AchievementCriterion,
@@ -7,7 +23,9 @@ export type {
   AttemptResult,
   BossFight,
   BossFightAttempt,
+  Chapter,
   ContentType,
+  CoverageStatus,
   CourseCode,
   CourseStrand,
   Difficulty,
@@ -17,6 +35,8 @@ export type {
   JsonPrimitive,
   JsonValue,
   LatexValidationRule,
+  LessonBlock,
+  LessonBlockKind,
   LocalDateString,
   MatrixValidationRule,
   MathInputMode,
@@ -24,6 +44,7 @@ export type {
   MultipleChoiceValidationRule,
   MotionPreference,
   NumericValidationRule,
+  PracticeSet,
   Question,
   QuestionAttempt,
   QuestionKind,
@@ -42,6 +63,7 @@ export type {
   UUID,
   VectorValidationRule,
   VisualStyle,
+  WorkedExample,
   XPEvent,
   XPEventReason
 } from "./types";

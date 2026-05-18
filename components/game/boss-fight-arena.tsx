@@ -2,6 +2,7 @@
 
 import { CheckCircle2, Clock, ShieldAlert, Swords } from "lucide-react";
 import * as React from "react";
+import { Math as InlineMath } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import type { JsonValue, Question, UUID } from "@/lib/content";
 import { bossFightQuestions, bossFights, scoreBossFight } from "@/lib/game";
@@ -9,6 +10,8 @@ import { validateQuestionAnswer } from "@/lib/math/validation";
 import { useGameStore, useProgressStore } from "@/lib/state";
 import { nowIso } from "@/lib/state/defaults";
 import { cn } from "@/lib/utils";
+
+const allBossQuestions: Question[] = bossFightQuestions;
 
 export function BossFightArena() {
   const [activeFightId, setActiveFightId] = React.useState(bossFights[0]?.id ?? "");
@@ -25,11 +28,13 @@ export function BossFightArena() {
   const setTopicMastery = useProgressStore((state) => state.setTopicMastery);
   const activeFight =
     bossFights.find((fight) => fight.id === activeFightId) ?? bossFights[0];
+  const questionById = React.useMemo(
+    () => new Map(allBossQuestions.map((question) => [question.id, question])),
+    []
+  );
   const questions = activeFight
     ? activeFight.questionIds
-        .map((questionId) =>
-          bossFightQuestions.find((question) => question.id === questionId)
-        )
+        .map((questionId) => questionById.get(questionId))
         .filter((question): question is Question => Boolean(question))
     : [];
 
@@ -158,27 +163,60 @@ export function BossFightArena() {
       {startedAt ? (
         <div className="mt-4 grid gap-3">
           {questions.map((question, index) => (
-            <label
+            <div
               className="grid gap-2 rounded-md border border-border bg-white px-3 py-3 text-sm"
               key={question.id}
             >
               <span className="font-medium">
                 {index + 1}. {question.promptMarkdown}
               </span>
-              <input
-                aria-label={`Boss fight answer ${index + 1}`}
-                className="min-h-11 rounded-md border border-border bg-background px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
-                disabled={Boolean(result)}
-                inputMode="decimal"
-                onChange={(event) =>
-                  setAnswers((previous) => ({
-                    ...previous,
-                    [question.id]: event.target.value
-                  }))
-                }
-                value={answers[question.id] ?? ""}
-              />
-            </label>
+              {question.kind === "mcq" ? (
+                <fieldset className="grid gap-2" disabled={Boolean(result)}>
+                  <legend className="sr-only">
+                    Boss fight answer {index + 1} choices
+                  </legend>
+                  {question.options?.map((option) => (
+                    <label
+                      className="flex min-h-11 cursor-pointer items-center gap-3 rounded-md border border-border bg-background px-3 py-2 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary/25"
+                      key={option.id}
+                    >
+                      <input
+                        checked={answers[question.id] === option.id}
+                        className="size-4 accent-primary"
+                        name={question.id}
+                        onChange={() =>
+                          setAnswers((previous) => ({
+                            ...previous,
+                            [question.id]: option.id
+                          }))
+                        }
+                        type="radio"
+                      />
+                      <span>{option.label}</span>
+                      {option.bodyLatex ? (
+                        <InlineMath latex={option.bodyLatex} />
+                      ) : (
+                        <span>{option.bodyMarkdown}</span>
+                      )}
+                    </label>
+                  ))}
+                </fieldset>
+              ) : (
+                <input
+                  aria-label={`Boss fight answer ${index + 1}`}
+                  className="min-h-11 rounded-md border border-border bg-background px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+                  disabled={Boolean(result)}
+                  inputMode={question.kind === "numeric" ? "decimal" : "text"}
+                  onChange={(event) =>
+                    setAnswers((previous) => ({
+                      ...previous,
+                      [question.id]: event.target.value
+                    }))
+                  }
+                  value={answers[question.id] ?? ""}
+                />
+              )}
+            </div>
           ))}
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             {result ? (
