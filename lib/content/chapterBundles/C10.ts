@@ -92,7 +92,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003255"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the precise meaning and the conditions under which it applies. hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000327",
@@ -122,7 +122,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003265"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic cosh/sinh properties and graph behaviour. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic cosh/sinh properties and graph behaviour. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000328",
@@ -151,7 +151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003275"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate and graph sinh/cosh. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate and graph sinh/cosh. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000329",
@@ -180,7 +180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003285"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. tanh, coth, sech, csch. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the precise meaning and the conditions under which it applies. tanh, coth, sech, csch. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000330",
@@ -209,7 +209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003295"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate and evaluate hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate and evaluate hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000331",
@@ -239,7 +239,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003305"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic identities and analogies/differences from trig identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic identities and analogies/differences from trig identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000332",
@@ -268,7 +268,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003315"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove and use hyperbolic identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove and use hyperbolic identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000333",
@@ -298,7 +298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003325"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic derivatives and integrals table for hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic derivatives and integrals table for hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000334",
@@ -327,7 +327,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003335"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate hyperbolic expressions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate hyperbolic expressions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000335",
@@ -356,7 +356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003345"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse hyperbolic functions and logarithmic forms. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the precise meaning and the conditions under which it applies. inverse hyperbolic functions and logarithmic forms. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000336",
@@ -386,7 +386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003355"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000337",
@@ -416,7 +416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003365"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate, rewrite, and differentiate inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate, rewrite, and differentiate inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000338",
@@ -446,7 +446,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003375"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. recognize integrals that produce inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.6 Integration leading to inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. recognize integrals that produce inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.6 Integration leading to inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000339",
@@ -476,7 +476,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003385"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. consolidated identity, derivative, integral, and inverse formula reference. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.7 Hyperbolic formula summary and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the precise meaning and the conditions under which it applies. consolidated identity, derivative, integral, and inverse formula reference. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.7 Hyperbolic formula summary and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000340",
@@ -503,7 +503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003393"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. catenary as a hyperbolic-cosine model. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Translate the situation into mathematical objects before applying the rule. catenary as a hyperbolic-cosine model. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000341",
@@ -530,7 +530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003402"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. catenary equation theorem and supporting arc-length/differential-equation lemmas. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. catenary equation theorem and supporting arc-length/differential-equation lemmas. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000342",
@@ -558,7 +558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003413"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for hyperbolic functions and inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.9 Maple notes and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for hyperbolic functions and inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.9 Maple notes and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000343",
@@ -586,7 +586,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003423"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for C10. Hyperbolic Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for C10. Hyperbolic Functions."
     }
   ],
   lessonBlocks: [
@@ -601,7 +601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the precise meaning and the conditions under which it applies. hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -632,7 +632,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.1-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic cosh/sinh properties and graph behaviour. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic cosh/sinh properties and graph behaviour. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -663,7 +663,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate and graph sinh/cosh. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate and graph sinh/cosh. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.1 Hyperbolic sine and cosine and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -694,7 +694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. tanh, coth, sech, csch. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the precise meaning and the conditions under which it applies. tanh, coth, sech, csch. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -725,7 +725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate and evaluate hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate and evaluate hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.2 Other hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -756,7 +756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.3-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic identities and analogies/differences from trig identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic identities and analogies/differences from trig identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -787,7 +787,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove and use hyperbolic identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove and use hyperbolic identities. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.3 Hyperbolic identities and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -818,7 +818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.4-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic derivatives and integrals table for hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. hyperbolic derivatives and integrals table for hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -849,7 +849,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate hyperbolic expressions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate hyperbolic expressions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.4 Hyperbolic derivatives and integrals and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -880,7 +880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.5-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse hyperbolic functions and logarithmic forms. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the precise meaning and the conditions under which it applies. inverse hyperbolic functions and logarithmic forms. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -911,7 +911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.5-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -942,7 +942,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate, rewrite, and differentiate inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate, rewrite, and differentiate inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.5 Inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -973,7 +973,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. recognize integrals that produce inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.6 Integration leading to inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. recognize integrals that produce inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.6 Integration leading to inverse hyperbolic functions and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1004,7 +1004,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C10.7-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. consolidated identity, derivative, integral, and inverse formula reference. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.7 Hyperbolic formula summary and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the precise meaning and the conditions under which it applies. consolidated identity, derivative, integral, and inverse formula reference. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.7 Hyperbolic formula summary and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1035,7 +1035,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C10.8-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. catenary as a hyperbolic-cosine model. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Translate the situation into mathematical objects before applying the rule. catenary as a hyperbolic-cosine model. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1064,7 +1064,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C10.8-H Theorem/lemma family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. catenary equation theorem and supporting arc-length/differential-equation lemmas. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. catenary equation theorem and supporting arc-length/differential-equation lemmas. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.8 Catenary appendix and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1092,7 +1092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C10.9-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for hyperbolic functions and inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.9 Maple notes and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for hyperbolic functions and inverse hyperbolic functions. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.9 Maple notes and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1121,7 +1121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C10.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: \\cosh^2x-\\sinh^2x=1. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Core method: Use exponential definitions to derive identities, derivatives, integrals, and inverses. Formal anchor: $\\cosh^2x-\\sinh^2x=1$. Common trap: Copying circular trig signs into hyperbolic identities. Exam move: Rewrite in exponentials when an identity or inverse form is unclear. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for C10. Hyperbolic Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1154,7 +1154,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials.",
       stepsMarkdown: [
         "Identify the item as a definition task from C10.1 Hyperbolic sine and cosine.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1183,7 +1183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: basic cosh/sinh properties and graph behaviour.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C10.1 Hyperbolic sine and cosine.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1212,7 +1212,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate and graph sinh/cosh.",
       stepsMarkdown: [
         "Identify the item as a computation task from C10.1 Hyperbolic sine and cosine.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1241,7 +1241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: tanh, coth, sech, csch.",
       stepsMarkdown: [
         "Identify the item as a definition task from C10.2 Other hyperbolic functions.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1270,7 +1270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: manipulate and evaluate hyperbolic functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C10.2 Other hyperbolic functions.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1299,7 +1299,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: hyperbolic identities and analogies/differences from trig identities.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C10.3 Hyperbolic identities.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1328,7 +1328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: prove and use hyperbolic identities.",
       stepsMarkdown: [
         "Identify the item as a computation task from C10.3 Hyperbolic identities.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1357,7 +1357,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: hyperbolic derivatives and integrals table for hyperbolic functions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1386,7 +1386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: differentiate and integrate hyperbolic expressions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C10.4 Hyperbolic derivatives and integrals.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1415,7 +1415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: inverse hyperbolic functions and logarithmic forms.",
       stepsMarkdown: [
         "Identify the item as a definition task from C10.5 Inverse hyperbolic functions.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1444,7 +1444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C10.5 Inverse hyperbolic functions.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1473,7 +1473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate, rewrite, and differentiate inverse hyperbolic functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C10.5 Inverse hyperbolic functions.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1502,7 +1502,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: recognize integrals that produce inverse hyperbolic functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C10.6 Integration leading to inverse hyperbolic functions.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1531,7 +1531,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: consolidated identity, derivative, integral, and inverse formula reference.",
       stepsMarkdown: [
         "Identify the item as a definition task from C10.7 Hyperbolic formula summary.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1560,7 +1560,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: catenary as a hyperbolic-cosine model.",
       stepsMarkdown: [
         "Identify the item as a application task from C10.8 Catenary appendix.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1589,7 +1589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/lemma family material to handle: catenary equation theorem and supporting arc-length/differential-equation lemmas.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C10.8 Catenary appendix.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1618,7 +1618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple syntax for hyperbolic functions and inverse hyperbolic functions.",
       stepsMarkdown: [
         "Identify the item as a application task from C10.9 Maple notes.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -1647,7 +1647,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-        "Write the formal anchor first: \\cosh^2x-\\sinh^2x=1.",
+        "Write the formal anchor first: $\\cosh^2x-\\sinh^2x=1$.",
         "Use exponential definitions to derive identities, derivatives, integrals, and inverses.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Rewrite in exponentials when an identity or inverse form is unclear."
@@ -2147,7 +2147,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2181,7 +2181,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -2234,7 +2234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2268,7 +2268,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2302,7 +2302,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-D as a definition study unit: hyperbolic sine and cosine functions, sinh x and cosh x, from exponentials. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2336,7 +2336,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2370,7 +2370,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -2423,7 +2423,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2457,7 +2457,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2491,7 +2491,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-H as a theorem study unit: basic cosh/sinh properties and graph behaviour. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2525,7 +2525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2559,7 +2559,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -2612,7 +2612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2646,7 +2646,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2680,7 +2680,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.1-C as a computation study unit: evaluate and graph sinh/cosh. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2714,7 +2714,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2748,7 +2748,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -2801,7 +2801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2835,7 +2835,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2869,7 +2869,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-D as a definition study unit: tanh, coth, sech, csch. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2903,7 +2903,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -2937,7 +2937,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -2990,7 +2990,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3024,7 +3024,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3058,7 +3058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.2-C as a computation study unit: manipulate and evaluate hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3092,7 +3092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3126,7 +3126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -3179,7 +3179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3225,7 +3225,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3271,7 +3271,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-H as a theorem study unit: hyperbolic identities and analogies/differences from trig identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3305,7 +3305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3339,7 +3339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -3392,7 +3392,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3438,7 +3438,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3484,7 +3484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.3-C as a computation study unit: prove and use hyperbolic identities. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3518,7 +3518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3552,7 +3552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -3605,7 +3605,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3651,7 +3651,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3697,7 +3697,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-H as a theorem study unit: hyperbolic derivatives and integrals table for hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3731,7 +3731,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3765,7 +3765,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -3818,7 +3818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3852,7 +3852,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3886,7 +3886,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.4-C as a computation study unit: differentiate and integrate hyperbolic expressions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3920,7 +3920,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -3954,7 +3954,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -4007,7 +4007,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4041,7 +4041,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4075,7 +4075,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-D as a definition study unit: inverse hyperbolic functions and logarithmic forms. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4109,7 +4109,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4143,7 +4143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -4196,7 +4196,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4242,7 +4242,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4288,7 +4288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-H as a theorem study unit: logarithmic identities for inverse hyperbolic functions and derivatives of inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4322,7 +4322,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4356,7 +4356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -4409,7 +4409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4443,7 +4443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4477,7 +4477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.5-C as a computation study unit: evaluate, rewrite, and differentiate inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4511,7 +4511,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4545,7 +4545,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -4598,7 +4598,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4632,7 +4632,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4666,7 +4666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.6-C as a computation study unit: recognize integrals that produce inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4700,7 +4700,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4734,7 +4734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "19",
       sourceRefs: [
         {
@@ -4787,7 +4787,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4821,7 +4821,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4855,7 +4855,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.7-T as a definition study unit: consolidated identity, derivative, integral, and inverse formula reference. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4889,7 +4889,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -4923,7 +4923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "20",
       sourceRefs: [
         {
@@ -4976,7 +4976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.8-A as a application study unit: catenary as a hyperbolic-cosine model. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -5010,7 +5010,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.8-H as a theorem study unit: catenary equation theorem and supporting arc-length/differential-equation lemmas. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.8-H as a theorem study unit: catenary equation theorem and supporting arc-length/differential-equation lemmas. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -5044,7 +5044,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.8-H as a theorem study unit: catenary equation theorem and supporting arc-length/differential-equation lemmas. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.8-H as a theorem study unit: catenary equation theorem and supporting arc-length/differential-equation lemmas. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "21",
       sourceRefs: [
         {
@@ -5078,7 +5078,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -5112,7 +5112,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "20",
       sourceRefs: [
         {
@@ -5165,7 +5165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.9-A as a application study unit: Maple syntax for hyperbolic functions and inverse hyperbolic functions. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -5199,7 +5199,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -5233,7 +5233,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "20",
       sourceRefs: [
         {
@@ -5286,7 +5286,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from \\cosh^2x-\\sinh^2x=1, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C10.P-Q as a computation study unit: hyperbolic definitions, identities, derivatives, integrals, inverse hyperbolic functions, catenary, Maple. Start from $\\cosh^2x-\\sinh^2x=1$, apply the chapter method (Use exponential definitions to derive identities, derivatives, integrals, and inverses.), and avoid the common trap: Copying circular trig signs into hyperbolic identities.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\cosh^2x-\\sinh^2x",
       sourceRefs: [
         {
@@ -7226,6 +7226,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7258,6 +7260,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "hyperbolic",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7290,6 +7294,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "hyperbolic",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7322,6 +7328,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7354,6 +7362,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7386,6 +7396,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7416,6 +7428,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "hyperbolic",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7446,6 +7460,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7476,6 +7492,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7508,6 +7526,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7540,6 +7560,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7570,6 +7592,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7602,6 +7626,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7634,6 +7660,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7658,6 +7686,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "hyperbolic",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7679,6 +7709,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "hyperbolic",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -7700,6 +7732,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7722,6 +7756,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

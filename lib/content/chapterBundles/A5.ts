@@ -98,7 +98,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001225"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
+        "Know the precise meaning and the conditions under which it applies. matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000124",
@@ -127,7 +127,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001235"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix multiplication and compatible dimensions. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix multiplication and compatible dimensions. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000125",
@@ -156,7 +156,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001245"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. matrix arithmetic and systems of linear equations. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
+        "Translate the situation into mathematical objects before applying the rule. matrix arithmetic and systems of linear equations. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000126",
@@ -186,7 +186,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001255"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000127",
@@ -215,7 +215,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001265"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000128",
@@ -244,7 +244,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001275"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. transpose of a matrix; symmetric matrix; skew-symmetric matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
+        "Know the precise meaning and the conditions under which it applies. transpose of a matrix; symmetric matrix; skew-symmetric matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000129",
@@ -272,7 +272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001283"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. uses of transposes in dot products, products, and symmetry checks. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
+        "Translate the situation into mathematical objects before applying the rule. uses of transposes in dot products, products, and symmetry checks. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000130",
@@ -301,7 +301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001295"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. transpose of a transpose; transpose properties for sums, scalar multiples, and products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. transpose of a transpose; transpose properties for sums, scalar multiples, and products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000131",
@@ -330,7 +330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001305"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate transposes; use transpose identities. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate transposes; use transpose identities. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000132",
@@ -359,7 +359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001315"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
+        "Know the precise meaning and the conditions under which it applies. inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000133",
@@ -389,7 +389,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001325"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000134",
@@ -418,7 +418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001335"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculating the inverse of a matrix by row-reducing (A | I). Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculating the inverse of a matrix by row-reducing (A | I). Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000135",
@@ -447,7 +447,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001345"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. inverse of a 2 x 2 matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. inverse of a 2 x 2 matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000136",
@@ -477,7 +477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001355"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
+        "Translate the situation into mathematical objects before applying the rule. inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000137",
@@ -506,7 +506,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001365"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000138",
@@ -535,7 +535,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001375"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000139",
@@ -564,7 +564,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001385"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
+        "Know the precise meaning and the conditions under which it applies. determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000140",
@@ -594,7 +594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001395"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of a determinant through minors and recursive expansion. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
+        "Know the precise meaning and the conditions under which it applies. definition of a determinant through minors and recursive expansion. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000141",
@@ -624,7 +624,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001405"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties of determinants, including row-operation effects and determinant of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties of determinants, including row-operation effects and determinant of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000142",
@@ -654,7 +654,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001415"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. efficient numerical evaluation of determinants using row-echelon form. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. efficient numerical evaluation of determinants using row-echelon form. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000143",
@@ -684,7 +684,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001425"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. determinants and solutions of Ax = b, including determinant tests for invertibility. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
+        "Translate the situation into mathematical objects before applying the rule. determinants and solutions of Ax = b, including determinant tests for invertibility. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000144",
@@ -713,7 +713,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001435"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000145",
@@ -742,7 +742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001445"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000146",
@@ -770,7 +770,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001453"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.5 Matrices and Maple and is included as an exam-ready study unit for A5. Matrices."
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.5 Matrices and Maple and is included as an exam-ready study unit for A5. Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000147",
@@ -798,7 +798,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001463"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.P Problems for Chapter 5 and is included as an exam-ready study unit for A5. Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.P Problems for Chapter 5 and is included as an exam-ready study unit for A5. Matrices."
     }
   ],
   lessonBlocks: [
@@ -813,7 +813,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the precise meaning and the conditions under which it applies. matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -844,7 +844,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.1-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix multiplication and compatible dimensions. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix multiplication and compatible dimensions. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -875,7 +875,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.1-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. matrix arithmetic and systems of linear equations. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
+        "Translate the situation into mathematical objects before applying the rule. matrix arithmetic and systems of linear equations. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -906,7 +906,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.1-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -937,7 +937,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.1 Matrix arithmetic and algebra and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -968,7 +968,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. transpose of a matrix; symmetric matrix; skew-symmetric matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the precise meaning and the conditions under which it applies. transpose of a matrix; symmetric matrix; skew-symmetric matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -999,7 +999,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.2-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. uses of transposes in dot products, products, and symmetry checks. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
+        "Translate the situation into mathematical objects before applying the rule. uses of transposes in dot products, products, and symmetry checks. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1028,7 +1028,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.2-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. transpose of a transpose; transpose properties for sums, scalar multiples, and products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. transpose of a transpose; transpose properties for sums, scalar multiples, and products. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1059,7 +1059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate transposes; use transpose identities. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate transposes; use transpose identities. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.2 Transpose and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1090,7 +1090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the precise meaning and the conditions under which it applies. inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1121,7 +1121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.3-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1152,7 +1152,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.3-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculating the inverse of a matrix by row-reducing (A | I). Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculating the inverse of a matrix by row-reducing (A | I). Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1183,7 +1183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.3-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. inverse of a 2 x 2 matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. inverse of a 2 x 2 matrix. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1214,7 +1214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.3-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
+        "Translate the situation into mathematical objects before applying the rule. inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1245,7 +1245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.3-H Theorems/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1276,7 +1276,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.3 Inverse and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1307,7 +1307,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.4-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the precise meaning and the conditions under which it applies. determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1338,7 +1338,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A5.4-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of a determinant through minors and recursive expansion. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the precise meaning and the conditions under which it applies. definition of a determinant through minors and recursive expansion. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1369,7 +1369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.4-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties of determinants, including row-operation effects and determinant of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties of determinants, including row-operation effects and determinant of a product. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1400,7 +1400,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.4-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. efficient numerical evaluation of determinants using row-echelon form. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. efficient numerical evaluation of determinants using row-echelon form. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1431,7 +1431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.4-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. determinants and solutions of Ax = b, including determinant tests for invertibility. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
+        "Translate the situation into mathematical objects before applying the rule. determinants and solutions of Ax = b, including determinant tests for invertibility. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1462,7 +1462,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A5.4-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1493,7 +1493,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.4 Determinants and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1524,7 +1524,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A5.5-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.5 Matrices and Maple and is included as an exam-ready study unit for A5. Matrices.",
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.5 Matrices and Maple and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1553,7 +1553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A5.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: \\det A\\ne 0\\iff A^{-1}\\text{ exists}. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.P Problems for Chapter 5 and is included as an exam-ready study unit for A5. Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Core method: Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first. Formal anchor: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$. Common trap: Multiplying matrices in an invalid order. Exam move: Check dimensions and determinant conditions before computing. This lesson is tied to A5.P Problems for Chapter 5 and is included as an exam-ready study unit for A5. Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1586,7 +1586,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix.",
       stepsMarkdown: [
         "Identify the item as a definition task from A5.1 Matrix arithmetic and algebra.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1615,7 +1615,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: matrix multiplication and compatible dimensions.",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.1 Matrix arithmetic and algebra.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1644,7 +1644,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: matrix arithmetic and systems of linear equations.",
       stepsMarkdown: [
         "Identify the item as a application task from A5.1 Matrix arithmetic and algebra.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1673,7 +1673,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A5.1 Matrix arithmetic and algebra.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1702,7 +1702,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products.",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.1 Matrix arithmetic and algebra.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1731,7 +1731,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: transpose of a matrix; symmetric matrix; skew-symmetric matrix.",
       stepsMarkdown: [
         "Identify the item as a definition task from A5.2 Transpose.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1760,7 +1760,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: uses of transposes in dot products, products, and symmetry checks.",
       stepsMarkdown: [
         "Identify the item as a application task from A5.2 Transpose.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1789,7 +1789,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: transpose of a transpose; transpose properties for sums, scalar multiples, and products.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A5.2 Transpose.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1818,7 +1818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: calculate transposes; use transpose identities.",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.2 Transpose.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1847,7 +1847,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: inverse of a matrix; left inverse; right inverse; invertible/singular matrix.",
       stepsMarkdown: [
         "Identify the item as a definition task from A5.3 Inverse.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1876,7 +1876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A5.3 Inverse.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1905,7 +1905,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: calculating the inverse of a matrix by row-reducing (A | I).",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.3 Inverse.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1934,7 +1934,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: inverse of a 2 x 2 matrix.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A5.3 Inverse.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1963,7 +1963,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable.",
       stepsMarkdown: [
         "Identify the item as a application task from A5.3 Inverse.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -1992,7 +1992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorems/proposition family material to handle: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A5.3 Inverse.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2021,7 +2021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses.",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.3 Inverse.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2050,7 +2050,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used.",
       stepsMarkdown: [
         "Identify the item as a definition task from A5.4 Determinants.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2079,7 +2079,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: definition of a determinant through minors and recursive expansion.",
       stepsMarkdown: [
         "Identify the item as a definition task from A5.4 Determinants.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2108,7 +2108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: properties of determinants, including row-operation effects and determinant of a product.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A5.4 Determinants.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2137,7 +2137,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: efficient numerical evaluation of determinants using row-echelon form.",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.4 Determinants.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2166,7 +2166,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: determinants and solutions of Ax = b, including determinant tests for invertibility.",
       stepsMarkdown: [
         "Identify the item as a application task from A5.4 Determinants.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2195,7 +2195,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A5.4 Determinants.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2224,7 +2224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems.",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.4 Determinants.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2253,7 +2253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems.",
       stepsMarkdown: [
         "Identify the item as a application task from A5.5 Matrices and Maple.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2282,7 +2282,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from A5.P Problems for Chapter 5.",
-        "Write the formal anchor first: \\det A\\ne 0\\iff A^{-1}\\text{ exists}.",
+        "Write the formal anchor first: $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$.",
         "Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check dimensions and determinant conditions before computing."
@@ -2967,7 +2967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3004,7 +3004,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3057,7 +3057,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3094,7 +3094,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3131,7 +3131,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-D as a definition study unit: matrix size/order; equality, addition and multiplication by a scalar; matrix multiplication; identity matrix; zero matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3165,7 +3165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3202,7 +3202,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3255,7 +3255,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3292,7 +3292,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3329,7 +3329,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a computation study unit: matrix multiplication and compatible dimensions. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3363,7 +3363,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3397,7 +3397,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,6)",
       sourceRefs: [
         {
@@ -3450,7 +3450,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3484,7 +3484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,6)",
       sourceRefs: [
         {
@@ -3518,7 +3518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-T as a application study unit: matrix arithmetic and systems of linear equations. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,6)",
       sourceRefs: [
         {
@@ -3552,7 +3552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3589,7 +3589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3642,7 +3642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3688,7 +3688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3734,7 +3734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-H as a theorem study unit: matrix addition and scalar multiplication laws; matrix multiplication properties; non-commutativity of matrix multiplication; distributive/associative laws where valid. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3768,7 +3768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3805,7 +3805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3858,7 +3858,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3895,7 +3895,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3932,7 +3932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.1-C as a computation study unit: perform matrix arithmetic; verify compatible dimensions; express systems as matrix products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3966,7 +3966,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4003,7 +4003,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4056,7 +4056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4093,7 +4093,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4130,7 +4130,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-D as a definition study unit: transpose of a matrix; symmetric matrix; skew-symmetric matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4164,7 +4164,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-T as a application study unit: uses of transposes in dot products, products, and symmetry checks. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-T as a application study unit: uses of transposes in dot products, products, and symmetry checks. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4201,7 +4201,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-T as a application study unit: uses of transposes in dot products, products, and symmetry checks. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-T as a application study unit: uses of transposes in dot products, products, and symmetry checks. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4254,7 +4254,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.2-T as a application study unit: uses of transposes in dot products, products, and symmetry checks. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-T as a application study unit: uses of transposes in dot products, products, and symmetry checks. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4288,7 +4288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4325,7 +4325,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4378,7 +4378,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4424,7 +4424,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4470,7 +4470,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-H as a theorem study unit: transpose of a transpose; transpose properties for sums, scalar multiples, and products. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4504,7 +4504,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4541,7 +4541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4594,7 +4594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4631,7 +4631,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4668,7 +4668,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.2-C as a computation study unit: calculate transposes; use transpose identities. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4702,7 +4702,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4739,7 +4739,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4792,7 +4792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4829,7 +4829,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4866,7 +4866,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-D as a definition study unit: inverse of a matrix; left inverse; right inverse; invertible/singular matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4900,7 +4900,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4937,7 +4937,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4990,7 +4990,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5036,7 +5036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5082,7 +5082,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: useful properties of inverses, including square-matrix requirement, inverse of inverse, and inverse of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5116,7 +5116,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5153,7 +5153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5206,7 +5206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5252,7 +5252,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5298,7 +5298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a computation study unit: calculating the inverse of a matrix by row-reducing (A | I). Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5332,7 +5332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5369,7 +5369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5422,7 +5422,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5459,7 +5459,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5496,7 +5496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a theorem study unit: inverse of a 2 x 2 matrix. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5530,7 +5530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5567,7 +5567,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5620,7 +5620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5666,7 +5666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -5712,7 +5712,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-T as a application study unit: inverses and solution of Ax = b, including when inverse methods are valid and when Gaussian elimination is preferable. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -5746,7 +5746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5783,7 +5783,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5836,7 +5836,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5882,7 +5882,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5928,7 +5928,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-H as a theorem study unit: left and right inverse agreement; invertibility iff reducible to identity; elementary-row-operation matrices; row-reduction inverse algorithm; left/right inverses become two-sided inverses; invertibility iff Ax=0 has only x=0; invertibility iff Ax=b has a unique solution for every b. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5962,7 +5962,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5999,7 +5999,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6052,7 +6052,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6089,7 +6089,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6126,7 +6126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.3-C as a computation study unit: test invertibility; compute inverses by row reduction; use 2 x 2 inverse formula; solve systems with inverses. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6160,7 +6160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6197,7 +6197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6250,7 +6250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6287,7 +6287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6324,7 +6324,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-D as a definition study unit: determinant; 2 x 2 determinant; row-column minor; recursive n x n determinant definition; signed area/volume interpretation where used. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6358,7 +6358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6395,7 +6395,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6448,7 +6448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6494,7 +6494,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -6540,7 +6540,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a definition study unit: definition of a determinant through minors and recursive expansion. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -6574,7 +6574,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6611,7 +6611,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6664,7 +6664,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6710,7 +6710,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6756,7 +6756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a theorem study unit: properties of determinants, including row-operation effects and determinant of a product. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6790,7 +6790,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6827,7 +6827,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6880,7 +6880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6926,7 +6926,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -6972,7 +6972,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a computation study unit: efficient numerical evaluation of determinants using row-echelon form. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -7006,7 +7006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7043,7 +7043,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7096,7 +7096,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7133,7 +7133,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7170,7 +7170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-T as a application study unit: determinants and solutions of Ax = b, including determinant tests for invertibility. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7204,7 +7204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7241,7 +7241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7294,7 +7294,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7340,7 +7340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7386,7 +7386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-H as a theorem study unit: determinant properties; row-operation effects; determinant of equivalent row-echelon forms; determinant of triangular/echelon matrices; determinant of products; determinant criteria for invertibility; determinant of an inverse. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7420,7 +7420,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7457,7 +7457,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7510,7 +7510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7547,7 +7547,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7584,7 +7584,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.4-C as a computation study unit: compute determinants directly and by row reduction; use determinants to decide invertibility; solve or classify systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7618,7 +7618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.5-A as a application study unit: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.5-A as a application study unit: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7655,7 +7655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.5-A as a application study unit: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.5-A as a application study unit: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7708,7 +7708,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.5-A as a application study unit: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.5-A as a application study unit: Maple syntax for matrix arithmetic, transpose, inverse, determinant, and solving systems. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7742,7 +7742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.P-Q as a computation study unit: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.P-Q as a computation study unit: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -7779,7 +7779,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A5.P-Q as a computation study unit: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.P-Q as a computation study unit: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -7832,7 +7832,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A5.P-Q as a computation study unit: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Start from \\det A\\ne 0\\iff A^{-1}\\text{ exists}, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A5.P-Q as a computation study unit: matrix operations, products, transpose, inverse, determinants, systems, applications, Maple. Start from $\\det A\\ne 0\\iff A^{-1}\\text{ exists}$, apply the chapter method (Use matrix arithmetic, determinant tests, and inverse formulae with dimensions checked first.), and avoid the common trap: Multiplying matrices in an invalid order.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -10681,6 +10681,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10707,6 +10709,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10733,6 +10737,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10765,6 +10771,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10789,6 +10797,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10815,6 +10825,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10839,6 +10851,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq"],
       questionCount: 3,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -10869,6 +10883,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10893,6 +10909,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10919,6 +10937,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10951,6 +10971,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10981,6 +11003,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11005,6 +11029,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11037,6 +11063,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11067,6 +11095,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11091,6 +11121,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11117,6 +11149,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "scalar-triple-volume",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11149,6 +11183,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11179,6 +11215,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11209,6 +11247,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11233,6 +11273,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11265,6 +11307,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11289,6 +11333,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -11313,6 +11359,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -11335,6 +11383,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

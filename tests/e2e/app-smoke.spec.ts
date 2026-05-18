@@ -50,5 +50,5 @@ test("widget, boss fight, and local backup flows are reachable", async ({ page }
     page.getByText("No hints or solutions during boss fights.")
   ).toBeVisible();
   await page.getByRole("button", { name: "Submit boss fight" }).click();
-  await expect(page.getByText(/Score/)).toBeVisible();
+  await expect(page.getByText(/Score 0% - retry anytime/)).toBeVisible();
 });

@@ -1045,6 +1045,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -1067,6 +1069,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -1089,6 +1093,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

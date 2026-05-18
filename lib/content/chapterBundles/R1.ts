@@ -5671,6 +5671,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5703,6 +5705,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5735,6 +5739,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5767,6 +5773,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5799,6 +5807,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5831,6 +5841,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5863,6 +5875,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5895,6 +5909,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5927,6 +5943,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5957,6 +5975,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5989,6 +6009,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6013,6 +6035,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -6035,6 +6059,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -6057,6 +6083,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "revision-gauntlet",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

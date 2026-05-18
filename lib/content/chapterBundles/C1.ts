@@ -94,7 +94,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001515"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. natural, integer, rational, real intervals and set notation; subset relation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. natural, integer, rational, real intervals and set notation; subset relation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000153",
@@ -123,7 +123,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001525"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify numbers; use interval and set-builder notation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify numbers; use interval and set-builder notation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000154",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001535"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. algebraic inequalities, sign charts, rational inequalities, and interval solutions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. algebraic inequalities, sign charts, rational inequalities, and interval solutions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000155",
@@ -182,7 +182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001545"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve polynomial and rational inequalities; express solution sets. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve polynomial and rational inequalities; express solution sets. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000156",
@@ -211,7 +211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001555"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. absolute value as distance and piecewise rule. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. absolute value as distance and piecewise rule. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000157",
@@ -241,7 +241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001565"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. absolute-value algebra and inequality properties used to solve absolute-value problems. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. absolute-value algebra and inequality properties used to solve absolute-value problems. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000158",
@@ -270,7 +270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001575"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve absolute-value inequalities and equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve absolute-value inequalities and equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000159",
@@ -300,7 +300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001585"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. function, domain, codomain, range, real-valued function, composition. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. function, domain, codomain, range, real-valued function, composition. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000160",
@@ -329,7 +329,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001595"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine domains/ranges; compose functions; evaluate and sketch functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine domains/ranges; compose functions; evaluate and sketch functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000161",
@@ -358,7 +358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001605"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. polynomial function; rational function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. polynomial function; rational function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000162",
@@ -388,7 +388,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001615"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify domains, zeros, asymptotic restrictions, and basic graph features. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify domains, zeros, asymptotic restrictions, and basic graph features. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000163",
@@ -418,7 +418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001625"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000164",
@@ -448,7 +448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001635"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. standard trig identities and transformations, with angles measured in radians for calculus. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. standard trig identities and transformations, with angles measured in radians for calculus. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000165",
@@ -477,7 +477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001645"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute exact trig values; transform trig expressions; solve basic trig equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute exact trig values; transform trig expressions; solve basic trig equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000166",
@@ -507,7 +507,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001655"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.7 Elementary functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.7 Elementary functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000167",
@@ -536,7 +536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001665"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. implicit relation and implicitly defined function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. implicit relation and implicitly defined function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000168",
@@ -565,7 +565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001675"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret curves defined by equations; identify when a relation locally acts as a function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret curves defined by equations; identify when a relation locally acts as a function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000169",
@@ -594,7 +594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001685"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. intuitive and formal continuity at a point and on a domain. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Know the precise meaning and the conditions under which it applies. intuitive and formal continuity at a point and on a domain. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000170",
@@ -624,7 +624,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001695"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine continuity of elementary and piecewise functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine continuity of elementary and piecewise functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000171",
@@ -652,7 +652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001703"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.10 Maple notes and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.10 Maple notes and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000172",
@@ -680,7 +680,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001713"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.P Problems for Chapter 1 and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.P Problems for Chapter 1 and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions."
     }
   ],
   lessonBlocks: [
@@ -695,7 +695,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. natural, integer, rational, real intervals and set notation; subset relation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. natural, integer, rational, real intervals and set notation; subset relation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -726,7 +726,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify numbers; use interval and set-builder notation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify numbers; use interval and set-builder notation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.1 Sets of numbers and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -757,7 +757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.2-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. algebraic inequalities, sign charts, rational inequalities, and interval solutions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. algebraic inequalities, sign charts, rational inequalities, and interval solutions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -788,7 +788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve polynomial and rational inequalities; express solution sets. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve polynomial and rational inequalities; express solution sets. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.2 Solving inequalities and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -819,7 +819,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. absolute value as distance and piecewise rule. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. absolute value as distance and piecewise rule. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -850,7 +850,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C1.3-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. absolute-value algebra and inequality properties used to solve absolute-value problems. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. absolute-value algebra and inequality properties used to solve absolute-value problems. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -881,7 +881,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve absolute-value inequalities and equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. solve absolute-value inequalities and equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.3 Absolute values and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -912,7 +912,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.4-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. function, domain, codomain, range, real-valued function, composition. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. function, domain, codomain, range, real-valued function, composition. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -943,7 +943,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine domains/ranges; compose functions; evaluate and sketch functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine domains/ranges; compose functions; evaluate and sketch functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.4 Functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -974,7 +974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.5-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. polynomial function; rational function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. polynomial function; rational function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1005,7 +1005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify domains, zeros, asymptotic restrictions, and basic graph features. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify domains, zeros, asymptotic restrictions, and basic graph features. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.5 Polynomials and rational functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1036,7 +1036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.6-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1067,7 +1067,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C1.6-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. standard trig identities and transformations, with angles measured in radians for calculus. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. standard trig identities and transformations, with angles measured in radians for calculus. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1098,7 +1098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute exact trig values; transform trig expressions; solve basic trig equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute exact trig values; transform trig expressions; solve basic trig equations. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.6 Trigonometric functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1129,7 +1129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.7-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.7 Elementary functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.7 Elementary functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1160,7 +1160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.8-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. implicit relation and implicitly defined function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. implicit relation and implicitly defined function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1191,7 +1191,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.8-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret curves defined by equations; identify when a relation locally acts as a function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret curves defined by equations; identify when a relation locally acts as a function. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.8 Implicitly defined functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1222,7 +1222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C1.9-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. intuitive and formal continuity at a point and on a domain. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Know the precise meaning and the conditions under which it applies. intuitive and formal continuity at a point and on a domain. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1253,7 +1253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.9-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine continuity of elementary and piecewise functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine continuity of elementary and piecewise functions. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.9 Continuous functions and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1284,7 +1284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C1.10-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.10 Maple notes and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.10 Maple notes and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1313,7 +1313,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C1.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: f:D\\to\\mathbb{R}. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.P Problems for Chapter 1 and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Core method: Identify the domain, algebraic restrictions, signs, and elementary-function rules. Formal anchor: $f:D\\to\\mathbb{R}$. Common trap: Solving an inequality without checking interval signs. Exam move: Write the domain and critical points before manipulating the expression. This lesson is tied to C1.P Problems for Chapter 1 and is included as an exam-ready study unit for C1. Sets, Inequalities and Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1346,7 +1346,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: natural, integer, rational, real intervals and set notation; subset relation.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.1 Sets of numbers.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1375,7 +1375,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: classify numbers; use interval and set-builder notation.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.1 Sets of numbers.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1404,7 +1404,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: algebraic inequalities, sign charts, rational inequalities, and interval solutions.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.2 Solving inequalities.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1433,7 +1433,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: solve polynomial and rational inequalities; express solution sets.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.2 Solving inequalities.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1462,7 +1462,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: absolute value as distance and piecewise rule.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.3 Absolute values.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1491,7 +1491,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: absolute-value algebra and inequality properties used to solve absolute-value problems.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C1.3 Absolute values.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1520,7 +1520,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: solve absolute-value inequalities and equations.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.3 Absolute values.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1549,7 +1549,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: function, domain, codomain, range, real-valued function, composition.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.4 Functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1578,7 +1578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: determine domains/ranges; compose functions; evaluate and sketch functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.4 Functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1607,7 +1607,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: polynomial function; rational function.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.5 Polynomials and rational functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1636,7 +1636,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: identify domains, zeros, asymptotic restrictions, and basic graph features.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.5 Polynomials and rational functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1665,7 +1665,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.6 Trigonometric functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1694,7 +1694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: standard trig identities and transformations, with angles measured in radians for calculus.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C1.6 Trigonometric functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1723,7 +1723,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute exact trig values; transform trig expressions; solve basic trig equations.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.6 Trigonometric functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1752,7 +1752,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.7 Elementary functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1781,7 +1781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: implicit relation and implicitly defined function.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.8 Implicitly defined functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1810,7 +1810,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: interpret curves defined by equations; identify when a relation locally acts as a function.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.8 Implicitly defined functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1839,7 +1839,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: intuitive and formal continuity at a point and on a domain.",
       stepsMarkdown: [
         "Identify the item as a definition task from C1.9 Continuous functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1868,7 +1868,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: determine continuity of elementary and piecewise functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.9 Continuous functions.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1897,7 +1897,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple syntax for functions, inequalities, plotting, and symbolic manipulation.",
       stepsMarkdown: [
         "Identify the item as a application task from C1.10 Maple notes.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -1926,7 +1926,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from C1.P Problems for Chapter 1.",
-        "Write the formal anchor first: f:D\\to\\mathbb{R}.",
+        "Write the formal anchor first: $f:D\\to\\mathbb{R}$.",
         "Identify the domain, algebraic restrictions, signs, and elementary-function rules.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Write the domain and critical points before manipulating the expression."
@@ -2509,7 +2509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2543,7 +2543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -2596,7 +2596,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2630,7 +2630,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2664,7 +2664,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-D as a definition study unit: natural, integer, rational, real intervals and set notation; subset relation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2698,7 +2698,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2732,7 +2732,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -2785,7 +2785,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2819,7 +2819,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2853,7 +2853,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.1-C as a computation study unit: classify numbers; use interval and set-builder notation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2887,7 +2887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2921,7 +2921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -2974,7 +2974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3008,7 +3008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3042,7 +3042,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-T as a definition study unit: algebraic inequalities, sign charts, rational inequalities, and interval solutions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3076,7 +3076,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3110,7 +3110,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -3163,7 +3163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3197,7 +3197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3231,7 +3231,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.2-C as a computation study unit: solve polynomial and rational inequalities; express solution sets. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3265,7 +3265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3299,7 +3299,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -3352,7 +3352,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3386,7 +3386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3420,7 +3420,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-D as a definition study unit: absolute value as distance and piecewise rule. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3454,7 +3454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3488,7 +3488,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -3541,7 +3541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3575,7 +3575,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3609,7 +3609,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-H as a theorem study unit: absolute-value algebra and inequality properties used to solve absolute-value problems. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3643,7 +3643,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3677,7 +3677,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -3730,7 +3730,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3764,7 +3764,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3798,7 +3798,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.3-C as a computation study unit: solve absolute-value inequalities and equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3832,7 +3832,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3866,7 +3866,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -3919,7 +3919,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3953,7 +3953,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3987,7 +3987,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-D as a definition study unit: function, domain, codomain, range, real-valued function, composition. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4021,7 +4021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4055,7 +4055,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -4108,7 +4108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4142,7 +4142,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4176,7 +4176,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.4-C as a computation study unit: determine domains/ranges; compose functions; evaluate and sketch functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4210,7 +4210,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4244,7 +4244,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -4297,7 +4297,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4331,7 +4331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4365,7 +4365,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-D as a definition study unit: polynomial function; rational function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4399,7 +4399,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4433,7 +4433,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -4486,7 +4486,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4520,7 +4520,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4554,7 +4554,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.5-C as a computation study unit: identify domains, zeros, asymptotic restrictions, and basic graph features. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4588,7 +4588,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4622,7 +4622,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -4675,7 +4675,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4709,7 +4709,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4743,7 +4743,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-T as a definition study unit: sine/cosine/tangent and reciprocal trig functions, periodicity, identities, and exact values. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4777,7 +4777,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4811,7 +4811,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -4864,7 +4864,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4910,7 +4910,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4956,7 +4956,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-H as a theorem study unit: standard trig identities and transformations, with angles measured in radians for calculus. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4990,7 +4990,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5024,7 +5024,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -5077,7 +5077,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5111,7 +5111,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5145,7 +5145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.6-C as a computation study unit: compute exact trig values; transform trig expressions; solve basic trig equations. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5179,7 +5179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5213,7 +5213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -5266,7 +5266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5300,7 +5300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5334,7 +5334,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.7-T as a definition study unit: algebraic, trigonometric, exponential/logarithmic preview, and combinations of elementary functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5368,7 +5368,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5402,7 +5402,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -5455,7 +5455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5489,7 +5489,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5523,7 +5523,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-D as a definition study unit: implicit relation and implicitly defined function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5557,7 +5557,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5591,7 +5591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -5644,7 +5644,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5678,7 +5678,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5712,7 +5712,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.8-C as a computation study unit: interpret curves defined by equations; identify when a relation locally acts as a function. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5746,7 +5746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5780,7 +5780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -5833,7 +5833,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5867,7 +5867,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5901,7 +5901,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-D as a definition study unit: intuitive and formal continuity at a point and on a domain. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -5935,7 +5935,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5969,7 +5969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "10",
       sourceRefs: [
         {
@@ -6022,7 +6022,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -6056,7 +6056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -6090,7 +6090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.9-C as a computation study unit: determine continuity of elementary and piecewise functions. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -6124,7 +6124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.10-A as a application study unit: Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.10-A as a application study unit: Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -6158,7 +6158,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.10-A as a application study unit: Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.10-A as a application study unit: Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -6211,7 +6211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.10-A as a application study unit: Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.10-A as a application study unit: Maple syntax for functions, inequalities, plotting, and symbolic manipulation. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -6245,7 +6245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.P-Q as a computation study unit: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.P-Q as a computation study unit: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -6279,7 +6279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C1.P-Q as a computation study unit: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.P-Q as a computation study unit: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -6332,7 +6332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C1.P-Q as a computation study unit: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Start from f:D\\to\\mathbb{R}, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C1.P-Q as a computation study unit: sets, inequalities, absolute values, functions, graphs, trig, continuity, Maple. Start from $f:D\\to\\mathbb{R}$, apply the chapter method (Identify the domain, algebraic restrictions, signs, and elementary-function rules.), and avoid the common trap: Solving an inequality without checking interval signs.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -8647,6 +8647,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8679,6 +8681,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8711,6 +8715,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8743,6 +8749,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8775,6 +8783,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8807,6 +8817,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8839,6 +8851,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8871,6 +8885,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8903,6 +8919,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8935,6 +8953,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8967,6 +8987,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8999,6 +9021,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9031,6 +9055,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9061,6 +9087,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9093,6 +9121,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9125,6 +9155,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9157,6 +9189,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9189,6 +9223,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9221,6 +9257,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9245,6 +9283,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9267,6 +9307,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

@@ -97,7 +97,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002225"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. mean value theorem with continuity/differentiability hypotheses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. mean value theorem with continuity/differentiability hypotheses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000224",
@@ -126,7 +126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002235"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. verify hypotheses and find/interpret MVT points. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. verify hypotheses and find/interpret MVT points. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000225",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002243"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. Rolle-style auxiliary function proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Track the logical structure: assumption, transformation, and conclusion. Rolle-style auxiliary function proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000226",
@@ -180,7 +180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002253"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Rolle's theorem as the proof engine where used. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Rolle's theorem as the proof engine where used. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000227",
@@ -207,7 +207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002263"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. proving inequalities by bounding derivatives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Translate the situation into mathematical objects before applying the rule. proving inequalities by bounding derivatives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000228",
@@ -236,7 +236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002275"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose functions and intervals to prove inequalities. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose functions and intervals to prove inequalities. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000229",
@@ -263,7 +263,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002283"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derivative-based approximation error bounds. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Translate the situation into mathematical objects before applying the rule. derivative-based approximation error bounds. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000230",
@@ -292,7 +292,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002295"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. bound approximation errors. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. bound approximation errors. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000231",
@@ -321,7 +321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002305"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000232",
@@ -350,7 +350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002315"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine monotonicity from f'. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine monotonicity from f'. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000233",
@@ -379,7 +379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002325"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. concavity and inflection behaviour where introduced. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the precise meaning and the conditions under which it applies. concavity and inflection behaviour where introduced. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000234",
@@ -408,7 +408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002335"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000235",
@@ -437,7 +437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002345"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify stationary points; use concavity. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify stationary points; use concavity. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000236",
@@ -466,7 +466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002355"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. global maximum/minimum; local extrema; critical point. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the precise meaning and the conditions under which it applies. global maximum/minimum; local extrema; critical point. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000237",
@@ -496,7 +496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002365"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000238",
@@ -525,7 +525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002375"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. optimization on closed intervals and open domains. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. optimization on closed intervals and open domains. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000239",
@@ -552,7 +552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002383"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. use derivative/MVT reasoning to bound the number of roots. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Translate the situation into mathematical objects before applying the rule. use derivative/MVT reasoning to bound the number of roots. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000240",
@@ -581,7 +581,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002395"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove functions have at most/exactly a number of zeros. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove functions have at most/exactly a number of zeros. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000241",
@@ -610,7 +610,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002405"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. antiderivative and family of primitives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the precise meaning and the conditions under which it applies. antiderivative and family of primitives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000242",
@@ -640,7 +640,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002415"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. any two antiderivatives of a continuous function on an interval differ by a constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. any two antiderivatives of a continuous function on an interval differ by a constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000243",
@@ -669,7 +669,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002425"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find basic antiderivatives before formal integration. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find basic antiderivatives before formal integration. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000244",
@@ -699,7 +699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002435"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000245",
@@ -729,7 +729,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002445"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate limits using L'Hopital and identify invalid uses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate limits using L'Hopital and identify invalid uses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     },
     {
       id: "00000003-0000-4000-8000-000000000246",
@@ -759,7 +759,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002455"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.P Problems for Chapter 5 and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.P Problems for Chapter 5 and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
     }
   ],
   lessonBlocks: [
@@ -774,7 +774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C5.1-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. mean value theorem with continuity/differentiability hypotheses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. mean value theorem with continuity/differentiability hypotheses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -805,7 +805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. verify hypotheses and find/interpret MVT points. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. verify hypotheses and find/interpret MVT points. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -836,7 +836,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "C5.2-P Proof topic",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. Rolle-style auxiliary function proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Track the logical structure: assumption, transformation, and conclusion. Rolle-style auxiliary function proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "\\therefore Q",
       sourceRefs: [
         {
@@ -865,7 +865,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C5.2-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Rolle's theorem as the proof engine where used. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Rolle's theorem as the proof engine where used. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -894,7 +894,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C5.3-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. proving inequalities by bounding derivatives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Translate the situation into mathematical objects before applying the rule. proving inequalities by bounding derivatives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -923,7 +923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose functions and intervals to prove inequalities. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose functions and intervals to prove inequalities. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -954,7 +954,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C5.4-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derivative-based approximation error bounds. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Translate the situation into mathematical objects before applying the rule. derivative-based approximation error bounds. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -983,7 +983,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. bound approximation errors. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. bound approximation errors. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1014,7 +1014,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C5.5-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1045,7 +1045,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine monotonicity from f'. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine monotonicity from f'. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1076,7 +1076,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C5.6-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. concavity and inflection behaviour where introduced. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the precise meaning and the conditions under which it applies. concavity and inflection behaviour where introduced. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1107,7 +1107,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C5.6-H Theorem/lemma family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1138,7 +1138,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify stationary points; use concavity. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify stationary points; use concavity. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1169,7 +1169,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C5.7-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. global maximum/minimum; local extrema; critical point. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the precise meaning and the conditions under which it applies. global maximum/minimum; local extrema; critical point. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1200,7 +1200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C5.7-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1231,7 +1231,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.7-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. optimization on closed intervals and open domains. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. optimization on closed intervals and open domains. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1262,7 +1262,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C5.8-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. use derivative/MVT reasoning to bound the number of roots. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Translate the situation into mathematical objects before applying the rule. use derivative/MVT reasoning to bound the number of roots. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1291,7 +1291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.8-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove functions have at most/exactly a number of zeros. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove functions have at most/exactly a number of zeros. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1322,7 +1322,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C5.9-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. antiderivative and family of primitives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the precise meaning and the conditions under which it applies. antiderivative and family of primitives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1353,7 +1353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C5.9-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. any two antiderivatives of a continuous function on an interval differ by a constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. any two antiderivatives of a continuous function on an interval differ by a constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1384,7 +1384,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.9-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find basic antiderivatives before formal integration. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find basic antiderivatives before formal integration. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1415,7 +1415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C5.10-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1446,7 +1446,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.10-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate limits using L'Hopital and identify invalid uses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate limits using L'Hopital and identify invalid uses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1477,7 +1477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C5.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: f'(c)=\\frac{f(b)-f(a)}{b-a}. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.P Problems for Chapter 5 and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.P Problems for Chapter 5 and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1512,7 +1512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: mean value theorem with continuity/differentiability hypotheses.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C5.1 Mean value theorem.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1541,7 +1541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: verify hypotheses and find/interpret MVT points.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.1 Mean value theorem.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1570,7 +1570,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' proof topic material to handle: Rolle-style auxiliary function proof.",
       stepsMarkdown: [
         "Identify the item as a proof task from C5.2 Proof of the mean value theorem.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1599,7 +1599,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: Rolle's theorem as the proof engine where used.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C5.2 Proof of the mean value theorem.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1628,7 +1628,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: proving inequalities by bounding derivatives.",
       stepsMarkdown: [
         "Identify the item as a application task from C5.3 Inequalities using MVT.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1657,7 +1657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: choose functions and intervals to prove inequalities.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.3 Inequalities using MVT.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1686,7 +1686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: derivative-based approximation error bounds.",
       stepsMarkdown: [
         "Identify the item as a application task from C5.4 Error bounds.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1715,7 +1715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: bound approximation errors.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.4 Error bounds.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1744,7 +1744,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C5.5 Sign of a derivative.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1773,7 +1773,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: determine monotonicity from f'.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.5 Sign of a derivative.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1802,7 +1802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: concavity and inflection behaviour where introduced.",
       stepsMarkdown: [
         "Identify the item as a definition task from C5.6 Second derivative and applications.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1831,7 +1831,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/lemma family material to handle: second derivative and applications; second derivative test; derivative-sign lemma used in the proof.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C5.6 Second derivative and applications.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1860,7 +1860,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: classify stationary points; use concavity.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.6 Second derivative and applications.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1889,7 +1889,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: global maximum/minimum; local extrema; critical point.",
       stepsMarkdown: [
         "Identify the item as a definition task from C5.7 Critical points, maxima and minima.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1918,7 +1918,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C5.7 Critical points, maxima and minima.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1947,7 +1947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: optimization on closed intervals and open domains.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.7 Critical points, maxima and minima.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -1976,7 +1976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: use derivative/MVT reasoning to bound the number of roots.",
       stepsMarkdown: [
         "Identify the item as a application task from C5.8 Counting zeros.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2005,7 +2005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: prove functions have at most/exactly a number of zeros.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.8 Counting zeros.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2034,7 +2034,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: antiderivative and family of primitives.",
       stepsMarkdown: [
         "Identify the item as a definition task from C5.9 Antiderivatives.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2063,7 +2063,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: any two antiderivatives of a continuous function on an interval differ by a constant.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C5.9 Antiderivatives.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2092,7 +2092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: find basic antiderivatives before formal integration.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.9 Antiderivatives.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2121,7 +2121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C5.10 L'Hopital's rule.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2150,7 +2150,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate limits using L'Hopital and identify invalid uses.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.10 L'Hopital's rule.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2179,7 +2179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital.",
       stepsMarkdown: [
         "Identify the item as a computation task from C5.P Problems for Chapter 5.",
-        "Write the formal anchor first: f'(c)=\\frac{f(b)-f(a)}{b-a}.",
+        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
         "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
@@ -2834,7 +2834,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2868,7 +2868,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -2921,7 +2921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2967,7 +2967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3013,7 +3013,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3047,7 +3047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3081,7 +3081,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -3134,7 +3134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3180,7 +3180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3226,7 +3226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3260,7 +3260,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3294,7 +3294,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3347,7 +3347,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3381,7 +3381,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3415,7 +3415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3468,7 +3468,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3502,7 +3502,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3536,7 +3536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3589,7 +3589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3623,7 +3623,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3657,7 +3657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -3710,7 +3710,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3756,7 +3756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3802,7 +3802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3836,7 +3836,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3870,7 +3870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3923,7 +3923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3957,7 +3957,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3991,7 +3991,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -4044,7 +4044,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4078,7 +4078,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4112,7 +4112,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4146,7 +4146,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4180,7 +4180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -4233,7 +4233,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4279,7 +4279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4325,7 +4325,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4359,7 +4359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4393,7 +4393,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -4446,7 +4446,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4480,7 +4480,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4514,7 +4514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4548,7 +4548,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4582,7 +4582,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -4635,7 +4635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4669,7 +4669,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4703,7 +4703,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4737,7 +4737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4771,7 +4771,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -4824,7 +4824,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4870,7 +4870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4916,7 +4916,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4950,7 +4950,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4984,7 +4984,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5037,7 +5037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5071,7 +5071,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5105,7 +5105,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5139,7 +5139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5173,7 +5173,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5226,7 +5226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5260,7 +5260,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5294,7 +5294,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5328,7 +5328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5362,7 +5362,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5415,7 +5415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5461,7 +5461,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5507,7 +5507,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5541,7 +5541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5575,7 +5575,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5628,7 +5628,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5662,7 +5662,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5696,7 +5696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5730,7 +5730,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5764,7 +5764,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -5817,7 +5817,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5851,7 +5851,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5885,7 +5885,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5938,7 +5938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5984,7 +5984,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -6030,7 +6030,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -6064,7 +6064,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6098,7 +6098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -6151,7 +6151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6185,7 +6185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6219,7 +6219,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6253,7 +6253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6287,7 +6287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -6340,7 +6340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6386,7 +6386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6432,7 +6432,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6466,7 +6466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6500,7 +6500,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -6553,7 +6553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6587,7 +6587,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6621,7 +6621,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6655,7 +6655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6689,7 +6689,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -6742,7 +6742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6788,7 +6788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6834,7 +6834,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6868,7 +6868,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -6902,7 +6902,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -6955,7 +6955,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -7001,7 +7001,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -7047,7 +7047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -7081,7 +7081,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -7115,7 +7115,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -7168,7 +7168,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -7214,7 +7214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -7260,7 +7260,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from f'(c)=\\frac{f(b)-f(a)}{b-a}, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -9804,6 +9804,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9834,6 +9836,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9856,6 +9860,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9878,6 +9884,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9900,6 +9908,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9930,6 +9940,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9952,6 +9964,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9982,6 +9996,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10014,6 +10030,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10044,6 +10062,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10076,6 +10096,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10108,6 +10130,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10138,6 +10162,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10170,6 +10196,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10202,6 +10230,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10232,6 +10262,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10256,6 +10288,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -10286,6 +10320,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10316,6 +10352,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10348,6 +10386,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10378,6 +10418,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10410,6 +10452,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10440,6 +10484,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -10470,6 +10516,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [

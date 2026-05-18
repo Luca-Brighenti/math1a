@@ -107,7 +107,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000675"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. review of number systems N, Z, Q, R, C and the motivation for extending number systems. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. review of number systems N, Z, Q, R, C and the motivation for extending number systems. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000069",
@@ -136,7 +136,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000685"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. nested number systems; closure motivation for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. nested number systems; closure motivation for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000070",
@@ -165,7 +165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000695"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. imaginary unit and standard complex form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. imaginary unit and standard complex form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000071",
@@ -194,7 +194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000705"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. i with i^2 = -1; complex number a + bi. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. i with i^2 = -1; complex number a + bi. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000072",
@@ -223,7 +223,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000715"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify real and imaginary parts; rewrite powers of i. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify real and imaginary parts; rewrite powers of i. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000073",
@@ -252,7 +252,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000725"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000074",
@@ -279,7 +279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000732"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. [X] addition and multiplication laws for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. [X] addition and multiplication laws for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000075",
@@ -308,7 +308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000745"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify complex arithmetic; divide by complex numbers using conjugates. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify complex arithmetic; divide by complex numbers using conjugates. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000076",
@@ -337,7 +337,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000755"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000077",
@@ -367,7 +367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000765"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. equality of complex numbers by equality of real and imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. equality of complex numbers by equality of real and imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000078",
@@ -396,7 +396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000775"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate conjugates; solve equations using real/imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate conjugates; solve equations using real/imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000079",
@@ -425,7 +425,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000785"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. the Argand diagram and complex numbers as plane points/vectors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. the Argand diagram and complex numbers as plane points/vectors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000080",
@@ -454,7 +454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000795"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. Argand diagram; real axis; imaginary axis. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. Argand diagram; real axis; imaginary axis. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000081",
@@ -484,7 +484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000805"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. plot complex numbers and geometric operations in the complex plane. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. plot complex numbers and geometric operations in the complex plane. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000082",
@@ -513,7 +513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000815"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000083",
@@ -542,7 +542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000825"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000084",
@@ -571,7 +571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000835"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000085",
@@ -600,7 +600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000845"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000086",
@@ -628,7 +628,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000853"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derive and use trigonometric identities from complex exponentials/polar form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Translate the situation into mathematical objects before applying the rule. derive and use trigonometric identities from complex exponentials/polar form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000087",
@@ -657,7 +657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000865"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express powers of sine/cosine; derive multiple-angle identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. express powers of sine/cosine; derive multiple-angle identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000088",
@@ -686,7 +686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000875"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. complex loci as circles, lines, rays, sectors, and regions. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Translate the situation into mathematical objects before applying the rule. complex loci as circles, lines, rays, sectors, and regions. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000089",
@@ -715,7 +715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000885"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000090",
@@ -745,7 +745,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000895"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots, factors, polynomial division/factorisation, and real-coefficient constraints. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. roots, factors, polynomial division/factorisation, and real-coefficient constraints. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000091",
@@ -774,7 +774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000905"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots and factors of polynomials. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the precise meaning and the conditions under which it applies. roots and factors of polynomials. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000092",
@@ -801,7 +801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000913"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. factorisation of polynomials with real coefficients. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. factorisation of polynomials with real coefficients. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000093",
@@ -830,7 +830,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000925"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000094",
@@ -859,7 +859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000935"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000095",
@@ -885,7 +885,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000942"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Track the logical structure: assumption, transformation, and conclusion. appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000096",
@@ -911,7 +911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000952"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove formulae by induction. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove formulae by induction. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000097",
@@ -938,7 +938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000962"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000098",
@@ -964,7 +964,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000972"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000099",
@@ -992,7 +992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000983"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for complex arithmetic, polar form, roots, and plotting. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.13 Complex numbers and Maple and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for complex arithmetic, polar form, roots, and plotting. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.13 Complex numbers and Maple and is included as an exam-ready study unit for A3. Complex Numbers."
     },
     {
       id: "00000003-0000-4000-8000-000000000100",
@@ -1020,7 +1020,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000993"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.P Problems for Chapter 3 and is included as an exam-ready study unit for A3. Complex Numbers."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.P Problems for Chapter 3 and is included as an exam-ready study unit for A3. Complex Numbers."
     }
   ],
   lessonBlocks: [
@@ -1035,7 +1035,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.1-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. review of number systems N, Z, Q, R, C and the motivation for extending number systems. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. review of number systems N, Z, Q, R, C and the motivation for extending number systems. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1066,7 +1066,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. nested number systems; closure motivation for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. nested number systems; closure motivation for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.1 Number systems and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1097,7 +1097,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.2-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. imaginary unit and standard complex form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. imaginary unit and standard complex form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1128,7 +1128,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. i with i^2 = -1; complex number a + bi. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. i with i^2 = -1; complex number a + bi. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1159,7 +1159,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify real and imaginary parts; rewrite powers of i. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify real and imaginary parts; rewrite powers of i. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.2 Introduction to complex numbers and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1190,7 +1190,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.3-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1221,7 +1221,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.3-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. [X] addition and multiplication laws for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. [X] addition and multiplication laws for complex numbers. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1249,7 +1249,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify complex arithmetic; divide by complex numbers using conjugates. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify complex arithmetic; divide by complex numbers using conjugates. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.3 Arithmetic rules and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1280,7 +1280,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.4-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1311,7 +1311,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.4-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. equality of complex numbers by equality of real and imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. equality of complex numbers by equality of real and imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1342,7 +1342,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate conjugates; solve equations using real/imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. manipulate conjugates; solve equations using real/imaginary parts. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.4 Real parts, imaginary parts, conjugates and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1373,7 +1373,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.5-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. the Argand diagram and complex numbers as plane points/vectors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. the Argand diagram and complex numbers as plane points/vectors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1404,7 +1404,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.5-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. Argand diagram; real axis; imaginary axis. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. Argand diagram; real axis; imaginary axis. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1435,7 +1435,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. plot complex numbers and geometric operations in the complex plane. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. plot complex numbers and geometric operations in the complex plane. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.5 Argand diagram and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1466,7 +1466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.6-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1497,7 +1497,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.6 Polar form, modulus and argument and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1528,7 +1528,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.7-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1559,7 +1559,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.7-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.7 Properties and applications of polar form and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1590,7 +1590,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A3.8-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derive and use trigonometric identities from complex exponentials/polar form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Translate the situation into mathematical objects before applying the rule. derive and use trigonometric identities from complex exponentials/polar form. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1619,7 +1619,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.8-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express powers of sine/cosine; derive multiple-angle identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. express powers of sine/cosine; derive multiple-angle identities. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.8 Trigonometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1650,7 +1650,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A3.9-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. complex loci as circles, lines, rays, sectors, and regions. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Translate the situation into mathematical objects before applying the rule. complex loci as circles, lines, rays, sectors, and regions. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1681,7 +1681,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.9-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.9 Geometric applications and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1712,7 +1712,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.10-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots, factors, polynomial division/factorisation, and real-coefficient constraints. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. roots, factors, polynomial division/factorisation, and real-coefficient constraints. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1743,7 +1743,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A3.10-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. roots and factors of polynomials. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the precise meaning and the conditions under which it applies. roots and factors of polynomials. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1774,7 +1774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.10-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. factorisation of polynomials with real coefficients. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. factorisation of polynomials with real coefficients. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1803,7 +1803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.10-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1834,7 +1834,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.10-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.10 Complex polynomials and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1865,7 +1865,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "A3.11-P Proof topic",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Track the logical structure: assumption, transformation, and conclusion. appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "\\therefore Q",
       sourceRefs: [
         {
@@ -1893,7 +1893,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.11-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove formulae by induction. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove formulae by induction. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.11 Proof by induction and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1921,7 +1921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A3.12-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1949,7 +1949,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.12-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.12 Binomial theorem and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1977,7 +1977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A3.13-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple syntax for complex arithmetic, polar form, roots, and plotting. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.13 Complex numbers and Maple and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Translate the situation into mathematical objects before applying the rule. Maple syntax for complex arithmetic, polar form, roots, and plotting. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.13 Complex numbers and Maple and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -2006,7 +2006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A3.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.P Problems for Chapter 3 and is included as an exam-ready study unit for A3. Complex Numbers.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Core method: Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding. Formal anchor: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$. Common trap: Forgetting that arguments are multi-valued modulo 2\\pi. Exam move: Convert to polar/exponential form for powers, roots, and loci. This lesson is tied to A3.P Problems for Chapter 3 and is included as an exam-ready study unit for A3. Complex Numbers.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -2039,7 +2039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: review of number systems N, Z, Q, R, C and the motivation for extending number systems.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.1 Number systems.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2068,7 +2068,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: nested number systems; closure motivation for complex numbers.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.1 Number systems.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2097,7 +2097,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: imaginary unit and standard complex form.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.2 Introduction to complex numbers.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2126,7 +2126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: i with i^2 = -1; complex number a + bi.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.2 Introduction to complex numbers.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2155,7 +2155,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: identify real and imaginary parts; rewrite powers of i.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.2 Introduction to complex numbers.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2184,7 +2184,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.3 Arithmetic rules.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2213,7 +2213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: [X] addition and multiplication laws for complex numbers.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A3.3 Arithmetic rules.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2242,7 +2242,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: simplify complex arithmetic; divide by complex numbers using conjugates.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.3 Arithmetic rules.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2271,7 +2271,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2300,7 +2300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: equality of complex numbers by equality of real and imaginary parts.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2329,7 +2329,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: manipulate conjugates; solve equations using real/imaginary parts.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.4 Real parts, imaginary parts, conjugates.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2358,7 +2358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: the Argand diagram and complex numbers as plane points/vectors.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.5 Argand diagram.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2387,7 +2387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: Argand diagram; real axis; imaginary axis.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.5 Argand diagram.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2416,7 +2416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: plot complex numbers and geometric operations in the complex plane.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.5 Argand diagram.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2445,7 +2445,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.6 Polar form, modulus and argument.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2474,7 +2474,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.6 Polar form, modulus and argument.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2503,7 +2503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A3.7 Properties and applications of polar form.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2532,7 +2532,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.7 Properties and applications of polar form.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2561,7 +2561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: derive and use trigonometric identities from complex exponentials/polar form.",
       stepsMarkdown: [
         "Identify the item as a application task from A3.8 Trigonometric applications.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2590,7 +2590,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: express powers of sine/cosine; derive multiple-angle identities.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.8 Trigonometric applications.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2619,7 +2619,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: complex loci as circles, lines, rays, sectors, and regions.",
       stepsMarkdown: [
         "Identify the item as a application task from A3.9 Geometric applications.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2648,7 +2648,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.9 Geometric applications.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2677,7 +2677,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: roots, factors, polynomial division/factorisation, and real-coefficient constraints.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2706,7 +2706,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: roots and factors of polynomials.",
       stepsMarkdown: [
         "Identify the item as a definition task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2735,7 +2735,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: factorisation of polynomials with real coefficients.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2764,7 +2764,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2793,7 +2793,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.10 Complex polynomials.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2822,7 +2822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' proof topic material to handle: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns.",
       stepsMarkdown: [
         "Identify the item as a proof task from A3.11 Proof by induction.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2851,7 +2851,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: prove formulae by induction.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.11 Proof by induction.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2880,7 +2880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A3.12 Binomial theorem.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2909,7 +2909,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: expand binomials; identify coefficients; use binomial theorem in complex-number calculations.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.12 Binomial theorem.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2938,7 +2938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple syntax for complex arithmetic, polar form, roots, and plotting.",
       stepsMarkdown: [
         "Identify the item as a application task from A3.13 Complex numbers and Maple.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -2967,7 +2967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from A3.P Problems for Chapter 3.",
-        "Write the formal anchor first: z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}.",
+        "Write the formal anchor first: $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$.",
         "Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Convert to polar/exponential form for powers, roots, and loci."
@@ -3843,7 +3843,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -3877,7 +3877,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -3930,7 +3930,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -3964,7 +3964,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -3998,7 +3998,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-T as a definition study unit: review of number systems N, Z, Q, R, C and the motivation for extending number systems. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4032,7 +4032,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4066,7 +4066,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -4119,7 +4119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4153,7 +4153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4187,7 +4187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.1-D as a definition study unit: nested number systems; closure motivation for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4221,7 +4221,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4255,7 +4255,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -4308,7 +4308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4342,7 +4342,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4376,7 +4376,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-T as a definition study unit: imaginary unit and standard complex form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4410,7 +4410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4444,7 +4444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -4497,7 +4497,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4531,7 +4531,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4565,7 +4565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-D as a definition study unit: i with i^2 = -1; complex number a + bi. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4599,7 +4599,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4633,7 +4633,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -4686,7 +4686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4720,7 +4720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4754,7 +4754,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.2-C as a computation study unit: identify real and imaginary parts; rewrite powers of i. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4788,7 +4788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4822,7 +4822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -4875,7 +4875,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4909,7 +4909,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4943,7 +4943,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-T as a definition study unit: rules of arithmetic for complex numbers: addition, subtraction, multiplication, division, and field-like rules. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -4977,7 +4977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-H as a theorem study unit: [X] addition and multiplication laws for complex numbers. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-H as a theorem study unit: [X] addition and multiplication laws for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5011,7 +5011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-H as a theorem study unit: [X] addition and multiplication laws for complex numbers. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-H as a theorem study unit: [X] addition and multiplication laws for complex numbers. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "8",
       sourceRefs: [
         {
@@ -5045,7 +5045,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5079,7 +5079,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -5132,7 +5132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5166,7 +5166,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5200,7 +5200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.3-C as a computation study unit: simplify complex arithmetic; divide by complex numbers using conjugates. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5234,7 +5234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5268,7 +5268,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -5321,7 +5321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5355,7 +5355,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5389,7 +5389,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-D as a definition study unit: real parts, imaginary parts and complex conjugates; Re(z), Im(z), complex conjugate, conjugate identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5423,7 +5423,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5457,7 +5457,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -5510,7 +5510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5544,7 +5544,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5578,7 +5578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-H as a theorem study unit: equality of complex numbers by equality of real and imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5612,7 +5612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5646,7 +5646,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -5699,7 +5699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5733,7 +5733,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5767,7 +5767,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.4-C as a computation study unit: manipulate conjugates; solve equations using real/imaginary parts. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5801,7 +5801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5835,7 +5835,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,4)",
       sourceRefs: [
         {
@@ -5888,7 +5888,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -5922,7 +5922,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,4)",
       sourceRefs: [
         {
@@ -5956,7 +5956,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-T as a definition study unit: the Argand diagram and complex numbers as plane points/vectors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,4)",
       sourceRefs: [
         {
@@ -5990,7 +5990,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6024,7 +6024,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -6077,7 +6077,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6111,7 +6111,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6145,7 +6145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-D as a definition study unit: Argand diagram; real axis; imaginary axis. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6179,7 +6179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6213,7 +6213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,4)",
       sourceRefs: [
         {
@@ -6266,7 +6266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6300,7 +6300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,4)",
       sourceRefs: [
         {
@@ -6334,7 +6334,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.5-C as a computation study unit: plot complex numbers and geometric operations in the complex plane. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,4)",
       sourceRefs: [
         {
@@ -6368,7 +6368,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6402,7 +6402,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -6455,7 +6455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6489,7 +6489,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6523,7 +6523,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-D as a definition study unit: modulus |z|; argument Arg(z); polar form r(cos theta + i sin theta); principal argument. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6557,7 +6557,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6591,7 +6591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -6644,7 +6644,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6678,7 +6678,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6712,7 +6712,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.6-C as a computation study unit: convert Cartesian to polar form; determine modulus and argument; handle quadrant choices. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6746,7 +6746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6780,7 +6780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -6833,7 +6833,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6879,7 +6879,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6925,7 +6925,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-H as a theorem study unit: properties and applications of polar form; arithmetic of polar forms; multiplication/division in polar form; powers of complex numbers; De Moivre's theorem; roots of complex numbers; roots of unity. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6959,7 +6959,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -6993,7 +6993,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -7046,7 +7046,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7080,7 +7080,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7114,7 +7114,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.7-C as a computation study unit: multiply/divide polar complex numbers; compute powers; find roots of unity and general nth roots. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7148,7 +7148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7182,7 +7182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "7",
       sourceRefs: [
         {
@@ -7235,7 +7235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-A as a application study unit: derive and use trigonometric identities from complex exponentials/polar form. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7269,7 +7269,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7303,7 +7303,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -7356,7 +7356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7390,7 +7390,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7424,7 +7424,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.8-C as a computation study unit: express powers of sine/cosine; derive multiple-angle identities. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7458,7 +7458,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7492,7 +7492,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,4)",
       sourceRefs: [
         {
@@ -7545,7 +7545,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7579,7 +7579,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,4)",
       sourceRefs: [
         {
@@ -7613,7 +7613,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-A as a application study unit: complex loci as circles, lines, rays, sectors, and regions. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,4)",
       sourceRefs: [
         {
@@ -7647,7 +7647,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7681,7 +7681,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -7734,7 +7734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7768,7 +7768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7802,7 +7802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.9-C as a computation study unit: sketch sets defined by modulus/argument inequalities; interpret multiplication as rotation and scaling. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7836,7 +7836,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7870,7 +7870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -7923,7 +7923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7957,7 +7957,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -7991,7 +7991,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots, factors, polynomial division/factorisation, and real-coefficient constraints. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8025,7 +8025,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8059,7 +8059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -8112,7 +8112,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8146,7 +8146,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8180,7 +8180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a definition study unit: roots and factors of polynomials. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8214,7 +8214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8248,7 +8248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "7",
       sourceRefs: [
         {
@@ -8301,7 +8301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-T as a theorem study unit: factorisation of polynomials with real coefficients. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8335,7 +8335,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8369,7 +8369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,4)",
       sourceRefs: [
         {
@@ -8422,7 +8422,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8468,7 +8468,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -8514,7 +8514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-H as a theorem study unit: remainder theorem; factor theorem; fundamental theorem of algebra; factorisation theorem over C; conjugate-root theorem for real polynomials; real polynomial factorisation into linear and quadratic factors. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -8548,7 +8548,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8582,7 +8582,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "6",
       sourceRefs: [
         {
@@ -8635,7 +8635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8669,7 +8669,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8703,7 +8703,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.10-C as a computation study unit: factor complex polynomials; use known roots; find real quadratic factors from conjugate pairs. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8737,7 +8737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.11-P as a proof study unit: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.11-P as a proof study unit: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8771,7 +8771,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.11-P as a proof study unit: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.11-P as a proof study unit: appendix note on proof by induction; induction base case, induction hypothesis, induction step, and common algebraic induction patterns. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "8",
       sourceRefs: [
         {
@@ -8805,7 +8805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.11-C as a computation study unit: prove formulae by induction. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.11-C as a computation study unit: prove formulae by induction. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8839,7 +8839,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.11-C as a computation study unit: prove formulae by induction. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.11-C as a computation study unit: prove formulae by induction. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "8",
       sourceRefs: [
         {
@@ -8873,7 +8873,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.12-H as a theorem study unit: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.12-H as a theorem study unit: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8907,7 +8907,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.12-H as a theorem study unit: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.12-H as a theorem study unit: appendix binomial theorem for non-negative integer powers, including coefficient notation and complex-number use. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "8",
       sourceRefs: [
         {
@@ -8941,7 +8941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.12-C as a computation study unit: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.12-C as a computation study unit: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -8975,7 +8975,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.12-C as a computation study unit: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.12-C as a computation study unit: expand binomials; identify coefficients; use binomial theorem in complex-number calculations. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "8",
       sourceRefs: [
         {
@@ -9009,7 +9009,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -9043,7 +9043,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "7",
       sourceRefs: [
         {
@@ -9096,7 +9096,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.13-A as a application study unit: Maple syntax for complex arithmetic, polar form, roots, and plotting. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -9130,7 +9130,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -9164,7 +9164,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "7",
       sourceRefs: [
         {
@@ -9217,7 +9217,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A3.P-Q as a computation study unit: arithmetic, conjugates, Argand diagrams, polar form, powers/roots, trig identities, loci, complex polynomials, induction, binomial theorem, Maple. Start from $z=r(\\cos\\theta+i\\sin\\theta)=re^{i\\theta}$, apply the chapter method (Move between Cartesian, polar, and exponential forms; use modulus and argument rules before expanding.), and avoid the common trap: Forgetting that arguments are multi-valued modulo 2\\pi.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "r(\\cos\\theta+i\\sin\\theta)",
       sourceRefs: [
         {
@@ -12452,6 +12452,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12484,6 +12486,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12516,6 +12520,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12548,6 +12554,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12580,6 +12588,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12612,6 +12622,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12635,6 +12647,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -12664,6 +12678,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12696,6 +12712,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12728,6 +12746,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12760,6 +12780,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12786,6 +12808,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12818,6 +12842,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12844,6 +12870,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12876,6 +12904,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12908,6 +12938,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12940,6 +12972,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12970,6 +13004,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12994,6 +13030,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13024,6 +13062,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13050,6 +13090,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13082,6 +13124,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13114,6 +13158,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13146,6 +13192,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13170,6 +13218,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13200,6 +13250,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13230,6 +13282,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13253,6 +13307,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -13273,6 +13329,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -13293,6 +13351,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -13313,6 +13373,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "complex-roots-loci",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -13334,6 +13396,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13356,6 +13420,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

@@ -104,7 +104,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000365"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vector norm as length in R^n and geometric distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. vector norm as length in R^n and geometric distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000038",
@@ -133,7 +133,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000375"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute vector lengths; interpret length geometrically. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute vector lengths; interpret length geometrically. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000039",
@@ -163,7 +163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000385"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product definition, arithmetic properties, and angle interpretation. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. dot product definition, arithmetic properties, and angle interpretation. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000040",
@@ -192,7 +192,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000395"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product of two vectors in R^n; angle between non-zero vectors. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. dot product of two vectors in R^n; angle between non-zero vectors. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000041",
@@ -221,7 +221,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000405"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000042",
@@ -250,7 +250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000415"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate dot products; use dot product to find angles; verify dot product identities. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate dot products; use dot product to find angles; verify dot product identities. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000043",
@@ -280,7 +280,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000425"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonal vectors, projections, resolving components, and distances to lines. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. orthogonal vectors, projections, resolving components, and distances to lines. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000044",
@@ -310,7 +310,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000435"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. applications of the dot product to orthogonality and projection. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Translate the situation into mathematical objects before applying the rule. applications of the dot product to orthogonality and projection. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000045",
@@ -339,7 +339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000445"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality of vectors and basis-vector orthogonality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. orthogonality of vectors and basis-vector orthogonality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000046",
@@ -369,7 +369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000455"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a line in R^3 via perpendicular components. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Translate the situation into mathematical objects before applying the rule. distance between a point and a line in R^3 via perpendicular components. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000047",
@@ -398,7 +398,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000465"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality; scalar projection; vector projection; point-line distance in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. orthogonality; scalar projection; vector projection; point-line distance in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000048",
@@ -426,7 +426,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000473"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000049",
@@ -455,7 +455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000485"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000050",
@@ -485,7 +485,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000495"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product definition, properties, orientation, and geometric meaning. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. cross product definition, properties, orientation, and geometric meaning. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000051",
@@ -512,7 +512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000503"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. arithmetic properties of the cross product. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. arithmetic properties of the cross product. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000052",
@@ -542,7 +542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000515"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000053",
@@ -571,7 +571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000525"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. areas of parallelograms and triangles from cross products. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Translate the situation into mathematical objects before applying the rule. areas of parallelograms and triangles from cross products. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000054",
@@ -600,7 +600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000535"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product in R^3; right-hand orientation; area vector. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. cross product in R^3; right-hand orientation; area vector. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000055",
@@ -629,7 +629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000545"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000056",
@@ -658,7 +658,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000555"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000057",
@@ -687,7 +687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000565"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. scalar triple product and signed/absolute volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Translate the situation into mathematical objects before applying the rule. scalar triple product and signed/absolute volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000058",
@@ -716,7 +716,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000575"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. scalar triple product; parallelepiped volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. scalar triple product; parallelepiped volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000059",
@@ -745,7 +745,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000585"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000060",
@@ -775,7 +775,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000595"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. normal vectors, Cartesian plane equations, and point-plane distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. normal vectors, Cartesian plane equations, and point-plane distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000061",
@@ -805,7 +805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000605"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. equations of planes in R^3 from points, normal vectors, and spanning directions. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. equations of planes in R^3 from points, normal vectors, and spanning directions. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000062",
@@ -834,7 +834,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000615"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a plane in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Translate the situation into mathematical objects before applying the rule. distance between a point and a plane in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000063",
@@ -863,7 +863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000625"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. plane equation via normal vector; distance from point to plane. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Know the precise meaning and the conditions under which it applies. plane equation via normal vector; distance from point to plane. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000064",
@@ -892,7 +892,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000635"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct plane equations from points/vectors; convert plane data; compute point-plane distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct plane equations from points/vectors; convert plane data; compute point-plane distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000065",
@@ -920,7 +920,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000643"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple commands for dot products, cross products, projections, plane equations, and distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Translate the situation into mathematical objects before applying the rule. Maple commands for dot products, cross products, projections, plane equations, and distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000066",
@@ -947,7 +947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000653"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Maple-assisted vector geometry computations. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Maple-assisted vector geometry computations. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry."
     },
     {
       id: "00000003-0000-4000-8000-000000000067",
@@ -975,7 +975,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000663"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.P Problems for Chapter 2 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.P Problems for Chapter 2 and is included as an exam-ready study unit for A2. Vector Geometry."
     }
   ],
   lessonBlocks: [
@@ -990,7 +990,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.1-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vector norm as length in R^n and geometric distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. vector norm as length in R^n and geometric distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1021,7 +1021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute vector lengths; interpret length geometrically. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute vector lengths; interpret length geometrically. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1052,7 +1052,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.2-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product definition, arithmetic properties, and angle interpretation. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. dot product definition, arithmetic properties, and angle interpretation. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1083,7 +1083,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product of two vectors in R^n; angle between non-zero vectors. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. dot product of two vectors in R^n; angle between non-zero vectors. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1114,7 +1114,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A2.2-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1145,7 +1145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate dot products; use dot product to find angles; verify dot product identities. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate dot products; use dot product to find angles; verify dot product identities. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1176,7 +1176,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.3-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonal vectors, projections, resolving components, and distances to lines. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. orthogonal vectors, projections, resolving components, and distances to lines. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1207,7 +1207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A2.3-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. applications of the dot product to orthogonality and projection. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Translate the situation into mathematical objects before applying the rule. applications of the dot product to orthogonality and projection. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1238,7 +1238,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.3-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality of vectors and basis-vector orthogonality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. orthogonality of vectors and basis-vector orthogonality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1269,7 +1269,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A2.3-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a line in R^3 via perpendicular components. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Translate the situation into mathematical objects before applying the rule. distance between a point and a line in R^3 via perpendicular components. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1300,7 +1300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality; scalar projection; vector projection; point-line distance in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. orthogonality; scalar projection; vector projection; point-line distance in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1331,7 +1331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A2.3-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1360,7 +1360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1391,7 +1391,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.4-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product definition, properties, orientation, and geometric meaning. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. cross product definition, properties, orientation, and geometric meaning. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1422,7 +1422,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A2.4-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. arithmetic properties of the cross product. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. arithmetic properties of the cross product. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1451,7 +1451,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A2.4-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1482,7 +1482,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A2.4-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. areas of parallelograms and triangles from cross products. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Translate the situation into mathematical objects before applying the rule. areas of parallelograms and triangles from cross products. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1513,7 +1513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.4-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product in R^3; right-hand orientation; area vector. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. cross product in R^3; right-hand orientation; area vector. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1544,7 +1544,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A2.4-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1575,7 +1575,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1606,7 +1606,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A2.5-T Topic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. scalar triple product and signed/absolute volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Translate the situation into mathematical objects before applying the rule. scalar triple product and signed/absolute volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1637,7 +1637,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.5-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. scalar triple product; parallelepiped volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. scalar triple product; parallelepiped volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1668,7 +1668,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1699,7 +1699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.6-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. normal vectors, Cartesian plane equations, and point-plane distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. normal vectors, Cartesian plane equations, and point-plane distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1730,7 +1730,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.6-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. equations of planes in R^3 from points, normal vectors, and spanning directions. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. equations of planes in R^3 from points, normal vectors, and spanning directions. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1761,7 +1761,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A2.6-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a plane in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Translate the situation into mathematical objects before applying the rule. distance between a point and a plane in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1792,7 +1792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A2.6-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. plane equation via normal vector; distance from point to plane. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Know the precise meaning and the conditions under which it applies. plane equation via normal vector; distance from point to plane. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1823,7 +1823,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct plane equations from points/vectors; convert plane data; compute point-plane distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct plane equations from points/vectors; convert plane data; compute point-plane distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1854,7 +1854,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A2.7-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple commands for dot products, cross products, projections, plane equations, and distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Translate the situation into mathematical objects before applying the rule. Maple commands for dot products, cross products, projections, plane equations, and distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1883,7 +1883,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.7-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Maple-assisted vector geometry computations. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Maple-assisted vector geometry computations. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1912,7 +1912,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A2.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.P Problems for Chapter 2 and is included as an exam-ready study unit for A2. Vector Geometry.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.P Problems for Chapter 2 and is included as an exam-ready study unit for A2. Vector Geometry.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1945,7 +1945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: vector norm as length in R^n and geometric distance.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.1 Lengths.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -1974,7 +1974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute vector lengths; interpret length geometrically.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.1 Lengths.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2003,7 +2003,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: dot product definition, arithmetic properties, and angle interpretation.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.2 The dot product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2032,7 +2032,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: dot product of two vectors in R^n; angle between non-zero vectors.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.2 The dot product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2061,7 +2061,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A2.2 The dot product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2090,7 +2090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: calculate dot products; use dot product to find angles; verify dot product identities.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.2 The dot product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2119,7 +2119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: orthogonal vectors, projections, resolving components, and distances to lines.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2148,7 +2148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: applications of the dot product to orthogonality and projection.",
       stepsMarkdown: [
         "Identify the item as a application task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2177,7 +2177,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: orthogonality of vectors and basis-vector orthogonality.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2206,7 +2206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: distance between a point and a line in R^3 via perpendicular components.",
       stepsMarkdown: [
         "Identify the item as a application task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2235,7 +2235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: orthogonality; scalar projection; vector projection; point-line distance in R^3.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2264,7 +2264,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: projection uniqueness as the vector parallel to b whose residual is orthogonal to b.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2293,7 +2293,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2322,7 +2322,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: cross product definition, properties, orientation, and geometric meaning.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.4 The cross product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2351,7 +2351,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: arithmetic properties of the cross product.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A2.4 The cross product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2380,7 +2380,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A2.4 The cross product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2409,7 +2409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: areas of parallelograms and triangles from cross products.",
       stepsMarkdown: [
         "Identify the item as a application task from A2.4 The cross product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2438,7 +2438,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: cross product in R^3; right-hand orientation; area vector.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.4 The cross product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2467,7 +2467,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A2.4 The cross product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2496,7 +2496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.4 The cross product.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2525,7 +2525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: scalar triple product and signed/absolute volume.",
       stepsMarkdown: [
         "Identify the item as a application task from A2.5 Scalar triple product and volume.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2554,7 +2554,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: scalar triple product; parallelepiped volume.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.5 Scalar triple product and volume.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2583,7 +2583,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.5 Scalar triple product and volume.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2612,7 +2612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: normal vectors, Cartesian plane equations, and point-plane distances.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2641,7 +2641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: equations of planes in R^3 from points, normal vectors, and spanning directions.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2670,7 +2670,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: distance between a point and a plane in R^3.",
       stepsMarkdown: [
         "Identify the item as a application task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2699,7 +2699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: plane equation via normal vector; distance from point to plane.",
       stepsMarkdown: [
         "Identify the item as a definition task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2728,7 +2728,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: construct plane equations from points/vectors; convert plane data; compute point-plane distance.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2757,7 +2757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple commands for dot products, cross products, projections, plane equations, and distances.",
       stepsMarkdown: [
         "Identify the item as a application task from A2.7 Geometry and Maple.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2786,7 +2786,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: Maple-assisted vector geometry computations.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.7 Geometry and Maple.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -2815,7 +2815,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from A2.P Problems for Chapter 2.",
-        "Write the formal anchor first: \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}.",
+        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
         "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the line or plane equation before substituting coordinates."
@@ -3652,7 +3652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -3686,7 +3686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -3739,7 +3739,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -3773,7 +3773,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -3807,7 +3807,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -3841,7 +3841,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -3875,7 +3875,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -3928,7 +3928,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -3962,7 +3962,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -3996,7 +3996,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -4030,7 +4030,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4064,7 +4064,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -4117,7 +4117,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4151,7 +4151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -4185,7 +4185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -4219,7 +4219,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4253,7 +4253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -4306,7 +4306,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4340,7 +4340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -4374,7 +4374,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -4408,7 +4408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4442,7 +4442,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -4495,7 +4495,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4541,7 +4541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4587,7 +4587,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4621,7 +4621,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4655,7 +4655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -4708,7 +4708,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4742,7 +4742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -4776,7 +4776,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -4810,7 +4810,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4844,7 +4844,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -4897,7 +4897,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -4931,7 +4931,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -4965,7 +4965,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -4999,7 +4999,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5033,7 +5033,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -5086,7 +5086,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5120,7 +5120,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -5154,7 +5154,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -5188,7 +5188,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5222,7 +5222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -5275,7 +5275,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5309,7 +5309,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -5343,7 +5343,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -5377,7 +5377,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5411,7 +5411,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -5464,7 +5464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5498,7 +5498,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -5532,7 +5532,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -5566,7 +5566,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5600,7 +5600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -5653,7 +5653,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5687,7 +5687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -5721,7 +5721,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -5755,7 +5755,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5789,7 +5789,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(2,2,3)",
       sourceRefs: [
         {
@@ -5842,7 +5842,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5876,7 +5876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5910,7 +5910,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -5963,7 +5963,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -5997,7 +5997,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -6031,7 +6031,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -6065,7 +6065,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6099,7 +6099,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -6152,7 +6152,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6186,7 +6186,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -6220,7 +6220,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -6254,7 +6254,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6288,7 +6288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(2,2,3)",
       sourceRefs: [
         {
@@ -6341,7 +6341,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6375,7 +6375,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6409,7 +6409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -6462,7 +6462,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6496,7 +6496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -6530,7 +6530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -6564,7 +6564,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6598,7 +6598,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -6651,7 +6651,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6685,7 +6685,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -6719,7 +6719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -6753,7 +6753,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6787,7 +6787,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -6840,7 +6840,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6874,7 +6874,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -6908,7 +6908,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -6942,7 +6942,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -6976,7 +6976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -7029,7 +7029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7075,7 +7075,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7121,7 +7121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7155,7 +7155,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7189,7 +7189,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -7242,7 +7242,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7276,7 +7276,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -7310,7 +7310,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -7344,7 +7344,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7378,7 +7378,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -7431,7 +7431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7465,7 +7465,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -7499,7 +7499,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -7533,7 +7533,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7567,7 +7567,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -7620,7 +7620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7654,7 +7654,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -7688,7 +7688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -7722,7 +7722,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7756,7 +7756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -7809,7 +7809,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7843,7 +7843,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -7877,7 +7877,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -7911,7 +7911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -7945,7 +7945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -7998,7 +7998,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8032,7 +8032,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -8066,7 +8066,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -8100,7 +8100,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8134,7 +8134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -8187,7 +8187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8221,7 +8221,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -8255,7 +8255,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -8289,7 +8289,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8323,7 +8323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -8376,7 +8376,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8410,7 +8410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -8444,7 +8444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -8478,7 +8478,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8512,7 +8512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -8565,7 +8565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8599,7 +8599,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -8633,7 +8633,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -8667,7 +8667,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8701,7 +8701,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,3)",
       sourceRefs: [
         {
@@ -8754,7 +8754,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8788,7 +8788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,3)",
       sourceRefs: [
         {
@@ -8822,7 +8822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,3)",
       sourceRefs: [
         {
@@ -8856,7 +8856,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8890,7 +8890,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(2,2,3)",
       sourceRefs: [
         {
@@ -8943,7 +8943,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -8977,7 +8977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -9011,7 +9011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(2,2,3)",
       sourceRefs: [
         {
@@ -9064,7 +9064,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -9098,7 +9098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -9132,7 +9132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(2,2,3)",
       sourceRefs: [
         {
@@ -9185,7 +9185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from \\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -12581,6 +12581,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12607,6 +12609,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12633,6 +12637,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12659,6 +12665,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12691,6 +12699,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12715,6 +12725,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12741,6 +12753,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12767,6 +12781,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12793,6 +12809,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12819,6 +12837,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12845,6 +12865,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12869,6 +12891,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -12893,6 +12917,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12919,6 +12945,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12943,6 +12971,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -12967,6 +12997,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12993,6 +13025,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13019,6 +13053,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13051,6 +13087,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13075,6 +13113,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13101,6 +13141,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "scalar-triple-volume",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13127,6 +13169,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "scalar-triple-volume",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13153,6 +13197,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "scalar-triple-volume",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13179,6 +13225,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "point-plane-distance",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13205,6 +13253,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13231,6 +13281,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13257,6 +13309,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13283,6 +13337,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "point-plane-distance",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13307,6 +13363,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13329,6 +13387,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13351,6 +13411,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

@@ -88,7 +88,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003105"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. power laws and logarithm laws as calculus prerequisites. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.1 Powers and logarithms and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Know the precise meaning and the conditions under which it applies. power laws and logarithm laws as calculus prerequisites. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.1 Powers and logarithms and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000312",
@@ -118,7 +118,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003115"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. natural logarithm via integral/area viewpoint where introduced; domain/range. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Know the precise meaning and the conditions under which it applies. natural logarithm via integral/area viewpoint where introduced; domain/range. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000313",
@@ -148,7 +148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003125"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000314",
@@ -178,7 +178,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003135"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify logarithms and differentiate/integrate ln-related expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify logarithms and differentiate/integrate ln-related expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000315",
@@ -207,7 +207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003145"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. exponential as inverse of ln; e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Know the precise meaning and the conditions under which it applies. exponential as inverse of ln; e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000316",
@@ -237,7 +237,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003155"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000317",
@@ -266,7 +266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003165"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000318",
@@ -296,7 +296,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003175"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. exponentials and logarithms with other bases, including irrational powers and log_b(x). Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Know the precise meaning and the conditions under which it applies. exponentials and logarithms with other bases, including irrational powers and log_b(x). Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000319",
@@ -326,7 +326,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003185"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000320",
@@ -356,7 +356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003195"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. change base and differentiate other-base exponential/log functions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. change base and differentiate other-base exponential/log functions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000321",
@@ -385,7 +385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003205"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. integrate forms leading to ln|u|. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.5 Integration and ln and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. integrate forms leading to ln|u|. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.5 Integration and ln and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000322",
@@ -415,7 +415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003215"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.6 Logarithmic differentiation and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.6 Logarithmic differentiation and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000323",
@@ -444,7 +444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003225"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Translate the situation into mathematical objects before applying the rule. indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000324",
@@ -473,7 +473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003235"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate indeterminate power limits. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate indeterminate power limits. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000325",
@@ -503,7 +503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003245"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.P Problems for Chapter 9 and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.P Problems for Chapter 9 and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions."
     }
   ],
   lessonBlocks: [
@@ -518,7 +518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.1-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. power laws and logarithm laws as calculus prerequisites. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.1 Powers and logarithms and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Know the precise meaning and the conditions under which it applies. power laws and logarithm laws as calculus prerequisites. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.1 Powers and logarithms and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -549,7 +549,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. natural logarithm via integral/area viewpoint where introduced; domain/range. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Know the precise meaning and the conditions under which it applies. natural logarithm via integral/area viewpoint where introduced; domain/range. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -580,7 +580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C9.2-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -611,7 +611,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify logarithms and differentiate/integrate ln-related expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify logarithms and differentiate/integrate ln-related expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.2 Natural logarithm and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -642,7 +642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. exponential as inverse of ln; e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Know the precise meaning and the conditions under which it applies. exponential as inverse of ln; e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -673,7 +673,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C9.3-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -704,7 +704,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate and integrate exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.3 Exponential function and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -735,7 +735,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C9.4-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. exponentials and logarithms with other bases, including irrational powers and log_b(x). Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Know the precise meaning and the conditions under which it applies. exponentials and logarithms with other bases, including irrational powers and log_b(x). Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -766,7 +766,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C9.4-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -797,7 +797,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. change base and differentiate other-base exponential/log functions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. change base and differentiate other-base exponential/log functions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.4 Other bases and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -828,7 +828,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. integrate forms leading to ln|u|. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.5 Integration and ln and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. integrate forms leading to ln|u|. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.5 Integration and ln and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -859,7 +859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.6 Logarithmic differentiation and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.6 Logarithmic differentiation and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -890,7 +890,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C9.7-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Translate the situation into mathematical objects before applying the rule. indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -921,7 +921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.7-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate indeterminate power limits. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate indeterminate power limits. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.7 Indeterminate powers and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -952,7 +952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C9.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: \\ln x\\text{ and }e^x\\text{ are inverses}. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.P Problems for Chapter 9 and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Core method: Use log laws and inverse relationships before differentiating or solving. Formal anchor: $\\ln x\\text{ and }e^x\\text{ are inverses}$. Common trap: Applying log laws outside their domains. Exam move: Check positivity/domain before simplifying logarithms. This lesson is tied to C9.P Problems for Chapter 9 and is included as an exam-ready study unit for C9. Logarithmic and Exponential Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -987,7 +987,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: power laws and logarithm laws as calculus prerequisites.",
       stepsMarkdown: [
         "Identify the item as a definition task from C9.1 Powers and logarithms.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1016,7 +1016,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: natural logarithm via integral/area viewpoint where introduced; domain/range.",
       stepsMarkdown: [
         "Identify the item as a definition task from C9.2 Natural logarithm.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1045,7 +1045,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C9.2 Natural logarithm.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1074,7 +1074,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: simplify logarithms and differentiate/integrate ln-related expressions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C9.2 Natural logarithm.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1103,7 +1103,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: exponential as inverse of ln; e^x.",
       stepsMarkdown: [
         "Identify the item as a definition task from C9.3 Exponential function.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1132,7 +1132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C9.3 Exponential function.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1161,7 +1161,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: differentiate and integrate exponentials.",
       stepsMarkdown: [
         "Identify the item as a computation task from C9.3 Exponential function.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1190,7 +1190,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: exponentials and logarithms with other bases, including irrational powers and log_b(x).",
       stepsMarkdown: [
         "Identify the item as a definition task from C9.4 Other bases.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1219,7 +1219,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: a^x and log_a(x) definitions, laws, change of base, and differentiation rules.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C9.4 Other bases.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1248,7 +1248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: change base and differentiate other-base exponential/log functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C9.4 Other bases.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1277,7 +1277,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: integrate forms leading to ln|u|.",
       stepsMarkdown: [
         "Identify the item as a computation task from C9.5 Integration and ln.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1306,7 +1306,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C9.6 Logarithmic differentiation.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1335,7 +1335,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials.",
       stepsMarkdown: [
         "Identify the item as a application task from C9.7 Indeterminate powers.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1364,7 +1364,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate indeterminate power limits.",
       stepsMarkdown: [
         "Identify the item as a computation task from C9.7 Indeterminate powers.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1393,7 +1393,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers.",
       stepsMarkdown: [
         "Identify the item as a computation task from C9.P Problems for Chapter 9.",
-        "Write the formal anchor first: \\ln x\\text{ and }e^x\\text{ are inverses}.",
+        "Write the formal anchor first: $\\ln x\\text{ and }e^x\\text{ are inverses}$.",
         "Use log laws and inverse relationships before differentiating or solving.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Check positivity/domain before simplifying logarithms."
@@ -1824,7 +1824,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -1858,7 +1858,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -1911,7 +1911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -1945,7 +1945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -1979,7 +1979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.1-T as a definition study unit: power laws and logarithm laws as calculus prerequisites. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2013,7 +2013,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2047,7 +2047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -2100,7 +2100,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2134,7 +2134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2168,7 +2168,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-D as a definition study unit: natural logarithm via integral/area viewpoint where introduced; domain/range. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2202,7 +2202,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2236,7 +2236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -2289,7 +2289,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2335,7 +2335,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2381,7 +2381,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-H as a theorem study unit: natural logarithm function properties, logarithm laws, monotonicity, derivative, and integral links. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2415,7 +2415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2449,7 +2449,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -2502,7 +2502,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2536,7 +2536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2570,7 +2570,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.2-C as a computation study unit: simplify logarithms and differentiate/integrate ln-related expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2604,7 +2604,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2638,7 +2638,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -2691,7 +2691,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2725,7 +2725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2759,7 +2759,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-D as a definition study unit: exponential as inverse of ln; e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2793,7 +2793,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2827,7 +2827,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -2880,7 +2880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -2926,7 +2926,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2972,7 +2972,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-H as a theorem study unit: exponential function properties, inverse relation with ln, derivative/integral, and laws of e^x. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3006,7 +3006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3040,7 +3040,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -3093,7 +3093,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3127,7 +3127,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3161,7 +3161,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.3-C as a computation study unit: differentiate and integrate exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3195,7 +3195,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3229,7 +3229,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -3282,7 +3282,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3316,7 +3316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3350,7 +3350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-D as a definition study unit: exponentials and logarithms with other bases, including irrational powers and log_b(x). Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3384,7 +3384,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3418,7 +3418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -3471,7 +3471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3517,7 +3517,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3563,7 +3563,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-H as a theorem study unit: a^x and log_a(x) definitions, laws, change of base, and differentiation rules. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3597,7 +3597,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3631,7 +3631,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -3684,7 +3684,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3718,7 +3718,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3752,7 +3752,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.4-C as a computation study unit: change base and differentiate other-base exponential/log functions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3786,7 +3786,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3820,7 +3820,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -3873,7 +3873,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3907,7 +3907,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3941,7 +3941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.5-C as a computation study unit: integrate forms leading to ln|u|. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -3975,7 +3975,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4009,7 +4009,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -4062,7 +4062,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4096,7 +4096,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4130,7 +4130,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.6-C as a computation study unit: use logs to differentiate products, quotients, powers, and variable-base/variable-exponent expressions. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4164,7 +4164,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4198,7 +4198,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -4251,7 +4251,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4285,7 +4285,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4319,7 +4319,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-A as a application study unit: indeterminate forms with powers; convert 0^0, 1^infinity, and infinity^0 style limits using logs/exponentials. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4353,7 +4353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4387,7 +4387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -4440,7 +4440,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4474,7 +4474,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4508,7 +4508,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.7-C as a computation study unit: evaluate indeterminate power limits. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4542,7 +4542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4576,7 +4576,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -4629,7 +4629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4663,7 +4663,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -4697,7 +4697,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from \\ln x\\text{ and }e^x\\text{ are inverses}, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C9.P-Q as a computation study unit: log laws, ln/exp derivatives and integrals, other bases, logarithmic differentiation, indeterminate powers. Start from $\\ln x\\text{ and }e^x\\text{ are inverses}$, apply the chapter method (Use log laws and inverse relationships before differentiating or solving.), and avoid the common trap: Applying log laws outside their domains.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "e^x",
       sourceRefs: [
         {
@@ -6562,6 +6562,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "log-exp",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6594,6 +6596,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6626,6 +6630,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6656,6 +6662,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "log-exp",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6688,6 +6696,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6720,6 +6730,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6750,6 +6762,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6782,6 +6796,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "log-exp",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6814,6 +6830,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6844,6 +6862,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6876,6 +6896,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6908,6 +6930,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "log-exp",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6940,6 +6964,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6972,6 +6998,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7004,6 +7032,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [

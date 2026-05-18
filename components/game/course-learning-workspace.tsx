@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import dynamic from "next/dynamic";
 import * as React from "react";
-import { Math as InlineMath } from "@/components/math";
+import { Math as InlineMath, MathText } from "@/components/math";
 import type {
   BossFight,
   ContentQualityStatus,
@@ -262,7 +262,9 @@ function CourseSearch({
               type="button"
             >
               <span className="font-mono text-xs text-primary">{result.type}</span>
-              <span className="mt-1 block line-clamp-2">{result.title}</span>
+              <span className="mt-1 block line-clamp-2">
+                <MathText text={result.title} />
+              </span>
             </button>
           ))}
         </div>
@@ -412,10 +414,14 @@ function LearnPanel({
                 </span>
               ) : null}
             </div>
-            <h3 className="mt-2 text-base font-semibold">{lesson.title}</h3>
-            <p className="mt-2 text-sm leading-6 text-muted-foreground">
-              {lesson.bodyMarkdown}
-            </p>
+            <h3 className="mt-2 text-base font-semibold">
+              <MathText text={lesson.title} />
+            </h3>
+            <MathText
+              as="div"
+              className="mt-2 text-sm leading-6 text-muted-foreground"
+              text={lesson.bodyMarkdown}
+            />
             {lesson.bodyLatex ? (
               <div className="mt-3 rounded border border-border bg-white px-3 py-2 text-sm">
                 Formal anchor: <InlineMath latex={lesson.bodyLatex} />
@@ -440,21 +446,27 @@ function ExamplesPanel({ examples }: { examples: WorkedExample[] }) {
           className="rounded-md border border-border bg-background p-3"
           key={example.id}
         >
-          <h3 className="text-base font-semibold">{example.title}</h3>
-          <p className="mt-2 text-sm leading-6 text-muted-foreground">
-            {example.promptMarkdown}
-          </p>
+          <h3 className="text-base font-semibold">
+            <MathText text={example.title} />
+          </h3>
+          <MathText
+            as="div"
+            className="mt-2 text-sm leading-6 text-muted-foreground"
+            text={example.promptMarkdown}
+          />
           <ol className="mt-3 grid gap-2">
             {example.stepsMarkdown.map((step, index) => (
               <li
                 className="rounded border border-border bg-white px-3 py-2 text-sm"
                 key={step}
               >
-                {index + 1}. {step}
+                {index + 1}. <MathText text={step} />
               </li>
             ))}
           </ol>
-          <p className="mt-3 text-sm font-medium">{example.conclusionMarkdown}</p>
+          <p className="mt-3 text-sm font-medium">
+            <MathText text={example.conclusionMarkdown} />
+          </p>
         </article>
       ))}
     </div>
@@ -511,7 +523,9 @@ function PracticePanel({
             <span className="font-mono text-xs text-primary">
               Difficulty {question.difficulty}
             </span>
-            <span className="mt-1 block line-clamp-2">{question.promptMarkdown}</span>
+            <span className="mt-1 block line-clamp-2">
+              <MathText text={question.promptMarkdown} />
+            </span>
           </button>
         ))}
       </div>
@@ -544,7 +558,9 @@ function WidgetPanel({ widgetChallenges }: { widgetChallenges: WidgetChallenge[]
                 onClick={() => setSelectedWidgetKey(challenge.widgetKey)}
                 type="button"
               >
-                <span className="block font-medium">{challenge.title}</span>
+                <span className="block font-medium">
+                  <MathText text={challenge.title} />
+                </span>
                 <span className="mt-1 block font-mono text-xs">
                   {challenge.widgetKey}
                 </span>
@@ -553,9 +569,12 @@ function WidgetPanel({ widgetChallenges }: { widgetChallenges: WidgetChallenge[]
           </div>
           {selectedChallenge ? (
             <div className="mt-3 rounded border border-border bg-white px-3 py-2 text-sm">
-              <p>{selectedChallenge.promptMarkdown}</p>
+              <p>
+                <MathText text={selectedChallenge.promptMarkdown} />
+              </p>
               <p className="mt-1 text-muted-foreground">
-                Completion: {selectedChallenge.successConditionMarkdown} +{" "}
+                Completion:{" "}
+                <MathText text={selectedChallenge.successConditionMarkdown} /> +{" "}
                 {selectedChallenge.xp} XP.
               </p>
             </div>

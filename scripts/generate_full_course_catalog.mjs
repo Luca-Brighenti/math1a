@@ -1,6 +1,7 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { format, resolveConfig } from "prettier";
+import { A1_AUTHORED_OVERLAYS } from "./content_overlays/a1.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -11,6 +12,431 @@ const bundleDir = join(root, "lib/content/chapterBundles");
 const qualityManifestPath = join(root, "lib/content/fullCourseQualityManifest.json");
 const leafPattern =
   /^- \[ \]\s+([^:]+):\s+(.+?)\s+\{\s*contentType:\s*"([^"]+)",\s*interactivityCandidate:\s*"([^"]+)",\s*priority:\s*([123])\s*\}$/;
+const A1_QUESTION_SCENARIOS = {
+  "A1.1": [
+    (entry) =>
+      a1Latex({
+        entry,
+        acceptedLatex: ["\\mathbf{a}+\\mathbf{b}", "\\mathbf{b}+\\mathbf{a}"],
+        promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
+        promptMarkdown:
+          "Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+        solutionLatex: "\\mathbf{a}+\\mathbf{b}",
+        solutionMarkdown:
+          "Expand to $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$, then collect like vector terms to get $\\mathbf{a}+\\mathbf{b}$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [3, 4],
+        promptLatex: "3\\mathbf{i}+4\\mathbf{j}",
+        promptMarkdown:
+          "A displacement is 3 metres east and 4 metres north. Enter its component vector.",
+        solutionLatex: "(3,4)",
+        solutionMarkdown:
+          "With east as the first component and north as the second, the displacement is $(3,4)$."
+      }),
+    (entry, id) =>
+      a1Mcq({
+        entry,
+        id,
+        correctMarkdown: "A vector quantity needs both magnitude and direction.",
+        distractors: [
+          "A vector is completely determined by its magnitude.",
+          "A vector must always start at the origin."
+        ],
+        promptLatex: "\\|\\mathbf{a}\\|",
+        promptMarkdown:
+          "Choose the statement that correctly separates a vector from its magnitude.",
+        solutionLatex: "\\mathbf{a}\\ne\\|\\mathbf{a}\\|",
+        solutionMarkdown:
+          "$\\mathbf{a}$ is the directed vector, while $\\|\\mathbf{a}\\|$ is only its size."
+      }),
+    (entry) =>
+      a1Step({
+        entry,
+        promptLatex: "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+        promptMarkdown:
+          "Fill the key expressions in the vector proof that the triangle medians meet at the centroid.",
+        steps: [
+          {
+            acceptedLatex: [
+              "\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{b}+\\mathbf{c})/2"
+            ],
+            hintMarkdown:
+              "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ averages the endpoints.",
+            promptMarkdown:
+              "Position vector of the midpoint of the side joining $\\mathbf{b}$ and $\\mathbf{c}$."
+          },
+          {
+            acceptedLatex: [
+              "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})/3"
+            ],
+            hintMarkdown:
+              "Move two-thirds of the way from a vertex to the opposite midpoint.",
+            promptMarkdown: "Position vector of the common centroid."
+          }
+        ],
+        solutionLatex: "\\mathbf{g}=\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+        solutionMarkdown:
+          "Each median contains the point $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, so the medians are concurrent."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [3, 1],
+        promptLatex: "5\\mathbf{i}-2\\mathbf{i}+\\mathbf{j}",
+        promptMarkdown:
+          "A path moves 5 units east, 2 units west, and 1 unit north. Enter the net displacement vector.",
+        solutionLatex: "(3,1)",
+        solutionMarkdown:
+          "East-west components combine to $5-2=3$, and the north component is 1, so the net vector is $(3,1)$."
+      })
+  ],
+  "A1.2": [
+    (entry) =>
+      a1Latex({
+        entry,
+        acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
+        promptLatex: "3(1,-2,3)-2(4,0,-1)",
+        promptMarkdown:
+          "For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+        solutionLatex: "(-5,-6,11)",
+        solutionMarkdown:
+          "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [-1, 4, 4],
+        promptLatex: "(2,-1,4)+(-3,5,0)",
+        promptMarkdown: "Enter the component vector $(2,-1,4)+(-3,5,0)$.",
+        solutionLatex: "(-1,4,4)",
+        solutionMarkdown: "Add matching components: $(2-3,-1+5,4+0)=(-1,4,4)$."
+      }),
+    (entry, id) =>
+      a1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Vectors in $\\mathbb{R}^n$ are added component by component, and the dimensions must match.",
+        distractors: [
+          "Vectors can be added whenever their lengths have the same magnitude.",
+          "To add vectors in $\\mathbb{R}^n$, multiply corresponding components."
+        ],
+        promptLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
+        promptMarkdown:
+          "Choose the correct rule for vector addition in $\\mathbb{R}^n$.",
+        solutionLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
+        solutionMarkdown:
+          "Addition is defined componentwise and only between vectors with the same number of components."
+      }),
+    (entry) =>
+      a1Step({
+        entry,
+        promptLatex:
+          "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
+        promptMarkdown:
+          "Fill the componentwise proof of distributivity in $\\mathbb{R}^n$.",
+        steps: [
+          {
+            acceptedLatex: ["\\lambda(u_i+v_i)"],
+            hintMarkdown:
+              "Look at the $i$th component after adding $\\mathbf{u}$ and $\\mathbf{v}$.",
+            promptMarkdown:
+              "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$."
+          },
+          {
+            acceptedLatex: ["\\lambda u_i+\\lambda v_i"],
+            hintMarkdown: "Use distributivity of real numbers on the component.",
+            promptMarkdown:
+              "The equivalent $i$th component after distributing $\\lambda$."
+          }
+        ],
+        solutionLatex: "\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i",
+        solutionMarkdown:
+          "Corresponding components match for every $i$, so the vectors are equal."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [4, -2, 8],
+        promptLatex: "2(2,-1,4)",
+        promptMarkdown: "Enter $2(2,-1,4)$.",
+        solutionLatex: "(4,-2,8)",
+        solutionMarkdown:
+          "Scalar multiplication multiplies every component, giving $(4,-2,8)$."
+      })
+  ],
+  "A1.3": [
+    (entry) =>
+      a1Latex({
+        entry,
+        acceptedLatex: ["\\mathbf{q}-\\mathbf{p}"],
+        promptLatex: "\\overrightarrow{PQ}",
+        promptMarkdown:
+          "If $P$ has position vector $\\mathbf{p}$ and $Q$ has position vector $\\mathbf{q}$, type the formula for $\\overrightarrow{PQ}$.",
+        solutionLatex: "\\mathbf{q}-\\mathbf{p}",
+        solutionMarkdown:
+          "Displacement is endpoint minus start point, so $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [3, 2, -4],
+        promptLatex: "(4,0,-1)-(1,-2,3)",
+        promptMarkdown:
+          "For $P=(1,-2,3)$ and $Q=(4,0,-1)$, enter $\\overrightarrow{PQ}$.",
+        solutionLatex: "(3,2,-4)",
+        solutionMarkdown: "$\\overrightarrow{PQ}=Q-P=(4,0,-1)-(1,-2,3)=(3,2,-4)$."
+      }),
+    (entry, id) =>
+      a1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "The displacement from $P$ to $Q$ is endpoint minus start point.",
+        distractors: [
+          "The displacement from $P$ to $Q$ is $\\mathbf{p}-\\mathbf{q}$.",
+          "Distance and displacement are the same object."
+        ],
+        promptLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
+        promptMarkdown:
+          "Choose the correct analytic-geometry convention for displacement.",
+        solutionLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
+        solutionMarkdown:
+          "The vector points from the start point to the endpoint, so the endpoint coordinates come first."
+      }),
+    (entry) =>
+      a1Numeric({
+        entry,
+        expected: 5,
+        promptLatex: "\\|(1,-2,2,4)\\|",
+        promptMarkdown: "Compute the length of $(1,-2,2,4)$.",
+        solutionLatex: "\\sqrt{1^2+(-2)^2+2^2+4^2}=5",
+        solutionMarkdown: "The length is $\\sqrt{1+4+4+16}=\\sqrt{25}=5$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [4, -3, 6],
+        promptLatex: "(5,-1,4)-(1,2,-2)",
+        promptMarkdown: "Enter the displacement from $P=(1,2,-2)$ to $Q=(5,-1,4)$.",
+        solutionLatex: "(4,-3,6)",
+        solutionMarkdown: "$Q-P=(5-1,-1-2,4-(-2))=(4,-3,6)$."
+      })
+  ],
+  "A1.4": [
+    (entry) =>
+      a1Latex({
+        entry,
+        acceptedLatex: ["\\mathbf{x}=(1,2,0)+t(3,-1,4)", "(x,y,z)=(1,2,0)+t(3,-1,4)"],
+        promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
+        promptMarkdown:
+          "Type a vector equation for the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+        solutionLatex: "\\mathbf{x}=(1,2,0)+t(3,-1,4)",
+        solutionMarkdown:
+          "Use point plus scalar multiple of direction: $\\mathbf{x}=(1,2,0)+t(3,-1,4)$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [3, -2, 0, 2],
+        promptLatex: "(4,-2,2,5)-(1,0,2,3)",
+        promptMarkdown:
+          "Enter a direction vector for the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+        solutionLatex: "(3,-2,0,2)",
+        solutionMarkdown: "A direction vector is $Q-P=(3,-2,0,2)$."
+      }),
+    (entry, id) =>
+      a1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A vector equation for a line needs one point and one non-zero direction vector.",
+        distractors: [
+          "A vector equation for a line needs two independent direction vectors.",
+          "A vector equation for a line needs a normal vector only."
+        ],
+        promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
+        promptMarkdown:
+          "Choose the data needed for a parametric vector equation of a line.",
+        solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
+        solutionMarkdown:
+          "A line is a translated one-vector span, so it uses one point and one non-zero direction."
+      }),
+    (entry) =>
+      a1Numeric({
+        entry,
+        expected: 4,
+        promptLatex: "(x,y)=(1,2)+t(3,-6)",
+        promptMarkdown: "Converting $(x,y)=(1,2)+t(3,-6)$ gives $2x+y=d$. Enter $d$.",
+        solutionLatex: "2x+y=4",
+        solutionMarkdown:
+          "Eliminate $t$: $t=\\frac{x-1}{3}=\\frac{2-y}{6}$, so $2x+y=4$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [3, -1, 4],
+        promptLatex: "(1,2,0)+t(3,-1,4)",
+        promptMarkdown:
+          "For the line $\\mathbf{x}=(1,2,0)+t(3,-1,4)$, enter its direction vector.",
+        solutionLatex: "(3,-1,4)",
+        solutionMarkdown:
+          "The coefficient of the parameter $t$ is the direction vector."
+      })
+  ],
+  "A1.5": [
+    (entry) =>
+      a1Latex({
+        entry,
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
+        promptMarkdown:
+          "Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+        solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+        solutionMarkdown:
+          "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [2, 1, 1],
+        promptLatex: "(3,2,1)-(1,1,0)",
+        promptMarkdown:
+          "For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+        solutionLatex: "(2,1,1)",
+        solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$."
+      }),
+    (entry, id) =>
+      a1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Two non-zero non-parallel spanning vectors sweep out a plane through the origin.",
+        distractors: [
+          "Any two non-zero vectors always span a plane.",
+          "A plane in $\\mathbb{R}^3$ must be described by one parameter."
+        ],
+        promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
+        promptMarkdown:
+          "Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+        solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
+        solutionMarkdown:
+          "The two spanning vectors must be non-zero and not scalar multiples of each other."
+      }),
+    (entry) =>
+      a1Numeric({
+        entry,
+        expected: 5,
+        promptLatex: "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)",
+        promptMarkdown:
+          "Eliminating parameters from $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ gives $x-y+2z=d$. Enter $d$.",
+        solutionLatex: "x-y+2z=5",
+        solutionMarkdown: "Use $s=x-1$ and $t=z-2$ in $y=s+2t$ to get $x-y+2z=5$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [-1, 3, 2],
+        promptLatex: "(0,4,2)-(1,1,0)",
+        promptMarkdown:
+          "For $A=(1,1,0)$ and $C=(0,4,2)$, enter $\\overrightarrow{AC}$.",
+        solutionLatex: "(-1,3,2)",
+        solutionMarkdown: "$\\overrightarrow{AC}=C-A=(-1,3,2)$."
+      })
+  ],
+  "A1.6": [
+    (entry) =>
+      a1Latex({
+        entry,
+        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}"],
+        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        promptMarkdown:
+          "A Maple-style command adds vectors $\\mathbf{u}$ and $\\mathbf{v}$. Type the mathematical operation it should represent.",
+        solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        solutionMarkdown:
+          "The command is only a software representation of the mathematical operation $\\mathbf{u}+\\mathbf{v}$."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [1, 0, 11],
+        promptLatex: "(1,2,3)+2(0,-1,4)",
+        promptMarkdown:
+          "Use component arithmetic to check the Maple-style calculation $(1,2,3)+2(0,-1,4)$. Enter the resulting vector.",
+        solutionLatex: "(1,0,11)",
+        solutionMarkdown: "$2(0,-1,4)=(0,-2,8)$, so the result is $(1,0,11)$."
+      }),
+    (entry, id) =>
+      a1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Software is useful for checking arithmetic after the vector setup is clear.",
+        distractors: [
+          "Software removes the need to state the vector equation.",
+          "Software output should be copied without checking dimensions."
+        ],
+        promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
+        promptMarkdown:
+          "Choose the best role for Maple-style commands in A1 vector geometry.",
+        solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
+        solutionMarkdown:
+          "Use software to check the arithmetic, but still write the mathematical line or plane setup."
+      })
+  ],
+  "A1.P": [
+    (entry) =>
+      a1Latex({
+        entry,
+        acceptedLatex: [
+          "\\mathbf{x}=\\mathbf{a}+s\\overrightarrow{AB}+t\\overrightarrow{AC}",
+          "\\mathbf{x}=\\mathbf{a}+s(\\mathbf{b}-\\mathbf{a})+t(\\mathbf{c}-\\mathbf{a})"
+        ],
+        promptLatex:
+          "\\mathbf{x}=\\mathbf{a}+s(\\mathbf{b}-\\mathbf{a})+t(\\mathbf{c}-\\mathbf{a})",
+        promptMarkdown:
+          "Type the standard vector setup for the plane through three non-collinear points $A$, $B$, and $C$.",
+        solutionLatex:
+          "\\mathbf{x}=\\mathbf{a}+s(\\mathbf{b}-\\mathbf{a})+t(\\mathbf{c}-\\mathbf{a})",
+        solutionMarkdown:
+          "Use one point as the base and two point-difference vectors as independent directions."
+      }),
+    (entry) =>
+      a1Vector({
+        entry,
+        expected: [2, 1, 1],
+        promptLatex: "(3,2,1)-(1,1,0)",
+        promptMarkdown:
+          "In a plane-through-points problem with $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$.",
+        solutionLatex: "(2,1,1)",
+        solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$."
+      }),
+    (entry, id) =>
+      a1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "First identify whether the problem is vector arithmetic, a proof, a line, a plane, or a software check.",
+        distractors: [
+          "Start every A1 problem by finding a determinant.",
+          "Skip the vector setup and type only a final number."
+        ],
+        promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
+        promptMarkdown: "Choose the best first move for mixed Chapter 1 practice.",
+        solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
+        solutionMarkdown:
+          "Correct method selection is the main A1 review skill before calculation begins."
+      })
+  ]
+};
 
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
@@ -190,6 +616,7 @@ function buildRecords(entries, chapters) {
 
   const subTopics = entries.map((entry, index) => {
     const id = uuid(3, index + 1);
+    const authoredOverlay = authoredOverlayFor(entry);
     subTopicIdByLeafKey.set(entry.leafKey, id);
     const chapterSubTopics = subTopicIdsByChapterCode.get(entry.chapterCode) ?? [];
     chapterSubTopics.push(id);
@@ -207,7 +634,7 @@ function buildRecords(entries, chapters) {
       priority: entry.priority,
       sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
       questionIds: [],
-      lessonMarkdown: lessonBody(entry)
+      lessonMarkdown: authoredOverlay?.lessonBodyMarkdown ?? lessonBody(entry)
     };
   });
 
@@ -226,38 +653,49 @@ function buildRecords(entries, chapters) {
     questionIdsByLeafKey.set(entry.leafKey, ids);
   }
 
-  const lessonBlocks = entries.map((entry, index) => ({
-    id: uuid(4, index + 1),
-    createdAt: CREATED_AT,
-    updatedAt: CREATED_AT,
-    chapterId: chapterIdByCode.get(entry.chapterCode),
-    topicId: topicIdByCode.get(entry.chapterCode),
-    subTopicId: subTopicIdByLeafKey.get(entry.leafKey),
-    inventoryCode: entry.code,
-    kind: lessonKind(entry.contentType),
-    title: `${entry.code} ${entry.label}`,
-    bodyMarkdown: lessonBody(entry),
-    bodyLatex: latexAnchor(entry),
-    sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
-    coverageStatus: "covered",
-    widgetKey: widgetKeyFor(entry),
-    questionIds: questionIdsByLeafKey.get(entry.leafKey) ?? []
-  }));
+  const lessonBlocks = entries.map((entry, index) => {
+    const authoredOverlay = authoredOverlayFor(entry);
+    return {
+      id: uuid(4, index + 1),
+      createdAt: CREATED_AT,
+      updatedAt: CREATED_AT,
+      chapterId: chapterIdByCode.get(entry.chapterCode),
+      topicId: topicIdByCode.get(entry.chapterCode),
+      subTopicId: subTopicIdByLeafKey.get(entry.leafKey),
+      inventoryCode: entry.code,
+      kind: lessonKind(entry.contentType),
+      title: authoredOverlay?.lessonTitle ?? `${entry.code} ${entry.label}`,
+      bodyMarkdown: authoredOverlay?.lessonBodyMarkdown ?? lessonBody(entry),
+      bodyLatex: authoredOverlay?.lessonBodyLatex ?? latexAnchor(entry),
+      sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
+      coverageStatus: "covered",
+      widgetKey: widgetKeyFor(entry),
+      questionIds: questionIdsByLeafKey.get(entry.leafKey) ?? []
+    };
+  });
 
-  const workedExamples = entries.map((entry, index) => ({
-    id: uuid(5, index + 1),
-    createdAt: CREATED_AT,
-    updatedAt: CREATED_AT,
-    chapterId: chapterIdByCode.get(entry.chapterCode),
-    topicId: topicIdByCode.get(entry.chapterCode),
-    subTopicId: subTopicIdByLeafKey.get(entry.leafKey),
-    inventoryCode: entry.code,
-    title: `Worked example for ${entry.code}`,
-    promptMarkdown: `Use the notes' ${entry.label.toLowerCase() || "study"} material to handle: ${entry.description}`,
-    stepsMarkdown: workedSteps(entry),
-    conclusionMarkdown: `The reliable exam move is to name the relevant ${entry.contentType}, state the condition, then carry out the computation or argument without skipping the justification.`,
-    sourceRefs: [sourceRef(entry.sectionCode, entry.code)]
-  }));
+  const workedExamples = entries.map((entry, index) => {
+    const authoredOverlay = authoredOverlayFor(entry);
+    const authoredExample = authoredOverlay?.workedExample;
+    return {
+      id: uuid(5, index + 1),
+      createdAt: CREATED_AT,
+      updatedAt: CREATED_AT,
+      chapterId: chapterIdByCode.get(entry.chapterCode),
+      topicId: topicIdByCode.get(entry.chapterCode),
+      subTopicId: subTopicIdByLeafKey.get(entry.leafKey),
+      inventoryCode: entry.code,
+      title: authoredExample?.title ?? `Worked example for ${entry.code}`,
+      promptMarkdown:
+        authoredExample?.promptMarkdown ??
+        `Use the notes' ${entry.label.toLowerCase() || "study"} material to handle: ${entry.description}`,
+      stepsMarkdown: authoredExample?.stepsMarkdown ?? workedSteps(entry),
+      conclusionMarkdown:
+        authoredExample?.conclusionMarkdown ??
+        `The reliable exam move is to name the relevant ${entry.contentType}, state the condition, then carry out the computation or argument without skipping the justification.`,
+      sourceRefs: [sourceRef(entry.sectionCode, entry.code)]
+    };
+  });
 
   const practiceSets = entries.map((entry, index) => ({
     id: uuid(6, index + 1),
@@ -287,6 +725,7 @@ function buildRecords(entries, chapters) {
   const widgetChallenges = buildWidgetChallenges(chapters, topicIdByCode);
   const latexInputExamples = buildLatexInputExamples();
   const qualityEntries = entries.map((entry) => {
+    const authoredOverlay = authoredOverlayFor(entry);
     const questionIds = questionIdsByLeafKey.get(entry.leafKey) ?? [];
     const leafQuestions = questions.filter((question) =>
       questionIds.includes(question.id)
@@ -302,6 +741,11 @@ function buildRecords(entries, chapters) {
       questionKinds: leafQuestions.map((question) => question.kind),
       questionCount: questionIds.length,
       widgetKey: widgetKeyFor(entry),
+      authoredOverlay: Boolean(authoredOverlay),
+      authoredReview: authoredOverlay?.reviewStatus,
+      authoredQuestionCount: leafQuestions.filter((question) =>
+        question.tags.includes("authored-a1-practice")
+      ).length,
       nonMcqCount: leafQuestions.filter((question) => question.kind !== "mcq").length,
       requiredNonMcqCount: requiredNonMcqCount(entry.priority),
       bossEligibleQuestionIds: leafQuestions
@@ -374,6 +818,7 @@ function buildRecords(entries, chapters) {
       widgetKey: widgetKeyFor(entry),
       questionCount: questionCount(entry.priority),
       qualityStatus: qualityStatusFor(entry),
+      authoredOverlay: Boolean(authoredOverlayFor(entry)),
       topicId: topicIdByCode.get(entry.chapterCode),
       subTopicId: uuid(3, index + 1),
       lessonBlockId: uuid(4, index + 1),
@@ -385,6 +830,10 @@ function buildRecords(entries, chapters) {
 }
 
 function buildQuestion(entry, id, entryIndex, questionIndex) {
+  if (entry.chapterCode === "A1") {
+    return buildA1Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -469,6 +918,218 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
       sourceRefs: [sourceRef(entry.sectionCode, entry.code)]
     }
   };
+}
+
+function buildA1Question(entry, id, entryIndex, questionIndex) {
+  const scenario = a1QuestionScenario(entry, id, questionIndex);
+  const question = {
+    id,
+    createdAt: CREATED_AT,
+    updatedAt: CREATED_AT,
+    topicId: uuid(2, chapterOrder(entry.chapterCode)),
+    subTopicId: uuid(3, entryIndex + 1),
+    kind: scenario.kind,
+    difficulty: entry.priority,
+    promptMarkdown: scenario.promptMarkdown,
+    promptLatex: scenario.promptLatex,
+    options: scenario.options,
+    validation: scenario.validation,
+    hints: scenario.hints,
+    solutionMarkdown: scenario.solutionMarkdown,
+    solutionLatex: scenario.solutionLatex,
+    sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
+    tags: [
+      entry.chapterCode,
+      entry.sectionCode,
+      entry.contentType,
+      entry.code,
+      "exam-style",
+      "authored-a1-practice"
+    ],
+    isExtension: entry.priority === 3
+  };
+
+  return {
+    question,
+    answerHelp: {
+      id: uuid(10, entryIndex * 10 + questionIndex + 1),
+      createdAt: CREATED_AT,
+      updatedAt: CREATED_AT,
+      questionId: id,
+      title: `${entry.code} A1 answer help`,
+      examples: answerExamplesFor(scenario.kind),
+      commonMistakes: commonMistakesFor(entry, scenario.kind),
+      sourceRefs: [sourceRef(entry.sectionCode, entry.code)]
+    }
+  };
+}
+
+function a1QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    A1_QUESTION_SCENARIOS[entry.sectionCode] ?? A1_QUESTION_SCENARIOS["A1.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function a1Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: a1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a1Vector({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "vector",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "vector",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a1Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a1Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: a1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a1Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: a1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function withLeafContext(entry, promptMarkdown) {
+  return `${entry.code}: ${promptMarkdown}`;
+}
+
+function a1Hints(entry) {
+  return [
+    `Use the A1 method from ${entry.section}: write the vector, line, or plane setup before simplifying.`,
+    "Check dimension, direction, and component order before submitting."
+  ];
+}
+
+function sectionOrder(sectionCode) {
+  const match = sectionCode.match(/^A1\.(\d+)/);
+  return match ? Number(match[1]) : 9;
+}
+
+function leafNumber(entry) {
+  return Number(entry.leafKey.split("#")[1] ?? 0);
 }
 
 function questionKindFor(entry, questionIndex) {
@@ -926,6 +1587,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
     reviewedReferenceLeaves: qualityEntries.filter(
       (entry) => entry.status === "reviewed-reference"
     ).length,
+    a1AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "A1" && entry.authoredOverlay
+    ).length,
+    a1AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "A1" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -949,6 +1618,7 @@ export interface FullCourseInventoryEntry {
   widgetKey: string;
   questionCount: number;
   qualityStatus: ContentQualityStatus;
+  authoredOverlay?: boolean;
   topicId: string;
   subTopicId: string;
   lessonBlockId: string;
@@ -1088,8 +1758,12 @@ export async function loadChapterContentBundle(chapterCode: string): Promise<Cha
 ${cases}
     default: return import("./A1").then((module) => module.chapterContentBundle);
   }
+  }
+  `;
 }
-`;
+
+function authoredOverlayFor(entry) {
+  return A1_AUTHORED_OVERLAYS[entry.leafKey];
 }
 
 function lessonBody(entry) {
@@ -1104,14 +1778,14 @@ function lessonBody(entry) {
     application:
       "Translate the situation into mathematical objects before applying the rule."
   }[entry.contentType];
-  return `${lead} ${entry.description} Core method: ${profile.method} Formal anchor: ${profile.formalAnchor}. Common trap: ${profile.trap} Exam move: ${profile.examMove} This lesson is tied to ${entry.section} and is included as an exam-ready study unit for ${entry.chapter}.`;
+  return `${lead} ${entry.description} Core method: ${profile.method} Formal anchor: ${renderableAnchor(profile.formalAnchor)}. Common trap: ${profile.trap} Exam move: ${profile.examMove} This lesson is tied to ${entry.section} and is included as an exam-ready study unit for ${entry.chapter}.`;
 }
 
 function workedSteps(entry) {
   const profile = chapterProfile(entry.chapterCode);
   return [
     `Identify the item as a ${entry.contentType} task from ${entry.section}.`,
-    `Write the formal anchor first: ${profile.formalAnchor}.`,
+    `Write the formal anchor first: ${renderableAnchor(profile.formalAnchor)}.`,
     profile.method,
     `Carry out the algebra or reasoning one line at a time, checking every condition from the notes.`,
     `Exam check: ${profile.examMove}`
@@ -1120,7 +1794,13 @@ function workedSteps(entry) {
 
 function solution(entry, kind = "free-form-latex") {
   const profile = chapterProfile(entry.chapterCode);
-  return `Use ${entry.code} as a ${entry.contentType} study unit: ${entry.description} Start from ${profile.formalAnchor}, apply the chapter method (${profile.method}), and avoid the common trap: ${profile.trap}. This ${kind} response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.`;
+  return `Use ${entry.code} as a ${entry.contentType} study unit: ${entry.description} Start from ${renderableAnchor(profile.formalAnchor)}, apply the chapter method (${profile.method}), and avoid the common trap: ${profile.trap}. This ${kind} response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.`;
+}
+
+function renderableAnchor(anchor) {
+  return /[\\^_=]|\\b(?:lim|int|frac|mathbf|mathbb|det|ln|cosh|sinh)\\b/.test(anchor)
+    ? `$${anchor}$`
+    : anchor;
 }
 
 function correctOption(entry, questionIndex) {

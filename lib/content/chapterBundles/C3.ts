@@ -83,7 +83,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001945"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000196",
@@ -112,7 +112,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001955"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000197",
@@ -141,7 +141,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001965"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000198",
@@ -171,7 +171,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001975"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000199",
@@ -200,7 +200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001985"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000200",
@@ -229,7 +229,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001995"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000201",
@@ -258,7 +258,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002005"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000202",
@@ -287,7 +287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002015"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000203",
@@ -317,7 +317,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002025"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
     }
   ],
   lessonBlocks: [
@@ -332,7 +332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C3.1-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -363,7 +363,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -394,7 +394,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C3.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -425,7 +425,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -456,7 +456,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C3.3-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -487,7 +487,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -518,7 +518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C3.4-H Theorem/corollary family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -549,7 +549,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -580,7 +580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C3.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: f\\text{ continuous at }a. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -615,7 +615,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C3.1 Combining continuous functions.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -644,7 +644,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: prove or classify continuity of combined functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C3.1 Combining continuous functions.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -673,7 +673,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: continuity on open, closed, and half-open intervals.",
       stepsMarkdown: [
         "Identify the item as a definition task from C3.2 Continuity on intervals.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -702,7 +702,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: determine interval continuity for piecewise and restricted-domain functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C3.2 Continuity on intervals.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -731,7 +731,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: intermediate value theorem and existence of roots/solutions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C3.3 Intermediate value theorem.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -760,7 +760,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: prove existence of solutions; locate roots using sign changes and continuity.",
       stepsMarkdown: [
         "Identify the item as a computation task from C3.3 Intermediate value theorem.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -789,7 +789,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/corollary family material to handle: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C3.4 Maximum-minimum theorem.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -818,7 +818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: identify why hypotheses matter; find guaranteed extrema.",
       stepsMarkdown: [
         "Identify the item as a computation task from C3.4 Maximum-minimum theorem.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -847,7 +847,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: continuity combinations, interval continuity, IVT, maximum-minimum theorem.",
       stepsMarkdown: [
         "Identify the item as a computation task from C3.P Problems for Chapter 3.",
-        "Write the formal anchor first: f\\text{ continuous at }a.",
+        "Write the formal anchor first: $f\\text{ continuous at }a$.",
         "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the theorem and verify its hypotheses before using it."
@@ -1122,7 +1122,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1156,7 +1156,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -1209,7 +1209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1255,7 +1255,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1301,7 +1301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1335,7 +1335,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1369,7 +1369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -1422,7 +1422,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1468,7 +1468,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -1514,7 +1514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -1548,7 +1548,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1582,7 +1582,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -1635,7 +1635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1669,7 +1669,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1703,7 +1703,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1737,7 +1737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1771,7 +1771,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -1824,7 +1824,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1858,7 +1858,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1892,7 +1892,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1926,7 +1926,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -1960,7 +1960,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -2013,7 +2013,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2059,7 +2059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2105,7 +2105,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2139,7 +2139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2173,7 +2173,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -2226,7 +2226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2272,7 +2272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2318,7 +2318,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2352,7 +2352,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2386,7 +2386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -2439,7 +2439,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2485,7 +2485,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2531,7 +2531,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2565,7 +2565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2599,7 +2599,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -2652,7 +2652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2686,7 +2686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2720,7 +2720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2754,7 +2754,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2788,7 +2788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -2841,7 +2841,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2887,7 +2887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2933,7 +2933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from f\\text{ continuous at }a, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4086,6 +4086,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4116,6 +4118,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4146,6 +4150,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4178,6 +4184,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4210,6 +4218,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "continuity-ivt",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4240,6 +4250,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "continuity-ivt",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4270,6 +4282,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4300,6 +4314,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "continuity-ivt",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -4332,6 +4348,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "continuity-ivt",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [

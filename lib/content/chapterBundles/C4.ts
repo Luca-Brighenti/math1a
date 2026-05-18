@@ -92,7 +92,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002035"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000205",
@@ -121,7 +121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002045"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000206",
@@ -151,7 +151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002055"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000207",
@@ -181,7 +181,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002065"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000208",
@@ -208,7 +208,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002073"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000209",
@@ -236,7 +236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002083"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000210",
@@ -265,7 +265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002095"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000211",
@@ -294,7 +294,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002105"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000212",
@@ -323,7 +323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002115"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000213",
@@ -353,7 +353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002125"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000214",
@@ -382,7 +382,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002135"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000215",
@@ -411,7 +411,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002145"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000216",
@@ -441,7 +441,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002155"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000217",
@@ -471,7 +471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002165"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000218",
@@ -500,7 +500,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002175"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000219",
@@ -528,7 +528,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002183"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000220",
@@ -558,7 +558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002195"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000221",
@@ -586,7 +586,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002203"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000222",
@@ -614,7 +614,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002213"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions."
     }
   ],
   lessonBlocks: [
@@ -629,7 +629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C4.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the precise meaning and the conditions under which it applies. gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -660,7 +660,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute derivatives from first principles; interpret tangent slopes. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.1 Tangents and derivatives and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -691,7 +691,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C4.2-H Theorems/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. constant, power, sum, product, quotient, and chain rules. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -722,7 +722,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trig, composite, product, and quotient expressions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.2 Rules for differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -753,7 +753,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "C4.3-P Proof topic",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Track the logical structure: assumption, transformation, and conclusion. proofs of results in Section 4.2; derivations of rules from the derivative definition. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "\\therefore Q",
       sourceRefs: [
         {
@@ -782,7 +782,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C4.3-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of sin x from first principles and rational-power derivative rules where proved. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.3 Proofs of differentiation rules and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -811,7 +811,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C4.4-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the precise meaning and the conditions under which it applies. differentiating implicitly defined relations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -842,7 +842,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find dy/dx from implicit equations; tangent lines to implicit curves. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.4 Implicit differentiation and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -873,7 +873,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C4.5-H Theorem/corollary family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -904,7 +904,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test differentiability and continuity of piecewise/split functions. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.5 Differentiation, continuity and split functions and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -935,7 +935,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C4.6-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the precise meaning and the conditions under which it applies. derivatives and function approximation; linear approximation and local tangent-line approximation. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -966,7 +966,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate function values using derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.6 Function approximation and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -997,7 +997,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C4.7-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Translate the situation into mathematical objects before applying the rule. derivatives and rates of change, including related-rate style interpretations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1028,7 +1028,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.7-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate physical/geometric rate statements into derivative equations. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.7 Rates of change and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1059,7 +1059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C4.8-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the precise meaning and the conditions under which it applies. local maximum, local minimum and stationary points; critical point where introduced. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1090,7 +1090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C4.8-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative-zero necessary condition for interior extrema. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1119,7 +1119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.8-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find and classify stationary points at an introductory level. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.8 Stationary points and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1150,7 +1150,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C4.9-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Translate the situation into mathematical objects before applying the rule. Maple derivative syntax, implicit differentiation, and plotting derivatives. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.9 Maple notes and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1179,7 +1179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C4.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Core method: Choose the derivative rule, compute cleanly, and interpret the derivative in context. Formal anchor: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$. Common trap: Differentiating a composite function without the chain rule. Exam move: State the rule and simplify before evaluating at a point. This lesson is tied to C4.P Problems for Chapter 4 and is included as an exam-ready study unit for C4. Differentiable Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1212,7 +1212,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability.",
       stepsMarkdown: [
         "Identify the item as a definition task from C4.1 Tangents and derivatives.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1241,7 +1241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute derivatives from first principles; interpret tangent slopes.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.1 Tangents and derivatives.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1270,7 +1270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorems/formula family material to handle: constant, power, sum, product, quotient, and chain rules.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C4.2 Rules for differentiation.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1299,7 +1299,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: differentiate algebraic, trig, composite, product, and quotient expressions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.2 Rules for differentiation.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1328,7 +1328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' proof topic material to handle: proofs of results in Section 4.2; derivations of rules from the derivative definition.",
       stepsMarkdown: [
         "Identify the item as a proof task from C4.3 Proofs of differentiation rules.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1357,7 +1357,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: derivative of sin x from first principles and rational-power derivative rules where proved.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C4.3 Proofs of differentiation rules.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1386,7 +1386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: differentiating implicitly defined relations.",
       stepsMarkdown: [
         "Identify the item as a definition task from C4.4 Implicit differentiation.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1415,7 +1415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: find dy/dx from implicit equations; tangent lines to implicit curves.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.4 Implicit differentiation.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1444,7 +1444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/corollary family material to handle: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C4.5 Differentiation, continuity and split functions.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1473,7 +1473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: test differentiability and continuity of piecewise/split functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.5 Differentiation, continuity and split functions.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1502,7 +1502,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: derivatives and function approximation; linear approximation and local tangent-line approximation.",
       stepsMarkdown: [
         "Identify the item as a definition task from C4.6 Function approximation.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1531,7 +1531,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: approximate function values using derivatives.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.6 Function approximation.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1560,7 +1560,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: derivatives and rates of change, including related-rate style interpretations.",
       stepsMarkdown: [
         "Identify the item as a application task from C4.7 Rates of change.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1589,7 +1589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: translate physical/geometric rate statements into derivative equations.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.7 Rates of change.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1618,7 +1618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: local maximum, local minimum and stationary points; critical point where introduced.",
       stepsMarkdown: [
         "Identify the item as a definition task from C4.8 Stationary points.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1647,7 +1647,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: derivative-zero necessary condition for interior extrema.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C4.8 Stationary points.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1676,7 +1676,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: find and classify stationary points at an introductory level.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.8 Stationary points.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1705,7 +1705,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple derivative syntax, implicit differentiation, and plotting derivatives.",
       stepsMarkdown: [
         "Identify the item as a application task from C4.9 Maple notes.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -1734,7 +1734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from C4.P Problems for Chapter 4.",
-        "Write the formal anchor first: f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}.",
+        "Write the formal anchor first: $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$.",
         "Choose the derivative rule, compute cleanly, and interpret the derivative in context.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State the rule and simplify before evaluating at a point."
@@ -2259,7 +2259,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2293,7 +2293,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -2346,7 +2346,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2380,7 +2380,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2414,7 +2414,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-D as a definition study unit: gradients of tangents and derivatives; tangent gradient; derivative as limit of difference quotient; differentiability. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2448,7 +2448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2482,7 +2482,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -2535,7 +2535,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2569,7 +2569,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2603,7 +2603,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.1-C as a computation study unit: compute derivatives from first principles; interpret tangent slopes. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2637,7 +2637,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2671,7 +2671,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -2724,7 +2724,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2770,7 +2770,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2816,7 +2816,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-H as a theorem study unit: constant, power, sum, product, quotient, and chain rules. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2850,7 +2850,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2884,7 +2884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -2937,7 +2937,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -2971,7 +2971,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3005,7 +3005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.2-C as a computation study unit: differentiate algebraic, trig, composite, product, and quotient expressions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3039,7 +3039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3073,7 +3073,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -3126,7 +3126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.3-P as a proof study unit: proofs of results in Section 4.2; derivations of rules from the derivative definition. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3160,7 +3160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3194,7 +3194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -3247,7 +3247,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.3-H as a theorem study unit: derivative of sin x from first principles and rational-power derivative rules where proved. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3281,7 +3281,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3315,7 +3315,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -3368,7 +3368,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3402,7 +3402,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3436,7 +3436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-T as a definition study unit: differentiating implicitly defined relations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3470,7 +3470,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3504,7 +3504,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,11)",
       sourceRefs: [
         {
@@ -3557,7 +3557,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3591,7 +3591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,11)",
       sourceRefs: [
         {
@@ -3625,7 +3625,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.4-C as a computation study unit: find dy/dx from implicit equations; tangent lines to implicit curves. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,11)",
       sourceRefs: [
         {
@@ -3659,7 +3659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3693,7 +3693,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,11)",
       sourceRefs: [
         {
@@ -3746,7 +3746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3792,7 +3792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3838,7 +3838,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-H as a theorem study unit: differentiability implies continuity; discontinuity implies non-differentiability; split-function differentiability criterion with matching one-sided polynomial pieces; spline motivation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3872,7 +3872,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3906,7 +3906,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -3959,7 +3959,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -3993,7 +3993,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4027,7 +4027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.5-C as a computation study unit: test differentiability and continuity of piecewise/split functions. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4061,7 +4061,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4095,7 +4095,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,11)",
       sourceRefs: [
         {
@@ -4148,7 +4148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4182,7 +4182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,11)",
       sourceRefs: [
         {
@@ -4216,7 +4216,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-T as a definition study unit: derivatives and function approximation; linear approximation and local tangent-line approximation. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,11)",
       sourceRefs: [
         {
@@ -4250,7 +4250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4284,7 +4284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -4337,7 +4337,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4371,7 +4371,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4405,7 +4405,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.6-C as a computation study unit: approximate function values using derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4439,7 +4439,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4473,7 +4473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -4526,7 +4526,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4560,7 +4560,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4594,7 +4594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-A as a application study unit: derivatives and rates of change, including related-rate style interpretations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4628,7 +4628,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4662,7 +4662,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -4715,7 +4715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4749,7 +4749,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4783,7 +4783,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.7-C as a computation study unit: translate physical/geometric rate statements into derivative equations. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4817,7 +4817,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4851,7 +4851,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -4904,7 +4904,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4938,7 +4938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -4972,7 +4972,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-D as a definition study unit: local maximum, local minimum and stationary points; critical point where introduced. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5006,7 +5006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5040,7 +5040,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5093,7 +5093,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-H as a theorem study unit: derivative-zero necessary condition for interior extrema. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5127,7 +5127,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5161,7 +5161,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -5214,7 +5214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5248,7 +5248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5282,7 +5282,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.8-C as a computation study unit: find and classify stationary points at an introductory level. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5316,7 +5316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5350,7 +5350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5403,7 +5403,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.9-A as a application study unit: Maple derivative syntax, implicit differentiation, and plotting derivatives. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5437,7 +5437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -5471,7 +5471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "14",
       sourceRefs: [
         {
@@ -5524,7 +5524,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C4.P-Q as a computation study unit: derivatives, rules, implicit differentiation, split functions, approximations, rates, stationary points, Maple. Start from $f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}$, apply the chapter method (Choose the derivative rule, compute cleanly, and interpret the derivative in context.), and avoid the common trap: Differentiating a composite function without the chain rule.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "2x",
       sourceRefs: [
         {
@@ -7648,6 +7648,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7680,6 +7682,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7712,6 +7716,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7742,6 +7748,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7766,6 +7774,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7788,6 +7798,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7818,6 +7830,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "implicit-differentiation",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7844,6 +7858,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7876,6 +7892,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7906,6 +7924,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7932,6 +7952,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7964,6 +7986,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7996,6 +8020,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8028,6 +8054,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8060,6 +8088,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8084,6 +8114,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -8114,6 +8146,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8138,6 +8172,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -8160,6 +8196,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

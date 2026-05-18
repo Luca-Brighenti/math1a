@@ -87,7 +87,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002465"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000248",
@@ -116,7 +116,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002475"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000249",
@@ -145,7 +145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002485"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000250",
@@ -174,7 +174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002495"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000251",
@@ -204,7 +204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002505"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000252",
@@ -234,7 +234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002515"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000253",
@@ -263,7 +263,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002525"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000254",
@@ -291,7 +291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002533"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000255",
@@ -321,7 +321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002545"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000256",
@@ -350,7 +350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002555"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000257",
@@ -379,7 +379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002565"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000258",
@@ -409,7 +409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002575"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000259",
@@ -436,7 +436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002583"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions."
     },
     {
       id: "00000003-0000-4000-8000-000000000260",
@@ -464,7 +464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002593"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions."
     }
   ],
   lessonBlocks: [
@@ -479,7 +479,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.1-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -510,7 +510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -541,7 +541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.2-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -572,7 +572,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -603,7 +603,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -634,7 +634,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.3-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -665,7 +665,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -696,7 +696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.4-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -725,7 +725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -756,7 +756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C6.5-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -787,7 +787,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C6.5-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -818,7 +818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -849,7 +849,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C6.6-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -878,7 +878,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C6.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: (f^{-1})'(y)=\\frac{1}{f'(x)}. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -911,7 +911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: undoing functions and graphical intuition for inverses.",
       stepsMarkdown: [
         "Identify the item as a definition task from C6.1 Preliminary examples.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -940,7 +940,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: one-to-one/injective function and horizontal-line test.",
       stepsMarkdown: [
         "Identify the item as a definition task from C6.2 One-to-one functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -969,7 +969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: horizontal line test; monotone increasing or decreasing functions are one-to-one.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C6.2 One-to-one functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -998,7 +998,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: test one-to-one behaviour and restrict domains.",
       stepsMarkdown: [
         "Identify the item as a computation task from C6.2 One-to-one functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1027,7 +1027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: inverse function, inverse domain/range relationship, composition identity.",
       stepsMarkdown: [
         "Identify the item as a definition task from C6.3 Inverse functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1056,7 +1056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: a one-to-one function has a unique inverse with swapped domain/range and composition identities.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C6.3 Inverse functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1085,7 +1085,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: find inverse formulae and graph inverse functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C6.3 Inverse functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1114,7 +1114,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: derivative of an inverse function and hypotheses for local inverse behaviour.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C6.4 Inverse function theorem.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1143,7 +1143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute inverse derivatives without explicitly finding the inverse.",
       stepsMarkdown: [
         "Identify the item as a computation task from C6.4 Inverse function theorem.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1172,7 +1172,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: arcsin, arccos, arctan and their restricted domains/ranges.",
       stepsMarkdown: [
         "Identify the item as a definition task from C6.5 Inverse trigonometric functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1201,7 +1201,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C6.5 Inverse trigonometric functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1230,7 +1230,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate inverse trig expressions and differentiate inverse trig functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C6.5 Inverse trigonometric functions.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1259,7 +1259,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple inverse-function and inverse-trig syntax.",
       stepsMarkdown: [
         "Identify the item as a application task from C6.6 Maple notes.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1288,7 +1288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: injectivity, inverse functions, inverse derivatives, inverse trig, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from C6.P Problems for Chapter 6.",
-        "Write the formal anchor first: (f^{-1})'(y)=\\frac{1}{f'(x)}.",
+        "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
         "Restrict to one-to-one intervals and relate inverse values through the original function.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show one-to-one behaviour before differentiating an inverse."
@@ -1687,7 +1687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1721,7 +1721,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -1774,7 +1774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1808,7 +1808,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1842,7 +1842,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1876,7 +1876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1910,7 +1910,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,13)",
       sourceRefs: [
         {
@@ -1963,7 +1963,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1997,7 +1997,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,13)",
       sourceRefs: [
         {
@@ -2031,7 +2031,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,13)",
       sourceRefs: [
         {
@@ -2065,7 +2065,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2099,7 +2099,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,13)",
       sourceRefs: [
         {
@@ -2152,7 +2152,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2186,7 +2186,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,13)",
       sourceRefs: [
         {
@@ -2220,7 +2220,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,13)",
       sourceRefs: [
         {
@@ -2254,7 +2254,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2288,7 +2288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -2341,7 +2341,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2375,7 +2375,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2409,7 +2409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2443,7 +2443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2477,7 +2477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -2530,7 +2530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2564,7 +2564,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2598,7 +2598,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2632,7 +2632,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2666,7 +2666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -2719,7 +2719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2765,7 +2765,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2811,7 +2811,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2845,7 +2845,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2879,7 +2879,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -2932,7 +2932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2966,7 +2966,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3000,7 +3000,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3034,7 +3034,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3068,7 +3068,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -3121,7 +3121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3155,7 +3155,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3189,7 +3189,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3242,7 +3242,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3276,7 +3276,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3310,7 +3310,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3344,7 +3344,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3378,7 +3378,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3431,7 +3431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3465,7 +3465,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3499,7 +3499,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3533,7 +3533,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3567,7 +3567,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3620,7 +3620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3666,7 +3666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3712,7 +3712,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3746,7 +3746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3780,7 +3780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "15",
       sourceRefs: [
         {
@@ -3833,7 +3833,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3867,7 +3867,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3901,7 +3901,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3935,7 +3935,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3969,7 +3969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4022,7 +4022,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4056,7 +4056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4090,7 +4090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4143,7 +4143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from (f^{-1})'(y)=\\frac{1}{f'(x)}, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5743,6 +5743,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5769,6 +5771,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5795,6 +5799,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5827,6 +5833,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5859,6 +5867,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5891,6 +5901,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5921,6 +5933,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -5945,6 +5959,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -5975,6 +5991,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6007,6 +6025,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6039,6 +6059,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6069,6 +6091,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -6093,6 +6117,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -6115,6 +6141,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

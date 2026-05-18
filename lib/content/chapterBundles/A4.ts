@@ -95,7 +95,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001005"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear equations, unknowns, coefficients, and solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the precise meaning and the conditions under which it applies. linear equations, unknowns, coefficients, and solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000102",
@@ -124,7 +124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001015"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear equation; solution; system of equations. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the precise meaning and the conditions under which it applies. linear equation; solution; system of equations. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000103",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001025"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify and solve small systems; interpret solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify and solve small systems; interpret solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000104",
@@ -182,7 +182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001035"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the precise meaning and the conditions under which it applies. systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000105",
@@ -211,7 +211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001045"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate between systems and augmented matrices. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate between systems and augmented matrices. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000106",
@@ -240,7 +240,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001055"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the precise meaning and the conditions under which it applies. row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000107",
@@ -270,7 +270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001065"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. elementary row operations preserve the solution set of a linear system. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. elementary row operations preserve the solution set of a linear system. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000108",
@@ -299,7 +299,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001075"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. apply row operations while preserving solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. apply row operations while preserving solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000109",
@@ -328,7 +328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001085"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the precise meaning and the conditions under which it applies. solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000110",
@@ -358,7 +358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001095"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination from an augmented matrix to row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination from an augmented matrix to row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000111",
@@ -387,7 +387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001105"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. transformation to reduced row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. transformation to reduced row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000112",
@@ -416,7 +416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001115"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000113",
@@ -445,7 +445,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001125"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000114",
@@ -474,7 +474,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001135"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. diagnose consistency from echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. diagnose consistency from echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000115",
@@ -503,7 +503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001145"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parameter-dependent right-hand sides and consistency conditions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the precise meaning and the conditions under which it applies. parameter-dependent right-hand sides and consistency conditions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000116",
@@ -532,7 +532,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001155"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find conditions on b for solvability. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find conditions on b for solvability. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000117",
@@ -561,7 +561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001165"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000118",
@@ -591,7 +591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001175"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express general solution sets and relate Ax = b to Ax = 0. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. express general solution sets and relate Ax = b to Ax = 0. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000119",
@@ -619,7 +619,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001183"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Translate the situation into mathematical objects before applying the rule. geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000120",
@@ -649,7 +649,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001195"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. model real scenarios as linear systems and interpret solution parameters. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. model real scenarios as linear systems and interpret solution parameters. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000121",
@@ -677,7 +677,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001203"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple commands for augmented matrices, row reduction, and solving systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.9 Matrix reduction and Maple and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Translate the situation into mathematical objects before applying the rule. Maple commands for augmented matrices, row reduction, and solving systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.9 Matrix reduction and Maple and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     },
     {
       id: "00000003-0000-4000-8000-000000000122",
@@ -705,7 +705,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001213"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.P Problems for Chapter 4 and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.P Problems for Chapter 4 and is included as an exam-ready study unit for A4. Linear Equations and Matrices."
     }
   ],
   lessonBlocks: [
@@ -720,7 +720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.1-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear equations, unknowns, coefficients, and solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the precise meaning and the conditions under which it applies. linear equations, unknowns, coefficients, and solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -751,7 +751,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear equation; solution; system of equations. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the precise meaning and the conditions under which it applies. linear equation; solution; system of equations. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -782,7 +782,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify and solve small systems; interpret solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify and solve small systems; interpret solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.1 Introduction to linear equations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -813,7 +813,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the precise meaning and the conditions under which it applies. systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -844,7 +844,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate between systems and augmented matrices. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. translate between systems and augmented matrices. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.2 Systems and matrix notation and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -875,7 +875,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the precise meaning and the conditions under which it applies. row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -906,7 +906,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A4.3-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. elementary row operations preserve the solution set of a linear system. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. elementary row operations preserve the solution set of a linear system. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -937,7 +937,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. apply row operations while preserving solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. apply row operations while preserving solution sets. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.3 Elementary row operations and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -968,7 +968,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.4-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the precise meaning and the conditions under which it applies. solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -999,7 +999,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.4-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination from an augmented matrix to row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination from an augmented matrix to row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1030,7 +1030,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.4-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. transformation to reduced row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. transformation to reduced row-echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1061,7 +1061,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.4 Solving systems and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1092,7 +1092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A4.5-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1123,7 +1123,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. diagnose consistency from echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. diagnose consistency from echelon form. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.5 Solubility from row-echelon form and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1154,7 +1154,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "A4.6-T Topic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parameter-dependent right-hand sides and consistency conditions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the precise meaning and the conditions under which it applies. parameter-dependent right-hand sides and consistency conditions. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1185,7 +1185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find conditions on b for solvability. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. find conditions on b for solvability. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.6 Solving Ax = b for indeterminate b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1216,7 +1216,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "A4.7-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1247,7 +1247,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.7-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express general solution sets and relate Ax = b to Ax = 0. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. express general solution sets and relate Ax = b to Ax = 0. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.7 General properties of Ax = b and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1278,7 +1278,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A4.8-A Applications",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Translate the situation into mathematical objects before applying the rule. geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1307,7 +1307,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.8-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. model real scenarios as linear systems and interpret solution parameters. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. model real scenarios as linear systems and interpret solution parameters. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.8 Applications and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1338,7 +1338,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "A4.9-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple commands for augmented matrices, row reduction, and solving systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.9 Matrix reduction and Maple and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Translate the situation into mathematical objects before applying the rule. Maple commands for augmented matrices, row reduction, and solving systems. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.9 Matrix reduction and Maple and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1367,7 +1367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "A4.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: Ax=b. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.P Problems for Chapter 4 and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Core method: Write the augmented matrix, row-reduce systematically, then read consistency and parameters. Formal anchor: $Ax=b$. Common trap: Declaring no solution before checking the final row condition. Exam move: Show row operations clearly and classify the solution set. This lesson is tied to A4.P Problems for Chapter 4 and is included as an exam-ready study unit for A4. Linear Equations and Matrices.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1400,7 +1400,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: linear equations, unknowns, coefficients, and solution sets.",
       stepsMarkdown: [
         "Identify the item as a definition task from A4.1 Introduction to linear equations.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1429,7 +1429,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: linear equation; solution; system of equations.",
       stepsMarkdown: [
         "Identify the item as a definition task from A4.1 Introduction to linear equations.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1458,7 +1458,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: classify and solve small systems; interpret solution sets.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.1 Introduction to linear equations.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1487,7 +1487,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation.",
       stepsMarkdown: [
         "Identify the item as a definition task from A4.2 Systems and matrix notation.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1516,7 +1516,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: translate between systems and augmented matrices.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.2 Systems and matrix notation.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1545,7 +1545,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems.",
       stepsMarkdown: [
         "Identify the item as a definition task from A4.3 Elementary row operations.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1574,7 +1574,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: elementary row operations preserve the solution set of a linear system.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A4.3 Elementary row operations.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1603,7 +1603,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: apply row operations while preserving solution sets.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.3 Elementary row operations.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1632,7 +1632,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution.",
       stepsMarkdown: [
         "Identify the item as a definition task from A4.4 Solving systems.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1661,7 +1661,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: Gaussian elimination from an augmented matrix to row-echelon form.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.4 Solving systems.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1690,7 +1690,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: transformation to reduced row-echelon form.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.4 Solving systems.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1719,7 +1719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.4 Solving systems.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1748,7 +1748,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A4.5 Solubility from row-echelon form.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1777,7 +1777,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: diagnose consistency from echelon form.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.5 Solubility from row-echelon form.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1806,7 +1806,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: parameter-dependent right-hand sides and consistency conditions.",
       stepsMarkdown: [
         "Identify the item as a definition task from A4.6 Solving Ax = b for indeterminate b.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1835,7 +1835,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: find conditions on b for solvability.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.6 Solving Ax = b for indeterminate b.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1864,7 +1864,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution.",
       stepsMarkdown: [
         "Identify the item as a theorem task from A4.7 General properties of Ax = b.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1893,7 +1893,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: express general solution sets and relate Ax = b to Ax = 0.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.7 General properties of Ax = b.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1922,7 +1922,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' applications material to handle: geometry, chemical engineering mixture/balance problems, and economics/input-output problems.",
       stepsMarkdown: [
         "Identify the item as a application task from A4.8 Applications.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1951,7 +1951,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: model real scenarios as linear systems and interpret solution parameters.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.8 Applications.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -1980,7 +1980,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple commands for augmented matrices, row reduction, and solving systems.",
       stepsMarkdown: [
         "Identify the item as a application task from A4.9 Matrix reduction and Maple.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -2009,7 +2009,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from A4.P Problems for Chapter 4.",
-        "Write the formal anchor first: Ax=b.",
+        "Write the formal anchor first: $Ax=b$.",
         "Write the augmented matrix, row-reduce systematically, then read consistency and parameters.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Show row operations clearly and classify the solution set."
@@ -2616,7 +2616,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -2650,7 +2650,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,5)",
       sourceRefs: [
         {
@@ -2703,7 +2703,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -2737,7 +2737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,5)",
       sourceRefs: [
         {
@@ -2771,7 +2771,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-T as a definition study unit: linear equations, unknowns, coefficients, and solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,5)",
       sourceRefs: [
         {
@@ -2805,7 +2805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -2839,7 +2839,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,5)",
       sourceRefs: [
         {
@@ -2892,7 +2892,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -2926,7 +2926,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,5)",
       sourceRefs: [
         {
@@ -2960,7 +2960,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-D as a definition study unit: linear equation; solution; system of equations. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,5)",
       sourceRefs: [
         {
@@ -2994,7 +2994,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3028,7 +3028,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,5)",
       sourceRefs: [
         {
@@ -3081,7 +3081,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3115,7 +3115,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,5)",
       sourceRefs: [
         {
@@ -3149,7 +3149,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.1-C as a computation study unit: classify and solve small systems; interpret solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,5)",
       sourceRefs: [
         {
@@ -3183,7 +3183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3217,7 +3217,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,5)",
       sourceRefs: [
         {
@@ -3270,7 +3270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3304,7 +3304,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,5)",
       sourceRefs: [
         {
@@ -3338,7 +3338,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-D as a definition study unit: systems of linear equations and matrix notation; coefficient matrix; augmented matrix; matrix equation representation. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,5)",
       sourceRefs: [
         {
@@ -3372,7 +3372,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3409,7 +3409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3462,7 +3462,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3499,7 +3499,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3536,7 +3536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.2-C as a computation study unit: translate between systems and augmented matrices. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3570,7 +3570,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3607,7 +3607,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3660,7 +3660,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3697,7 +3697,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3734,7 +3734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-D as a definition study unit: row interchange; adding a multiple of one row/equation to another; multiplying a row/equation by a non-zero scalar; equivalent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3768,7 +3768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3802,7 +3802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,5)",
       sourceRefs: [
         {
@@ -3855,7 +3855,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -3901,7 +3901,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3947,7 +3947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-H as a theorem study unit: elementary row operations preserve the solution set of a linear system. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3981,7 +3981,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4018,7 +4018,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4071,7 +4071,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4117,7 +4117,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4163,7 +4163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.3-C as a computation study unit: apply row operations while preserving solution sets. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4197,7 +4197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4234,7 +4234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4287,7 +4287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4333,7 +4333,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4379,7 +4379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-D as a definition study unit: solving systems of equations; row-echelon form; reduced row-echelon form; pivot; free variable; back-substitution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4413,7 +4413,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4450,7 +4450,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4503,7 +4503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4549,7 +4549,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4595,7 +4595,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: Gaussian elimination from an augmented matrix to row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4629,7 +4629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4666,7 +4666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4719,7 +4719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4765,7 +4765,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4811,7 +4811,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-T as a computation study unit: transformation to reduced row-echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4845,7 +4845,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4882,7 +4882,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -4935,7 +4935,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -4981,7 +4981,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5027,7 +5027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.4-C as a computation study unit: Gaussian elimination; transform to RREF; use back-substitution; solve unique, infinite, and inconsistent systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5061,7 +5061,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5098,7 +5098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5151,7 +5151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5197,7 +5197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5243,7 +5243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-H as a theorem study unit: deducing solubility from row-echelon form; echelon conditions for no solution, unique solution, and infinitely many solutions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5277,7 +5277,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5314,7 +5314,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5367,7 +5367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5404,7 +5404,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5441,7 +5441,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.5-C as a computation study unit: diagnose consistency from echelon form. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5475,7 +5475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5512,7 +5512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5565,7 +5565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5602,7 +5602,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5639,7 +5639,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-T as a definition study unit: parameter-dependent right-hand sides and consistency conditions. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5673,7 +5673,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5710,7 +5710,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5763,7 +5763,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5800,7 +5800,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5837,7 +5837,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.6-C as a computation study unit: find conditions on b for solvability. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -5871,7 +5871,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -5905,7 +5905,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,5)",
       sourceRefs: [
         {
@@ -5958,7 +5958,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6004,7 +6004,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6050,7 +6050,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-H as a theorem study unit: general properties of the solution of Ax = b; homogeneous-system closure under linear combinations; difference of two particular solutions solves Ax = 0; general solution as particular solution plus homogeneous solution. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6084,7 +6084,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6121,7 +6121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6174,7 +6174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6211,7 +6211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6248,7 +6248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.7-C as a computation study unit: express general solution sets and relate Ax = b to Ax = 0. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6282,7 +6282,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.8-A as a application study unit: geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-A as a application study unit: geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6319,7 +6319,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.8-A as a application study unit: geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-A as a application study unit: geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6372,7 +6372,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.8-A as a application study unit: geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-A as a application study unit: geometry, chemical engineering mixture/balance problems, and economics/input-output problems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6406,7 +6406,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6440,7 +6440,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,5)",
       sourceRefs: [
         {
@@ -6493,7 +6493,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6527,7 +6527,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,5)",
       sourceRefs: [
         {
@@ -6561,7 +6561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.8-C as a computation study unit: model real scenarios as linear systems and interpret solution parameters. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,5)",
       sourceRefs: [
         {
@@ -6595,7 +6595,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.9-A as a application study unit: Maple commands for augmented matrices, row reduction, and solving systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.9-A as a application study unit: Maple commands for augmented matrices, row reduction, and solving systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6632,7 +6632,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.9-A as a application study unit: Maple commands for augmented matrices, row reduction, and solving systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.9-A as a application study unit: Maple commands for augmented matrices, row reduction, and solving systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6685,7 +6685,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.9-A as a application study unit: Maple commands for augmented matrices, row reduction, and solving systems. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.9-A as a application study unit: Maple commands for augmented matrices, row reduction, and solving systems. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6719,7 +6719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.P-Q as a computation study unit: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.P-Q as a computation study unit: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -6756,7 +6756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use A4.P-Q as a computation study unit: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.P-Q as a computation study unit: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -6809,7 +6809,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use A4.P-Q as a computation study unit: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Start from Ax=b, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use A4.P-Q as a computation study unit: systems, augmented matrices, row operations, Gaussian elimination, RREF, consistency, parameter systems, applications, Maple. Start from $Ax=b$, apply the chapter method (Write the augmented matrix, row-reduce systematically, then read consistency and parameters.), and avoid the common trap: Declaring no solution before checking the final row condition.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "Ax=b",
       sourceRefs: [
         {
@@ -9348,6 +9348,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9374,6 +9376,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9400,6 +9404,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9426,6 +9432,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9452,6 +9460,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "matrix-inverse-determinant",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9478,6 +9488,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9510,6 +9522,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9540,6 +9554,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9570,6 +9586,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9600,6 +9618,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9630,6 +9650,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9660,6 +9682,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9690,6 +9714,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9714,6 +9740,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9740,6 +9768,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9766,6 +9796,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9798,6 +9830,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9822,6 +9856,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9846,6 +9882,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq"],
       questionCount: 3,
       widgetKey: "active-recall",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9870,6 +9908,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9894,6 +9934,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9916,6 +9958,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

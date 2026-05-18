@@ -2,7 +2,7 @@
 
 import { CheckCircle2, Eye, Lightbulb, Send, XCircle } from "lucide-react";
 import * as React from "react";
-import { Math as InlineMath, MathBlock } from "@/components/math";
+import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import type {
   JsonObject,
@@ -145,7 +145,11 @@ export function QuestionRunner({
       </div>
 
       <div className="mt-4 space-y-3">
-        <p className="text-sm leading-6 text-foreground">{question.promptMarkdown}</p>
+        <MathText
+          as="div"
+          className="text-sm leading-6 text-foreground"
+          text={question.promptMarkdown}
+        />
         {question.promptLatex ? <MathBlock latex={question.promptLatex} /> : null}
         {renderAnswerInput(question, answer, setAnswer)}
       </div>
@@ -160,7 +164,7 @@ export function QuestionRunner({
               key={`${question.id}-hint-${index}`}
             >
               <Lightbulb className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-              <span>{hint}</span>
+              <MathText text={hint} />
             </div>
           ))}
         </div>
@@ -169,9 +173,11 @@ export function QuestionRunner({
       {solutionShown ? (
         <div className="mt-4 rounded-md border border-border bg-background px-3 py-3">
           <p className="text-sm font-medium">Solution</p>
-          <p className="mt-1 text-sm leading-6 text-muted-foreground">
-            {question.solutionMarkdown}
-          </p>
+          <MathText
+            as="div"
+            className="mt-1 text-sm leading-6 text-muted-foreground"
+            text={question.solutionMarkdown}
+          />
           {question.solutionLatex ? (
             <MathBlock className="mt-3" latex={question.solutionLatex} />
           ) : null}
@@ -243,7 +249,7 @@ function renderAnswerInput(
               {option.bodyLatex ? (
                 <InlineMath latex={option.bodyLatex} />
               ) : (
-                <span>{option.bodyMarkdown}</span>
+                <MathText text={option.bodyMarkdown} />
               )}
             </label>
           ))}
@@ -305,7 +311,7 @@ function renderAnswerInput(
             return (
               <label className="grid gap-2 text-sm" key={step.id}>
                 <span className="font-medium">
-                  Step {index + 1}: {step.promptMarkdown}
+                  Step {index + 1}: <MathText text={step.promptMarkdown} />
                 </span>
                 <textarea
                   aria-label={`Derivation step ${index + 1}`}
@@ -322,7 +328,7 @@ function renderAnswerInput(
                 />
                 {step.hintMarkdown ? (
                   <span className="text-xs text-muted-foreground">
-                    Hint after a miss: {step.hintMarkdown}
+                    Hint after a miss: <MathText text={step.hintMarkdown} />
                   </span>
                 ) : null}
               </label>

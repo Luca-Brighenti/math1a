@@ -287,6 +287,9 @@ export interface ContentQualityEntry {
   questionKinds: QuestionKind[];
   questionCount: number;
   widgetKey: string;
+  authoredOverlay?: boolean;
+  authoredReview?: string;
+  authoredQuestionCount?: number;
   nonMcqCount: number;
   requiredNonMcqCount: number;
   bossEligibleQuestionIds: UUID[];

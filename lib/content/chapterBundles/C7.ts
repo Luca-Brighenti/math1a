@@ -90,7 +90,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002603"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Translate the situation into mathematical objects before applying the rule. graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000262",
@@ -119,7 +119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002615"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Know the precise meaning and the conditions under which it applies. vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000263",
@@ -148,7 +148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002625"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. checklist for sketching curves from a Cartesian equation. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Translate the situation into mathematical objects before applying the rule. checklist for sketching curves from a Cartesian equation. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000264",
@@ -177,7 +177,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002635"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. oblique asymptotes and long-run linear behaviour. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Know the precise meaning and the conditions under which it applies. oblique asymptotes and long-run linear behaviour. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000265",
@@ -206,7 +206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002645"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch Cartesian curves from calculus data. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch Cartesian curves from calculus data. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000266",
@@ -235,7 +235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002655"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametric curve; parameter; parametrisation of conics. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Know the precise meaning and the conditions under which it applies. parametric curve; parameter; parametrisation of conics. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000267",
@@ -262,7 +262,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002663"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametrisation of conic sections. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Know the precise meaning and the conditions under which it applies. parametrisation of conic sections. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000268",
@@ -291,7 +291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002675"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus and parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Translate the situation into mathematical objects before applying the rule. calculus and parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000269",
@@ -321,7 +321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002685"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dy/dx and higher derivative relationships for parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dy/dx and higher derivative relationships for parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000270",
@@ -350,7 +350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002695"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. cycloid and curve of fastest descent context. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Translate the situation into mathematical objects before applying the rule. cycloid and curve of fastest descent context. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000271",
@@ -379,7 +379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002705"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000272",
@@ -408,7 +408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002715"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. polar coordinates; polar curve r=f(theta). Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Know the precise meaning and the conditions under which it applies. polar coordinates; polar curve r=f(theta). Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000273",
@@ -437,7 +437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002725"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. basic sketches of polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Translate the situation into mathematical objects before applying the rule. basic sketches of polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000274",
@@ -466,7 +466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002735"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. sketching polar curves using calculus. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Translate the situation into mathematical objects before applying the rule. sketching polar curves using calculus. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000275",
@@ -496,7 +496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002745"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Cartesian-polar conversion and calculus features for polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Cartesian-polar conversion and calculus features for polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000276",
@@ -525,7 +525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002755"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch basic polar curves; use calculus to analyze polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch basic polar curves; use calculus to analyze polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000277",
@@ -552,7 +552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002763"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple plotting for Cartesian, parametric, and polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.4 Maple notes and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Translate the situation into mathematical objects before applying the rule. Maple plotting for Cartesian, parametric, and polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.4 Maple notes and is included as an exam-ready study unit for C7. Curve Sketching."
     },
     {
       id: "00000003-0000-4000-8000-000000000278",
@@ -580,7 +580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002773"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.P Problems for Chapter 7 and is included as an exam-ready study unit for C7. Curve Sketching."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.P Problems for Chapter 7 and is included as an exam-ready study unit for C7. Curve Sketching."
     }
   ],
   lessonBlocks: [
@@ -595,7 +595,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.1-T Topic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Translate the situation into mathematical objects before applying the rule. graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -624,7 +624,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Know the precise meaning and the conditions under which it applies. vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -655,7 +655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.1-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. checklist for sketching curves from a Cartesian equation. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Translate the situation into mathematical objects before applying the rule. checklist for sketching curves from a Cartesian equation. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -686,7 +686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.1-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. oblique asymptotes and long-run linear behaviour. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Know the precise meaning and the conditions under which it applies. oblique asymptotes and long-run linear behaviour. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -717,7 +717,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch Cartesian curves from calculus data. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch Cartesian curves from calculus data. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.1 Cartesian curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -748,7 +748,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.2-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametric curve; parameter; parametrisation of conics. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Know the precise meaning and the conditions under which it applies. parametric curve; parameter; parametrisation of conics. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -779,7 +779,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.2-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametrisation of conic sections. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Know the precise meaning and the conditions under which it applies. parametrisation of conic sections. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -808,7 +808,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.2-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. calculus and parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Translate the situation into mathematical objects before applying the rule. calculus and parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -839,7 +839,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C7.2-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dy/dx and higher derivative relationships for parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dy/dx and higher derivative relationships for parametric curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -870,7 +870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.2-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. cycloid and curve of fastest descent context. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Translate the situation into mathematical objects before applying the rule. cycloid and curve of fastest descent context. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -901,7 +901,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.2 Parametric curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -932,7 +932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C7.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. polar coordinates; polar curve r=f(theta). Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Know the precise meaning and the conditions under which it applies. polar coordinates; polar curve r=f(theta). Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -963,7 +963,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.3-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. basic sketches of polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Translate the situation into mathematical objects before applying the rule. basic sketches of polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -994,7 +994,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.3-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. sketching polar curves using calculus. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Translate the situation into mathematical objects before applying the rule. sketching polar curves using calculus. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1025,7 +1025,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C7.3-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Cartesian-polar conversion and calculus features for polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Cartesian-polar conversion and calculus features for polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1056,7 +1056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch basic polar curves; use calculus to analyze polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch basic polar curves; use calculus to analyze polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.3 Polar curves and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1087,7 +1087,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C7.4-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple plotting for Cartesian, parametric, and polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.4 Maple notes and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Translate the situation into mathematical objects before applying the rule. Maple plotting for Cartesian, parametric, and polar curves. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.4 Maple notes and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1116,7 +1116,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C7.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.P Problems for Chapter 7 and is included as an exam-ready study unit for C7. Curve Sketching.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Core method: Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch. Formal anchor: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$. Common trap: Sketching from a graph shape without derivative evidence. Exam move: Build a sign/feature table before drawing the curve. This lesson is tied to C7.P Problems for Chapter 7 and is included as an exam-ready study unit for C7. Curve Sketching.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1149,7 +1149,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' topic material to handle: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes.",
       stepsMarkdown: [
         "Identify the item as a application task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1178,7 +1178,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features.",
       stepsMarkdown: [
         "Identify the item as a definition task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1207,7 +1207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: checklist for sketching curves from a Cartesian equation.",
       stepsMarkdown: [
         "Identify the item as a application task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1236,7 +1236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: oblique asymptotes and long-run linear behaviour.",
       stepsMarkdown: [
         "Identify the item as a definition task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1265,7 +1265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: sketch Cartesian curves from calculus data.",
       stepsMarkdown: [
         "Identify the item as a computation task from C7.1 Cartesian curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1294,7 +1294,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: parametric curve; parameter; parametrisation of conics.",
       stepsMarkdown: [
         "Identify the item as a definition task from C7.2 Parametric curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1323,7 +1323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: parametrisation of conic sections.",
       stepsMarkdown: [
         "Identify the item as a definition task from C7.2 Parametric curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1352,7 +1352,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: calculus and parametric curves.",
       stepsMarkdown: [
         "Identify the item as a application task from C7.2 Parametric curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1381,7 +1381,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: dy/dx and higher derivative relationships for parametric curves.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C7.2 Parametric curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1410,7 +1410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: cycloid and curve of fastest descent context.",
       stepsMarkdown: [
         "Identify the item as a application task from C7.2 Parametric curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1439,7 +1439,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids.",
       stepsMarkdown: [
         "Identify the item as a computation task from C7.2 Parametric curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1468,7 +1468,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: polar coordinates; polar curve r=f(theta).",
       stepsMarkdown: [
         "Identify the item as a definition task from C7.3 Polar curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1497,7 +1497,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: basic sketches of polar curves.",
       stepsMarkdown: [
         "Identify the item as a application task from C7.3 Polar curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1526,7 +1526,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: sketching polar curves using calculus.",
       stepsMarkdown: [
         "Identify the item as a application task from C7.3 Polar curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1555,7 +1555,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: Cartesian-polar conversion and calculus features for polar curves.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C7.3 Polar curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1584,7 +1584,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: sketch basic polar curves; use calculus to analyze polar curves.",
       stepsMarkdown: [
         "Identify the item as a computation task from C7.3 Polar curves.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1613,7 +1613,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple plotting for Cartesian, parametric, and polar curves.",
       stepsMarkdown: [
         "Identify the item as a application task from C7.4 Maple notes.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -1642,7 +1642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from C7.P Problems for Chapter 7.",
-        "Write the formal anchor first: \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}.",
+        "Write the formal anchor first: $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$.",
         "Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Build a sign/feature table before drawing the curve."
@@ -2143,7 +2143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -2177,7 +2177,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -2230,7 +2230,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: graph-sketching checklist, intercepts, symmetry, asymptotes, monotonicity, concavity, and oblique asymptotes. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -2264,7 +2264,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2298,7 +2298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -2351,7 +2351,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2385,7 +2385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2419,7 +2419,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-D as a definition study unit: vertical/horizontal/oblique asymptote; turning point; concavity-related sketch features. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2453,7 +2453,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -2487,7 +2487,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -2540,7 +2540,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -2574,7 +2574,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -2608,7 +2608,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a application study unit: checklist for sketching curves from a Cartesian equation. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -2642,7 +2642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2676,7 +2676,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,14)",
       sourceRefs: [
         {
@@ -2729,7 +2729,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -2763,7 +2763,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,4,14)",
       sourceRefs: [
         {
@@ -2797,7 +2797,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-T as a definition study unit: oblique asymptotes and long-run linear behaviour. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,5,14)",
       sourceRefs: [
         {
@@ -2831,7 +2831,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2865,7 +2865,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -2918,7 +2918,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2952,7 +2952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -2986,7 +2986,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.1-C as a computation study unit: sketch Cartesian curves from calculus data. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3020,7 +3020,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3054,7 +3054,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -3107,7 +3107,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3141,7 +3141,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3175,7 +3175,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-D as a definition study unit: parametric curve; parameter; parametrisation of conics. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3209,7 +3209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3243,7 +3243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -3296,7 +3296,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a definition study unit: parametrisation of conic sections. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -3330,7 +3330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3364,7 +3364,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -3417,7 +3417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3451,7 +3451,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3485,7 +3485,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-T as a application study unit: calculus and parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3519,7 +3519,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3553,7 +3553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -3606,7 +3606,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3652,7 +3652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3698,7 +3698,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-H as a theorem study unit: dy/dx and higher derivative relationships for parametric curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3732,7 +3732,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3766,7 +3766,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -3819,7 +3819,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3853,7 +3853,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3887,7 +3887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-A as a application study unit: cycloid and curve of fastest descent context. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -3921,7 +3921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3955,7 +3955,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4008,7 +4008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4042,7 +4042,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4076,7 +4076,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.2-C as a computation study unit: sketch parametric curves; derive tangent slopes; work with conic parametrisations and cycloids. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4110,7 +4110,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4144,7 +4144,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4197,7 +4197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4231,7 +4231,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4265,7 +4265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-D as a definition study unit: polar coordinates; polar curve r=f(theta). Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4299,7 +4299,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4333,7 +4333,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4386,7 +4386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4420,7 +4420,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4454,7 +4454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: basic sketches of polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4488,7 +4488,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4522,7 +4522,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4575,7 +4575,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4609,7 +4609,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4643,7 +4643,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-T as a application study unit: sketching polar curves using calculus. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -4677,7 +4677,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4711,7 +4711,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4764,7 +4764,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4810,7 +4810,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4856,7 +4856,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-H as a theorem study unit: Cartesian-polar conversion and calculus features for polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4890,7 +4890,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4924,7 +4924,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "16",
       sourceRefs: [
         {
@@ -4977,7 +4977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5011,7 +5011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5045,7 +5045,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.3-C as a computation study unit: sketch basic polar curves; use calculus to analyze polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5079,7 +5079,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -5113,7 +5113,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -5166,7 +5166,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.4-A as a application study unit: Maple plotting for Cartesian, parametric, and polar curves. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "model\\to result",
       sourceRefs: [
         {
@@ -5200,7 +5200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -5234,7 +5234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -5287,7 +5287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from \\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C7.P-Q as a computation study unit: Cartesian sketching, asymptotes, parametric curves, conics, cycloid, polar coordinates, polar calculus, Maple. Start from $\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}$, apply the chapter method (Combine domain, intercepts, asymptotes, derivative signs, and concavity into a coherent sketch.), and avoid the common trap: Sketching from a graph shape without derivative evidence.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -7268,6 +7268,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7298,6 +7300,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7330,6 +7334,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7356,6 +7362,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7388,6 +7396,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7420,6 +7430,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "parameter-gaussian-trainer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7444,6 +7456,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7474,6 +7488,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7506,6 +7522,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7536,6 +7554,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7568,6 +7588,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7600,6 +7622,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7632,6 +7656,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7664,6 +7690,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7696,6 +7724,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7726,6 +7756,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -7750,6 +7782,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -7772,6 +7806,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

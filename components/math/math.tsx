@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { BlockMath, InlineMath } from "react-katex";
 import { cn } from "@/lib/utils";
 import { MathErrorBoundary } from "./math-error-boundary";
 
@@ -11,61 +12,16 @@ interface SharedMathProps {
   latex: string;
 }
 
-interface ReactKatexProps {
-  math: string;
-  renderError?: (error: Error) => React.ReactNode;
-}
-
-interface ReactKatexComponents {
-  BlockMath: React.ComponentType<ReactKatexProps>;
-  InlineMath: React.ComponentType<ReactKatexProps>;
-}
-
-let cachedReactKatex: ReactKatexComponents | null = null;
-let reactKatexPromise: Promise<ReactKatexComponents> | null = null;
-
-function loadReactKatex() {
-  reactKatexPromise ??= import("react-katex").then((module) => ({
-    BlockMath: module.BlockMath as React.ComponentType<ReactKatexProps>,
-    InlineMath: module.InlineMath as React.ComponentType<ReactKatexProps>
-  }));
-
-  return reactKatexPromise;
-}
-
-function useReactKatex() {
-  const [components, setComponents] = React.useState<ReactKatexComponents | null>(
-    cachedReactKatex
-  );
-
-  React.useEffect(() => {
-    let active = true;
-
-    void loadReactKatex().then((loaded) => {
-      cachedReactKatex = loaded;
-      if (active) {
-        setComponents(loaded);
-      }
-    });
-
-    return () => {
-      active = false;
-    };
-  }, []);
-
-  return components;
-}
-
 function MathFallback({ className, latex }: { className?: string; latex: string }) {
   return (
-    <code
+    <span
       className={cn(
-        "rounded border border-red-300 bg-red-50 px-1.5 py-1 font-mono text-sm text-red-800",
+        "rounded border border-red-300 bg-red-50 px-1.5 py-1 text-sm text-red-800",
         className
       )}
     >
       {latex}
-    </code>
+    </span>
   );
 }
 
@@ -75,9 +31,12 @@ export function Math({
   fallbackText,
   latex
 }: SharedMathProps) {
-  const reactKatex = useReactKatex();
-  const fallback = <MathFallback className={className} latex={fallbackText ?? latex} />;
-  const InlineMath = reactKatex?.InlineMath;
+  const fallback = (
+    <MathFallback
+      className={className}
+      latex={fallbackText ?? "Math expression could not render."}
+    />
+  );
 
   return (
     <MathErrorBoundary fallback={fallback}>
@@ -86,11 +45,7 @@ export function Math({
         className={cn("inline-block align-middle", className)}
         role="math"
       >
-        {InlineMath ? (
-          <InlineMath math={latex} renderError={() => fallback} />
-        ) : (
-          fallback
-        )}
+        <InlineMath math={latex} renderError={() => fallback} />
       </span>
     </MathErrorBoundary>
   );
@@ -102,9 +57,12 @@ export function MathBlock({
   fallbackText,
   latex
 }: SharedMathProps) {
-  const reactKatex = useReactKatex();
-  const fallback = <MathFallback className={className} latex={fallbackText ?? latex} />;
-  const BlockMath = reactKatex?.BlockMath;
+  const fallback = (
+    <MathFallback
+      className={className}
+      latex={fallbackText ?? "Math expression could not render."}
+    />
+  );
 
   return (
     <MathErrorBoundary fallback={fallback}>
@@ -116,7 +74,7 @@ export function MathBlock({
         )}
         role="math"
       >
-        {BlockMath ? <BlockMath math={latex} renderError={() => fallback} /> : fallback}
+        <BlockMath math={latex} renderError={() => fallback} />
       </div>
     </MathErrorBoundary>
   );

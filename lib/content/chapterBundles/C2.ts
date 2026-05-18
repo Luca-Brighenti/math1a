@@ -95,7 +95,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001725"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. limit as x tends to infinity; large-x behaviour. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Know the precise meaning and the conditions under which it applies. limit as x tends to infinity; large-x behaviour. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000174",
@@ -124,7 +124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001735"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic rules for limits at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic rules for limits at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000175",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001745"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. the pinching theorem at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. the pinching theorem at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000176",
@@ -183,7 +183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001755"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)/g(x), especially rational-function growth comparisons. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)/g(x), especially rational-function growth comparisons. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000177",
@@ -213,7 +213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001765"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000178",
@@ -243,7 +243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001775"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. indeterminate forms and how to transform them before evaluation. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Know the precise meaning and the conditions under which it applies. indeterminate forms and how to transform them before evaluation. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000179",
@@ -272,7 +272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001785"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic limit rules; pinching theorem; indeterminate-form handling. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic limit rules; pinching theorem; indeterminate-form handling. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000180",
@@ -301,7 +301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001795"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000181",
@@ -331,7 +331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001805"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Know the precise meaning and the conditions under which it applies. definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000182",
@@ -360,7 +360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001815"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret epsilon/M bands geometrically. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret epsilon/M bands geometrically. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000183",
@@ -387,7 +387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001823"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits."
+        "Track the logical structure: assumption, transformation, and conclusion. proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000184",
@@ -417,7 +417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001835"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct epsilon/M proofs for rational and reciprocal functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct epsilon/M proofs for rational and reciprocal functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000185",
@@ -443,7 +443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001842"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. MATH1141-only proofs of limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits."
+        "Track the logical structure: assumption, transformation, and conclusion. MATH1141-only proofs of limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000186",
@@ -471,7 +471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001853"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000187",
@@ -500,7 +500,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001865"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand limit; right-hand limit; two-sided limit; continuity via limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Know the precise meaning and the conditions under which it applies. left-hand limit; right-hand limit; two-sided limit; continuity via limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000188",
@@ -529,7 +529,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001875"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand, right-hand and two-sided limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Know the precise meaning and the conditions under which it applies. left-hand, right-hand and two-sided limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000189",
@@ -558,7 +558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001885"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. limits and continuous functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. limits and continuous functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000190",
@@ -587,7 +587,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001895"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. rules for limits at a point. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. rules for limits at a point. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000191",
@@ -616,7 +616,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001905"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000192",
@@ -645,7 +645,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001915"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000193",
@@ -672,7 +672,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001923"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple limit syntax and graph-supported limit exploration. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.6 Maple notes and is included as an exam-ready study unit for C2. Limits."
+        "Translate the situation into mathematical objects before applying the rule. Maple limit syntax and graph-supported limit exploration. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.6 Maple notes and is included as an exam-ready study unit for C2. Limits."
     },
     {
       id: "00000003-0000-4000-8000-000000000194",
@@ -700,7 +700,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001933"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.P Problems for Chapter 2 and is included as an exam-ready study unit for C2. Limits."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.P Problems for Chapter 2 and is included as an exam-ready study unit for C2. Limits."
     }
   ],
   lessonBlocks: [
@@ -715,7 +715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. limit as x tends to infinity; large-x behaviour. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Know the precise meaning and the conditions under which it applies. limit as x tends to infinity; large-x behaviour. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -746,7 +746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.1-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic rules for limits at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic rules for limits at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -777,7 +777,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.1-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. the pinching theorem at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. the pinching theorem at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -808,7 +808,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.1-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)/g(x), especially rational-function growth comparisons. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)/g(x), especially rational-function growth comparisons. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -839,7 +839,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.1-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -870,7 +870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.1-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. indeterminate forms and how to transform them before evaluation. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Know the precise meaning and the conditions under which it applies. indeterminate forms and how to transform them before evaluation. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -901,7 +901,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.1-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic limit rules; pinching theorem; indeterminate-form handling. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic limit rules; pinching theorem; indeterminate-form handling. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -932,7 +932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -963,7 +963,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.2-D Definition",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Know the precise meaning and the conditions under which it applies. definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -994,7 +994,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret epsilon/M bands geometrically. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret epsilon/M bands geometrically. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1025,7 +1025,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "C2.3-P Proof topic",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits.",
+        "Track the logical structure: assumption, transformation, and conclusion. proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "\\therefore Q",
       sourceRefs: [
         {
@@ -1054,7 +1054,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct epsilon/M proofs for rational and reciprocal functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct epsilon/M proofs for rational and reciprocal functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1085,7 +1085,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "proof",
       title: "C2.4-P Proof topic",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. MATH1141-only proofs of limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits.",
+        "Track the logical structure: assumption, transformation, and conclusion. MATH1141-only proofs of limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "\\therefore Q",
       sourceRefs: [
         {
@@ -1113,7 +1113,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.4-H Theorems",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1142,7 +1142,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.5-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand limit; right-hand limit; two-sided limit; continuity via limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
+        "Know the precise meaning and the conditions under which it applies. left-hand limit; right-hand limit; two-sided limit; continuity via limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1173,7 +1173,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C2.5-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand, right-hand and two-sided limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
+        "Know the precise meaning and the conditions under which it applies. left-hand, right-hand and two-sided limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1204,7 +1204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.5-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. limits and continuous functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. limits and continuous functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1235,7 +1235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.5-T Subtopic",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. rules for limits at a point. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. rules for limits at a point. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1266,7 +1266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C2.5-H Theorems/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1297,7 +1297,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1328,7 +1328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C2.6-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple limit syntax and graph-supported limit exploration. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.6 Maple notes and is included as an exam-ready study unit for C2. Limits.",
+        "Translate the situation into mathematical objects before applying the rule. Maple limit syntax and graph-supported limit exploration. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.6 Maple notes and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1357,7 +1357,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C2.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: \\lim_{x\\to a}f(x)=L. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.P Problems for Chapter 2 and is included as an exam-ready study unit for C2. Limits.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.P Problems for Chapter 2 and is included as an exam-ready study unit for C2. Limits.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1390,7 +1390,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: limit as x tends to infinity; large-x behaviour.",
       stepsMarkdown: [
         "Identify the item as a definition task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1419,7 +1419,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: basic rules for limits at infinity.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1448,7 +1448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: the pinching theorem at infinity.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1477,7 +1477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: limits of the form f(x)/g(x), especially rational-function growth comparisons.",
       stepsMarkdown: [
         "Identify the item as a computation task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1506,7 +1506,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods.",
       stepsMarkdown: [
         "Identify the item as a computation task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1535,7 +1535,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: indeterminate forms and how to transform them before evaluation.",
       stepsMarkdown: [
         "Identify the item as a definition task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1564,7 +1564,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: basic limit rules; pinching theorem; indeterminate-form handling.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1593,7 +1593,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms.",
       stepsMarkdown: [
         "Identify the item as a computation task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1622,7 +1622,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definition material to handle: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers.",
       stepsMarkdown: [
         "Identify the item as a definition task from C2.2 Definition of limit at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1651,7 +1651,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: interpret epsilon/M bands geometrically.",
       stepsMarkdown: [
         "Identify the item as a computation task from C2.2 Definition of limit at infinity.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1680,7 +1680,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' proof topic material to handle: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon.",
       stepsMarkdown: [
         "Identify the item as a proof task from C2.3 Proving limits from the definition.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1709,7 +1709,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: construct epsilon/M proofs for rational and reciprocal functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C2.3 Proving limits from the definition.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1738,7 +1738,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' proof topic material to handle: MATH1141-only proofs of limit laws.",
       stepsMarkdown: [
         "Identify the item as a proof task from C2.4 Proofs of basic limit results.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1767,7 +1767,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorems material to handle: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C2.4 Proofs of basic limit results.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1796,7 +1796,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: left-hand limit; right-hand limit; two-sided limit; continuity via limits.",
       stepsMarkdown: [
         "Identify the item as a definition task from C2.5 Limits at a point.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1825,7 +1825,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: left-hand, right-hand and two-sided limits.",
       stepsMarkdown: [
         "Identify the item as a definition task from C2.5 Limits at a point.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1854,7 +1854,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: limits and continuous functions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C2.5 Limits at a point.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1883,7 +1883,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: rules for limits at a point.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C2.5 Limits at a point.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1912,7 +1912,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorems/proposition family material to handle: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C2.5 Limits at a point.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1941,7 +1941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity.",
       stepsMarkdown: [
         "Identify the item as a computation task from C2.5 Limits at a point.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1970,7 +1970,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple limit syntax and graph-supported limit exploration.",
       stepsMarkdown: [
         "Identify the item as a application task from C2.6 Maple notes.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -1999,7 +1999,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from C2.P Problems for Chapter 2.",
-        "Write the formal anchor first: \\lim_{x\\to a}f(x)=L.",
+        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
         "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
@@ -2601,7 +2601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2635,7 +2635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -2688,7 +2688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2722,7 +2722,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2756,7 +2756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2790,7 +2790,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2824,7 +2824,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -2877,7 +2877,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -2923,7 +2923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -2969,7 +2969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3003,7 +3003,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3037,7 +3037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -3090,7 +3090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3124,7 +3124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3158,7 +3158,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3192,7 +3192,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3229,7 +3229,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3282,7 +3282,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3319,7 +3319,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3356,7 +3356,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
       sourceRefs: [
         {
@@ -3390,7 +3390,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3424,7 +3424,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -3477,7 +3477,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3523,7 +3523,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3569,7 +3569,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -3603,7 +3603,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3637,7 +3637,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -3690,7 +3690,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3724,7 +3724,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3758,7 +3758,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3792,7 +3792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3826,7 +3826,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -3879,7 +3879,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -3925,7 +3925,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -3971,7 +3971,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -4005,7 +4005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4039,7 +4039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -4092,7 +4092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4126,7 +4126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4160,7 +4160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4194,7 +4194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4228,7 +4228,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -4281,7 +4281,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4327,7 +4327,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4373,7 +4373,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -4407,7 +4407,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4441,7 +4441,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -4494,7 +4494,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4540,7 +4540,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4586,7 +4586,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4620,7 +4620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4654,7 +4654,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -4707,7 +4707,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4741,7 +4741,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4775,7 +4775,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -4828,7 +4828,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4874,7 +4874,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4920,7 +4920,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -4954,7 +4954,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.4-P as a proof study unit: MATH1141-only proofs of limit laws. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.4-P as a proof study unit: MATH1141-only proofs of limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -4988,7 +4988,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.4-P as a proof study unit: MATH1141-only proofs of limit laws. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.4-P as a proof study unit: MATH1141-only proofs of limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "13",
       sourceRefs: [
         {
@@ -5022,7 +5022,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5056,7 +5056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -5109,7 +5109,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5143,7 +5143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5177,7 +5177,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -5230,7 +5230,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5264,7 +5264,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5298,7 +5298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5332,7 +5332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5366,7 +5366,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -5419,7 +5419,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5453,7 +5453,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5487,7 +5487,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5521,7 +5521,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5555,7 +5555,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -5608,7 +5608,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5642,7 +5642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5676,7 +5676,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5710,7 +5710,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5744,7 +5744,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -5797,7 +5797,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5843,7 +5843,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5889,7 +5889,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5923,7 +5923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -5957,7 +5957,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -6010,7 +6010,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6056,7 +6056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6102,7 +6102,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6136,7 +6136,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6170,7 +6170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "11",
       sourceRefs: [
         {
@@ -6223,7 +6223,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6257,7 +6257,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6291,7 +6291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6325,7 +6325,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6359,7 +6359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -6412,7 +6412,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6446,7 +6446,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -6480,7 +6480,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "12",
       sourceRefs: [
         {
@@ -6533,7 +6533,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from \\lim_{x\\to a}f(x)=L, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "L",
       sourceRefs: [
         {
@@ -8816,6 +8816,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8848,6 +8850,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8878,6 +8882,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8904,6 +8910,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8936,6 +8944,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8966,6 +8976,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -8998,6 +9010,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9028,6 +9042,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9060,6 +9076,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9090,6 +9108,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9112,6 +9132,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9142,6 +9164,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9163,6 +9187,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -9184,6 +9210,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9214,6 +9242,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9246,6 +9276,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9278,6 +9310,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9310,6 +9344,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9340,6 +9376,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9370,6 +9408,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -9394,6 +9434,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9416,6 +9458,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

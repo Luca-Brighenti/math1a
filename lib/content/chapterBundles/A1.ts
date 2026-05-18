@@ -106,7 +106,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000035"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. scalar versus vector quantities; magnitude and direction; geometric vector notation. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A scalar quantity is described by size only, such as mass, temperature, or distance. A vector quantity needs both size and direction, such as displacement, velocity, force, or an electric field. In MATH1A the notation $\\mathbf{a}$ represents the vector and $\\|\\mathbf{a}\\|$ represents its magnitude.\n\nThe exam habit is to separate the object from its size: $\\mathbf{a}$ is not the same thing as $\\|\\mathbf{a}\\|$. A displacement of 5 metres east and a displacement of 5 metres north have the same magnitude but are different vectors."
     },
     {
       id: "00000003-0000-4000-8000-000000000005",
@@ -136,7 +136,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000045"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The first model of a vector in the notes is geometric: a directed line segment with length and direction. It is a free vector, so moving the arrow without rotating or stretching it does not change the vector. Two geometric vectors are equal exactly when they have the same magnitude and direction.\n\nThis viewpoint is the bridge to proofs. If $\\overrightarrow{AB}=\\overrightarrow{CD}$, then the arrows are parallel, have the same length, and point in the same direction."
     },
     {
       id: "00000003-0000-4000-8000-000000000006",
@@ -166,7 +166,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000055"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. two-dimensional vector quantities, bearings, component resolution, and displacement applications. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "Two-dimensional vector problems often start from a distance and a bearing. With $\\mathbf{i}$ east and $\\mathbf{j}$ north, a distance $d$ on bearing $\\theta$ has components\n\n$$d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})$$\n\nbecause bearings are measured clockwise from north. If the angle is measured from the positive east axis instead, swap the sine/cosine convention to the standard Cartesian form."
     },
     {
       id: "00000003-0000-4000-8000-000000000007",
@@ -195,7 +195,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000065"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The zero vector $\\mathbf{0}$ has magnitude 0 and no preferred direction. Vector addition is the head-to-tail rule, and the parallelogram rule is the same addition drawn with a common tail. The negative vector $-\\mathbf{a}$ has the same magnitude as $\\mathbf{a}$ but the opposite direction. Subtraction means adding the negative:\n\n$$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$$\n\nScalar multiplication changes length by $|\\lambda|$ and reverses direction when $\\lambda<0$."
     },
     {
       id: "00000003-0000-4000-8000-000000000008",
@@ -224,7 +224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000075"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The worked examples in this section train a repeatable proof pattern: name the relevant points, rewrite arrows using head-to-tail addition, and compare scalar multiples when proving parallelism or segment ratios. The essential identity is\n\n$$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$$\n\nFor medians and fixed-ratio division, introduce midpoint or ratio points with vector equations rather than relying on a diagram."
     },
     {
       id: "00000003-0000-4000-8000-000000000009",
@@ -253,7 +253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000085"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A coordinate vector records a vector by its components. In $\\mathbb{R}^n$, write $\\mathbf{u}=(u_1,u_2,\\ldots,u_n)$, usually as a column when doing linear algebra. Algebraic operations happen component by component:\n\n$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)$$\n\nand\n\n$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$"
     },
     {
       id: "00000003-0000-4000-8000-000000000010",
@@ -283,7 +283,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000095"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vectors in R^2 and agreement between coordinate vectors and geometric vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "In $\\mathbb{R}^2$, coordinate vectors and geometric vectors describe the same operations in different languages. Adding components matches the head-to-tail geometric rule, and scalar multiplication matches stretching or reversing the arrow.\n\nIf $\\mathbf{u}=(a,b)$ and $\\mathbf{v}=(\\alpha,\\beta)$, then\n\n$$\\mathbf{u}+\\mathbf{v}=(a+\\alpha,b+\\beta).$$"
     },
     {
       id: "00000003-0000-4000-8000-000000000011",
@@ -313,7 +313,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000105"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vectors in R^n, including higher-dimensional coordinates and component notation. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "$\\mathbb{R}^n$ is the set of ordered $n$-tuples of real numbers:\n\n$$\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}.$$\n\nFor $n>3$ the vector may not have a physical picture, but all component operations still work. The dimension is part of the object: $(1,2,3)$ is in $\\mathbb{R}^3$, not $\\mathbb{R}^2$ or $\\mathbb{R}^4$."
     },
     {
       id: "00000003-0000-4000-8000-000000000012",
@@ -342,7 +342,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000115"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The zero vector in $\\mathbb{R}^n$ is $\\mathbf{0}=(0,\\ldots,0)$. Vector equality is component equality:\n\n$$\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i.$$\n\nAddition, subtraction, and scalar multiplication are defined componentwise. This is why vector equations in $\\mathbb{R}^n$ often become several simultaneous scalar equations."
     },
     {
       id: "00000003-0000-4000-8000-000000000013",
@@ -370,7 +370,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000123"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The usual addition and scalar multiplication laws hold in $\\mathbb{R}^n$ because each component is a real number. Examples include commutativity, associativity, distributivity, and compatibility with scalar products:\n\n$$\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}.$$\n\nA proof normally says: compare the $i$th components on both sides."
     },
     {
       id: "00000003-0000-4000-8000-000000000014",
@@ -399,7 +399,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000135"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The worked examples in this section are about fluency: identify dimensions, line up matching components, and simplify one component at a time. Keep columns or ordered tuples aligned so the first component of one vector is never accidentally combined with the second component of another."
     },
     {
       id: "00000003-0000-4000-8000-000000000015",
@@ -428,7 +428,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000145"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "Analytic geometry represents points by coordinates and uses vectors to describe displacement between points. If point $P$ has position vector $\\mathbf{p}$ and point $Q$ has position vector $\\mathbf{q}$, then\n\n$$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$$\n\nThe order matters: $\\overrightarrow{PQ}$ starts at $P$ and ends at $Q$."
     },
     {
       id: "00000003-0000-4000-8000-000000000016",
@@ -458,7 +458,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000155"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. two-dimensional analytic geometry with coordinates and displacement vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "In two dimensions, analytic geometry replaces ruler-and-compass reasoning with coordinate arithmetic. For $A=(x_A,y_A)$ and $B=(x_B,y_B)$,\n\n$$\\overrightarrow{AB}=(x_B-x_A,y_B-y_A).$$\n\nThis gives the direction and displacement of a segment and is the starting point for midpoint, parallelism, and line questions."
     },
     {
       id: "00000003-0000-4000-8000-000000000017",
@@ -488,7 +488,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000165"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. three-dimensional analytic geometry with position vectors and coordinate displacement. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "In three dimensions, a point $P=(x,y,z)$ has position vector $\\mathbf{p}=(x,y,z)$ from the origin. Displacement is still endpoint minus start point, but it now has three components. This is the setup for 3D lines and planes later in the chapter."
     },
     {
       id: "00000003-0000-4000-8000-000000000018",
@@ -518,7 +518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000175"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "In $\\mathbb{R}^n$, the standard basis vectors $\\mathbf{e}_1,\\ldots,\\mathbf{e}_n$ have one component equal to 1 and the rest 0. Any vector can be written as $x_1\\mathbf{e}_1+\\cdots+x_n\\mathbf{e}_n$. The length formula is\n\n$$\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}$$\n\nand the distance between points $P$ and $Q$ is $\\|\\mathbf{q}-\\mathbf{p}\\|$."
     },
     {
       id: "00000003-0000-4000-8000-000000000019",
@@ -547,7 +547,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000185"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "Two non-zero vectors are parallel when one is a scalar multiple of the other:\n\n$$\\mathbf{u}=\\lambda\\mathbf{v}$$\n\nfor some non-zero scalar $\\lambda$. The norm $\\|\\mathbf{u}\\|$ is the vector's length, and distance is the norm of a displacement vector. Standard basis vectors let you write components as a linear combination of coordinate directions."
     },
     {
       id: "00000003-0000-4000-8000-000000000020",
@@ -576,7 +576,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000195"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The computation pattern is: form the displacement vector, then apply the relevant test. For distance, use\n\n$$d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}.$$\n\nFor parallelism, compare scalar multiples. For standard basis expansion, attach each component to the matching basis vector."
     },
     {
       id: "00000003-0000-4000-8000-000000000021",
@@ -606,7 +606,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000205"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A line through the origin in direction $\\mathbf{d}\\ne\\mathbf{0}$ is the set of all scalar multiples of $\\mathbf{d}$. A translated line uses a point $\\mathbf{a}$ on the line:\n\n$$\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}.$$\n\nHere $\\mathbf{d}$ is a direction vector, not a normal vector."
     },
     {
       id: "00000003-0000-4000-8000-000000000022",
@@ -636,7 +636,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000215"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines in R^2, including parametric vector form and Cartesian form conversion. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "In $\\mathbb{R}^2$, the parametric vector form\n\n$$(x,y)=\\mathbf{a}+t(d_1,d_2)$$\n\ncan often be converted to a Cartesian equation by eliminating $t$. If $d_1\\ne0$ and $d_2\\ne0$, solve $t$ from each component and equate. If a direction component is zero, the line may be vertical or horizontal."
     },
     {
       id: "00000003-0000-4000-8000-000000000023",
@@ -666,7 +666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000225"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A 3D line still has the form $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$. When all direction components are non-zero, it may be written in symmetric form:\n\n$$\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}.$$\n\nIf a component of $\\mathbf{d}$ is zero, keep the corresponding coordinate equation separate instead of dividing by zero."
     },
     {
       id: "00000003-0000-4000-8000-000000000024",
@@ -696,7 +696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000235"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines through two given points in R^n, using point-difference direction vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The line through distinct points $P$ and $Q$ uses one point and the displacement between them as direction:\n\n$$\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p}),\\quad t\\in\\mathbb{R}.$$\n\nThis works in $\\mathbb{R}^2$, $\\mathbb{R}^3$, and $\\mathbb{R}^n$."
     },
     {
       id: "00000003-0000-4000-8000-000000000025",
@@ -725,7 +725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000245"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "For a non-zero vector $\\mathbf{d}$,\n\n$$\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}$$\n\nis the line through the origin in direction $\\mathbf{d}$. A general line is a translate of that span: $\\mathbf{a}+\\operatorname{span}\\{\\mathbf{d}\\}$."
     },
     {
       id: "00000003-0000-4000-8000-000000000026",
@@ -754,7 +754,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000255"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "Line examples usually ask you to draw, convert, build from two points, test parallelism, or test intersection. For two parametric lines, set them equal with different parameters:\n\n$$\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2.$$\n\nThen solve the resulting scalar equations. Same direction up to a scalar means parallel; a common solution means intersection."
     },
     {
       id: "00000003-0000-4000-8000-000000000027",
@@ -783,7 +783,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000265"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A plane is built from two non-zero, non-parallel direction vectors. Through the origin it is all combinations $s\\mathbf{u}+t\\mathbf{v}$. Through a point $\\mathbf{a}$ it is\n\n$$\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v},\\quad s,t\\in\\mathbb{R}.$$\n\nThe two spanning vectors must not be parallel, otherwise the set is only a line."
     },
     {
       id: "00000003-0000-4000-8000-000000000028",
@@ -813,7 +813,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000275"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear combination and span as the language for constructing planes. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A linear combination of $\\mathbf{u}$ and $\\mathbf{v}$ is any vector $s\\mathbf{u}+t\\mathbf{v}$. Their span is the set of all such combinations:\n\n$$\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}.$$\n\nSpan language is how the notes construct planes before introducing normal vectors."
     },
     {
       id: "00000003-0000-4000-8000-000000000029",
@@ -842,7 +842,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000285"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametric vector form of a plane. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The parametric vector form of a plane in $\\mathbb{R}^3$ is\n\n$$(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}.$$\n\nThe point $\\mathbf{a}$ anchors the plane. The vectors $\\mathbf{u}$ and $\\mathbf{v}$ give two independent directions within it. Parameters $s$ and $t$ move around the plane."
     },
     {
       id: "00000003-0000-4000-8000-000000000030",
@@ -871,7 +871,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000295"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. Cartesian form of a plane in R^3. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A Cartesian plane in $\\mathbb{R}^3$ has the form\n\n$$ax+by+cz=d.$$\n\nThe vector $(a,b,c)$ is normal to the plane, which means it is perpendicular to every direction vector in the plane. In A1, you often find this form by eliminating parameters from a parametric equation."
     },
     {
       id: "00000003-0000-4000-8000-000000000031",
@@ -900,7 +900,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000305"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "A linear combination has the form $s\\mathbf{u}+t\\mathbf{v}$. The span of two vectors is the set of all such combinations. If the two vectors are non-zero and non-parallel, their span is a plane through the origin; adding a fixed point translates that plane."
     },
     {
       id: "00000003-0000-4000-8000-000000000032",
@@ -928,7 +928,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000313"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "In $\\mathbb{R}^3$, the span of two non-zero non-parallel vectors is a plane through the origin. Non-parallel means the two vectors provide genuinely different directions, so $s\\mathbf{u}+t\\mathbf{v}$ sweeps out a two-dimensional surface rather than a line."
     },
     {
       id: "00000003-0000-4000-8000-000000000033",
@@ -957,7 +957,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000325"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "Plane examples ask you to express vectors as linear combinations, test membership in a span, build parametric planes, and convert to Cartesian equations. The exam workflow is: identify the point, identify two independent directions, write $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$, then eliminate parameters only if a Cartesian form is requested."
     },
     {
       id: "00000003-0000-4000-8000-000000000034",
@@ -985,7 +985,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000333"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple vector syntax for creating vectors, vector operations, lines, and planes. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.6 Vectors and Maple and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "The notes use Maple to support vector calculations. In this local app, Maple-style practice means translating the mathematical operation into a structured command and checking the result against the rendered mathematics. For example, create vectors, add them, multiply by scalars, and use line or plane data as point-plus-direction objects.\n\nThe mathematics remains the same: compute $\\mathbf{u}+\\mathbf{v}$ componentwise, and use software only to reduce arithmetic errors."
     },
     {
       id: "00000003-0000-4000-8000-000000000035",
@@ -1013,7 +1013,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000343"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. use Maple-style commands to calculate vector arithmetic and geometry outputs. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.6 Vectors and Maple and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "Maple-assisted examples in A1 are best read as calculation checks for vector arithmetic, line equations, and plane equations. You still need to identify the mathematical object first: a line uses $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$ and a plane uses $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$."
     },
     {
       id: "00000003-0000-4000-8000-000000000036",
@@ -1041,7 +1041,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000353"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.P Problems for Chapter 1 and is included as an exam-ready study unit for A1. Introduction to Vectors."
+        "Chapter 1 practice mixes vector arithmetic, geometric proofs, $\\mathbb{R}^n$ operations, line equations, plane equations, and Maple-assisted checks. Treat each problem by first naming its type. Arithmetic problems need component alignment; proof problems need vector identities; line problems need one point and one direction; plane problems need one point and two independent directions.\n\nA strong A1 solution shows setup, not just a final vector."
     }
   ],
   lessonBlocks: [
@@ -1054,10 +1054,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000004",
       inventoryCode: "A1.1-T",
       kind: "definition",
-      title: "A1.1-T Topic",
+      title: "A1.1 Scalar and Vector Quantities",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. scalar versus vector quantities; magnitude and direction; geometric vector notation. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A scalar quantity is described by size only, such as mass, temperature, or distance. A vector quantity needs both size and direction, such as displacement, velocity, force, or an electric field. In MATH1A the notation $\\mathbf{a}$ represents the vector and $\\|\\mathbf{a}\\|$ represents its magnitude.\n\nThe exam habit is to separate the object from its size: $\\mathbf{a}$ is not the same thing as $\\|\\mathbf{a}\\|$. A displacement of 5 metres east and a displacement of 5 metres north have the same magnitude but are different vectors.",
+      bodyLatex: "\\|\\mathbf{a}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1085,10 +1085,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000005",
       inventoryCode: "A1.1-T",
       kind: "definition",
-      title: "A1.1-T Subtopic",
+      title: "A1.1 Geometric Vectors",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The first model of a vector in the notes is geometric: a directed line segment with length and direction. It is a free vector, so moving the arrow without rotating or stretching it does not change the vector. Two geometric vectors are equal exactly when they have the same magnitude and direction.\n\nThis viewpoint is the bridge to proofs. If $\\overrightarrow{AB}=\\overrightarrow{CD}$, then the arrows are parallel, have the same length, and point in the same direction.",
+      bodyLatex: "\\overrightarrow{AB}=\\overrightarrow{CD}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1116,10 +1116,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000006",
       inventoryCode: "A1.1-T",
       kind: "application",
-      title: "A1.1-T Subtopic",
+      title: "A1.1 Two-Dimensional Displacement and Bearings",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. two-dimensional vector quantities, bearings, component resolution, and displacement applications. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "model\\to result",
+        "Two-dimensional vector problems often start from a distance and a bearing. With $\\mathbf{i}$ east and $\\mathbf{j}$ north, a distance $d$ on bearing $\\theta$ has components\n\n$$d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})$$\n\nbecause bearings are measured clockwise from north. If the angle is measured from the positive east axis instead, swap the sine/cosine convention to the standard Cartesian form.",
+      bodyLatex: "d(\\sin\\theta\\,\\mathbf{i}+\\cos\\theta\\,\\mathbf{j})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1147,10 +1147,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000007",
       inventoryCode: "A1.1-D",
       kind: "definition",
-      title: "A1.1-D Definitions",
+      title: "A1.1 Basic Vector Operations",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The zero vector $\\mathbf{0}$ has magnitude 0 and no preferred direction. Vector addition is the head-to-tail rule, and the parallelogram rule is the same addition drawn with a common tail. The negative vector $-\\mathbf{a}$ has the same magnitude as $\\mathbf{a}$ but the opposite direction. Subtraction means adding the negative:\n\n$$\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})$$\n\nScalar multiplication changes length by $|\\lambda|$ and reverses direction when $\\lambda<0$.",
+      bodyLatex: "\\mathbf{a}-\\mathbf{b}=\\mathbf{a}+(-\\mathbf{b})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1178,10 +1178,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000008",
       inventoryCode: "A1.1-C",
       kind: "computation",
-      title: "A1.1-C Worked examples",
+      title: "A1.1 Geometric Vector Proof Patterns",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.1 Vector quantities and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "answer",
+        "The worked examples in this section train a repeatable proof pattern: name the relevant points, rewrite arrows using head-to-tail addition, and compare scalar multiples when proving parallelism or segment ratios. The essential identity is\n\n$$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$$\n\nFor medians and fixed-ratio division, introduce midpoint or ratio points with vector equations rather than relying on a diagram.",
+      bodyLatex: "\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1209,10 +1209,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000009",
       inventoryCode: "A1.2-T",
       kind: "definition",
-      title: "A1.2-T Topic",
+      title: "A1.2 Coordinate Vectors in $\\mathbb{R}^2$ and $\\mathbb{R}^n$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A coordinate vector records a vector by its components. In $\\mathbb{R}^n$, write $\\mathbf{u}=(u_1,u_2,\\ldots,u_n)$, usually as a column when doing linear algebra. Algebraic operations happen component by component:\n\n$$\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)$$\n\nand\n\n$$\\lambda\\mathbf{u}=(\\lambda u_1,\\ldots,\\lambda u_n).$$",
+      bodyLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1240,10 +1240,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000010",
       inventoryCode: "A1.2-T",
       kind: "definition",
-      title: "A1.2-T Subtopic",
+      title: "A1.2 Agreement Between Geometry and Coordinates",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vectors in R^2 and agreement between coordinate vectors and geometric vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "In $\\mathbb{R}^2$, coordinate vectors and geometric vectors describe the same operations in different languages. Adding components matches the head-to-tail geometric rule, and scalar multiplication matches stretching or reversing the arrow.\n\nIf $\\mathbf{u}=(a,b)$ and $\\mathbf{v}=(\\alpha,\\beta)$, then\n\n$$\\mathbf{u}+\\mathbf{v}=(a+\\alpha,b+\\beta).$$",
+      bodyLatex: "(a,b)+(\\alpha,\\beta)=(a+\\alpha,b+\\beta)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1271,10 +1271,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000011",
       inventoryCode: "A1.2-T",
       kind: "definition",
-      title: "A1.2-T Subtopic",
+      title: "A1.2 Vectors in $\\mathbb{R}^n$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vectors in R^n, including higher-dimensional coordinates and component notation. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "$\\mathbb{R}^n$ is the set of ordered $n$-tuples of real numbers:\n\n$$\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}.$$\n\nFor $n>3$ the vector may not have a physical picture, but all component operations still work. The dimension is part of the object: $(1,2,3)$ is in $\\mathbb{R}^3$, not $\\mathbb{R}^2$ or $\\mathbb{R}^4$.",
+      bodyLatex: "\\mathbb{R}^n=\\{(x_1,\\ldots,x_n):x_i\\in\\mathbb{R}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1302,10 +1302,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000012",
       inventoryCode: "A1.2-D",
       kind: "definition",
-      title: "A1.2-D Definitions",
+      title: "A1.2 Definitions in $\\mathbb{R}^n$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The zero vector in $\\mathbb{R}^n$ is $\\mathbf{0}=(0,\\ldots,0)$. Vector equality is component equality:\n\n$$\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i.$$\n\nAddition, subtraction, and scalar multiplication are defined componentwise. This is why vector equations in $\\mathbb{R}^n$ often become several simultaneous scalar equations.",
+      bodyLatex: "\\mathbf{u}=\\mathbf{v}\\iff u_i=v_i\\text{ for all }i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1333,10 +1333,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000013",
       inventoryCode: "A1.2-H",
       kind: "theorem",
-      title: "A1.2-H Theorem/proposition family",
+      title: "A1.2 Algebraic Laws for Vector Operations",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The usual addition and scalar multiplication laws hold in $\\mathbb{R}^n$ because each component is a real number. Examples include commutativity, associativity, distributivity, and compatibility with scalar products:\n\n$$\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}.$$\n\nA proof normally says: compare the $i$th components on both sides.",
+      bodyLatex:
+        "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1362,10 +1363,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000014",
       inventoryCode: "A1.2-C",
       kind: "computation",
-      title: "A1.2-C Worked examples",
+      title: "A1.2 Component Arithmetic Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.2 Vector quantities and R^n and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "answer",
+        "The worked examples in this section are about fluency: identify dimensions, line up matching components, and simplify one component at a time. Keep columns or ordered tuples aligned so the first component of one vector is never accidentally combined with the second component of another.",
+      bodyLatex: "3\\mathbf{u}-2\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1393,10 +1394,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000015",
       inventoryCode: "A1.3-T",
       kind: "definition",
-      title: "A1.3-T Topic",
+      title: "A1.3 Position Vectors and Displacement",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "Analytic geometry represents points by coordinates and uses vectors to describe displacement between points. If point $P$ has position vector $\\mathbf{p}$ and point $Q$ has position vector $\\mathbf{q}$, then\n\n$$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}.$$\n\nThe order matters: $\\overrightarrow{PQ}$ starts at $P$ and ends at $Q$.",
+      bodyLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1424,10 +1425,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000016",
       inventoryCode: "A1.3-T",
       kind: "definition",
-      title: "A1.3-T Subtopic",
+      title: "A1.3 Analytic Geometry in Two Dimensions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. two-dimensional analytic geometry with coordinates and displacement vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "In two dimensions, analytic geometry replaces ruler-and-compass reasoning with coordinate arithmetic. For $A=(x_A,y_A)$ and $B=(x_B,y_B)$,\n\n$$\\overrightarrow{AB}=(x_B-x_A,y_B-y_A).$$\n\nThis gives the direction and displacement of a segment and is the starting point for midpoint, parallelism, and line questions.",
+      bodyLatex: "\\overrightarrow{AB}=(x_B-x_A,y_B-y_A)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1455,10 +1456,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000017",
       inventoryCode: "A1.3-T",
       kind: "definition",
-      title: "A1.3-T Subtopic",
+      title: "A1.3 Analytic Geometry in Three Dimensions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. three-dimensional analytic geometry with position vectors and coordinate displacement. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "In three dimensions, a point $P=(x,y,z)$ has position vector $\\mathbf{p}=(x,y,z)$ from the origin. Displacement is still endpoint minus start point, but it now has three components. This is the setup for 3D lines and planes later in the chapter.",
+      bodyLatex: "\\mathbf{p}=(x,y,z)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1486,10 +1487,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000018",
       inventoryCode: "A1.3-T",
       kind: "definition",
-      title: "A1.3-T Subtopic",
+      title: "A1.3 $\\mathbb{R}^n$, Basis Vectors, Length, and Distance",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "In $\\mathbb{R}^n$, the standard basis vectors $\\mathbf{e}_1,\\ldots,\\mathbf{e}_n$ have one component equal to 1 and the rest 0. Any vector can be written as $x_1\\mathbf{e}_1+\\cdots+x_n\\mathbf{e}_n$. The length formula is\n\n$$\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}$$\n\nand the distance between points $P$ and $Q$ is $\\|\\mathbf{q}-\\mathbf{p}\\|$.",
+      bodyLatex: "\\|\\mathbf{x}\\|=\\sqrt{x_1^2+\\cdots+x_n^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1517,10 +1518,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000019",
       inventoryCode: "A1.3-D",
       kind: "definition",
-      title: "A1.3-D Definitions",
+      title: "A1.3 Parallelism, Basis, Norm, and Distance Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "Two non-zero vectors are parallel when one is a scalar multiple of the other:\n\n$$\\mathbf{u}=\\lambda\\mathbf{v}$$\n\nfor some non-zero scalar $\\lambda$. The norm $\\|\\mathbf{u}\\|$ is the vector's length, and distance is the norm of a displacement vector. Standard basis vectors let you write components as a linear combination of coordinate directions.",
+      bodyLatex: "\\mathbf{u}=\\lambda\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1548,10 +1549,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000020",
       inventoryCode: "A1.3-C",
       kind: "computation",
-      title: "A1.3-C Worked examples",
+      title: "A1.3 Analytic Geometry Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.3 R^n and analytic geometry and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "answer",
+        "The computation pattern is: form the displacement vector, then apply the relevant test. For distance, use\n\n$$d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}.$$\n\nFor parallelism, compare scalar multiples. For standard basis expansion, attach each component to the matching basis vector.",
+      bodyLatex: "d(P,Q)=\\sqrt{(q_1-p_1)^2+\\cdots+(q_n-p_n)^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1579,10 +1580,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000021",
       inventoryCode: "A1.4-T",
       kind: "definition",
-      title: "A1.4-T Topic",
+      title: "A1.4 Lines Through the Origin and Translated Lines",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A line through the origin in direction $\\mathbf{d}\\ne\\mathbf{0}$ is the set of all scalar multiples of $\\mathbf{d}$. A translated line uses a point $\\mathbf{a}$ on the line:\n\n$$\\mathbf{x}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}.$$\n\nHere $\\mathbf{d}$ is a direction vector, not a normal vector.",
+      bodyLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1610,10 +1611,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000022",
       inventoryCode: "A1.4-T",
       kind: "definition",
-      title: "A1.4-T Subtopic",
+      title: "A1.4 Lines in $\\mathbb{R}^2$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines in R^2, including parametric vector form and Cartesian form conversion. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "In $\\mathbb{R}^2$, the parametric vector form\n\n$$(x,y)=\\mathbf{a}+t(d_1,d_2)$$\n\ncan often be converted to a Cartesian equation by eliminating $t$. If $d_1\\ne0$ and $d_2\\ne0$, solve $t$ from each component and equate. If a direction component is zero, the line may be vertical or horizontal.",
+      bodyLatex: "(x,y)=\\mathbf{a}+t(d_1,d_2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1641,10 +1642,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000023",
       inventoryCode: "A1.4-T",
       kind: "definition",
-      title: "A1.4-T Subtopic",
+      title: "A1.4 Lines in $\\mathbb{R}^3$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A 3D line still has the form $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$. When all direction components are non-zero, it may be written in symmetric form:\n\n$$\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}.$$\n\nIf a component of $\\mathbf{d}$ is zero, keep the corresponding coordinate equation separate instead of dividing by zero.",
+      bodyLatex: "\\frac{x-a_1}{d_1}=\\frac{y-a_2}{d_2}=\\frac{z-a_3}{d_3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1672,10 +1673,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000024",
       inventoryCode: "A1.4-T",
       kind: "definition",
-      title: "A1.4-T Subtopic",
+      title: "A1.4 Lines Through Two Points in $\\mathbb{R}^n$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. lines through two given points in R^n, using point-difference direction vectors. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The line through distinct points $P$ and $Q$ uses one point and the displacement between them as direction:\n\n$$\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p}),\\quad t\\in\\mathbb{R}.$$\n\nThis works in $\\mathbb{R}^2$, $\\mathbb{R}^3$, and $\\mathbb{R}^n$.",
+      bodyLatex: "\\mathbf{x}=\\mathbf{p}+t(\\mathbf{q}-\\mathbf{p})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1703,10 +1704,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000025",
       inventoryCode: "A1.4-D",
       kind: "definition",
-      title: "A1.4-D Definitions",
+      title: "A1.4 Span and the Definition of a Line",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "For a non-zero vector $\\mathbf{d}$,\n\n$$\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}$$\n\nis the line through the origin in direction $\\mathbf{d}$. A general line is a translate of that span: $\\mathbf{a}+\\operatorname{span}\\{\\mathbf{d}\\}$.",
+      bodyLatex:
+        "\\operatorname{span}\\{\\mathbf{d}\\}=\\{t\\mathbf{d}:t\\in\\mathbb{R}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1734,10 +1736,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000026",
       inventoryCode: "A1.4-C",
       kind: "computation",
-      title: "A1.4-C Worked examples",
+      title: "A1.4 Line Computation Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.4 Lines and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "answer",
+        "Line examples usually ask you to draw, convert, build from two points, test parallelism, or test intersection. For two parametric lines, set them equal with different parameters:\n\n$$\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2.$$\n\nThen solve the resulting scalar equations. Same direction up to a scalar means parallel; a common solution means intersection.",
+      bodyLatex: "\\mathbf{a}+s\\mathbf{d}_1=\\mathbf{b}+t\\mathbf{d}_2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1765,10 +1767,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000027",
       inventoryCode: "A1.5-T",
       kind: "definition",
-      title: "A1.5-T Topic",
+      title: "A1.5 Planes Through the Origin and Translated Planes",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A plane is built from two non-zero, non-parallel direction vectors. Through the origin it is all combinations $s\\mathbf{u}+t\\mathbf{v}$. Through a point $\\mathbf{a}$ it is\n\n$$\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v},\\quad s,t\\in\\mathbb{R}.$$\n\nThe two spanning vectors must not be parallel, otherwise the set is only a line.",
+      bodyLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1796,10 +1798,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000028",
       inventoryCode: "A1.5-T",
       kind: "definition",
-      title: "A1.5-T Subtopic",
+      title: "A1.5 Linear Combinations and Span",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear combination and span as the language for constructing planes. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A linear combination of $\\mathbf{u}$ and $\\mathbf{v}$ is any vector $s\\mathbf{u}+t\\mathbf{v}$. Their span is the set of all such combinations:\n\n$$\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}.$$\n\nSpan language is how the notes construct planes before introducing normal vectors.",
+      bodyLatex:
+        "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}=\\{s\\mathbf{u}+t\\mathbf{v}:s,t\\in\\mathbb{R}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1827,10 +1830,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000029",
       inventoryCode: "A1.5-T",
       kind: "definition",
-      title: "A1.5-T Subtopic",
+      title: "A1.5 Parametric Vector Form of a Plane",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. parametric vector form of a plane. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The parametric vector form of a plane in $\\mathbb{R}^3$ is\n\n$$(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}.$$\n\nThe point $\\mathbf{a}$ anchors the plane. The vectors $\\mathbf{u}$ and $\\mathbf{v}$ give two independent directions within it. Parameters $s$ and $t$ move around the plane.",
+      bodyLatex: "(x,y,z)=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1858,10 +1861,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000030",
       inventoryCode: "A1.5-T",
       kind: "definition",
-      title: "A1.5-T Subtopic",
+      title: "A1.5 Cartesian Plane Form in $\\mathbb{R}^3$",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. Cartesian form of a plane in R^3. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A Cartesian plane in $\\mathbb{R}^3$ has the form\n\n$$ax+by+cz=d.$$\n\nThe vector $(a,b,c)$ is normal to the plane, which means it is perpendicular to every direction vector in the plane. In A1, you often find this form by eliminating parameters from a parametric equation.",
+      bodyLatex: "ax+by+cz=d",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1889,10 +1892,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000031",
       inventoryCode: "A1.5-D",
       kind: "definition",
-      title: "A1.5-D Definitions",
+      title: "A1.5 Plane Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A linear combination has the form $s\\mathbf{u}+t\\mathbf{v}$. The span of two vectors is the set of all such combinations. If the two vectors are non-zero and non-parallel, their span is a plane through the origin; adding a fixed point translates that plane.",
+      bodyLatex: "s\\mathbf{u}+t\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1920,10 +1923,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000032",
       inventoryCode: "A1.5-H",
       kind: "theorem",
-      title: "A1.5-H Theorem",
+      title: "A1.5 Span of Two Non-Parallel Vectors",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "P\\Rightarrow Q",
+        "In $\\mathbb{R}^3$, the span of two non-zero non-parallel vectors is a plane through the origin. Non-parallel means the two vectors provide genuinely different directions, so $s\\mathbf{u}+t\\mathbf{v}$ sweeps out a two-dimensional surface rather than a line.",
+      bodyLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1949,10 +1952,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000033",
       inventoryCode: "A1.5-C",
       kind: "computation",
-      title: "A1.5-C Worked examples",
+      title: "A1.5 Plane Computation Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.5 Planes and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "answer",
+        "Plane examples ask you to express vectors as linear combinations, test membership in a span, build parametric planes, and convert to Cartesian equations. The exam workflow is: identify the point, identify two independent directions, write $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$, then eliminate parameters only if a Cartesian form is requested.",
+      bodyLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1980,10 +1983,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000034",
       inventoryCode: "A1.6-A",
       kind: "application",
-      title: "A1.6-A Application",
+      title: "A1.6 Maple-Style Vector Workflow",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple vector syntax for creating vectors, vector operations, lines, and planes. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.6 Vectors and Maple and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "model\\to result",
+        "The notes use Maple to support vector calculations. In this local app, Maple-style practice means translating the mathematical operation into a structured command and checking the result against the rendered mathematics. For example, create vectors, add them, multiply by scalars, and use line or plane data as point-plus-direction objects.\n\nThe mathematics remains the same: compute $\\mathbf{u}+\\mathbf{v}$ componentwise, and use software only to reduce arithmetic errors.",
+      bodyLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2009,10 +2012,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000035",
       inventoryCode: "A1.6-C",
       kind: "computation",
-      title: "A1.6-C Worked examples",
+      title: "A1.6 Maple-Assisted Geometry Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. use Maple-style commands to calculate vector arithmetic and geometry outputs. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.6 Vectors and Maple and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "answer",
+        "Maple-assisted examples in A1 are best read as calculation checks for vector arithmetic, line equations, and plane equations. You still need to identify the mathematical object first: a line uses $\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}$ and a plane uses $\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}$.",
+      bodyLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2038,10 +2041,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000036",
       inventoryCode: "A1.P-Q",
       kind: "computation",
-      title: "A1.P-Q Practice categories",
+      title: "A1 Practice Strategy",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Core method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically. Formal anchor: \\mathbf{u}+\\mathbf{v}. Common trap: Confusing a vector with its magnitude. Exam move: Translate the geometric statement into component arithmetic before simplifying. This lesson is tied to A1.P Problems for Chapter 1 and is included as an exam-ready study unit for A1. Introduction to Vectors.",
-      bodyLatex: "answer",
+        "Chapter 1 practice mixes vector arithmetic, geometric proofs, $\\mathbb{R}^n$ operations, line equations, plane equations, and Maple-assisted checks. Treat each problem by first naming its type. Arithmetic problems need component alignment; proof problems need vector identities; line problems need one point and one direction; plane problems need one point and two independent directions.\n\nA strong A1 solution shows setup, not just a final vector.",
+      bodyLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2068,18 +2071,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000004",
       inventoryCode: "A1.1-T",
-      title: "Worked example for A1.1-T",
+      title: "Classify and compute a displacement vector",
       promptMarkdown:
-        "Use the notes' topic material to handle: scalar versus vector quantities; magnitude and direction; geometric vector notation.",
+        "A student walks 3 metres east and then 4 metres north. Identify the vector quantity and its magnitude.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.1 Vector quantities.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Choose axes with $\\mathbf{i}$ east and $\\mathbf{j}$ north.",
+        "The displacement vector is $\\mathbf{d}=3\\mathbf{i}+4\\mathbf{j}$.",
+        "Its magnitude is $\\|\\mathbf{d}\\|=\\sqrt{3^2+4^2}=5$.",
+        "The distance walked is 7 metres, but the displacement magnitude is 5 metres."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The exam move is to write the vector first, then compute its magnitude. Do not replace the vector by its magnitude too early.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2097,18 +2099,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000005",
       inventoryCode: "A1.1-T",
-      title: "Worked example for A1.1-T",
+      title: "Use the free-vector model",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: geometric vectors as the notes' first model of vectors before the algebraic R^n definition.",
+        "In a parallelogram $ABCD$, explain why $\\overrightarrow{AB}=\\overrightarrow{DC}$ and $\\overrightarrow{AD}=\\overrightarrow{BC}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.1 Vector quantities.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Opposite sides of a parallelogram are parallel and equal in length.",
+        "The arrows $\\overrightarrow{AB}$ and $\\overrightarrow{DC}$ point in the same direction along opposite sides.",
+        "The arrows $\\overrightarrow{AD}$ and $\\overrightarrow{BC}$ also point in the same direction.",
+        "Equal length plus same direction gives equality of geometric vectors."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "For geometric vector proofs, cite direction and magnitude, not where the arrow happens to be drawn.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2126,18 +2127,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000006",
       inventoryCode: "A1.1-T",
-      title: "Worked example for A1.1-T",
+      title: "Resolve a bearing into components",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: two-dimensional vector quantities, bearings, component resolution, and displacement applications.",
+        "A displacement is 10 km on a bearing of $060^\\circ$. Resolve it into east and north components.",
       stepsMarkdown: [
-        "Identify the item as a application task from A1.1 Vector quantities.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Bearing is measured from north, so the east component uses $\\sin 60^\\circ$.",
+        "The north component uses $\\cos 60^\\circ$.",
+        "$\\mathbf{d}=10\\sin60^\\circ\\,\\mathbf{i}+10\\cos60^\\circ\\,\\mathbf{j}$.",
+        "Thus $\\mathbf{d}=5\\sqrt{3}\\,\\mathbf{i}+5\\mathbf{j}$ km."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The common trap is using the usual $x$-axis angle formula when the problem gives a bearing.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2155,18 +2155,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000007",
       inventoryCode: "A1.1-D",
-      title: "Worked example for A1.1-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication.",
+      title: "Simplify a vector expression",
+      promptMarkdown: "Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.1 Vector quantities.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Expand scalar multiples: $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$.",
+        "Collect $\\mathbf{a}$ terms: $2\\mathbf{a}-\\mathbf{a}=\\mathbf{a}$.",
+        "Collect $\\mathbf{b}$ terms: $-2\\mathbf{b}+3\\mathbf{b}=\\mathbf{b}$.",
+        "The expression simplifies to $\\mathbf{a}+\\mathbf{b}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Treat vector symbols algebraically, but keep the geometric meaning of signs and scalar multiples in mind.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2184,18 +2182,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000008",
       inventoryCode: "A1.1-C",
-      title: "Worked example for A1.1-C",
+      title: "Prove triangle medians are concurrent",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems.",
+        "Let triangle vertices have position vectors $\\mathbf{a}$, $\\mathbf{b}$, and $\\mathbf{c}$. Show that the medians meet at one point.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A1.1 Vector quantities.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ has position vector $\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})$.",
+        "A point on the median from $\\mathbf{a}$ is $\\mathbf{a}+t\\left(\\frac{\\mathbf{b}+\\mathbf{c}}{2}-\\mathbf{a}\\right)$.",
+        "Set $t=\\frac{2}{3}$ to get $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$.",
+        "The same calculation from each vertex gives the same point."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The centroid has position vector $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, and the vector calculation proves concurrence.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2213,18 +2210,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000009",
       inventoryCode: "A1.2-T",
-      title: "Worked example for A1.2-T",
+      title: "Add coordinate vectors",
       promptMarkdown:
-        "Use the notes' topic material to handle: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations.",
+        "Let $\\mathbf{u}=(2,-1,4)$ and $\\mathbf{v}=(-3,5,0)$. Find $\\mathbf{u}+\\mathbf{v}$ and $2\\mathbf{u}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.2 Vector quantities and R^n.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Add matching components: $\\mathbf{u}+\\mathbf{v}=(2-3,-1+5,4+0)$.",
+        "So $\\mathbf{u}+\\mathbf{v}=(-1,4,4)$.",
+        "Multiply each component by 2: $2\\mathbf{u}=(4,-2,8)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Coordinate vector arithmetic is valid only between vectors of the same dimension.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2242,18 +2237,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000010",
       inventoryCode: "A1.2-T",
-      title: "Worked example for A1.2-T",
+      title: "Connect a diagram to components",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: vectors in R^2 and agreement between coordinate vectors and geometric vectors.",
+        "A vector moves 2 units right and 1 unit up, then 3 units left and 4 units up. Find the resultant coordinate vector.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.2 Vector quantities and R^n.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "The first vector is $(2,1)$.",
+        "The second vector is $(-3,4)$.",
+        "Add components: $(2,1)+(-3,4)=(-1,5)$.",
+        "The same result is obtained by drawing the arrows head-to-tail."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The coordinate calculation is the algebraic version of the geometric head-to-tail rule.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2271,18 +2265,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000011",
       inventoryCode: "A1.2-T",
-      title: "Worked example for A1.2-T",
+      title: "Identify dimensions",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: vectors in R^n, including higher-dimensional coordinates and component notation.",
+        "State the dimension of $(1,0,-2,4)$ and decide whether it can be added to $(3,1,-1)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.2 Vector quantities and R^n.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "The vector $(1,0,-2,4)$ has four components, so it is in $\\mathbb{R}^4$.",
+        "The vector $(3,1,-1)$ has three components, so it is in $\\mathbb{R}^3$.",
+        "Vectors can be added only when their dimensions match.",
+        "Therefore the sum is not defined."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Always check the dimension before performing component arithmetic.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2300,18 +2293,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000012",
       inventoryCode: "A1.2-D",
-      title: "Worked example for A1.2-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n.",
+      title: "Use component equality",
+      promptMarkdown: "If $(x,2,z)=(3,y,-1)$, find $x$, $y$, and $z$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.2 Vector quantities and R^n.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Equal vectors have equal corresponding components.",
+        "First components: $x=3$.",
+        "Second components: $2=y$, so $y=2$.",
+        "Third components: $z=-1$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Component equality is one of the fastest ways to turn vector notation into solvable equations.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2329,18 +2320,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000013",
       inventoryCode: "A1.2-H",
-      title: "Worked example for A1.2-H",
+      title: "Prove distributivity componentwise",
       promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n.",
+        "Show that $\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}$ in $\\mathbb{R}^n$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A1.2 Vector quantities and R^n.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Write $\\mathbf{u}=(u_1,\\ldots,u_n)$ and $\\mathbf{v}=(v_1,\\ldots,v_n)$.",
+        "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$ is $\\lambda(u_i+v_i)$.",
+        "By real-number distributivity, $\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i$.",
+        "That is the $i$th component of $\\lambda\\mathbf{u}+\\lambda\\mathbf{v}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Since all corresponding components match, the two vectors are equal.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2358,18 +2348,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000014",
       inventoryCode: "A1.2-C",
-      title: "Worked example for A1.2-C",
+      title: "Compute a linear combination",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors.",
+        "For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, calculate $3\\mathbf{u}-2\\mathbf{v}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A1.2 Vector quantities and R^n.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Compute $3\\mathbf{u}=(3,-6,9)$.",
+        "Compute $2\\mathbf{v}=(8,0,-2)$.",
+        "Subtract componentwise: $(3,-6,9)-(8,0,-2)$.",
+        "The result is $(-5,-6,11)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Most mistakes in these examples are alignment mistakes, so write intermediate vectors explicitly.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2387,18 +2376,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000015",
       inventoryCode: "A1.3-T",
-      title: "Worked example for A1.3-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement.",
+      title: "Find a coordinate displacement",
+      promptMarkdown: "Let $P=(1,-2,3)$ and $Q=(4,0,-1)$. Find $\\overrightarrow{PQ}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.3 R^n and analytic geometry.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Write the endpoint vector minus the start-point vector.",
+        "$\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+        "$\\overrightarrow{PQ}=(4,0,-1)-(1,-2,3)$.",
+        "Therefore $\\overrightarrow{PQ}=(3,2,-4)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Endpoint minus start point is the key convention for displacement.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2416,18 +2403,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000016",
       inventoryCode: "A1.3-T",
-      title: "Worked example for A1.3-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: two-dimensional analytic geometry with coordinates and displacement vectors.",
+      title: "Compute a 2D displacement",
+      promptMarkdown: "Find $\\overrightarrow{AB}$ for $A=(-2,5)$ and $B=(3,1)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.3 R^n and analytic geometry.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Subtract the coordinates of $A$ from the coordinates of $B$.",
+        "$\\overrightarrow{AB}=(3-(-2),1-5)$.",
+        "So $\\overrightarrow{AB}=(5,-4)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The vector points 5 units in the positive $x$ direction and 4 units down.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2445,18 +2429,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000017",
       inventoryCode: "A1.3-T",
-      title: "Worked example for A1.3-T",
+      title: "Use a 3D position vector",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: three-dimensional analytic geometry with position vectors and coordinate displacement.",
+        "Point $P$ has position vector $(2,-1,4)$ and $\\overrightarrow{PQ}=(-3,5,1)$. Find $Q$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.3 R^n and analytic geometry.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Use $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+        "Rearrange to $\\mathbf{q}=\\mathbf{p}+\\overrightarrow{PQ}$.",
+        "$\\mathbf{q}=(2,-1,4)+(-3,5,1)$.",
+        "Thus $Q=(-1,4,5)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Adding a displacement vector to a start point gives the endpoint.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2474,18 +2457,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000018",
       inventoryCode: "A1.3-T",
-      title: "Worked example for A1.3-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance.",
+      title: "Compute length in $\\mathbb{R}^4$",
+      promptMarkdown: "Find the length of $\\mathbf{x}=(1,-2,2,4)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.3 R^n and analytic geometry.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Square the components and add them.",
+        "$\\|\\mathbf{x}\\|=\\sqrt{1^2+(-2)^2+2^2+4^2}$.",
+        "$\\|\\mathbf{x}\\|=\\sqrt{1+4+4+16}=\\sqrt{25}$.",
+        "So $\\|\\mathbf{x}\\|=5$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The same length formula works in every dimension.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2503,18 +2483,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000019",
       inventoryCode: "A1.3-D",
-      title: "Worked example for A1.3-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points.",
+      title: "Test parallelism",
+      promptMarkdown: "Decide whether $(2,-4,6)$ and $(-1,2,-3)$ are parallel.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.3 R^n and analytic geometry.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Check whether one vector is a scalar multiple of the other.",
+        "$(2,-4,6)=-2(-1,2,-3)$.",
+        "The same scalar $-2$ works for every component.",
+        "Therefore the vectors are parallel."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A single scalar must explain every component; matching only one component is not enough.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2532,18 +2510,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000020",
       inventoryCode: "A1.3-C",
-      title: "Worked example for A1.3-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n.",
+      title: "Compute distance between points",
+      promptMarkdown: "Find the distance between $P=(1,2,-2)$ and $Q=(5,-1,4)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A1.3 R^n and analytic geometry.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Compute the displacement $\\overrightarrow{PQ}=Q-P=(4,-3,6)$.",
+        "Use the norm of the displacement.",
+        "$d(P,Q)=\\sqrt{4^2+(-3)^2+6^2}$.",
+        "So $d(P,Q)=\\sqrt{61}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Distance is a scalar; the displacement vector keeps the direction information.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2561,18 +2537,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000021",
       inventoryCode: "A1.4-T",
-      title: "Worked example for A1.4-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points.",
+      title: "Write a translated line",
+      promptMarkdown: "Write the line through $(1,2,0)$ with direction $(3,-1,4)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.4 Lines.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Use point plus scalar multiple of direction.",
+        "$\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
+        "In components: $x=1+3t$, $y=2-t$, $z=4t$.",
+        "The parameter $t$ ranges over all real numbers."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A valid vector equation for a line always includes one point and one non-zero direction vector.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2590,18 +2564,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000022",
       inventoryCode: "A1.4-T",
-      title: "Worked example for A1.4-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: lines in R^2, including parametric vector form and Cartesian form conversion.",
+      title: "Convert a 2D parametric line",
+      promptMarkdown: "Convert $(x,y)=(1,2)+t(3,-6)$ to Cartesian form.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.4 Lines.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "From $x=1+3t$, get $t=\\frac{x-1}{3}$.",
+        "From $y=2-6t$, get $t=\\frac{2-y}{6}$.",
+        "Equate parameters: $\\frac{x-1}{3}=\\frac{2-y}{6}$.",
+        "Simplify to $2x+y=4$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Eliminating the parameter turns the vector description into a Cartesian equation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2619,18 +2591,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000023",
       inventoryCode: "A1.4-T",
-      title: "Worked example for A1.4-T",
+      title: "Write symmetric equations safely",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid.",
+        "Write symmetric information for $\\mathbf{x}=(2,-1,5)+t(4,0,-2)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.4 Lines.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Component equations are $x=2+4t$, $y=-1$, and $z=5-2t$.",
+        "Because the second direction component is 0, do not divide by it.",
+        "Use $\\frac{x-2}{4}=\\frac{z-5}{-2}$ together with $y=-1$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The common trap is writing a symmetric denominator of 0.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2648,18 +2617,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000024",
       inventoryCode: "A1.4-T",
-      title: "Worked example for A1.4-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: lines through two given points in R^n, using point-difference direction vectors.",
+      title: "Find a line through two points",
+      promptMarkdown: "Write the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.4 Lines.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Compute the direction $\\mathbf{q}-\\mathbf{p}=(3,-2,0,2)$.",
+        "Use the point $P$ as the base point.",
+        "$\\mathbf{x}=(1,0,2,3)+t(3,-2,0,2)$.",
+        "Any non-zero scalar multiple of the direction would describe the same line."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The formula point plus parameter times point-difference is the safest line-through-two-points method.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2677,18 +2644,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000025",
       inventoryCode: "A1.4-D",
-      title: "Worked example for A1.4-D",
+      title: "Describe a span",
       promptMarkdown:
-        "Use the notes' definitions material to handle: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector.",
+        "Describe $\\operatorname{span}\\{(2,-1)\\}$ geometrically and as a Cartesian equation.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.4 Lines.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "The span is all vectors $(x,y)=t(2,-1)$.",
+        "So $x=2t$ and $y=-t$.",
+        "Eliminate $t$ using $t=\\frac{x}{2}$.",
+        "Then $y=-\\frac{x}{2}$, or $x+2y=0$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A one-vector span is a line through the origin when the vector is non-zero.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2706,18 +2672,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000026",
       inventoryCode: "A1.4-C",
-      title: "Worked example for A1.4-C",
+      title: "Test whether two lines intersect",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection.",
+        "Test intersection for $L_1:(x,y)=(1,2)+s(2,1)$ and $L_2:(x,y)=(5,0)+t(-1,2)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A1.4 Lines.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Set components equal: $1+2s=5-t$ and $2+s=2t$.",
+        "From the second equation, $s=2t-2$.",
+        "Substitute into the first: $1+2(2t-2)=5-t$.",
+        "This gives $5t=8$, so $t=\\frac{8}{5}$ and $s=\\frac{6}{5}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The lines intersect because the same parameter values satisfy both component equations.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2735,18 +2700,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000027",
       inventoryCode: "A1.5-T",
-      title: "Worked example for A1.5-T",
+      title: "Write a parametric plane",
       promptMarkdown:
-        "Use the notes' topic material to handle: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms.",
+        "Write a plane through $(1,0,2)$ with spanning directions $(1,1,0)$ and $(0,2,-1)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.5 Planes.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Use point plus two independent direction vectors.",
+        "$\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+        "The component equations are $x=1+s$, $y=s+2t$, and $z=2-t$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A plane's parametric vector form needs two parameters, not one.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2764,18 +2727,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000028",
       inventoryCode: "A1.5-T",
-      title: "Worked example for A1.5-T",
+      title: "Test membership in a span",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: linear combination and span as the language for constructing planes.",
+        "Decide whether $(5,1,0)$ lies in $\\operatorname{span}\\{(1,1,0),(2,-1,0)\\}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.5 Planes.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Solve $s(1,1,0)+t(2,-1,0)=(5,1,0)$.",
+        "Component equations are $s+2t=5$ and $s-t=1$.",
+        "Subtract equations to get $3t=4$, so $t=\\frac{4}{3}$.",
+        "Then $s=1+t=\\frac{7}{3}$, so the vector is in the span."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Span membership is a system of scalar equations for the combination coefficients.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2793,18 +2755,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000029",
       inventoryCode: "A1.5-T",
-      title: "Worked example for A1.5-T",
+      title: "Check a point on a parametric plane",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: parametric vector form of a plane.",
+        "Check whether $(3,5,1)$ lies on $(x,y,z)=(1,1,2)+s(1,0,-1)+t(0,2,1)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.5 Planes.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Set $(3,5,1)=(1+s,1+2t,2-s+t)$.",
+        "From $1+s=3$, get $s=2$.",
+        "From $1+2t=5$, get $t=2$.",
+        "Check the third component: $2-2+2=2$, not 1."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The point is not on the plane because all component equations must hold at the same parameter values.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2822,18 +2783,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000030",
       inventoryCode: "A1.5-T",
-      title: "Worked example for A1.5-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: Cartesian form of a plane in R^3.",
+      title: "Eliminate parameters for a plane",
+      promptMarkdown: "Convert $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ to Cartesian form.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.5 Planes.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Component equations are $x=1+s$, $y=s+2t$, and $z=2+t$.",
+        "From $x=1+s$, get $s=x-1$.",
+        "From $z=2+t$, get $t=z-2$.",
+        "Substitute into $y=s+2t$ to get $y=x-1+2z-4$, so $x-y+2z=5$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Parameter elimination is a reliable A1 method for Cartesian plane equations.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2851,18 +2810,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000031",
       inventoryCode: "A1.5-D",
-      title: "Worked example for A1.5-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane.",
+      title: "Identify a plane or a line",
+      promptMarkdown: "Does $\\operatorname{span}\\{(1,2,3),(2,4,6)\\}$ form a plane?",
       stepsMarkdown: [
-        "Identify the item as a definition task from A1.5 Planes.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Check whether the two vectors are parallel.",
+        "$(2,4,6)=2(1,2,3)$.",
+        "The vectors are parallel, so they do not give two independent directions.",
+        "Their span is a line through the origin, not a plane."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "To form a plane from two vectors, they must be non-zero and non-parallel.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2880,18 +2837,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000032",
       inventoryCode: "A1.5-H",
-      title: "Worked example for A1.5-H",
-      promptMarkdown:
-        "Use the notes' theorem material to handle: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin.",
+      title: "Use the theorem to classify a span",
+      promptMarkdown: "Classify $\\operatorname{span}\\{(1,0,2),(0,1,3)\\}$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A1.5 Planes.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Both vectors are non-zero.",
+        "They are not scalar multiples, so they are not parallel.",
+        "By the theorem, their span is a plane through the origin.",
+        "A parametric description is $(x,y,z)=s(1,0,2)+t(0,1,3)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "State the non-zero and non-parallel hypotheses before applying the plane theorem.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2909,18 +2864,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000033",
       inventoryCode: "A1.5-C",
-      title: "Worked example for A1.5-C",
+      title: "Build and convert a plane",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations.",
+        "Find a parametric plane through $A=(1,1,0)$, $B=(3,2,1)$, and $C=(0,4,2)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A1.5 Planes.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Use $A$ as the base point.",
+        "Direction vectors are $\\overrightarrow{AB}=(2,1,1)$ and $\\overrightarrow{AC}=(-1,3,2)$.",
+        "The parametric plane is $\\mathbf{x}=(1,1,0)+s(2,1,1)+t(-1,3,2)$.",
+        "The two directions are not scalar multiples, so they define a plane."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Three non-collinear points define a plane by supplying one point and two independent directions.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2938,18 +2892,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000034",
       inventoryCode: "A1.6-A",
-      title: "Worked example for A1.6-A",
-      promptMarkdown:
-        "Use the notes' application material to handle: Maple vector syntax for creating vectors, vector operations, lines, and planes.",
+      title: "Check vector arithmetic with a Maple-style command",
+      promptMarkdown: "Use a Maple-style workflow to verify $(1,2,3)+2(0,-1,4)$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A1.6 Vectors and Maple.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "First compute mathematically: $2(0,-1,4)=(0,-2,8)$.",
+        "Add components: $(1,2,3)+(0,-2,8)=(1,0,11)$.",
+        "A Maple-style command should create the two vectors and apply the same scalar and addition operations.",
+        "Use the software output as a check, not as a replacement for the setup."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The expected result is $(1,0,11)$, and the command workflow should match the component calculation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2967,18 +2919,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000035",
       inventoryCode: "A1.6-C",
-      title: "Worked example for A1.6-C",
+      title: "Use software to check a line-through-points problem",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: use Maple-style commands to calculate vector arithmetic and geometry outputs.",
+        "Find the line through $P=(2,1,0)$ and $Q=(5,-1,4)$, then describe what a Maple-style check should verify.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A1.6 Vectors and Maple.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "Compute the direction $\\mathbf{q}-\\mathbf{p}=(3,-2,4)$.",
+        "Write the line $\\mathbf{x}=(2,1,0)+t(3,-2,4)$.",
+        "A Maple-style check should confirm the direction subtraction and the component equations.",
+        "Substituting $t=1$ should return $Q$, which checks the setup."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Software checks arithmetic; the exam marks come from choosing the correct point and direction.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2996,18 +2947,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000036",
       inventoryCode: "A1.P-Q",
-      title: "Worked example for A1.P-Q",
+      title: "Choose the correct A1 method",
       promptMarkdown:
-        "Use the notes' practice categories material to handle: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions.",
+        "A problem asks for the plane through three points. What is the first method choice?",
       stepsMarkdown: [
-        "Identify the item as a computation task from A1.P Problems for Chapter 1.",
-        "Write the formal anchor first: \\mathbf{u}+\\mathbf{v}.",
-        "Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Translate the geometric statement into component arithmetic before simplifying."
+        "A plane through three points needs one base point and two directions.",
+        "Choose one point, say $A$, as the base point.",
+        "Compute $\\overrightarrow{AB}$ and $\\overrightarrow{AC}$.",
+        "Write $\\mathbf{x}=\\mathbf{a}+s\\overrightarrow{AB}+t\\overrightarrow{AC}$, then check the two directions are not parallel."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The first decision is the object type: three non-collinear points define a parametric plane.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3878,20 +3828,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.1-T: scalar versus vector quantities; magnitude and direction; geometric vector notation. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+      promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}+\\mathbf{b}", "\\mathbf{b}+\\mathbf{a}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: scalar versus vector quantities; magnitude and direction; geometric vector notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Expand to $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$, then collect like vector terms to get $\\mathbf{a}+\\mathbf{b}$.",
+      solutionLatex: "\\mathbf{a}+\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3900,7 +3850,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -3912,20 +3869,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: scalar versus vector quantities; magnitude and direction; geometric vector notation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: A displacement is 3 metres east and 4 metres north. Enter its component vector.",
+      promptLatex: "3\\mathbf{i}+4\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: scalar versus vector quantities; magnitude and direction; geometric vector notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+        "With east as the first component and north as the second, the displacement is $(3,4)$.",
+      solutionLatex: "(3,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3934,7 +3891,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -3946,39 +3910,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.1-T: scalar versus vector quantities; magnitude and direction; geometric vector notation. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.1-T: Choose the statement that correctly separates a vector from its magnitude.",
+      promptLatex: "\\|\\mathbf{a}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000033-3",
+          id: "00000007-0000-4000-8000-000000000033-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+          bodyMarkdown: "A vector quantity needs both magnitude and direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000033-4",
+          id: "00000007-0000-4000-8000-000000000033-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A vector is completely determined by its magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000033-5",
+          id: "00000007-0000-4000-8000-000000000033-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector must always start at the origin."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000033-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000033-a"]
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: scalar versus vector quantities; magnitude and direction; geometric vector notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{a}$ is the directed vector, while $\\|\\mathbf{a}\\|$ is only its size.",
+      solutionLatex: "\\mathbf{a}\\ne\\|\\mathbf{a}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3987,7 +3948,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -3996,23 +3964,44 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000004",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: scalar versus vector quantities; magnitude and direction; geometric vector notation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: Fill the key expressions in the vector proof that the triangle medians meet at the centroid.",
+      promptLatex: "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000000411",
+            promptMarkdown:
+              "Position vector of the midpoint of the side joining $\\mathbf{b}$ and $\\mathbf{c}$.",
+            acceptedLatex: [
+              "\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{b}+\\mathbf{c})/2"
+            ],
+            hintMarkdown:
+              "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ averages the endpoints."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000000412",
+            promptMarkdown: "Position vector of the common centroid.",
+            acceptedLatex: [
+              "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})/3"
+            ],
+            hintMarkdown:
+              "Move two-thirds of the way from a vertex to the opposite midpoint."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: scalar versus vector quantities; magnitude and direction; geometric vector notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Each median contains the point $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, so the medians are concurrent.",
+      solutionLatex: "\\mathbf{g}=\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4021,7 +4010,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4033,20 +4029,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: scalar versus vector quantities; magnitude and direction; geometric vector notation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: A path moves 5 units east, 2 units west, and 1 unit north. Enter the net displacement vector.",
+      promptLatex: "5\\mathbf{i}-2\\mathbf{i}+\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: scalar versus vector quantities; magnitude and direction; geometric vector notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "East-west components combine to $5-2=3$, and the north component is 1, so the net vector is $(3,1)$.",
+      solutionLatex: "(3,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4055,7 +4051,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4067,20 +4070,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.1-T: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+      promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}+\\mathbf{b}", "\\mathbf{b}+\\mathbf{a}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Expand to $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$, then collect like vector terms to get $\\mathbf{a}+\\mathbf{b}$.",
+      solutionLatex: "\\mathbf{a}+\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4089,7 +4092,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4101,20 +4111,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: A displacement is 3 metres east and 4 metres north. Enter its component vector.",
+      promptLatex: "3\\mathbf{i}+4\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+        "With east as the first component and north as the second, the displacement is $(3,4)$.",
+      solutionLatex: "(3,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4123,7 +4133,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4135,39 +4152,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.1-T: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.1-T: Choose the statement that correctly separates a vector from its magnitude.",
+      promptLatex: "\\|\\mathbf{a}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000043-3",
+          id: "00000007-0000-4000-8000-000000000043-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+          bodyMarkdown: "A vector quantity needs both magnitude and direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000043-4",
+          id: "00000007-0000-4000-8000-000000000043-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A vector is completely determined by its magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000043-5",
+          id: "00000007-0000-4000-8000-000000000043-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector must always start at the origin."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000043-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000043-a"]
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{a}$ is the directed vector, while $\\|\\mathbf{a}\\|$ is only its size.",
+      solutionLatex: "\\mathbf{a}\\ne\\|\\mathbf{a}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4176,7 +4190,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4185,23 +4206,44 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000005",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: Fill the key expressions in the vector proof that the triangle medians meet at the centroid.",
+      promptLatex: "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000000511",
+            promptMarkdown:
+              "Position vector of the midpoint of the side joining $\\mathbf{b}$ and $\\mathbf{c}$.",
+            acceptedLatex: [
+              "\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{b}+\\mathbf{c})/2"
+            ],
+            hintMarkdown:
+              "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ averages the endpoints."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000000512",
+            promptMarkdown: "Position vector of the common centroid.",
+            acceptedLatex: [
+              "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})/3"
+            ],
+            hintMarkdown:
+              "Move two-thirds of the way from a vertex to the opposite midpoint."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Each median contains the point $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, so the medians are concurrent.",
+      solutionLatex: "\\mathbf{g}=\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4210,7 +4252,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4222,20 +4271,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: A path moves 5 units east, 2 units west, and 1 unit north. Enter the net displacement vector.",
+      promptLatex: "5\\mathbf{i}-2\\mathbf{i}+\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a definition study unit: geometric vectors as the notes' first model of vectors before the algebraic R^n definition. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "East-west components combine to $5-2=3$, and the north component is 1, so the net vector is $(3,1)$.",
+      solutionLatex: "(3,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4244,7 +4293,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4256,20 +4312,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.1-T: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "model\\to result",
+        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+      promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}+\\mathbf{b}", "\\mathbf{b}+\\mathbf{a}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a application study unit: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Expand to $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$, then collect like vector terms to get $\\mathbf{a}+\\mathbf{b}$.",
+      solutionLatex: "\\mathbf{a}+\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4278,7 +4334,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "application", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "application",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4290,20 +4353,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: A displacement is 3 metres east and 4 metres north. Enter its component vector.",
+      promptLatex: "3\\mathbf{i}+4\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a application study unit: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+        "With east as the first component and north as the second, the displacement is $(3,4)$.",
+      solutionLatex: "(3,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4312,7 +4375,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "application", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "application",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4324,39 +4394,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.1-T: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+        "A1.1-T: Choose the statement that correctly separates a vector from its magnitude.",
+      promptLatex: "\\|\\mathbf{a}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000053-3",
+          id: "00000007-0000-4000-8000-000000000053-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+          bodyMarkdown: "A vector quantity needs both magnitude and direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000053-4",
+          id: "00000007-0000-4000-8000-000000000053-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A vector is completely determined by its magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000053-5",
+          id: "00000007-0000-4000-8000-000000000053-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector must always start at the origin."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000053-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000053-a"]
       },
       hints: [
-        "Use the application role and the section A1.1 Vector quantities.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a application study unit: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{a}$ is the directed vector, while $\\|\\mathbf{a}\\|$ is only its size.",
+      solutionLatex: "\\mathbf{a}\\ne\\|\\mathbf{a}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4365,7 +4432,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "application", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "application",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4374,23 +4448,44 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000006",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: Fill the key expressions in the vector proof that the triangle medians meet at the centroid.",
+      promptLatex: "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000000611",
+            promptMarkdown:
+              "Position vector of the midpoint of the side joining $\\mathbf{b}$ and $\\mathbf{c}$.",
+            acceptedLatex: [
+              "\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{b}+\\mathbf{c})/2"
+            ],
+            hintMarkdown:
+              "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ averages the endpoints."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000000612",
+            promptMarkdown: "Position vector of the common centroid.",
+            acceptedLatex: [
+              "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})/3"
+            ],
+            hintMarkdown:
+              "Move two-thirds of the way from a vertex to the opposite midpoint."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a application study unit: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Each median contains the point $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, so the medians are concurrent.",
+      solutionLatex: "\\mathbf{g}=\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4399,7 +4494,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "application", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "application",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4411,20 +4513,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-T: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-T: A path moves 5 units east, 2 units west, and 1 unit north. Enter the net displacement vector.",
+      promptLatex: "5\\mathbf{i}-2\\mathbf{i}+\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-T as a application study unit: two-dimensional vector quantities, bearings, component resolution, and displacement applications. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "East-west components combine to $5-2=3$, and the north component is 1, so the net vector is $(3,1)$.",
+      solutionLatex: "(3,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4433,7 +4535,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-T"
         }
       ],
-      tags: ["A1", "A1.1", "application", "A1.1-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "application",
+        "A1.1-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4445,20 +4554,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.1-D: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.1-D: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+      promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}+\\mathbf{b}", "\\mathbf{b}+\\mathbf{a}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-D as a definition study unit: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Expand to $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$, then collect like vector terms to get $\\mathbf{a}+\\mathbf{b}$.",
+      solutionLatex: "\\mathbf{a}+\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4467,7 +4576,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-D"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4479,20 +4595,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-D: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-D: A displacement is 3 metres east and 4 metres north. Enter its component vector.",
+      promptLatex: "3\\mathbf{i}+4\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-D as a definition study unit: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+        "With east as the first component and north as the second, the displacement is $(3,4)$.",
+      solutionLatex: "(3,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4501,7 +4617,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-D"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4513,39 +4636,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.1-D: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.1-D: Choose the statement that correctly separates a vector from its magnitude.",
+      promptLatex: "\\|\\mathbf{a}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000063-3",
+          id: "00000007-0000-4000-8000-000000000063-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+          bodyMarkdown: "A vector quantity needs both magnitude and direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000063-4",
+          id: "00000007-0000-4000-8000-000000000063-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A vector is completely determined by its magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000063-5",
+          id: "00000007-0000-4000-8000-000000000063-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector must always start at the origin."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000063-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000063-a"]
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-D as a definition study unit: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{a}$ is the directed vector, while $\\|\\mathbf{a}\\|$ is only its size.",
+      solutionLatex: "\\mathbf{a}\\ne\\|\\mathbf{a}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4554,7 +4674,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-D"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4563,23 +4690,44 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000007",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-D: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-D: Fill the key expressions in the vector proof that the triangle medians meet at the centroid.",
+      promptLatex: "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000000711",
+            promptMarkdown:
+              "Position vector of the midpoint of the side joining $\\mathbf{b}$ and $\\mathbf{c}$.",
+            acceptedLatex: [
+              "\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{b}+\\mathbf{c})/2"
+            ],
+            hintMarkdown:
+              "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ averages the endpoints."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000000712",
+            promptMarkdown: "Position vector of the common centroid.",
+            acceptedLatex: [
+              "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})/3"
+            ],
+            hintMarkdown:
+              "Move two-thirds of the way from a vertex to the opposite midpoint."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-D as a definition study unit: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Each median contains the point $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, so the medians are concurrent.",
+      solutionLatex: "\\mathbf{g}=\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4588,7 +4736,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-D"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4600,20 +4755,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-D: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-D: A path moves 5 units east, 2 units west, and 1 unit north. Enter the net displacement vector.",
+      promptLatex: "5\\mathbf{i}-2\\mathbf{i}+\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-D as a definition study unit: zero vector; vector equality; vector addition; alternate parallelogram addition; negative of a vector; vector subtraction; scalar multiplication. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "East-west components combine to $5-2=3$, and the north component is 1, so the net vector is $(3,1)$.",
+      solutionLatex: "(3,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4622,7 +4777,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-D"
         }
       ],
-      tags: ["A1", "A1.1", "definition", "A1.1-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "definition",
+        "A1.1-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4634,20 +4796,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.1-C: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "answer",
+        "A1.1-C: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+      promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}+\\mathbf{b}", "\\mathbf{b}+\\mathbf{a}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-C as a computation study unit: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Expand to $2\\mathbf{a}-2\\mathbf{b}+3\\mathbf{b}-\\mathbf{a}$, then collect like vector terms to get $\\mathbf{a}+\\mathbf{b}$.",
+      solutionLatex: "\\mathbf{a}+\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4656,7 +4818,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-C"
         }
       ],
-      tags: ["A1", "A1.1", "computation", "A1.1-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "computation",
+        "A1.1-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4668,20 +4837,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.1-C: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.1-C: A displacement is 3 metres east and 4 metres north. Enter its component vector.",
+      promptLatex: "3\\mathbf{i}+4\\mathbf{j}",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-C as a computation study unit: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+        "With east as the first component and north as the second, the displacement is $(3,4)$.",
+      solutionLatex: "(3,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4690,7 +4859,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-C"
         }
       ],
-      tags: ["A1", "A1.1", "computation", "A1.1-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "computation",
+        "A1.1-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4702,39 +4878,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.1-C: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A1.1-C: Choose the statement that correctly separates a vector from its magnitude.",
+      promptLatex: "\\|\\mathbf{a}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000073-3",
+          id: "00000007-0000-4000-8000-000000000073-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+          bodyMarkdown: "A vector quantity needs both magnitude and direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000073-4",
+          id: "00000007-0000-4000-8000-000000000073-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A vector is completely determined by its magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000073-5",
+          id: "00000007-0000-4000-8000-000000000073-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector must always start at the origin."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000073-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000073-a"]
       },
       hints: [
-        "Use the computation role and the section A1.1 Vector quantities.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-C as a computation study unit: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{a}$ is the directed vector, while $\\|\\mathbf{a}\\|$ is only its size.",
+      solutionLatex: "\\mathbf{a}\\ne\\|\\mathbf{a}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4743,7 +4916,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-C"
         }
       ],
-      tags: ["A1", "A1.1", "computation", "A1.1-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "computation",
+        "A1.1-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4755,32 +4935,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. A1.1-C: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "A1.1-C: Fill the key expressions in the vector proof that the triangle medians meet at the centroid.",
+      promptLatex: "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000002031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000000811",
+            promptMarkdown:
+              "Position vector of the midpoint of the side joining $\\mathbf{b}$ and $\\mathbf{c}$.",
+            acceptedLatex: [
+              "\\frac{1}{2}(\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{b}+\\mathbf{c})/2"
+            ],
+            hintMarkdown:
+              "The midpoint of the side from $\\mathbf{b}$ to $\\mathbf{c}$ averages the endpoints."
           },
           {
-            id: "00000012-0000-4000-8000-000000002032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000000812",
+            promptMarkdown: "Position vector of the common centroid.",
+            acceptedLatex: [
+              "\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
+              "(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})/3"
+            ],
+            hintMarkdown:
+              "Move two-thirds of the way from a vertex to the opposite midpoint."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-C as a computation study unit: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Each median contains the point $\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})$, so the medians are concurrent.",
+      solutionLatex: "\\mathbf{g}=\\frac{1}{3}(\\mathbf{a}+\\mathbf{b}+\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4789,7 +4978,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-C"
         }
       ],
-      tags: ["A1", "A1.1", "computation", "A1.1-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "computation",
+        "A1.1-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4798,35 +4994,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000008",
-      kind: "step-derivation",
+      kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. A1.1-C: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "A1.1-C: A path moves 5 units east, 2 units west, and 1 unit north. Enter the net displacement vector.",
+      promptLatex: "5\\mathbf{i}-2\\mathbf{i}+\\mathbf{j}",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000002041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000002042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "vector",
+        expected: [3, 1],
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.1 Vector quantities.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.1 Vector quantities: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.1-C as a computation study unit: simplify vector expressions; prove geometric vector identities; divide segments in a fixed ratio; prove triangle medians are concurrent; resolve two-dimensional displacement and bearing problems. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "East-west components combine to $5-2=3$, and the north component is 1, so the net vector is $(3,1)$.",
+      solutionLatex: "(3,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4835,7 +5019,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.1-C"
         }
       ],
-      tags: ["A1", "A1.1", "computation", "A1.1-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.1",
+        "computation",
+        "A1.1-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4847,20 +5038,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.2-T: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+      promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$.",
+      solutionLatex: "(-5,-6,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4869,7 +5060,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4880,21 +5078,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000009",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-T: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-T: Enter the component vector $(2,-1,4)+(-3,5,0)$.",
+      promptLatex: "(2,-1,4)+(-3,5,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [-1, 4, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.2-T as a definition study unit: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "Add matching components: $(2-3,-1+5,4+0)=(-1,4,4)$.",
+      solutionLatex: "(-1,4,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4903,7 +5099,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4915,39 +5118,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.2-T: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-T: Choose the correct rule for vector addition in $\\mathbb{R}^n$.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000083-3",
+          id: "00000007-0000-4000-8000-000000000083-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Vectors in $\\mathbb{R}^n$ are added component by component, and the dimensions must match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000083-4",
+          id: "00000007-0000-4000-8000-000000000083-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Vectors can be added whenever their lengths have the same magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000083-5",
+          id: "00000007-0000-4000-8000-000000000083-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To add vectors in $\\mathbb{R}^n$, multiply corresponding components."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000083-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000083-a"]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Addition is defined componentwise and only between vectors with the same number of components.",
+      solutionLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4956,7 +5159,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -4965,23 +5175,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000009",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.2-T: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.2-T: Fill the componentwise proof of distributivity in $\\mathbb{R}^n$.",
+      promptLatex:
+        "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000000921",
+            promptMarkdown:
+              "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$.",
+            acceptedLatex: ["\\lambda(u_i+v_i)"],
+            hintMarkdown:
+              "Look at the $i$th component after adding $\\mathbf{u}$ and $\\mathbf{v}$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000000922",
+            promptMarkdown:
+              "The equivalent $i$th component after distributing $\\lambda$.",
+            acceptedLatex: ["\\lambda u_i+\\lambda v_i"],
+            hintMarkdown: "Use distributivity of real numbers on the component."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Corresponding components match for every $i$, so the vectors are equal.",
+      solutionLatex: "\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4990,7 +5216,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5001,21 +5234,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000009",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-T: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-T: Enter $2(2,-1,4)$.",
+      promptLatex: "2(2,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -2, 8],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: coordinate vectors in R^2 and R^n; column-vector notation; components; algebraic vector operations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "Scalar multiplication multiplies every component, giving $(4,-2,8)$.",
+      solutionLatex: "(4,-2,8)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5024,7 +5256,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5036,20 +5275,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.2-T: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+      promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$.",
+      solutionLatex: "(-5,-6,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5058,7 +5297,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5069,21 +5315,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000010",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-T: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-T: Enter the component vector $(2,-1,4)+(-3,5,0)$.",
+      promptLatex: "(2,-1,4)+(-3,5,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [-1, 4, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "Add matching components: $(2-3,-1+5,4+0)=(-1,4,4)$.",
+      solutionLatex: "(-1,4,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5092,7 +5336,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5104,39 +5355,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.2-T: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-T: Choose the correct rule for vector addition in $\\mathbb{R}^n$.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000093-3",
+          id: "00000007-0000-4000-8000-000000000093-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Vectors in $\\mathbb{R}^n$ are added component by component, and the dimensions must match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000093-4",
+          id: "00000007-0000-4000-8000-000000000093-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Vectors can be added whenever their lengths have the same magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000093-5",
+          id: "00000007-0000-4000-8000-000000000093-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To add vectors in $\\mathbb{R}^n$, multiply corresponding components."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000093-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000093-a"]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Addition is defined componentwise and only between vectors with the same number of components.",
+      solutionLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5145,7 +5396,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5154,23 +5412,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000010",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.2-T: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.2-T: Fill the componentwise proof of distributivity in $\\mathbb{R}^n$.",
+      promptLatex:
+        "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000001021",
+            promptMarkdown:
+              "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$.",
+            acceptedLatex: ["\\lambda(u_i+v_i)"],
+            hintMarkdown:
+              "Look at the $i$th component after adding $\\mathbf{u}$ and $\\mathbf{v}$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000001022",
+            promptMarkdown:
+              "The equivalent $i$th component after distributing $\\lambda$.",
+            acceptedLatex: ["\\lambda u_i+\\lambda v_i"],
+            hintMarkdown: "Use distributivity of real numbers on the component."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Corresponding components match for every $i$, so the vectors are equal.",
+      solutionLatex: "\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5179,7 +5453,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5190,21 +5471,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000010",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-T: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-T: Enter $2(2,-1,4)$.",
+      promptLatex: "2(2,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -2, 8],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^2 and agreement between coordinate vectors and geometric vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "Scalar multiplication multiplies every component, giving $(4,-2,8)$.",
+      solutionLatex: "(4,-2,8)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5213,7 +5493,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5225,20 +5512,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.2-T: vectors in R^n, including higher-dimensional coordinates and component notation. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+      promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^n, including higher-dimensional coordinates and component notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$.",
+      solutionLatex: "(-5,-6,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5247,7 +5534,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5258,21 +5552,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000011",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-T: vectors in R^n, including higher-dimensional coordinates and component notation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-T: Enter the component vector $(2,-1,4)+(-3,5,0)$.",
+      promptLatex: "(2,-1,4)+(-3,5,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [-1, 4, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^n, including higher-dimensional coordinates and component notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "Add matching components: $(2-3,-1+5,4+0)=(-1,4,4)$.",
+      solutionLatex: "(-1,4,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5281,7 +5573,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5293,39 +5592,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.2-T: vectors in R^n, including higher-dimensional coordinates and component notation. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-T: Choose the correct rule for vector addition in $\\mathbb{R}^n$.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000103-3",
+          id: "00000007-0000-4000-8000-000000000103-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Vectors in $\\mathbb{R}^n$ are added component by component, and the dimensions must match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000103-4",
+          id: "00000007-0000-4000-8000-000000000103-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Vectors can be added whenever their lengths have the same magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000103-5",
+          id: "00000007-0000-4000-8000-000000000103-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To add vectors in $\\mathbb{R}^n$, multiply corresponding components."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000103-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000103-a"]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^n, including higher-dimensional coordinates and component notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Addition is defined componentwise and only between vectors with the same number of components.",
+      solutionLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5334,7 +5633,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5343,23 +5649,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000011",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.2-T: vectors in R^n, including higher-dimensional coordinates and component notation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.2-T: Fill the componentwise proof of distributivity in $\\mathbb{R}^n$.",
+      promptLatex:
+        "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000001121",
+            promptMarkdown:
+              "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$.",
+            acceptedLatex: ["\\lambda(u_i+v_i)"],
+            hintMarkdown:
+              "Look at the $i$th component after adding $\\mathbf{u}$ and $\\mathbf{v}$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000001122",
+            promptMarkdown:
+              "The equivalent $i$th component after distributing $\\lambda$.",
+            acceptedLatex: ["\\lambda u_i+\\lambda v_i"],
+            hintMarkdown: "Use distributivity of real numbers on the component."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^n, including higher-dimensional coordinates and component notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Corresponding components match for every $i$, so the vectors are equal.",
+      solutionLatex: "\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5368,7 +5690,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5379,21 +5708,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000011",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-T: vectors in R^n, including higher-dimensional coordinates and component notation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-T: Enter $2(2,-1,4)$.",
+      promptLatex: "2(2,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -2, 8],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-T as a definition study unit: vectors in R^n, including higher-dimensional coordinates and component notation. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "Scalar multiplication multiplies every component, giving $(4,-2,8)$.",
+      solutionLatex: "(4,-2,8)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5402,7 +5730,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-T"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5414,20 +5749,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.2-D: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-D: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+      promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-D as a definition study unit: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$.",
+      solutionLatex: "(-5,-6,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5436,7 +5771,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-D"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5447,21 +5789,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000012",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-D: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-D: Enter the component vector $(2,-1,4)+(-3,5,0)$.",
+      promptLatex: "(2,-1,4)+(-3,5,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [-1, 4, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.2-D as a definition study unit: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "Add matching components: $(2-3,-1+5,4+0)=(-1,4,4)$.",
+      solutionLatex: "(-1,4,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5470,7 +5810,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-D"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5482,39 +5829,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.2-D: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.2-D: Choose the correct rule for vector addition in $\\mathbb{R}^n$.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000113-3",
+          id: "00000007-0000-4000-8000-000000000113-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Vectors in $\\mathbb{R}^n$ are added component by component, and the dimensions must match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000113-4",
+          id: "00000007-0000-4000-8000-000000000113-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Vectors can be added whenever their lengths have the same magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000113-5",
+          id: "00000007-0000-4000-8000-000000000113-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To add vectors in $\\mathbb{R}^n$, multiply corresponding components."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000113-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000113-a"]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-D as a definition study unit: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Addition is defined componentwise and only between vectors with the same number of components.",
+      solutionLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5523,7 +5870,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-D"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5532,23 +5886,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000012",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.2-D: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.2-D: Fill the componentwise proof of distributivity in $\\mathbb{R}^n$.",
+      promptLatex:
+        "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000001221",
+            promptMarkdown:
+              "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$.",
+            acceptedLatex: ["\\lambda(u_i+v_i)"],
+            hintMarkdown:
+              "Look at the $i$th component after adding $\\mathbf{u}$ and $\\mathbf{v}$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000001222",
+            promptMarkdown:
+              "The equivalent $i$th component after distributing $\\lambda$.",
+            acceptedLatex: ["\\lambda u_i+\\lambda v_i"],
+            hintMarkdown: "Use distributivity of real numbers on the component."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-D as a definition study unit: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Corresponding components match for every $i$, so the vectors are equal.",
+      solutionLatex: "\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5557,7 +5927,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-D"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5568,21 +5945,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000012",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-D: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-D: Enter $2(2,-1,4)$.",
+      promptLatex: "2(2,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -2, 8],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-D as a definition study unit: R^n; componentwise vector addition; scalar multiplication; zero vector in R^n; vector equality in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "Scalar multiplication multiplies every component, giving $(4,-2,8)$.",
+      solutionLatex: "(4,-2,8)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5591,7 +5967,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-D"
         }
       ],
-      tags: ["A1", "A1.2", "definition", "A1.2-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "definition",
+        "A1.2-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5603,20 +5986,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A1.2-H: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "P\\Rightarrow Q",
+        "A1.2-H: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+      promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-H as a theorem study unit: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$.",
+      solutionLatex: "(-5,-6,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5625,7 +6008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-H"
         }
       ],
-      tags: ["A1", "A1.2", "theorem", "A1.2-H", "exam-style"],
+      tags: ["A1", "A1.2", "theorem", "A1.2-H", "exam-style", "authored-a1-practice"],
       isExtension: false
     },
     {
@@ -5636,21 +6019,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000013",
       kind: "vector",
       difficulty: 2,
-      promptMarkdown:
-        "Vector answer. A1.2-H: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-H: Enter the component vector $(2,-1,4)+(-3,5,0)$.",
+      promptLatex: "(2,-1,4)+(-3,5,0)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 2],
+        expected: [-1, 4, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.2-H as a theorem study unit: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,2)",
+      solutionMarkdown: "Add matching components: $(2-3,-1+5,4+0)=(-1,4,4)$.",
+      solutionLatex: "(-1,4,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5659,7 +6040,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-H"
         }
       ],
-      tags: ["A1", "A1.2", "theorem", "A1.2-H", "exam-style"],
+      tags: ["A1", "A1.2", "theorem", "A1.2-H", "exam-style", "authored-a1-practice"],
       isExtension: false
     },
     {
@@ -5671,39 +6052,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. A1.2-H: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+        "A1.2-H: Choose the correct rule for vector addition in $\\mathbb{R}^n$.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000123-3",
+          id: "00000007-0000-4000-8000-000000000123-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Vectors in $\\mathbb{R}^n$ are added component by component, and the dimensions must match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000123-4",
+          id: "00000007-0000-4000-8000-000000000123-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Vectors can be added whenever their lengths have the same magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000123-5",
+          id: "00000007-0000-4000-8000-000000000123-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To add vectors in $\\mathbb{R}^n$, multiply corresponding components."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000123-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000123-a"]
       },
       hints: [
-        "Use the theorem role and the section A1.2 Vector quantities and R^n.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-H as a theorem study unit: algebraic component operations agree with geometric vector operations in R^2; vector addition and scalar multiplication laws in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Addition is defined componentwise and only between vectors with the same number of components.",
+      solutionLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5712,7 +6093,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-H"
         }
       ],
-      tags: ["A1", "A1.2", "theorem", "A1.2-H", "exam-style"],
+      tags: ["A1", "A1.2", "theorem", "A1.2-H", "exam-style", "authored-a1-practice"],
       isExtension: false
     },
     {
@@ -5724,20 +6105,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.2-C: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "answer",
+        "A1.2-C: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+      promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-C as a computation study unit: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$.",
+      solutionLatex: "(-5,-6,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5746,7 +6127,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-C"
         }
       ],
-      tags: ["A1", "A1.2", "computation", "A1.2-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "computation",
+        "A1.2-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5757,21 +6145,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000014",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-C: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-C: Enter the component vector $(2,-1,4)+(-3,5,0)$.",
+      promptLatex: "(2,-1,4)+(-3,5,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [-1, 4, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.2-C as a computation study unit: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "Add matching components: $(2-3,-1+5,4+0)=(-1,4,4)$.",
+      solutionLatex: "(-1,4,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5780,7 +6166,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-C"
         }
       ],
-      tags: ["A1", "A1.2", "computation", "A1.2-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "computation",
+        "A1.2-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5792,39 +6185,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.2-C: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A1.2-C: Choose the correct rule for vector addition in $\\mathbb{R}^n$.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000133-3",
+          id: "00000007-0000-4000-8000-000000000133-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Vectors in $\\mathbb{R}^n$ are added component by component, and the dimensions must match."
         },
         {
-          id: "00000007-0000-4000-8000-000000000133-4",
+          id: "00000007-0000-4000-8000-000000000133-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Vectors can be added whenever their lengths have the same magnitude."
         },
         {
-          id: "00000007-0000-4000-8000-000000000133-5",
+          id: "00000007-0000-4000-8000-000000000133-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "To add vectors in $\\mathbb{R}^n$, multiply corresponding components."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000133-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000133-a"]
       },
       hints: [
-        "Use the computation role and the section A1.2 Vector quantities and R^n.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-C as a computation study unit: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Addition is defined componentwise and only between vectors with the same number of components.",
+      solutionLatex: "\\mathbf{u}+\\mathbf{v}=(u_1+v_1,\\ldots,u_n+v_n)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5833,7 +6226,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-C"
         }
       ],
-      tags: ["A1", "A1.2", "computation", "A1.2-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "computation",
+        "A1.2-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5842,23 +6242,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000014",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.2-C: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.2-C: Fill the componentwise proof of distributivity in $\\mathbb{R}^n$.",
+      promptLatex:
+        "\\lambda(\\mathbf{u}+\\mathbf{v})=\\lambda\\mathbf{u}+\\lambda\\mathbf{v}",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000001421",
+            promptMarkdown:
+              "The $i$th component of $\\lambda(\\mathbf{u}+\\mathbf{v})$.",
+            acceptedLatex: ["\\lambda(u_i+v_i)"],
+            hintMarkdown:
+              "Look at the $i$th component after adding $\\mathbf{u}$ and $\\mathbf{v}$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000001422",
+            promptMarkdown:
+              "The equivalent $i$th component after distributing $\\lambda$.",
+            acceptedLatex: ["\\lambda u_i+\\lambda v_i"],
+            hintMarkdown: "Use distributivity of real numbers on the component."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-C as a computation study unit: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Corresponding components match for every $i$, so the vectors are equal.",
+      solutionLatex: "\\lambda(u_i+v_i)=\\lambda u_i+\\lambda v_i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5867,7 +6283,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-C"
         }
       ],
-      tags: ["A1", "A1.2", "computation", "A1.2-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "computation",
+        "A1.2-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5878,21 +6301,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000014",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.2-C: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.2-C: Enter $2(2,-1,4)$.",
+      promptLatex: "2(2,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -2, 8],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.2 Vector quantities and R^n.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.2 Vector quantities and R^n: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.2-C as a computation study unit: identify elements of R^n; add/subtract component vectors; scalar multiples; compare component vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+        "Scalar multiplication multiplies every component, giving $(4,-2,8)$.",
+      solutionLatex: "(4,-2,8)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5901,7 +6323,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.2-C"
         }
       ],
-      tags: ["A1", "A1.2", "computation", "A1.2-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.2",
+        "computation",
+        "A1.2-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5913,20 +6342,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.3-T: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: If $P$ has position vector $\\mathbf{p}$ and $Q$ has position vector $\\mathbf{q}$, type the formula for $\\overrightarrow{PQ}$.",
+      promptLatex: "\\overrightarrow{PQ}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{q}-\\mathbf{p}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Displacement is endpoint minus start point, so $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+      solutionLatex: "\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5935,7 +6364,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5947,20 +6383,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: For $P=(1,-2,3)$ and $Q=(4,0,-1)$, enter $\\overrightarrow{PQ}$.",
+      promptLatex: "(4,0,-1)-(1,-2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 2, -4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{PQ}=Q-P=(4,0,-1)-(1,-2,3)=(3,2,-4)$.",
+      solutionLatex: "(3,2,-4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5969,7 +6404,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -5981,39 +6423,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.3-T: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: Choose the correct analytic-geometry convention for displacement.",
+      promptLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000143-3",
+          id: "00000007-0000-4000-8000-000000000143-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "The displacement from $P$ to $Q$ is endpoint minus start point."
         },
         {
-          id: "00000007-0000-4000-8000-000000000143-4",
+          id: "00000007-0000-4000-8000-000000000143-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The displacement from $P$ to $Q$ is $\\mathbf{p}-\\mathbf{q}$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000143-5",
+          id: "00000007-0000-4000-8000-000000000143-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Distance and displacement are the same object."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000143-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000143-a"]
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The vector points from the start point to the endpoint, so the endpoint coordinates come first.",
+      solutionLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6022,7 +6462,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6031,23 +6478,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000015",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.3-T: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.3-T: Compute the length of $(1,-2,2,4)$.",
+      promptLatex: "\\|(1,-2,2,4)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "The length is $\\sqrt{1+4+4+16}=\\sqrt{25}=5$.",
+      solutionLatex: "\\sqrt{1^2+(-2)^2+2^2+4^2}=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6056,7 +6501,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6068,20 +6520,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: Enter the displacement from $P=(1,2,-2)$ to $Q=(5,-1,4)$.",
+      promptLatex: "(5,-1,4)-(1,2,-2)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -3, 6],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: analytic geometry in two, three, and n dimensions; position vectors; coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$Q-P=(5-1,-1-2,4-(-2))=(4,-3,6)$.",
+      solutionLatex: "(4,-3,6)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6090,7 +6541,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6102,20 +6560,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.3-T: two-dimensional analytic geometry with coordinates and displacement vectors. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: If $P$ has position vector $\\mathbf{p}$ and $Q$ has position vector $\\mathbf{q}$, type the formula for $\\overrightarrow{PQ}$.",
+      promptLatex: "\\overrightarrow{PQ}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{q}-\\mathbf{p}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: two-dimensional analytic geometry with coordinates and displacement vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Displacement is endpoint minus start point, so $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+      solutionLatex: "\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6124,7 +6582,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6136,20 +6601,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: two-dimensional analytic geometry with coordinates and displacement vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: For $P=(1,-2,3)$ and $Q=(4,0,-1)$, enter $\\overrightarrow{PQ}$.",
+      promptLatex: "(4,0,-1)-(1,-2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 2, -4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: two-dimensional analytic geometry with coordinates and displacement vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{PQ}=Q-P=(4,0,-1)-(1,-2,3)=(3,2,-4)$.",
+      solutionLatex: "(3,2,-4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6158,7 +6622,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6170,39 +6641,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.3-T: two-dimensional analytic geometry with coordinates and displacement vectors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: Choose the correct analytic-geometry convention for displacement.",
+      promptLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000153-3",
+          id: "00000007-0000-4000-8000-000000000153-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "The displacement from $P$ to $Q$ is endpoint minus start point."
         },
         {
-          id: "00000007-0000-4000-8000-000000000153-4",
+          id: "00000007-0000-4000-8000-000000000153-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The displacement from $P$ to $Q$ is $\\mathbf{p}-\\mathbf{q}$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000153-5",
+          id: "00000007-0000-4000-8000-000000000153-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Distance and displacement are the same object."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000153-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000153-a"]
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: two-dimensional analytic geometry with coordinates and displacement vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The vector points from the start point to the endpoint, so the endpoint coordinates come first.",
+      solutionLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6211,7 +6680,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6220,23 +6696,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000016",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.3-T: two-dimensional analytic geometry with coordinates and displacement vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.3-T: Compute the length of $(1,-2,2,4)$.",
+      promptLatex: "\\|(1,-2,2,4)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: two-dimensional analytic geometry with coordinates and displacement vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "The length is $\\sqrt{1+4+4+16}=\\sqrt{25}=5$.",
+      solutionLatex: "\\sqrt{1^2+(-2)^2+2^2+4^2}=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6245,7 +6719,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6257,20 +6738,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: two-dimensional analytic geometry with coordinates and displacement vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: Enter the displacement from $P=(1,2,-2)$ to $Q=(5,-1,4)$.",
+      promptLatex: "(5,-1,4)-(1,2,-2)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -3, 6],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: two-dimensional analytic geometry with coordinates and displacement vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$Q-P=(5-1,-1-2,4-(-2))=(4,-3,6)$.",
+      solutionLatex: "(4,-3,6)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6279,7 +6759,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6291,20 +6778,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.3-T: three-dimensional analytic geometry with position vectors and coordinate displacement. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: If $P$ has position vector $\\mathbf{p}$ and $Q$ has position vector $\\mathbf{q}$, type the formula for $\\overrightarrow{PQ}$.",
+      promptLatex: "\\overrightarrow{PQ}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{q}-\\mathbf{p}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: three-dimensional analytic geometry with position vectors and coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Displacement is endpoint minus start point, so $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+      solutionLatex: "\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6313,7 +6800,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6325,20 +6819,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: three-dimensional analytic geometry with position vectors and coordinate displacement. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: For $P=(1,-2,3)$ and $Q=(4,0,-1)$, enter $\\overrightarrow{PQ}$.",
+      promptLatex: "(4,0,-1)-(1,-2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 2, -4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: three-dimensional analytic geometry with position vectors and coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{PQ}=Q-P=(4,0,-1)-(1,-2,3)=(3,2,-4)$.",
+      solutionLatex: "(3,2,-4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6347,7 +6840,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6359,39 +6859,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.3-T: three-dimensional analytic geometry with position vectors and coordinate displacement. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: Choose the correct analytic-geometry convention for displacement.",
+      promptLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000163-3",
+          id: "00000007-0000-4000-8000-000000000163-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "The displacement from $P$ to $Q$ is endpoint minus start point."
         },
         {
-          id: "00000007-0000-4000-8000-000000000163-4",
+          id: "00000007-0000-4000-8000-000000000163-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The displacement from $P$ to $Q$ is $\\mathbf{p}-\\mathbf{q}$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000163-5",
+          id: "00000007-0000-4000-8000-000000000163-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Distance and displacement are the same object."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000163-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000163-a"]
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: three-dimensional analytic geometry with position vectors and coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The vector points from the start point to the endpoint, so the endpoint coordinates come first.",
+      solutionLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6400,7 +6898,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6409,23 +6914,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000017",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.3-T: three-dimensional analytic geometry with position vectors and coordinate displacement. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.3-T: Compute the length of $(1,-2,2,4)$.",
+      promptLatex: "\\|(1,-2,2,4)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: three-dimensional analytic geometry with position vectors and coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "The length is $\\sqrt{1+4+4+16}=\\sqrt{25}=5$.",
+      solutionLatex: "\\sqrt{1^2+(-2)^2+2^2+4^2}=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6434,7 +6937,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6446,20 +6956,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: three-dimensional analytic geometry with position vectors and coordinate displacement. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: Enter the displacement from $P=(1,2,-2)$ to $Q=(5,-1,4)$.",
+      promptLatex: "(5,-1,4)-(1,2,-2)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -3, 6],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: three-dimensional analytic geometry with position vectors and coordinate displacement. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$Q-P=(5-1,-1-2,4-(-2))=(4,-3,6)$.",
+      solutionLatex: "(4,-3,6)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6468,7 +6977,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6480,20 +6996,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.3-T: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: If $P$ has position vector $\\mathbf{p}$ and $Q$ has position vector $\\mathbf{q}$, type the formula for $\\overrightarrow{PQ}$.",
+      promptLatex: "\\overrightarrow{PQ}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{q}-\\mathbf{p}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Displacement is endpoint minus start point, so $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+      solutionLatex: "\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6502,7 +7018,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6514,20 +7037,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: For $P=(1,-2,3)$ and $Q=(4,0,-1)$, enter $\\overrightarrow{PQ}$.",
+      promptLatex: "(4,0,-1)-(1,-2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 2, -4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{PQ}=Q-P=(4,0,-1)-(1,-2,3)=(3,2,-4)$.",
+      solutionLatex: "(3,2,-4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6536,7 +7058,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6548,39 +7077,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.3-T: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-T: Choose the correct analytic-geometry convention for displacement.",
+      promptLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000173-3",
+          id: "00000007-0000-4000-8000-000000000173-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "The displacement from $P$ to $Q$ is endpoint minus start point."
         },
         {
-          id: "00000007-0000-4000-8000-000000000173-4",
+          id: "00000007-0000-4000-8000-000000000173-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The displacement from $P$ to $Q$ is $\\mathbf{p}-\\mathbf{q}$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000173-5",
+          id: "00000007-0000-4000-8000-000000000173-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Distance and displacement are the same object."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000173-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000173-a"]
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-T as a definition study unit: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The vector points from the start point to the endpoint, so the endpoint coordinates come first.",
+      solutionLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6589,7 +7116,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6598,23 +7132,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000018",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.3-T: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.3-T: Compute the length of $(1,-2,2,4)$.",
+      promptLatex: "\\|(1,-2,2,4)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "The length is $\\sqrt{1+4+4+16}=\\sqrt{25}=5$.",
+      solutionLatex: "\\sqrt{1^2+(-2)^2+2^2+4^2}=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6623,7 +7155,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6635,20 +7174,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-T: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-T: Enter the displacement from $P=(1,2,-2)$ to $Q=(5,-1,4)$.",
+      promptLatex: "(5,-1,4)-(1,2,-2)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -3, 6],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-T as a definition study unit: n-dimensional analytic geometry, parallel vectors, standard basis vectors, length, and distance. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$Q-P=(5-1,-1-2,4-(-2))=(4,-3,6)$.",
+      solutionLatex: "(4,-3,6)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6657,7 +7195,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-T"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6669,20 +7214,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.3-D: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-D: If $P$ has position vector $\\mathbf{p}$ and $Q$ has position vector $\\mathbf{q}$, type the formula for $\\overrightarrow{PQ}$.",
+      promptLatex: "\\overrightarrow{PQ}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{q}-\\mathbf{p}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-D as a definition study unit: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Displacement is endpoint minus start point, so $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+      solutionLatex: "\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6691,7 +7236,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-D"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6703,20 +7255,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-D: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-D: For $P=(1,-2,3)$ and $Q=(4,0,-1)$, enter $\\overrightarrow{PQ}$.",
+      promptLatex: "(4,0,-1)-(1,-2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 2, -4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-D as a definition study unit: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{PQ}=Q-P=(4,0,-1)-(1,-2,3)=(3,2,-4)$.",
+      solutionLatex: "(3,2,-4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6725,7 +7276,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-D"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6737,39 +7295,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.3-D: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.3-D: Choose the correct analytic-geometry convention for displacement.",
+      promptLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000183-3",
+          id: "00000007-0000-4000-8000-000000000183-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "The displacement from $P$ to $Q$ is endpoint minus start point."
         },
         {
-          id: "00000007-0000-4000-8000-000000000183-4",
+          id: "00000007-0000-4000-8000-000000000183-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The displacement from $P$ to $Q$ is $\\mathbf{p}-\\mathbf{q}$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000183-5",
+          id: "00000007-0000-4000-8000-000000000183-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Distance and displacement are the same object."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000183-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000183-a"]
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-D as a definition study unit: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The vector points from the start point to the endpoint, so the endpoint coordinates come first.",
+      solutionLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6778,7 +7334,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-D"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6787,23 +7350,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000019",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.3-D: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.3-D: Compute the length of $(1,-2,2,4)$.",
+      promptLatex: "\\|(1,-2,2,4)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-D as a definition study unit: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "The length is $\\sqrt{1+4+4+16}=\\sqrt{25}=5$.",
+      solutionLatex: "\\sqrt{1^2+(-2)^2+2^2+4^2}=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6812,7 +7373,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-D"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6824,20 +7392,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-D: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-D: Enter the displacement from $P=(1,2,-2)$ to $Q=(5,-1,4)$.",
+      promptLatex: "(5,-1,4)-(1,2,-2)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -3, 6],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-D as a definition study unit: parallel non-zero vectors; standard basis vectors; coordinate vector between points; vector length/norm; distance between points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$Q-P=(5-1,-1-2,4-(-2))=(4,-3,6)$.",
+      solutionLatex: "(4,-3,6)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6846,7 +7413,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-D"
         }
       ],
-      tags: ["A1", "A1.3", "definition", "A1.3-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "definition",
+        "A1.3-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6858,20 +7432,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.3-C: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "answer",
+        "A1.3-C: If $P$ has position vector $\\mathbf{p}$ and $Q$ has position vector $\\mathbf{q}$, type the formula for $\\overrightarrow{PQ}$.",
+      promptLatex: "\\overrightarrow{PQ}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{q}-\\mathbf{p}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-C as a computation study unit: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Displacement is endpoint minus start point, so $\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}$.",
+      solutionLatex: "\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6880,7 +7454,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-C"
         }
       ],
-      tags: ["A1", "A1.3", "computation", "A1.3-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "computation",
+        "A1.3-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6892,20 +7473,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-C: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-C: For $P=(1,-2,3)$ and $Q=(4,0,-1)$, enter $\\overrightarrow{PQ}$.",
+      promptLatex: "(4,0,-1)-(1,-2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, 2, -4],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-C as a computation study unit: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{PQ}=Q-P=(4,0,-1)-(1,-2,3)=(3,2,-4)$.",
+      solutionLatex: "(3,2,-4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6914,7 +7494,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-C"
         }
       ],
-      tags: ["A1", "A1.3", "computation", "A1.3-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "computation",
+        "A1.3-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6926,39 +7513,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.3-C: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A1.3-C: Choose the correct analytic-geometry convention for displacement.",
+      promptLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000193-3",
+          id: "00000007-0000-4000-8000-000000000193-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "The displacement from $P$ to $Q$ is endpoint minus start point."
         },
         {
-          id: "00000007-0000-4000-8000-000000000193-4",
+          id: "00000007-0000-4000-8000-000000000193-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The displacement from $P$ to $Q$ is $\\mathbf{p}-\\mathbf{q}$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000193-5",
+          id: "00000007-0000-4000-8000-000000000193-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Distance and displacement are the same object."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000193-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000193-a"]
       },
       hints: [
-        "Use the computation role and the section A1.3 R^n and analytic geometry.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.3-C as a computation study unit: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The vector points from the start point to the endpoint, so the endpoint coordinates come first.",
+      solutionLatex: "\\overrightarrow{PQ}=\\mathbf{q}-\\mathbf{p}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6967,7 +7552,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-C"
         }
       ],
-      tags: ["A1", "A1.3", "computation", "A1.3-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "computation",
+        "A1.3-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -6976,23 +7568,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000020",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A1.3-C: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A1.3-C: Compute the length of $(1,-2,2,4)$.",
+      promptLatex: "\\|(1,-2,2,4)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-C as a computation study unit: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "The length is $\\sqrt{1+4+4+16}=\\sqrt{25}=5$.",
+      solutionLatex: "\\sqrt{1^2+(-2)^2+2^2+4^2}=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7001,7 +7591,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-C"
         }
       ],
-      tags: ["A1", "A1.3", "computation", "A1.3-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "computation",
+        "A1.3-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7013,20 +7610,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.3-C: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.3-C: Enter the displacement from $P=(1,2,-2)$ to $Q=(5,-1,4)$.",
+      promptLatex: "(5,-1,4)-(1,2,-2)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [4, -3, 6],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.3 R^n and analytic geometry.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.3 R^n and analytic geometry: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.3-C as a computation study unit: test parallelism; express vectors in the standard basis; find coordinate displacement; compute lengths and distances in R^n. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$Q-P=(5-1,-1-2,4-(-2))=(4,-3,6)$.",
+      solutionLatex: "(4,-3,6)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7035,7 +7631,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.3-C"
         }
       ],
-      tags: ["A1", "A1.3", "computation", "A1.3-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.3",
+        "computation",
+        "A1.3-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7047,20 +7650,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.4-T: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Type a vector equation for the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{x}=(1,2,0)+t(3,-1,4)", "(x,y,z)=(1,2,0)+t(3,-1,4)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use point plus scalar multiple of direction: $\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
+      solutionLatex: "\\mathbf{x}=(1,2,0)+t(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7069,7 +7672,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7081,20 +7691,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Enter a direction vector for the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+      promptLatex: "(4,-2,2,5)-(1,0,2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, -2, 0, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "A direction vector is $Q-P=(3,-2,0,2)$.",
+      solutionLatex: "(3,-2,0,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7103,7 +7712,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7115,39 +7731,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.4-T: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Choose the data needed for a parametric vector equation of a line.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000203-3",
+          id: "00000007-0000-4000-8000-000000000203-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "A vector equation for a line needs one point and one non-zero direction vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000203-4",
+          id: "00000007-0000-4000-8000-000000000203-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A vector equation for a line needs two independent direction vectors."
         },
         {
-          id: "00000007-0000-4000-8000-000000000203-5",
+          id: "00000007-0000-4000-8000-000000000203-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector equation for a line needs a normal vector only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000203-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000203-a"]
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A line is a translated one-vector span, so it uses one point and one non-zero direction.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7156,7 +7771,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7165,23 +7787,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000021",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Converting $(x,y)=(1,2)+t(3,-6)$ gives $2x+y=d$. Enter $d$.",
+      promptLatex: "(x,y)=(1,2)+t(3,-6)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 4,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Eliminate $t$: $t=\\frac{x-1}{3}=\\frac{2-y}{6}$, so $2x+y=4$.",
+      solutionLatex: "2x+y=4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7190,7 +7812,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7202,20 +7831,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: For the line $\\mathbf{x}=(1,2,0)+t(3,-1,4)$, enter its direction vector.",
+      promptLatex: "(1,2,0)+t(3,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, -1, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through the origin, translated lines, parametric vector form, Cartesian form, and lines through two points. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "The coefficient of the parameter $t$ is the direction vector.",
+      solutionLatex: "(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7224,7 +7852,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7236,20 +7871,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.4-T: lines in R^2, including parametric vector form and Cartesian form conversion. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Type a vector equation for the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{x}=(1,2,0)+t(3,-1,4)", "(x,y,z)=(1,2,0)+t(3,-1,4)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^2, including parametric vector form and Cartesian form conversion. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use point plus scalar multiple of direction: $\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
+      solutionLatex: "\\mathbf{x}=(1,2,0)+t(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7258,7 +7893,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7270,20 +7912,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines in R^2, including parametric vector form and Cartesian form conversion. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Enter a direction vector for the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+      promptLatex: "(4,-2,2,5)-(1,0,2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, -2, 0, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^2, including parametric vector form and Cartesian form conversion. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "A direction vector is $Q-P=(3,-2,0,2)$.",
+      solutionLatex: "(3,-2,0,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7292,7 +7933,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7304,39 +7952,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.4-T: lines in R^2, including parametric vector form and Cartesian form conversion. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Choose the data needed for a parametric vector equation of a line.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000213-3",
+          id: "00000007-0000-4000-8000-000000000213-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "A vector equation for a line needs one point and one non-zero direction vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000213-4",
+          id: "00000007-0000-4000-8000-000000000213-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A vector equation for a line needs two independent direction vectors."
         },
         {
-          id: "00000007-0000-4000-8000-000000000213-5",
+          id: "00000007-0000-4000-8000-000000000213-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector equation for a line needs a normal vector only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000213-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000213-a"]
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^2, including parametric vector form and Cartesian form conversion. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A line is a translated one-vector span, so it uses one point and one non-zero direction.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7345,7 +7992,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7354,23 +8008,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000022",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines in R^2, including parametric vector form and Cartesian form conversion. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Converting $(x,y)=(1,2)+t(3,-6)$ gives $2x+y=d$. Enter $d$.",
+      promptLatex: "(x,y)=(1,2)+t(3,-6)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 4,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^2, including parametric vector form and Cartesian form conversion. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Eliminate $t$: $t=\\frac{x-1}{3}=\\frac{2-y}{6}$, so $2x+y=4$.",
+      solutionLatex: "2x+y=4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7379,7 +8033,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7391,20 +8052,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines in R^2, including parametric vector form and Cartesian form conversion. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: For the line $\\mathbf{x}=(1,2,0)+t(3,-1,4)$, enter its direction vector.",
+      promptLatex: "(1,2,0)+t(3,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, -1, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^2, including parametric vector form and Cartesian form conversion. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "The coefficient of the parameter $t$ is the direction vector.",
+      solutionLatex: "(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7413,7 +8073,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7425,20 +8092,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.4-T: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Type a vector equation for the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{x}=(1,2,0)+t(3,-1,4)", "(x,y,z)=(1,2,0)+t(3,-1,4)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use point plus scalar multiple of direction: $\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
+      solutionLatex: "\\mathbf{x}=(1,2,0)+t(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7447,7 +8114,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7459,20 +8133,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Enter a direction vector for the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+      promptLatex: "(4,-2,2,5)-(1,0,2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, -2, 0, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "A direction vector is $Q-P=(3,-2,0,2)$.",
+      solutionLatex: "(3,-2,0,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7481,7 +8154,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7493,39 +8173,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.4-T: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Choose the data needed for a parametric vector equation of a line.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000223-3",
+          id: "00000007-0000-4000-8000-000000000223-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "A vector equation for a line needs one point and one non-zero direction vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000223-4",
+          id: "00000007-0000-4000-8000-000000000223-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A vector equation for a line needs two independent direction vectors."
         },
         {
-          id: "00000007-0000-4000-8000-000000000223-5",
+          id: "00000007-0000-4000-8000-000000000223-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector equation for a line needs a normal vector only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000223-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000223-a"]
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A line is a translated one-vector span, so it uses one point and one non-zero direction.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7534,7 +8213,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7543,23 +8229,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000023",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Converting $(x,y)=(1,2)+t(3,-6)$ gives $2x+y=d$. Enter $d$.",
+      promptLatex: "(x,y)=(1,2)+t(3,-6)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 4,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Eliminate $t$: $t=\\frac{x-1}{3}=\\frac{2-y}{6}$, so $2x+y=4$.",
+      solutionLatex: "2x+y=4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7568,7 +8254,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7580,20 +8273,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: For the line $\\mathbf{x}=(1,2,0)+t(3,-1,4)$, enter its direction vector.",
+      promptLatex: "(1,2,0)+t(3,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, -1, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines in R^3, including parametric vector equations and Cartesian/symmetric descriptions where valid. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "The coefficient of the parameter $t$ is the direction vector.",
+      solutionLatex: "(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7602,7 +8294,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7614,20 +8313,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.4-T: lines through two given points in R^n, using point-difference direction vectors. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Type a vector equation for the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{x}=(1,2,0)+t(3,-1,4)", "(x,y,z)=(1,2,0)+t(3,-1,4)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through two given points in R^n, using point-difference direction vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use point plus scalar multiple of direction: $\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
+      solutionLatex: "\\mathbf{x}=(1,2,0)+t(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7636,7 +8335,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7648,20 +8354,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines through two given points in R^n, using point-difference direction vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Enter a direction vector for the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+      promptLatex: "(4,-2,2,5)-(1,0,2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, -2, 0, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through two given points in R^n, using point-difference direction vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "A direction vector is $Q-P=(3,-2,0,2)$.",
+      solutionLatex: "(3,-2,0,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7670,7 +8375,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7682,39 +8394,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.4-T: lines through two given points in R^n, using point-difference direction vectors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-T: Choose the data needed for a parametric vector equation of a line.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000233-3",
+          id: "00000007-0000-4000-8000-000000000233-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "A vector equation for a line needs one point and one non-zero direction vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000233-4",
+          id: "00000007-0000-4000-8000-000000000233-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A vector equation for a line needs two independent direction vectors."
         },
         {
-          id: "00000007-0000-4000-8000-000000000233-5",
+          id: "00000007-0000-4000-8000-000000000233-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector equation for a line needs a normal vector only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000233-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000233-a"]
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through two given points in R^n, using point-difference direction vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A line is a translated one-vector span, so it uses one point and one non-zero direction.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7723,7 +8434,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7732,23 +8450,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000024",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines through two given points in R^n, using point-difference direction vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: Converting $(x,y)=(1,2)+t(3,-6)$ gives $2x+y=d$. Enter $d$.",
+      promptLatex: "(x,y)=(1,2)+t(3,-6)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 4,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through two given points in R^n, using point-difference direction vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Eliminate $t$: $t=\\frac{x-1}{3}=\\frac{2-y}{6}$, so $2x+y=4$.",
+      solutionLatex: "2x+y=4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7757,7 +8475,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7769,20 +8494,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-T: lines through two given points in R^n, using point-difference direction vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-T: For the line $\\mathbf{x}=(1,2,0)+t(3,-1,4)$, enter its direction vector.",
+      promptLatex: "(1,2,0)+t(3,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, -1, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-T as a definition study unit: lines through two given points in R^n, using point-difference direction vectors. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "The coefficient of the parameter $t$ is the direction vector.",
+      solutionLatex: "(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7791,7 +8515,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-T"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7803,20 +8534,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.4-D: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-D: Type a vector equation for the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{x}=(1,2,0)+t(3,-1,4)", "(x,y,z)=(1,2,0)+t(3,-1,4)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-D as a definition study unit: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use point plus scalar multiple of direction: $\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
+      solutionLatex: "\\mathbf{x}=(1,2,0)+t(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7825,7 +8556,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-D"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7837,20 +8575,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-D: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-D: Enter a direction vector for the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+      promptLatex: "(4,-2,2,5)-(1,0,2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, -2, 0, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-D as a definition study unit: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "A direction vector is $Q-P=(3,-2,0,2)$.",
+      solutionLatex: "(3,-2,0,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7859,7 +8596,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-D"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7871,39 +8615,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.4-D: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.4-D: Choose the data needed for a parametric vector equation of a line.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000243-3",
+          id: "00000007-0000-4000-8000-000000000243-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "A vector equation for a line needs one point and one non-zero direction vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000243-4",
+          id: "00000007-0000-4000-8000-000000000243-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A vector equation for a line needs two independent direction vectors."
         },
         {
-          id: "00000007-0000-4000-8000-000000000243-5",
+          id: "00000007-0000-4000-8000-000000000243-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector equation for a line needs a normal vector only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000243-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000243-a"]
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-D as a definition study unit: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A line is a translated one-vector span, so it uses one point and one non-zero direction.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7912,7 +8655,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-D"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7921,23 +8671,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000025",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-D: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-D: Converting $(x,y)=(1,2)+t(3,-6)$ gives $2x+y=d$. Enter $d$.",
+      promptLatex: "(x,y)=(1,2)+t(3,-6)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 4,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-D as a definition study unit: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Eliminate $t$: $t=\\frac{x-1}{3}=\\frac{2-y}{6}$, so $2x+y=4$.",
+      solutionLatex: "2x+y=4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7946,7 +8696,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-D"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7958,20 +8715,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-D: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-D: For the line $\\mathbf{x}=(1,2,0)+t(3,-1,4)$, enter its direction vector.",
+      promptLatex: "(1,2,0)+t(3,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, -1, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-D as a definition study unit: span of a non-zero vector; line in R^n as a point plus scalar multiple of a direction vector. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "The coefficient of the parameter $t$ is the direction vector.",
+      solutionLatex: "(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7980,7 +8736,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-D"
         }
       ],
-      tags: ["A1", "A1.4", "definition", "A1.4-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "definition",
+        "A1.4-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -7992,20 +8755,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.4-C: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "answer",
+        "A1.4-C: Type a vector equation for the line through $(1,2,0)$ with direction $(3,-1,4)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{x}=(1,2,0)+t(3,-1,4)", "(x,y,z)=(1,2,0)+t(3,-1,4)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-C as a computation study unit: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use point plus scalar multiple of direction: $\\mathbf{x}=(1,2,0)+t(3,-1,4)$.",
+      solutionLatex: "\\mathbf{x}=(1,2,0)+t(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8014,7 +8777,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-C"
         }
       ],
-      tags: ["A1", "A1.4", "computation", "A1.4-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "computation",
+        "A1.4-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8026,20 +8796,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-C: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-C: Enter a direction vector for the line through $P=(1,0,2,3)$ and $Q=(4,-2,2,5)$.",
+      promptLatex: "(4,-2,2,5)-(1,0,2,3)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [3, -2, 0, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-C as a computation study unit: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "A direction vector is $Q-P=(3,-2,0,2)$.",
+      solutionLatex: "(3,-2,0,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8048,7 +8817,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-C"
         }
       ],
-      tags: ["A1", "A1.4", "computation", "A1.4-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "computation",
+        "A1.4-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8060,39 +8836,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.4-C: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A1.4-C: Choose the data needed for a parametric vector equation of a line.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000253-3",
+          id: "00000007-0000-4000-8000-000000000253-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "A vector equation for a line needs one point and one non-zero direction vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000253-4",
+          id: "00000007-0000-4000-8000-000000000253-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A vector equation for a line needs two independent direction vectors."
         },
         {
-          id: "00000007-0000-4000-8000-000000000253-5",
+          id: "00000007-0000-4000-8000-000000000253-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A vector equation for a line needs a normal vector only."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000253-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000253-a"]
       },
       hints: [
-        "Use the computation role and the section A1.4 Lines.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-C as a computation study unit: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A line is a translated one-vector span, so it uses one point and one non-zero direction.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8101,7 +8876,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-C"
         }
       ],
-      tags: ["A1", "A1.4", "computation", "A1.4-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "computation",
+        "A1.4-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8110,23 +8892,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000026",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-C: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-C: Converting $(x,y)=(1,2)+t(3,-6)$ gives $2x+y=d$. Enter $d$.",
+      promptLatex: "(x,y)=(1,2)+t(3,-6)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 4,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.4-C as a computation study unit: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+        "Eliminate $t$: $t=\\frac{x-1}{3}=\\frac{2-y}{6}$, so $2x+y=4$.",
+      solutionLatex: "2x+y=4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8135,7 +8917,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-C"
         }
       ],
-      tags: ["A1", "A1.4", "computation", "A1.4-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "computation",
+        "A1.4-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8147,20 +8936,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.4-C: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.4-C: For the line $\\mathbf{x}=(1,2,0)+t(3,-1,4)$, enter its direction vector.",
+      promptLatex: "(1,2,0)+t(3,-1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [3, -1, 4],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.4 Lines.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.4 Lines: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.4-C as a computation study unit: draw spanned lines in R^2; write parametric lines in R^2/R^3/R^4; convert between parametric and Cartesian forms; find lines through two points; find medians; test line parallelism/intersection. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "The coefficient of the parameter $t$ is the direction vector.",
+      solutionLatex: "(3,-1,4)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8169,7 +8957,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.4-C"
         }
       ],
-      tags: ["A1", "A1.4", "computation", "A1.4-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.4",
+        "computation",
+        "A1.4-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8181,20 +8976,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.5-T: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+      solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8203,7 +9001,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8215,20 +9020,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8237,7 +9041,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8249,39 +9060,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.5-T: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+      promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000263-3",
+          id: "00000007-0000-4000-8000-000000000263-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Two non-zero non-parallel spanning vectors sweep out a plane through the origin."
         },
         {
-          id: "00000007-0000-4000-8000-000000000263-4",
+          id: "00000007-0000-4000-8000-000000000263-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two non-zero vectors always span a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000263-5",
+          id: "00000007-0000-4000-8000-000000000263-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A plane in $\\mathbb{R}^3$ must be described by one parameter."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000263-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000263-a"]
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The two spanning vectors must be non-zero and not scalar multiples of each other.",
+      solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8290,7 +9099,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8299,23 +9115,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000027",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: Eliminating parameters from $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ gives $x-y+2z=d$. Enter $d$.",
+      promptLatex: "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "Use $s=x-1$ and $t=z-2$ in $y=s+2t$ to get $x-y+2z=5$.",
+      solutionLatex: "x-y+2z=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8324,7 +9139,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8336,20 +9158,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $C=(0,4,2)$, enter $\\overrightarrow{AC}$.",
+      promptLatex: "(0,4,2)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [-1, 3, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: planes through the origin and translated planes; spanning vectors; parametric and Cartesian plane forms. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$\\overrightarrow{AC}=C-A=(-1,3,2)$.",
+      solutionLatex: "(-1,3,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8358,7 +9179,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8370,20 +9198,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.5-T: linear combination and span as the language for constructing planes. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: linear combination and span as the language for constructing planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+      solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8392,7 +9223,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8404,20 +9242,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: linear combination and span as the language for constructing planes. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: linear combination and span as the language for constructing planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8426,7 +9263,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8438,39 +9282,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.5-T: linear combination and span as the language for constructing planes. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+      promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000273-3",
+          id: "00000007-0000-4000-8000-000000000273-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Two non-zero non-parallel spanning vectors sweep out a plane through the origin."
         },
         {
-          id: "00000007-0000-4000-8000-000000000273-4",
+          id: "00000007-0000-4000-8000-000000000273-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two non-zero vectors always span a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000273-5",
+          id: "00000007-0000-4000-8000-000000000273-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A plane in $\\mathbb{R}^3$ must be described by one parameter."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000273-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000273-a"]
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: linear combination and span as the language for constructing planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The two spanning vectors must be non-zero and not scalar multiples of each other.",
+      solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8479,7 +9321,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8488,23 +9337,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000028",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: linear combination and span as the language for constructing planes. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: Eliminating parameters from $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ gives $x-y+2z=d$. Enter $d$.",
+      promptLatex: "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: linear combination and span as the language for constructing planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "Use $s=x-1$ and $t=z-2$ in $y=s+2t$ to get $x-y+2z=5$.",
+      solutionLatex: "x-y+2z=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8513,7 +9361,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8525,20 +9380,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: linear combination and span as the language for constructing planes. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $C=(0,4,2)$, enter $\\overrightarrow{AC}$.",
+      promptLatex: "(0,4,2)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [-1, 3, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: linear combination and span as the language for constructing planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$\\overrightarrow{AC}=C-A=(-1,3,2)$.",
+      solutionLatex: "(-1,3,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8547,7 +9401,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8559,20 +9420,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.5-T: parametric vector form of a plane. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+      solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8581,7 +9445,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8593,20 +9464,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: parametric vector form of a plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8615,7 +9485,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8627,39 +9504,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.5-T: parametric vector form of a plane. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+      promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000283-3",
+          id: "00000007-0000-4000-8000-000000000283-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Two non-zero non-parallel spanning vectors sweep out a plane through the origin."
         },
         {
-          id: "00000007-0000-4000-8000-000000000283-4",
+          id: "00000007-0000-4000-8000-000000000283-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two non-zero vectors always span a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000283-5",
+          id: "00000007-0000-4000-8000-000000000283-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A plane in $\\mathbb{R}^3$ must be described by one parameter."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000283-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000283-a"]
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The two spanning vectors must be non-zero and not scalar multiples of each other.",
+      solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8668,7 +9543,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8677,23 +9559,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000029",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: parametric vector form of a plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: Eliminating parameters from $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ gives $x-y+2z=d$. Enter $d$.",
+      promptLatex: "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "Use $s=x-1$ and $t=z-2$ in $y=s+2t$ to get $x-y+2z=5$.",
+      solutionLatex: "x-y+2z=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8702,7 +9583,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8714,20 +9602,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: parametric vector form of a plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $C=(0,4,2)$, enter $\\overrightarrow{AC}$.",
+      promptLatex: "(0,4,2)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [-1, 3, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$\\overrightarrow{AC}=C-A=(-1,3,2)$.",
+      solutionLatex: "(-1,3,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8736,7 +9623,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8748,20 +9642,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.5-T: Cartesian form of a plane in R^3. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: Cartesian form of a plane in R^3. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+      solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8770,7 +9667,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8782,20 +9686,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: Cartesian form of a plane in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: Cartesian form of a plane in R^3. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8804,7 +9707,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8816,39 +9726,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.5-T: Cartesian form of a plane in R^3. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-T: Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+      promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000293-3",
+          id: "00000007-0000-4000-8000-000000000293-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Two non-zero non-parallel spanning vectors sweep out a plane through the origin."
         },
         {
-          id: "00000007-0000-4000-8000-000000000293-4",
+          id: "00000007-0000-4000-8000-000000000293-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two non-zero vectors always span a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000293-5",
+          id: "00000007-0000-4000-8000-000000000293-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A plane in $\\mathbb{R}^3$ must be described by one parameter."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000293-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000293-a"]
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-T as a definition study unit: Cartesian form of a plane in R^3. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The two spanning vectors must be non-zero and not scalar multiples of each other.",
+      solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8857,7 +9765,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8866,23 +9781,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000030",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: Cartesian form of a plane in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: Eliminating parameters from $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ gives $x-y+2z=d$. Enter $d$.",
+      promptLatex: "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: Cartesian form of a plane in R^3. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "Use $s=x-1$ and $t=z-2$ in $y=s+2t$ to get $x-y+2z=5$.",
+      solutionLatex: "x-y+2z=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8891,7 +9805,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8903,20 +9824,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-T: Cartesian form of a plane in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-T: For $A=(1,1,0)$ and $C=(0,4,2)$, enter $\\overrightarrow{AC}$.",
+      promptLatex: "(0,4,2)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [-1, 3, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-T as a definition study unit: Cartesian form of a plane in R^3. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$\\overrightarrow{AC}=C-A=(-1,3,2)$.",
+      solutionLatex: "(-1,3,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8925,7 +9845,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-T"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-T", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-T",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8937,20 +9864,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.5-D: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-D: Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-D as a definition study unit: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+      solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8959,7 +9889,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-D"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -8971,20 +9908,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-D: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-D: For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-D as a definition study unit: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8993,7 +9929,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-D"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9005,39 +9948,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.5-D: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A1.5-D: Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+      promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000303-3",
+          id: "00000007-0000-4000-8000-000000000303-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Two non-zero non-parallel spanning vectors sweep out a plane through the origin."
         },
         {
-          id: "00000007-0000-4000-8000-000000000303-4",
+          id: "00000007-0000-4000-8000-000000000303-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two non-zero vectors always span a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000303-5",
+          id: "00000007-0000-4000-8000-000000000303-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A plane in $\\mathbb{R}^3$ must be described by one parameter."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000303-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000303-a"]
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-D as a definition study unit: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The two spanning vectors must be non-zero and not scalar multiples of each other.",
+      solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9046,7 +9987,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-D"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9055,23 +10003,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000031",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-D: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-D: Eliminating parameters from $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ gives $x-y+2z=d$. Enter $d$.",
+      promptLatex: "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-D as a definition study unit: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "Use $s=x-1$ and $t=z-2$ in $y=s+2t$ to get $x-y+2z=5$.",
+      solutionLatex: "x-y+2z=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9080,7 +10027,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-D"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9092,20 +10046,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-D: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-D: For $A=(1,1,0)$ and $C=(0,4,2)$, enter $\\overrightarrow{AC}$.",
+      promptLatex: "(0,4,2)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [-1, 3, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-D as a definition study unit: linear combination; span of two vectors; plane through the origin; parametric vector form of a plane. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$\\overrightarrow{AC}=C-A=(-1,3,2)$.",
+      solutionLatex: "(-1,3,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9114,7 +10067,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-D"
         }
       ],
-      tags: ["A1", "A1.5", "definition", "A1.5-D", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "definition",
+        "A1.5-D",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9126,20 +10086,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A1.5-H: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "P\\Rightarrow Q",
+        "A1.5-H: Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-H as a theorem study unit: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+      solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9148,7 +10111,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-H"
         }
       ],
-      tags: ["A1", "A1.5", "theorem", "A1.5-H", "exam-style"],
+      tags: ["A1", "A1.5", "theorem", "A1.5-H", "exam-style", "authored-a1-practice"],
       isExtension: false
     },
     {
@@ -9160,20 +10123,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A1.5-H: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-H: For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-H as a theorem study unit: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9182,7 +10144,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-H"
         }
       ],
-      tags: ["A1", "A1.5", "theorem", "A1.5-H", "exam-style"],
+      tags: ["A1", "A1.5", "theorem", "A1.5-H", "exam-style", "authored-a1-practice"],
       isExtension: false
     },
     {
@@ -9194,39 +10156,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. A1.5-H: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+        "A1.5-H: Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+      promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000313-3",
+          id: "00000007-0000-4000-8000-000000000313-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Two non-zero non-parallel spanning vectors sweep out a plane through the origin."
         },
         {
-          id: "00000007-0000-4000-8000-000000000313-4",
+          id: "00000007-0000-4000-8000-000000000313-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two non-zero vectors always span a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000313-5",
+          id: "00000007-0000-4000-8000-000000000313-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A plane in $\\mathbb{R}^3$ must be described by one parameter."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000313-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000313-a"]
       },
       hints: [
-        "Use the theorem role and the section A1.5 Planes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-H as a theorem study unit: in R^3, the span of two non-zero non-parallel vectors is a plane through the origin. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The two spanning vectors must be non-zero and not scalar multiples of each other.",
+      solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9235,7 +10195,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-H"
         }
       ],
-      tags: ["A1", "A1.5", "theorem", "A1.5-H", "exam-style"],
+      tags: ["A1", "A1.5", "theorem", "A1.5-H", "exam-style", "authored-a1-practice"],
       isExtension: false
     },
     {
@@ -9247,20 +10207,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A1.5-C: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "answer",
+        "A1.5-C: Type a parametric vector equation for the plane through $(1,0,2)$ with spanning vectors $(1,1,0)$ and $(0,2,-1)$.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+s\\mathbf{u}+t\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
+          "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,-1)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-C as a computation study unit: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A plane uses one point and two non-parallel directions: $\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)$.",
+      solutionLatex: "\\mathbf{x}=(1,0,2)+s(1,1,0)+t(0,2,-1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9269,7 +10232,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-C"
         }
       ],
-      tags: ["A1", "A1.5", "computation", "A1.5-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "computation",
+        "A1.5-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9281,20 +10251,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-C: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-C: For $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$ as a plane direction vector.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-C as a computation study unit: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9303,7 +10272,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-C"
         }
       ],
-      tags: ["A1", "A1.5", "computation", "A1.5-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "computation",
+        "A1.5-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9315,39 +10291,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A1.5-C: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A1.5-C: Choose the correct condition for two vectors to span a plane through the origin in $\\mathbb{R}^3$.",
+      promptLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000323-3",
+          id: "00000007-0000-4000-8000-000000000323-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Two non-zero non-parallel spanning vectors sweep out a plane through the origin."
         },
         {
-          id: "00000007-0000-4000-8000-000000000323-4",
+          id: "00000007-0000-4000-8000-000000000323-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two non-zero vectors always span a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000323-5",
+          id: "00000007-0000-4000-8000-000000000323-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A plane in $\\mathbb{R}^3$ must be described by one parameter."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000323-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000323-a"]
       },
       hints: [
-        "Use the computation role and the section A1.5 Planes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.5-C as a computation study unit: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The two spanning vectors must be non-zero and not scalar multiples of each other.",
+      solutionLatex: "\\operatorname{span}\\{\\mathbf{u},\\mathbf{v}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9356,7 +10330,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-C"
         }
       ],
-      tags: ["A1", "A1.5", "computation", "A1.5-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "computation",
+        "A1.5-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9365,23 +10346,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000002",
       subTopicId: "00000003-0000-4000-8000-000000000033",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-C: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-C: Eliminating parameters from $(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)$ gives $x-y+2z=d$. Enter $d$.",
+      promptLatex: "(x,y,z)=(1,0,2)+s(1,1,0)+t(0,2,1)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 2],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-C as a computation study unit: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,2)",
+      solutionMarkdown: "Use $s=x-1$ and $t=z-2$ in $y=s+2t$ to get $x-y+2z=5$.",
+      solutionLatex: "x-y+2z=5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9390,7 +10370,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-C"
         }
       ],
-      tags: ["A1", "A1.5", "computation", "A1.5-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "computation",
+        "A1.5-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9402,20 +10389,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A1.5-C: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.5-C: For $A=(1,1,0)$ and $C=(0,4,2)$, enter $\\overrightarrow{AC}$.",
+      promptLatex: "(0,4,2)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 2],
+        expected: [-1, 3, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.5 Planes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.5 Planes: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.5-C as a computation study unit: express vectors as linear combinations; test membership in a span; build parametric planes; convert to Cartesian plane equations. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,2)",
+      solutionMarkdown: "$\\overrightarrow{AC}=C-A=(-1,3,2)$.",
+      solutionLatex: "(-1,3,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9424,7 +10410,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.5-C"
         }
       ],
-      tags: ["A1", "A1.5", "computation", "A1.5-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.5",
+        "computation",
+        "A1.5-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9436,19 +10429,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A1.6-A: Maple vector syntax for creating vectors, vector operations, lines, and planes. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "model\\to result",
+        "A1.6-A: A Maple-style command adds vectors $\\mathbf{u}$ and $\\mathbf{v}$. Type the mathematical operation it should represent.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A1.6 Vectors and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.6 Vectors and Maple: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.6-A as a application study unit: Maple vector syntax for creating vectors, vector operations, lines, and planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "The command is only a software representation of the mathematical operation $\\mathbf{u}+\\mathbf{v}$.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -9458,7 +10451,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.6-A"
         }
       ],
-      tags: ["A1", "A1.6", "application", "A1.6-A", "exam-style"],
+      tags: [
+        "A1",
+        "A1.6",
+        "application",
+        "A1.6-A",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9470,20 +10470,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A1.6-A: Maple vector syntax for creating vectors, vector operations, lines, and planes. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.6-A: Use component arithmetic to check the Maple-style calculation $(1,2,3)+2(0,-1,4)$. Enter the resulting vector.",
+      promptLatex: "(1,2,3)+2(0,-1,4)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 2],
+        expected: [1, 0, 11],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A1.6 Vectors and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.6 Vectors and Maple: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.6-A as a application study unit: Maple vector syntax for creating vectors, vector operations, lines, and planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,2)",
+      solutionMarkdown: "$2(0,-1,4)=(0,-2,8)$, so the result is $(1,0,11)$.",
+      solutionLatex: "(1,0,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9492,7 +10491,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.6-A"
         }
       ],
-      tags: ["A1", "A1.6", "application", "A1.6-A", "exam-style"],
+      tags: [
+        "A1",
+        "A1.6",
+        "application",
+        "A1.6-A",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9504,39 +10510,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. A1.6-A: Maple vector syntax for creating vectors, vector operations, lines, and planes. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+        "A1.6-A: Choose the best role for Maple-style commands in A1 vector geometry.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000333-3",
+          id: "00000007-0000-4000-8000-000000000333-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Software is useful for checking arithmetic after the vector setup is clear."
         },
         {
-          id: "00000007-0000-4000-8000-000000000333-4",
+          id: "00000007-0000-4000-8000-000000000333-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Software removes the need to state the vector equation."
         },
         {
-          id: "00000007-0000-4000-8000-000000000333-5",
+          id: "00000007-0000-4000-8000-000000000333-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Software output should be copied without checking dimensions."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000333-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000333-a"]
       },
       hints: [
-        "Use the application role and the section A1.6 Vectors and Maple.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.6 Vectors and Maple: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.6-A as a application study unit: Maple vector syntax for creating vectors, vector operations, lines, and planes. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use software to check the arithmetic, but still write the mathematical line or plane setup.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9545,7 +10549,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.6-A"
         }
       ],
-      tags: ["A1", "A1.6", "application", "A1.6-A", "exam-style"],
+      tags: [
+        "A1",
+        "A1.6",
+        "application",
+        "A1.6-A",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9557,19 +10568,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A1.6-C: use Maple-style commands to calculate vector arithmetic and geometry outputs. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "answer",
+        "A1.6-C: A Maple-style command adds vectors $\\mathbf{u}$ and $\\mathbf{v}$. Type the mathematical operation it should represent.",
+      promptLatex: "\\mathbf{u}+\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A1.6 Vectors and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.6 Vectors and Maple: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.6-C as a computation study unit: use Maple-style commands to calculate vector arithmetic and geometry outputs. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "The command is only a software representation of the mathematical operation $\\mathbf{u}+\\mathbf{v}$.",
       solutionLatex: "\\mathbf{u}+\\mathbf{v}",
       sourceRefs: [
         {
@@ -9579,7 +10590,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.6-C"
         }
       ],
-      tags: ["A1", "A1.6", "computation", "A1.6-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.6",
+        "computation",
+        "A1.6-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9591,20 +10609,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A1.6-C: use Maple-style commands to calculate vector arithmetic and geometry outputs. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.6-C: Use component arithmetic to check the Maple-style calculation $(1,2,3)+2(0,-1,4)$. Enter the resulting vector.",
+      promptLatex: "(1,2,3)+2(0,-1,4)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 2],
+        expected: [1, 0, 11],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.6 Vectors and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.6 Vectors and Maple: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.6-C as a computation study unit: use Maple-style commands to calculate vector arithmetic and geometry outputs. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,2)",
+      solutionMarkdown: "$2(0,-1,4)=(0,-2,8)$, so the result is $(1,0,11)$.",
+      solutionLatex: "(1,0,11)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9613,7 +10630,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.6-C"
         }
       ],
-      tags: ["A1", "A1.6", "computation", "A1.6-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.6",
+        "computation",
+        "A1.6-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9625,39 +10649,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. A1.6-C: use Maple-style commands to calculate vector arithmetic and geometry outputs. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A1.6-C: Choose the best role for Maple-style commands in A1 vector geometry.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000343-3",
+          id: "00000007-0000-4000-8000-000000000343-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "Software is useful for checking arithmetic after the vector setup is clear."
         },
         {
-          id: "00000007-0000-4000-8000-000000000343-4",
+          id: "00000007-0000-4000-8000-000000000343-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Software removes the need to state the vector equation."
         },
         {
-          id: "00000007-0000-4000-8000-000000000343-5",
+          id: "00000007-0000-4000-8000-000000000343-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Software output should be copied without checking dimensions."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000343-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000343-a"]
       },
       hints: [
-        "Use the computation role and the section A1.6 Vectors and Maple.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.6 Vectors and Maple: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.6-C as a computation study unit: use Maple-style commands to calculate vector arithmetic and geometry outputs. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use software to check the arithmetic, but still write the mathematical line or plane setup.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9666,7 +10688,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.6-C"
         }
       ],
-      tags: ["A1", "A1.6", "computation", "A1.6-C", "exam-style"],
+      tags: [
+        "A1",
+        "A1.6",
+        "computation",
+        "A1.6-C",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9678,20 +10707,25 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A1.P-Q: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Translate the geometric statement into component arithmetic before simplifying.",
-      promptLatex: "answer",
+        "A1.P-Q: Type the standard vector setup for the plane through three non-collinear points $A$, $B$, and $C$.",
+      promptLatex:
+        "\\mathbf{x}=\\mathbf{a}+s(\\mathbf{b}-\\mathbf{a})+t(\\mathbf{c}-\\mathbf{a})",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{x}=\\mathbf{a}+s\\overrightarrow{AB}+t\\overrightarrow{AC}",
+          "\\mathbf{x}=\\mathbf{a}+s(\\mathbf{b}-\\mathbf{a})+t(\\mathbf{c}-\\mathbf{a})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A1.P Problems for Chapter 1.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.P Problems for Chapter 1: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.P-Q as a computation study unit: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Use one point as the base and two point-difference vectors as independent directions.",
+      solutionLatex:
+        "\\mathbf{x}=\\mathbf{a}+s(\\mathbf{b}-\\mathbf{a})+t(\\mathbf{c}-\\mathbf{a})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9700,7 +10734,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.P-Q"
         }
       ],
-      tags: ["A1", "A1.P", "computation", "A1.P-Q", "exam-style"],
+      tags: [
+        "A1",
+        "A1.P",
+        "computation",
+        "A1.P-Q",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9712,20 +10753,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A1.P-Q: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A1.P-Q: In a plane-through-points problem with $A=(1,1,0)$ and $B=(3,2,1)$, enter $\\overrightarrow{AB}$.",
+      promptLatex: "(3,2,1)-(1,1,0)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 2],
+        expected: [2, 1, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A1.P Problems for Chapter 1.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A1 method from A1.P Problems for Chapter 1: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
-      solutionMarkdown:
-        "Use A1.P-Q as a computation study unit: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,2)",
+      solutionMarkdown: "$\\overrightarrow{AB}=B-A=(2,1,1)$.",
+      solutionLatex: "(2,1,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9734,7 +10774,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.P-Q"
         }
       ],
-      tags: ["A1", "A1.P", "computation", "A1.P-Q", "exam-style"],
+      tags: [
+        "A1",
+        "A1.P",
+        "computation",
+        "A1.P-Q",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     },
     {
@@ -9746,39 +10793,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. A1.P-Q: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A1.P-Q: Choose the best first move for mixed Chapter 1 practice.",
+      promptLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000353-3",
+          id: "00000007-0000-4000-8000-000000000353-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically."
+            "First identify whether the problem is vector arithmetic, a proof, a line, a plane, or a software check."
         },
         {
-          id: "00000007-0000-4000-8000-000000000353-4",
+          id: "00000007-0000-4000-8000-000000000353-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Start every A1 problem by finding a determinant."
         },
         {
-          id: "00000007-0000-4000-8000-000000000353-5",
+          id: "00000007-0000-4000-8000-000000000353-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Skip the vector setup and type only a final number."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000353-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000353-a"]
       },
       hints: [
-        "Use the computation role and the section A1.P Problems for Chapter 1.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A1 method from A1.P Problems for Chapter 1: write the vector, line, or plane setup before simplifying.",
+        "Check dimension, direction, and component order before submitting."
       ],
       solutionMarkdown:
-        "Use A1.P-Q as a computation study unit: vector arithmetic, geometry proofs, R^n operations, line equations, plane equations, Maple-assisted vector questions. Start from \\mathbf{u}+\\mathbf{v}, apply the chapter method (Resolve vectors into components, perform the operation, then interpret magnitude or direction geometrically.), and avoid the common trap: Confusing a vector with its magnitude.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Correct method selection is the main A1 review skill before calculation begins.",
+      solutionLatex: "\\mathbf{x}=\\mathbf{a}+t\\mathbf{d}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9787,7 +10832,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A1.P-Q"
         }
       ],
-      tags: ["A1", "A1.P", "computation", "A1.P-Q", "exam-style"],
+      tags: [
+        "A1",
+        "A1.P",
+        "computation",
+        "A1.P-Q",
+        "exam-style",
+        "authored-a1-practice"
+      ],
       isExtension: false
     }
   ],
@@ -9938,7 +10990,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000031",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9960,7 +11012,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000032",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9981,7 +11033,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000033",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10002,8 +11054,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000034",
-      title: "A1.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.1-T A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10023,7 +11075,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000035",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10044,7 +11096,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000041",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10066,7 +11118,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000042",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10087,7 +11139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000043",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10108,8 +11160,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000044",
-      title: "A1.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.1-T A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10129,7 +11181,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000045",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10150,7 +11202,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000051",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10172,7 +11224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000052",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10193,7 +11245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000053",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10214,8 +11266,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000054",
-      title: "A1.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.1-T A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10235,7 +11287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000055",
-      title: "A1.1-T answer help",
+      title: "A1.1-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10256,7 +11308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000061",
-      title: "A1.1-D answer help",
+      title: "A1.1-D A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10278,7 +11330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000062",
-      title: "A1.1-D answer help",
+      title: "A1.1-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10299,7 +11351,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000063",
-      title: "A1.1-D answer help",
+      title: "A1.1-D A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10320,8 +11372,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000064",
-      title: "A1.1-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.1-D A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10341,7 +11393,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000065",
-      title: "A1.1-D answer help",
+      title: "A1.1-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10362,7 +11414,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000071",
-      title: "A1.1-C answer help",
+      title: "A1.1-C A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10384,7 +11436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000072",
-      title: "A1.1-C answer help",
+      title: "A1.1-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10405,7 +11457,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000073",
-      title: "A1.1-C answer help",
+      title: "A1.1-C A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10426,7 +11478,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000074",
-      title: "A1.1-C answer help",
+      title: "A1.1-C A1 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10447,8 +11499,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000075",
-      title: "A1.1-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "A1.1-C A1 answer help",
+      examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10468,7 +11520,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000081",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10490,7 +11542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000082",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10511,7 +11563,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000083",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10532,8 +11584,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000084",
-      title: "A1.2-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.2-T A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10553,7 +11605,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000085",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10574,7 +11626,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000091",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10596,7 +11648,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000092",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10617,7 +11669,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000093",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10638,8 +11690,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000094",
-      title: "A1.2-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.2-T A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10659,7 +11711,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000095",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10680,7 +11732,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000101",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10702,7 +11754,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000102",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10723,7 +11775,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000103",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10744,8 +11796,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000104",
-      title: "A1.2-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.2-T A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10765,7 +11817,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000105",
-      title: "A1.2-T answer help",
+      title: "A1.2-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10786,7 +11838,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000111",
-      title: "A1.2-D answer help",
+      title: "A1.2-D A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10808,7 +11860,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000112",
-      title: "A1.2-D answer help",
+      title: "A1.2-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10829,7 +11881,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000113",
-      title: "A1.2-D answer help",
+      title: "A1.2-D A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10850,8 +11902,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000114",
-      title: "A1.2-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.2-D A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10871,7 +11923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000115",
-      title: "A1.2-D answer help",
+      title: "A1.2-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10892,7 +11944,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000121",
-      title: "A1.2-H answer help",
+      title: "A1.2-H A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10914,7 +11966,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000122",
-      title: "A1.2-H answer help",
+      title: "A1.2-H A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10935,7 +11987,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000123",
-      title: "A1.2-H answer help",
+      title: "A1.2-H A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10956,7 +12008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000131",
-      title: "A1.2-C answer help",
+      title: "A1.2-C A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10978,7 +12030,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000132",
-      title: "A1.2-C answer help",
+      title: "A1.2-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10999,7 +12051,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000133",
-      title: "A1.2-C answer help",
+      title: "A1.2-C A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11020,8 +12072,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000134",
-      title: "A1.2-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.2-C A1 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11041,7 +12093,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000135",
-      title: "A1.2-C answer help",
+      title: "A1.2-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11062,7 +12114,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000141",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11084,7 +12136,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000142",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11105,7 +12157,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000143",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11126,8 +12178,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000144",
-      title: "A1.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.3-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11147,7 +12199,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000145",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11168,7 +12220,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000151",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11190,7 +12242,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000152",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11211,7 +12263,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000153",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11232,8 +12284,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000154",
-      title: "A1.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.3-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11253,7 +12305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000155",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11274,7 +12326,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000161",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11296,7 +12348,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000162",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11317,7 +12369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000163",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11338,8 +12390,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000164",
-      title: "A1.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.3-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11359,7 +12411,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000165",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11380,7 +12432,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000171",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11402,7 +12454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000172",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11423,7 +12475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000173",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11444,8 +12496,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000174",
-      title: "A1.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.3-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11465,7 +12517,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000175",
-      title: "A1.3-T answer help",
+      title: "A1.3-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11486,7 +12538,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000181",
-      title: "A1.3-D answer help",
+      title: "A1.3-D A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11508,7 +12560,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000182",
-      title: "A1.3-D answer help",
+      title: "A1.3-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11529,7 +12581,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000183",
-      title: "A1.3-D answer help",
+      title: "A1.3-D A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11550,8 +12602,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000184",
-      title: "A1.3-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.3-D A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11571,7 +12623,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000185",
-      title: "A1.3-D answer help",
+      title: "A1.3-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11592,7 +12644,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000191",
-      title: "A1.3-C answer help",
+      title: "A1.3-C A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11614,7 +12666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000192",
-      title: "A1.3-C answer help",
+      title: "A1.3-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11635,7 +12687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000193",
-      title: "A1.3-C answer help",
+      title: "A1.3-C A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11656,8 +12708,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000194",
-      title: "A1.3-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.3-C A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11677,7 +12729,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000195",
-      title: "A1.3-C answer help",
+      title: "A1.3-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11698,7 +12750,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000201",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11720,7 +12772,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000202",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11741,7 +12793,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000203",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11762,8 +12814,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000204",
-      title: "A1.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.4-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11783,7 +12835,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000205",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11804,7 +12856,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000211",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11826,7 +12878,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000212",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11847,7 +12899,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000213",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11868,8 +12920,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000214",
-      title: "A1.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.4-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11889,7 +12941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000215",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11910,7 +12962,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000221",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11932,7 +12984,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000222",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11953,7 +13005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000223",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11974,8 +13026,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000224",
-      title: "A1.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.4-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11995,7 +13047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000225",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12016,7 +13068,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000231",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12038,7 +13090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000232",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12059,7 +13111,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000233",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12080,8 +13132,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000234",
-      title: "A1.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.4-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12101,7 +13153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000235",
-      title: "A1.4-T answer help",
+      title: "A1.4-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12122,7 +13174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000241",
-      title: "A1.4-D answer help",
+      title: "A1.4-D A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12144,7 +13196,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000242",
-      title: "A1.4-D answer help",
+      title: "A1.4-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12165,7 +13217,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000243",
-      title: "A1.4-D answer help",
+      title: "A1.4-D A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12186,8 +13238,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000244",
-      title: "A1.4-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.4-D A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12207,7 +13259,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000245",
-      title: "A1.4-D answer help",
+      title: "A1.4-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12228,7 +13280,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000251",
-      title: "A1.4-C answer help",
+      title: "A1.4-C A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12250,7 +13302,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000252",
-      title: "A1.4-C answer help",
+      title: "A1.4-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12271,7 +13323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000253",
-      title: "A1.4-C answer help",
+      title: "A1.4-C A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12292,8 +13344,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000254",
-      title: "A1.4-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.4-C A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12313,7 +13365,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000255",
-      title: "A1.4-C answer help",
+      title: "A1.4-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12334,7 +13386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000261",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12356,7 +13408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000262",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12377,7 +13429,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000263",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12398,8 +13450,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000264",
-      title: "A1.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.5-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12419,7 +13471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000265",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12440,7 +13492,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000271",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12462,7 +13514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000272",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12483,7 +13535,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000273",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12504,8 +13556,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000274",
-      title: "A1.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.5-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12525,7 +13577,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000275",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12546,7 +13598,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000281",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12568,7 +13620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000282",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12589,7 +13641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000283",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12610,8 +13662,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000284",
-      title: "A1.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.5-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12631,7 +13683,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000285",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12652,7 +13704,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000291",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12674,7 +13726,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000292",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12695,7 +13747,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000293",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12716,8 +13768,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000294",
-      title: "A1.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.5-T A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12737,7 +13789,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000295",
-      title: "A1.5-T answer help",
+      title: "A1.5-T A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12758,7 +13810,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000301",
-      title: "A1.5-D answer help",
+      title: "A1.5-D A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12780,7 +13832,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000302",
-      title: "A1.5-D answer help",
+      title: "A1.5-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12801,7 +13853,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000303",
-      title: "A1.5-D answer help",
+      title: "A1.5-D A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12822,8 +13874,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000304",
-      title: "A1.5-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.5-D A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12843,7 +13895,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000305",
-      title: "A1.5-D answer help",
+      title: "A1.5-D A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12864,7 +13916,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000311",
-      title: "A1.5-H answer help",
+      title: "A1.5-H A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12886,7 +13938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000312",
-      title: "A1.5-H answer help",
+      title: "A1.5-H A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12907,7 +13959,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000313",
-      title: "A1.5-H answer help",
+      title: "A1.5-H A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12928,7 +13980,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000321",
-      title: "A1.5-C answer help",
+      title: "A1.5-C A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12950,7 +14002,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000322",
-      title: "A1.5-C answer help",
+      title: "A1.5-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12971,7 +14023,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000323",
-      title: "A1.5-C answer help",
+      title: "A1.5-C A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12992,8 +14044,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000324",
-      title: "A1.5-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A1.5-C A1 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13013,7 +14065,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000325",
-      title: "A1.5-C answer help",
+      title: "A1.5-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13034,7 +14086,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000331",
-      title: "A1.6-A answer help",
+      title: "A1.6-A A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13056,7 +14108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000332",
-      title: "A1.6-A answer help",
+      title: "A1.6-A A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13077,7 +14129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000333",
-      title: "A1.6-A answer help",
+      title: "A1.6-A A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13098,7 +14150,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000341",
-      title: "A1.6-C answer help",
+      title: "A1.6-C A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13120,7 +14172,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000342",
-      title: "A1.6-C answer help",
+      title: "A1.6-C A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13141,7 +14193,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000343",
-      title: "A1.6-C answer help",
+      title: "A1.6-C A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13162,7 +14214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000351",
-      title: "A1.P-Q answer help",
+      title: "A1.P-Q A1 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13184,7 +14236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000352",
-      title: "A1.P-Q answer help",
+      title: "A1.P-Q A1 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13205,7 +14257,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000353",
-      title: "A1.P-Q answer help",
+      title: "A1.P-Q A1 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -13326,13 +14378,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       "00000007-0000-4000-8000-000000000031",
       "00000007-0000-4000-8000-000000000032",
       "00000007-0000-4000-8000-000000000033",
-      "00000007-0000-4000-8000-000000000034",
       "00000007-0000-4000-8000-000000000035",
       "00000007-0000-4000-8000-000000000041",
       "00000007-0000-4000-8000-000000000042",
       "00000007-0000-4000-8000-000000000043",
-      "00000007-0000-4000-8000-000000000044",
-      "00000007-0000-4000-8000-000000000045"
+      "00000007-0000-4000-8000-000000000045",
+      "00000007-0000-4000-8000-000000000051",
+      "00000007-0000-4000-8000-000000000052"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -13360,16 +14412,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000034",
         "00000007-0000-4000-8000-000000000035"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000031",
         "00000007-0000-4000-8000-000000000032",
         "00000007-0000-4000-8000-000000000033",
-        "00000007-0000-4000-8000-000000000034",
         "00000007-0000-4000-8000-000000000035"
       ]
     },
@@ -13386,16 +14440,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000044",
         "00000007-0000-4000-8000-000000000045"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000041",
         "00000007-0000-4000-8000-000000000042",
         "00000007-0000-4000-8000-000000000043",
-        "00000007-0000-4000-8000-000000000044",
         "00000007-0000-4000-8000-000000000045"
       ]
     },
@@ -13412,16 +14468,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000054",
         "00000007-0000-4000-8000-000000000055"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000051",
         "00000007-0000-4000-8000-000000000052",
         "00000007-0000-4000-8000-000000000053",
-        "00000007-0000-4000-8000-000000000054",
         "00000007-0000-4000-8000-000000000055"
       ]
     },
@@ -13438,16 +14496,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000064",
         "00000007-0000-4000-8000-000000000065"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000061",
         "00000007-0000-4000-8000-000000000062",
         "00000007-0000-4000-8000-000000000063",
-        "00000007-0000-4000-8000-000000000064",
         "00000007-0000-4000-8000-000000000065"
       ]
     },
@@ -13464,21 +14524,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000074",
         "00000007-0000-4000-8000-000000000075"
       ],
-      questionKinds: [
-        "free-form-latex",
-        "vector",
-        "mcq",
-        "step-derivation",
-        "step-derivation"
-      ],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000071",
         "00000007-0000-4000-8000-000000000072",
-        "00000007-0000-4000-8000-000000000073"
+        "00000007-0000-4000-8000-000000000073",
+        "00000007-0000-4000-8000-000000000075"
       ]
     },
     {
@@ -13494,16 +14552,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000084",
         "00000007-0000-4000-8000-000000000085"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000081",
         "00000007-0000-4000-8000-000000000082",
         "00000007-0000-4000-8000-000000000083",
-        "00000007-0000-4000-8000-000000000084",
         "00000007-0000-4000-8000-000000000085"
       ]
     },
@@ -13520,16 +14580,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000094",
         "00000007-0000-4000-8000-000000000095"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000091",
         "00000007-0000-4000-8000-000000000092",
         "00000007-0000-4000-8000-000000000093",
-        "00000007-0000-4000-8000-000000000094",
         "00000007-0000-4000-8000-000000000095"
       ]
     },
@@ -13546,16 +14608,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000104",
         "00000007-0000-4000-8000-000000000105"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000101",
         "00000007-0000-4000-8000-000000000102",
         "00000007-0000-4000-8000-000000000103",
-        "00000007-0000-4000-8000-000000000104",
         "00000007-0000-4000-8000-000000000105"
       ]
     },
@@ -13572,16 +14636,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000114",
         "00000007-0000-4000-8000-000000000115"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000111",
         "00000007-0000-4000-8000-000000000112",
         "00000007-0000-4000-8000-000000000113",
-        "00000007-0000-4000-8000-000000000114",
         "00000007-0000-4000-8000-000000000115"
       ]
     },
@@ -13599,6 +14665,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "proof-step-fill",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13620,16 +14689,18 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000134",
         "00000007-0000-4000-8000-000000000135"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "step-derivation", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000131",
         "00000007-0000-4000-8000-000000000132",
         "00000007-0000-4000-8000-000000000133",
-        "00000007-0000-4000-8000-000000000134",
         "00000007-0000-4000-8000-000000000135"
       ]
     },
@@ -13646,9 +14717,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000144",
         "00000007-0000-4000-8000-000000000145"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13672,9 +14746,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000154",
         "00000007-0000-4000-8000-000000000155"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13698,9 +14775,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000164",
         "00000007-0000-4000-8000-000000000165"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13724,9 +14804,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000174",
         "00000007-0000-4000-8000-000000000175"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "active-recall",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13750,9 +14833,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000184",
         "00000007-0000-4000-8000-000000000185"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13776,9 +14862,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000194",
         "00000007-0000-4000-8000-000000000195"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13802,9 +14891,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000204",
         "00000007-0000-4000-8000-000000000205"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13828,9 +14920,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000214",
         "00000007-0000-4000-8000-000000000215"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13854,9 +14949,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000224",
         "00000007-0000-4000-8000-000000000225"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13880,9 +14978,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000234",
         "00000007-0000-4000-8000-000000000235"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13906,9 +15007,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000244",
         "00000007-0000-4000-8000-000000000245"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13932,9 +15036,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000254",
         "00000007-0000-4000-8000-000000000255"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13958,9 +15065,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000264",
         "00000007-0000-4000-8000-000000000265"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13984,9 +15094,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000274",
         "00000007-0000-4000-8000-000000000275"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -14010,9 +15123,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000284",
         "00000007-0000-4000-8000-000000000285"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -14036,9 +15152,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000294",
         "00000007-0000-4000-8000-000000000295"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -14062,9 +15181,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000304",
         "00000007-0000-4000-8000-000000000305"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -14089,6 +15211,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -14110,9 +15235,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000324",
         "00000007-0000-4000-8000-000000000325"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -14137,6 +15265,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -14159,6 +15290,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -14181,6 +15315,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: true,
+      authoredReview: "A1 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

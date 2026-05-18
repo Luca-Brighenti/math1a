@@ -32,6 +32,27 @@ if (manifest.totals.insufficientNonMcqLeaves !== 0) {
   );
 }
 
+const a1Entries = manifest.entries.filter((entry) => entry.chapterCode === "A1");
+const a1MissingAuthoredOverlay = a1Entries.filter((entry) => !entry.authoredOverlay);
+const a1MissingAuthoredQuestions = a1Entries.filter(
+  (entry) => entry.authoredQuestionCount !== entry.questionCount
+);
+if (a1Entries.length !== 33) {
+  failures.push(`Expected 33 A1 leaves, found ${a1Entries.length}.`);
+}
+
+if (a1MissingAuthoredOverlay.length > 0) {
+  failures.push(
+    `A1 leaves missing manual authored overlays: ${a1MissingAuthoredOverlay.map((entry) => entry.leafKey).join(", ")}.`
+  );
+}
+
+if (a1MissingAuthoredQuestions.length > 0) {
+  failures.push(
+    `A1 leaves missing authored practice questions: ${a1MissingAuthoredQuestions.map((entry) => entry.leafKey).join(", ")}.`
+  );
+}
+
 for (const entry of manifest.entries) {
   const isReference = entry.chapterCode === "A0" || entry.chapterCode === "C0";
   const expectedStatus = isReference ? "reviewed-reference" : "exam-ready";
@@ -96,5 +117,5 @@ if (failures.length > 0) {
 }
 
 console.log(
-  `Quality audit passed: ${manifest.totals.examReadyLeaves} exam-ready leaves, ${manifest.totals.reviewedReferenceLeaves} reviewed reference leaves, 0 generated exam leaves, 0 generated boss questions, 0 non-MCQ shortfalls.`
+  `Quality audit passed: ${manifest.totals.examReadyLeaves} exam-ready leaves, ${manifest.totals.reviewedReferenceLeaves} reviewed reference leaves, ${manifest.totals.a1AuthoredLeaves} A1 authored leaves, ${manifest.totals.a1AuthoredQuestionLeaves} A1 authored-question leaves, 0 generated exam leaves, 0 generated boss questions, 0 non-MCQ shortfalls.`
 );

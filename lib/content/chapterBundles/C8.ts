@@ -105,7 +105,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002785"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. area under a curve; partition; Riemann sum; Riemann integral; integrability. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
+        "Know the precise meaning and the conditions under which it applies. area under a curve; partition; Riemann sum; Riemann integral; integrability. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000280",
@@ -134,7 +134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002795"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. area of regions with curved boundaries. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
+        "Translate the situation into mathematical objects before applying the rule. area of regions with curved boundaries. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000281",
@@ -163,7 +163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002805"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximations of area using Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximations of area using Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000282",
@@ -193,7 +193,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002815"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of area under the graph of a function and the Riemann integral. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
+        "Know the precise meaning and the conditions under which it applies. definition of area under the graph of a function and the Riemann integral. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000283",
@@ -222,7 +222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002825"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000284",
@@ -250,7 +250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002833"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. bounded piecewise continuous functions on a closed interval are Riemann integrable. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. bounded piecewise continuous functions on a closed interval are Riemann integrable. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000285",
@@ -279,7 +279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002845"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals as limits of Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals as limits of Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000286",
@@ -308,7 +308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002855"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. signed area and orientation relative to the x-axis. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration."
+        "Know the precise meaning and the conditions under which it applies. signed area and orientation relative to the x-axis. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000287",
@@ -338,7 +338,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002865"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute net signed area and separate positive/negative contributions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute net signed area and separate positive/negative contributions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000288",
@@ -367,7 +367,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002875"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000289",
@@ -396,7 +396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002885"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify integrals using properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify integrals using properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000290",
@@ -426,7 +426,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002895"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. first fundamental theorem of calculus for accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. first fundamental theorem of calculus for accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000291",
@@ -455,7 +455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002905"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate functions defined by integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate functions defined by integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000292",
@@ -484,7 +484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002915"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second fundamental theorem of calculus/evaluation theorem. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second fundamental theorem of calculus/evaluation theorem. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000293",
@@ -514,7 +514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002925"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000294",
@@ -543,7 +543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002935"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals using antiderivatives. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals using antiderivatives. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000295",
@@ -572,7 +572,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002945"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. indefinite integral and constant of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration."
+        "Know the precise meaning and the conditions under which it applies. indefinite integral and constant of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000296",
@@ -601,7 +601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002955"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. linearity rules for indefinite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. linearity rules for indefinite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000297",
@@ -630,7 +630,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002965"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. use basic antiderivative rules. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. use basic antiderivative rules. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000298",
@@ -659,7 +659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002975"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000299",
@@ -688,7 +688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002985"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions; change limits; evaluate substituted integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions; change limits; evaluate substituted integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000300",
@@ -715,7 +715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002993"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integration by parts formula. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integration by parts formula. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000301",
@@ -744,7 +744,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003005"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose u and dv; repeated parts. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose u and dv; repeated parts. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000302",
@@ -774,7 +774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003015"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. improper integral over infinite intervals and with infinite discontinuities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration."
+        "Know the precise meaning and the conditions under which it applies. improper integral over infinite intervals and with infinite discontinuities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000303",
@@ -803,7 +803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003025"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. convergence and divergence of p-integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. convergence and divergence of p-integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000304",
@@ -832,7 +832,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003035"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine convergence/divergence by limits. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine convergence/divergence by limits. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000305",
@@ -859,7 +859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003043"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. comparison and limit-comparison tests for improper integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration."
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. comparison and limit-comparison tests for improper integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000306",
@@ -888,7 +888,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003055"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove convergence/divergence using comparison. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove convergence/divergence using comparison. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000307",
@@ -916,7 +916,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003063"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. functions defined by variable-limit integrals and their derivatives/properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration."
+        "Translate the situation into mathematical objects before applying the rule. functions defined by variable-limit integrals and their derivatives/properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000308",
@@ -945,7 +945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003075"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. analyze accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. analyze accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000309",
@@ -973,7 +973,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003083"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple definite/indefinite integration and plotting integral functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.13 Maple notes and is included as an exam-ready study unit for C8. Integration."
+        "Translate the situation into mathematical objects before applying the rule. Maple definite/indefinite integration and plotting integral functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.13 Maple notes and is included as an exam-ready study unit for C8. Integration."
     },
     {
       id: "00000003-0000-4000-8000-000000000310",
@@ -1001,7 +1001,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000003093"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.P Problems for Chapter 8 and is included as an exam-ready study unit for C8. Integration."
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.P Problems for Chapter 8 and is included as an exam-ready study unit for C8. Integration."
     }
   ],
   lessonBlocks: [
@@ -1016,7 +1016,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.1-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. area under a curve; partition; Riemann sum; Riemann integral; integrability. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
+        "Know the precise meaning and the conditions under which it applies. area under a curve; partition; Riemann sum; Riemann integral; integrability. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1047,7 +1047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C8.1-T Subtopic",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. area of regions with curved boundaries. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
+        "Translate the situation into mathematical objects before applying the rule. area of regions with curved boundaries. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1078,7 +1078,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.1-T Subtopic",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximations of area using Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximations of area using Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1109,7 +1109,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.1-T Subtopic",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of area under the graph of a function and the Riemann integral. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
+        "Know the precise meaning and the conditions under which it applies. definition of area under the graph of a function and the Riemann integral. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1140,7 +1140,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.1-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.1 Area and Riemann integral and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1171,7 +1171,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.2-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. bounded piecewise continuous functions on a closed interval are Riemann integrable. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. bounded piecewise continuous functions on a closed interval are Riemann integrable. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1200,7 +1200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.2-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals as limits of Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals as limits of Riemann sums. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.2 Integration using Riemann sums and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1231,7 +1231,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.3-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. signed area and orientation relative to the x-axis. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration.",
+        "Know the precise meaning and the conditions under which it applies. signed area and orientation relative to the x-axis. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1262,7 +1262,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.3-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute net signed area and separate positive/negative contributions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute net signed area and separate positive/negative contributions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.3 Signed area and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1293,7 +1293,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.4-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1324,7 +1324,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.4-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify integrals using properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify integrals using properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.4 Basic properties and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1355,7 +1355,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.5-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. first fundamental theorem of calculus for accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. first fundamental theorem of calculus for accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1386,7 +1386,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.5-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate functions defined by integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate functions defined by integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.5 First fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1417,7 +1417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.6-H Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second fundamental theorem of calculus/evaluation theorem. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second fundamental theorem of calculus/evaluation theorem. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1448,7 +1448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.6-H Corollary",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1479,7 +1479,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.6-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals using antiderivatives. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate definite integrals using antiderivatives. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.6 Second fundamental theorem and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1510,7 +1510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.7-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. indefinite integral and constant of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Know the precise meaning and the conditions under which it applies. indefinite integral and constant of integration. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1541,7 +1541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.7-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. linearity rules for indefinite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. linearity rules for indefinite integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1572,7 +1572,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.7-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. use basic antiderivative rules. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. use basic antiderivative rules. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.7 Indefinite integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1603,7 +1603,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.8-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1634,7 +1634,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.8-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions; change limits; evaluate substituted integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions; change limits; evaluate substituted integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.8 Substitution and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1665,7 +1665,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.9-H Theorem/formula family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integration by parts formula. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. integration by parts formula. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1694,7 +1694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.9-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose u and dv; repeated parts. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose u and dv; repeated parts. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.9 Integration by parts and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1725,7 +1725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "definition",
       title: "C8.10-D Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. improper integral over infinite intervals and with infinite discontinuities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Know the precise meaning and the conditions under which it applies. improper integral over infinite intervals and with infinite discontinuities. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "x\\in\\mathbb{R}",
       sourceRefs: [
         {
@@ -1756,7 +1756,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.10-H Theorem/proposition family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. convergence and divergence of p-integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. convergence and divergence of p-integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1787,7 +1787,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.10-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine convergence/divergence by limits. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine convergence/divergence by limits. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.10 Improper integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1818,7 +1818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "theorem",
       title: "C8.11-H Theorems",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. comparison and limit-comparison tests for improper integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration.",
+        "Know the hypotheses, conclusion, and how it is used in computations or proofs. comparison and limit-comparison tests for improper integrals. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -1847,7 +1847,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.11-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove convergence/divergence using comparison. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove convergence/divergence using comparison. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.11 Comparison tests and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1878,7 +1878,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C8.12-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. functions defined by variable-limit integrals and their derivatives/properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Translate the situation into mathematical objects before applying the rule. functions defined by variable-limit integrals and their derivatives/properties. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1907,7 +1907,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.12-C Worked examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. analyze accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. analyze accumulation functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.12 Functions defined by integrals and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -1938,7 +1938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "application",
       title: "C8.13-A Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple definite/indefinite integration and plotting integral functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.13 Maple notes and is included as an exam-ready study unit for C8. Integration.",
+        "Translate the situation into mathematical objects before applying the rule. Maple definite/indefinite integration and plotting integral functions. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.13 Maple notes and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "model\\to result",
       sourceRefs: [
         {
@@ -1967,7 +1967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "computation",
       title: "C8.P-Q Practice categories",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: \\int_a^b f(x)\\,dx. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.P Problems for Chapter 8 and is included as an exam-ready study unit for C8. Integration.",
+        "Set up the calculation cleanly, execute each algebraic step, and check the result. Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Core method: Choose FTC, substitution, parts, or comparison before integrating. Formal anchor: $\\int_a^b f(x)\\,dx$. Common trap: Forgetting constants, limits, or convergence checks. Exam move: Name the integration technique and check endpoints or improper limits. This lesson is tied to C8.P Problems for Chapter 8 and is included as an exam-ready study unit for C8. Integration.",
       bodyLatex: "answer",
       sourceRefs: [
         {
@@ -2000,7 +2000,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: area under a curve; partition; Riemann sum; Riemann integral; integrability.",
       stepsMarkdown: [
         "Identify the item as a definition task from C8.1 Area and Riemann integral.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2029,7 +2029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: area of regions with curved boundaries.",
       stepsMarkdown: [
         "Identify the item as a application task from C8.1 Area and Riemann integral.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2058,7 +2058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: approximations of area using Riemann sums.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.1 Area and Riemann integral.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2087,7 +2087,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' subtopic material to handle: definition of area under the graph of a function and the Riemann integral.",
       stepsMarkdown: [
         "Identify the item as a definition task from C8.1 Area and Riemann integral.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2116,7 +2116,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.1 Area and Riemann integral.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2145,7 +2145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: bounded piecewise continuous functions on a closed interval are Riemann integrable.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.2 Integration using Riemann sums.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2174,7 +2174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate definite integrals as limits of Riemann sums.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.2 Integration using Riemann sums.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2203,7 +2203,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: signed area and orientation relative to the x-axis.",
       stepsMarkdown: [
         "Identify the item as a definition task from C8.3 Signed area.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2232,7 +2232,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: compute net signed area and separate positive/negative contributions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.3 Signed area.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2261,7 +2261,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.4 Basic properties.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2290,7 +2290,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: simplify integrals using properties.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.4 Basic properties.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2319,7 +2319,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: first fundamental theorem of calculus for accumulation functions.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.5 First fundamental theorem.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2348,7 +2348,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: differentiate functions defined by integrals.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.5 First fundamental theorem.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2377,7 +2377,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem material to handle: second fundamental theorem of calculus/evaluation theorem.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.6 Second fundamental theorem.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2406,7 +2406,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' corollary material to handle: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.6 Second fundamental theorem.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2435,7 +2435,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: evaluate definite integrals using antiderivatives.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.6 Second fundamental theorem.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2464,7 +2464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: indefinite integral and constant of integration.",
       stepsMarkdown: [
         "Identify the item as a definition task from C8.7 Indefinite integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2493,7 +2493,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: linearity rules for indefinite integrals.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.7 Indefinite integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2522,7 +2522,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: use basic antiderivative rules.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.7 Indefinite integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2551,7 +2551,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.8 Substitution.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2580,7 +2580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: choose substitutions; change limits; evaluate substituted integrals.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.8 Substitution.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2609,7 +2609,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/formula family material to handle: integration by parts formula.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.9 Integration by parts.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2638,7 +2638,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: choose u and dv; repeated parts.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.9 Integration by parts.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2667,7 +2667,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' definitions material to handle: improper integral over infinite intervals and with infinite discontinuities.",
       stepsMarkdown: [
         "Identify the item as a definition task from C8.10 Improper integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2696,7 +2696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorem/proposition family material to handle: convergence and divergence of p-integrals.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.10 Improper integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2725,7 +2725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: determine convergence/divergence by limits.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.10 Improper integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2754,7 +2754,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' theorems material to handle: comparison and limit-comparison tests for improper integrals.",
       stepsMarkdown: [
         "Identify the item as a theorem task from C8.11 Comparison tests.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2783,7 +2783,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: prove convergence/divergence using comparison.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.11 Comparison tests.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2812,7 +2812,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: functions defined by variable-limit integrals and their derivatives/properties.",
       stepsMarkdown: [
         "Identify the item as a application task from C8.12 Functions defined by integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2841,7 +2841,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' worked examples material to handle: analyze accumulation functions.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.12 Functions defined by integrals.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2870,7 +2870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' application material to handle: Maple definite/indefinite integration and plotting integral functions.",
       stepsMarkdown: [
         "Identify the item as a application task from C8.13 Maple notes.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -2899,7 +2899,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Use the notes' practice categories material to handle: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple.",
       stepsMarkdown: [
         "Identify the item as a computation task from C8.P Problems for Chapter 8.",
-        "Write the formal anchor first: \\int_a^b f(x)\\,dx.",
+        "Write the formal anchor first: $\\int_a^b f(x)\\,dx$.",
         "Choose FTC, substitution, parts, or comparison before integrating.",
         "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
         "Exam check: Name the integration technique and check endpoints or improper limits."
@@ -3760,7 +3760,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -3794,7 +3794,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -3847,7 +3847,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -3881,7 +3881,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -3915,7 +3915,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-D as a definition study unit: area under a curve; partition; Riemann sum; Riemann integral; integrability. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -3949,7 +3949,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -3983,7 +3983,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -4036,7 +4036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4070,7 +4070,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4104,7 +4104,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a application study unit: area of regions with curved boundaries. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4138,7 +4138,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4172,7 +4172,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -4225,7 +4225,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4259,7 +4259,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4293,7 +4293,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a computation study unit: approximations of area using Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4327,7 +4327,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4361,7 +4361,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -4414,7 +4414,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4448,7 +4448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4482,7 +4482,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-T as a definition study unit: definition of area under the graph of a function and the Riemann integral. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4516,7 +4516,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4550,7 +4550,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -4603,7 +4603,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4637,7 +4637,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4671,7 +4671,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.1-C as a computation study unit: approximate area with rectangles; compare left/right/midpoint-style sums; interpret integral definition. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4705,7 +4705,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.2-H as a theorem study unit: bounded piecewise continuous functions on a closed interval are Riemann integrable. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-H as a theorem study unit: bounded piecewise continuous functions on a closed interval are Riemann integrable. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4739,7 +4739,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.2-H as a theorem study unit: bounded piecewise continuous functions on a closed interval are Riemann integrable. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-H as a theorem study unit: bounded piecewise continuous functions on a closed interval are Riemann integrable. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -4792,7 +4792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.2-H as a theorem study unit: bounded piecewise continuous functions on a closed interval are Riemann integrable. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-H as a theorem study unit: bounded piecewise continuous functions on a closed interval are Riemann integrable. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4826,7 +4826,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4860,7 +4860,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -4913,7 +4913,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4947,7 +4947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -4981,7 +4981,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.2-C as a computation study unit: evaluate definite integrals as limits of Riemann sums. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5015,7 +5015,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5049,7 +5049,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -5102,7 +5102,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5136,7 +5136,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5170,7 +5170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-D as a definition study unit: signed area and orientation relative to the x-axis. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5204,7 +5204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5238,7 +5238,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -5291,7 +5291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5325,7 +5325,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5359,7 +5359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.3-C as a computation study unit: compute net signed area and separate positive/negative contributions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5393,7 +5393,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5427,7 +5427,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,15)",
       sourceRefs: [
         {
@@ -5480,7 +5480,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5526,7 +5526,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5572,7 +5572,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-H as a theorem study unit: basic properties of the Riemann integral; linearity, interval additivity, comparison, and bounds for definite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5606,7 +5606,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5640,7 +5640,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -5693,7 +5693,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5727,7 +5727,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5761,7 +5761,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.4-C as a computation study unit: simplify integrals using properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5795,7 +5795,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5829,7 +5829,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -5882,7 +5882,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -5928,7 +5928,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -5974,7 +5974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-H as a theorem study unit: first fundamental theorem of calculus for accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6008,7 +6008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6042,7 +6042,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -6095,7 +6095,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6129,7 +6129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6163,7 +6163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.5-C as a computation study unit: differentiate functions defined by integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6197,7 +6197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6231,7 +6231,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -6284,7 +6284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6330,7 +6330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6376,7 +6376,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: second fundamental theorem of calculus/evaluation theorem. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6410,7 +6410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6444,7 +6444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -6497,7 +6497,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6543,7 +6543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6589,7 +6589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-H as a theorem study unit: integrating a derivative recovers f(x)-f(a), linking differentiation, integration, and constants of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -6623,7 +6623,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6657,7 +6657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -6710,7 +6710,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6744,7 +6744,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6778,7 +6778,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.6-C as a computation study unit: evaluate definite integrals using antiderivatives. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6812,7 +6812,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6846,7 +6846,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -6899,7 +6899,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6933,7 +6933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -6967,7 +6967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-D as a definition study unit: indefinite integral and constant of integration. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7001,7 +7001,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7035,7 +7035,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "(1,2,15)",
       sourceRefs: [
         {
@@ -7088,7 +7088,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7134,7 +7134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7180,7 +7180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-H as a theorem study unit: linearity rules for indefinite integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7214,7 +7214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7248,7 +7248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -7301,7 +7301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7335,7 +7335,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7369,7 +7369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.7-C as a computation study unit: use basic antiderivative rules. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7403,7 +7403,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7437,7 +7437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -7490,7 +7490,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7536,7 +7536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7582,7 +7582,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-H as a theorem study unit: substitution rule for indefinite integrals; change of variables formula for definite integrals; constant-shift integral identities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "P\\Rightarrow Q",
       sourceRefs: [
         {
@@ -7616,7 +7616,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7650,7 +7650,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -7703,7 +7703,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7749,7 +7749,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -7795,7 +7795,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.8-C as a computation study unit: choose substitutions; change limits; evaluate substituted integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -7829,7 +7829,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.9-H as a theorem study unit: integration by parts formula. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-H as a theorem study unit: integration by parts formula. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7863,7 +7863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.9-H as a theorem study unit: integration by parts formula. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-H as a theorem study unit: integration by parts formula. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -7916,7 +7916,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.9-H as a theorem study unit: integration by parts formula. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-H as a theorem study unit: integration by parts formula. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7950,7 +7950,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -7984,7 +7984,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -8037,7 +8037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8071,7 +8071,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8105,7 +8105,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.9-C as a computation study unit: choose u and dv; repeated parts. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8139,7 +8139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8173,7 +8173,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -8226,7 +8226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8260,7 +8260,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8294,7 +8294,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-D as a definition study unit: improper integral over infinite intervals and with infinite discontinuities. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8328,7 +8328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8362,7 +8362,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -8415,7 +8415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8449,7 +8449,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8483,7 +8483,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-H as a theorem study unit: convergence and divergence of p-integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8517,7 +8517,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8551,7 +8551,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -8604,7 +8604,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8638,7 +8638,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8672,7 +8672,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.10-C as a computation study unit: determine convergence/divergence by limits. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8706,7 +8706,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.11-H as a theorem study unit: comparison and limit-comparison tests for improper integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-H as a theorem study unit: comparison and limit-comparison tests for improper integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8740,7 +8740,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.11-H as a theorem study unit: comparison and limit-comparison tests for improper integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-H as a theorem study unit: comparison and limit-comparison tests for improper integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -8793,7 +8793,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.11-H as a theorem study unit: comparison and limit-comparison tests for improper integrals. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-H as a theorem study unit: comparison and limit-comparison tests for improper integrals. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8827,7 +8827,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8861,7 +8861,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -8914,7 +8914,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -8960,7 +8960,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -9006,7 +9006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.11-C as a computation study unit: prove convergence/divergence using comparison. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "answer",
       sourceRefs: [
         {
@@ -9040,7 +9040,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.12-A as a application study unit: functions defined by variable-limit integrals and their derivatives/properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-A as a application study unit: functions defined by variable-limit integrals and their derivatives/properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9074,7 +9074,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.12-A as a application study unit: functions defined by variable-limit integrals and their derivatives/properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-A as a application study unit: functions defined by variable-limit integrals and their derivatives/properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -9127,7 +9127,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.12-A as a application study unit: functions defined by variable-limit integrals and their derivatives/properties. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-A as a application study unit: functions defined by variable-limit integrals and their derivatives/properties. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9161,7 +9161,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9195,7 +9195,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "17",
       sourceRefs: [
         {
@@ -9248,7 +9248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9282,7 +9282,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9316,7 +9316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.12-C as a computation study unit: analyze accumulation functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9350,7 +9350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.13-A as a application study unit: Maple definite/indefinite integration and plotting integral functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.13-A as a application study unit: Maple definite/indefinite integration and plotting integral functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9384,7 +9384,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.13-A as a application study unit: Maple definite/indefinite integration and plotting integral functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.13-A as a application study unit: Maple definite/indefinite integration and plotting integral functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -9437,7 +9437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.13-A as a application study unit: Maple definite/indefinite integration and plotting integral functions. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.13-A as a application study unit: Maple definite/indefinite integration and plotting integral functions. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9471,7 +9471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.P-Q as a computation study unit: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.P-Q as a computation study unit: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -9505,7 +9505,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Write the formal object first, then simplify or compute."
       ],
       solutionMarkdown:
-        "Use C8.P-Q as a computation study unit: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.P-Q as a computation study unit: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "18",
       sourceRefs: [
         {
@@ -9558,7 +9558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Reject any option that skips hypotheses or notation."
       ],
       solutionMarkdown:
-        "Use C8.P-Q as a computation study unit: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Start from \\int_a^b f(x)\\,dx, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
+        "Use C8.P-Q as a computation study unit: Riemann sums, signed area, integral properties, FTC, indefinite integrals, substitution, parts, improper integrals, comparison tests, integral-defined functions, Maple. Start from $\\int_a^b f(x)\\,dx$, apply the chapter method (Choose FTC, substitution, parts, or comparison before integrating.), and avoid the common trap: Forgetting constants, limits, or convergence checks.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
       solutionLatex: "\\frac{x^2}{2}+C",
       sourceRefs: [
         {
@@ -12988,6 +12988,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13020,6 +13022,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "curve-sketching",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13052,6 +13056,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "riemann-sum",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13084,6 +13090,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13116,6 +13124,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "riemann-sum",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13140,6 +13150,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13170,6 +13182,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13202,6 +13216,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13234,6 +13250,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13266,6 +13284,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13296,6 +13316,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13328,6 +13350,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13358,6 +13382,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13390,6 +13416,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13420,6 +13448,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13450,6 +13480,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13482,6 +13514,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13514,6 +13548,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13544,6 +13580,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13576,6 +13614,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13606,6 +13646,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13628,6 +13670,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13658,6 +13702,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13690,6 +13736,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13722,6 +13770,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "integration-technique",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13754,6 +13804,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13778,6 +13830,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "limit-explorer",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13808,6 +13862,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "proof-step-fill",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13830,6 +13886,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13860,6 +13918,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13884,6 +13944,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13906,6 +13968,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
+      authoredOverlay: false,
+      authoredQuestionCount: 0,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

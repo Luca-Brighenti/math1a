@@ -143,8 +143,22 @@ describe("full course content catalog", () => {
       totalLeaves: 357,
       generatedExamLeaves: 0,
       generatedBossQuestions: 0,
+      a1AuthoredLeaves: 33,
+      a1AuthoredQuestionLeaves: 33,
       insufficientNonMcqLeaves: 0
     });
+    expect(
+      qualityManifest.entries.filter(
+        (entry) => entry.chapterCode === "A1" && entry.authoredOverlay
+      )
+    ).toHaveLength(33);
+    expect(
+      qualityManifest.entries.filter(
+        (entry) =>
+          entry.chapterCode === "A1" &&
+          entry.authoredQuestionCount === entry.questionCount
+      )
+    ).toHaveLength(33);
     expect(
       qualityManifest.entries.filter(
         (entry) =>

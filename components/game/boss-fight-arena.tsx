@@ -2,7 +2,7 @@
 
 import { CheckCircle2, Clock, ShieldAlert, Swords } from "lucide-react";
 import * as React from "react";
-import { Math as InlineMath } from "@/components/math";
+import { Math as InlineMath, MathText } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import type { JsonValue, Question, UUID } from "@/lib/content";
 import { bossFightQuestions, bossFights, scoreBossFight } from "@/lib/game";
@@ -168,7 +168,7 @@ export function BossFightArena() {
               key={question.id}
             >
               <span className="font-medium">
-                {index + 1}. {question.promptMarkdown}
+                {index + 1}. <MathText text={question.promptMarkdown} />
               </span>
               {question.kind === "mcq" ? (
                 <fieldset className="grid gap-2" disabled={Boolean(result)}>
@@ -196,7 +196,7 @@ export function BossFightArena() {
                       {option.bodyLatex ? (
                         <InlineMath latex={option.bodyLatex} />
                       ) : (
-                        <span>{option.bodyMarkdown}</span>
+                        <MathText text={option.bodyMarkdown} />
                       )}
                     </label>
                   ))}

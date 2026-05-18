@@ -5,6 +5,8 @@
     "generatedExamLeaves": 0,
     "examReadyLeaves": 350,
     "reviewedReferenceLeaves": 7,
+    "a1AuthoredLeaves": 33,
+    "a1AuthoredQuestionLeaves": 33,
     "generatedBossQuestions": 0,
     "insufficientNonMcqLeaves": 0
   },
@@ -23,6 +25,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -45,6 +49,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -67,6 +73,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -88,16 +96,24 @@
         "00000007-0000-4000-8000-000000000034",
         "00000007-0000-4000-8000-000000000035"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000031",
         "00000007-0000-4000-8000-000000000032",
         "00000007-0000-4000-8000-000000000033",
-        "00000007-0000-4000-8000-000000000034",
         "00000007-0000-4000-8000-000000000035"
       ]
     },
@@ -114,16 +130,24 @@
         "00000007-0000-4000-8000-000000000044",
         "00000007-0000-4000-8000-000000000045"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000041",
         "00000007-0000-4000-8000-000000000042",
         "00000007-0000-4000-8000-000000000043",
-        "00000007-0000-4000-8000-000000000044",
         "00000007-0000-4000-8000-000000000045"
       ]
     },
@@ -140,16 +164,24 @@
         "00000007-0000-4000-8000-000000000054",
         "00000007-0000-4000-8000-000000000055"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000051",
         "00000007-0000-4000-8000-000000000052",
         "00000007-0000-4000-8000-000000000053",
-        "00000007-0000-4000-8000-000000000054",
         "00000007-0000-4000-8000-000000000055"
       ]
     },
@@ -166,16 +198,24 @@
         "00000007-0000-4000-8000-000000000064",
         "00000007-0000-4000-8000-000000000065"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000061",
         "00000007-0000-4000-8000-000000000062",
         "00000007-0000-4000-8000-000000000063",
-        "00000007-0000-4000-8000-000000000064",
         "00000007-0000-4000-8000-000000000065"
       ]
     },
@@ -197,16 +237,20 @@
         "vector",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "vector"
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000071",
         "00000007-0000-4000-8000-000000000072",
-        "00000007-0000-4000-8000-000000000073"
+        "00000007-0000-4000-8000-000000000073",
+        "00000007-0000-4000-8000-000000000075"
       ]
     },
     {
@@ -222,16 +266,24 @@
         "00000007-0000-4000-8000-000000000084",
         "00000007-0000-4000-8000-000000000085"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000081",
         "00000007-0000-4000-8000-000000000082",
         "00000007-0000-4000-8000-000000000083",
-        "00000007-0000-4000-8000-000000000084",
         "00000007-0000-4000-8000-000000000085"
       ]
     },
@@ -248,16 +300,24 @@
         "00000007-0000-4000-8000-000000000094",
         "00000007-0000-4000-8000-000000000095"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000091",
         "00000007-0000-4000-8000-000000000092",
         "00000007-0000-4000-8000-000000000093",
-        "00000007-0000-4000-8000-000000000094",
         "00000007-0000-4000-8000-000000000095"
       ]
     },
@@ -274,16 +334,24 @@
         "00000007-0000-4000-8000-000000000104",
         "00000007-0000-4000-8000-000000000105"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000101",
         "00000007-0000-4000-8000-000000000102",
         "00000007-0000-4000-8000-000000000103",
-        "00000007-0000-4000-8000-000000000104",
         "00000007-0000-4000-8000-000000000105"
       ]
     },
@@ -300,16 +368,24 @@
         "00000007-0000-4000-8000-000000000114",
         "00000007-0000-4000-8000-000000000115"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000111",
         "00000007-0000-4000-8000-000000000112",
         "00000007-0000-4000-8000-000000000113",
-        "00000007-0000-4000-8000-000000000114",
         "00000007-0000-4000-8000-000000000115"
       ]
     },
@@ -327,6 +403,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -348,16 +427,24 @@
         "00000007-0000-4000-8000-000000000134",
         "00000007-0000-4000-8000-000000000135"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "step-derivation",
+        "vector"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000131",
         "00000007-0000-4000-8000-000000000132",
         "00000007-0000-4000-8000-000000000133",
-        "00000007-0000-4000-8000-000000000134",
         "00000007-0000-4000-8000-000000000135"
       ]
     },
@@ -374,9 +461,12 @@
         "00000007-0000-4000-8000-000000000144",
         "00000007-0000-4000-8000-000000000145"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -400,9 +490,12 @@
         "00000007-0000-4000-8000-000000000154",
         "00000007-0000-4000-8000-000000000155"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -426,9 +519,12 @@
         "00000007-0000-4000-8000-000000000164",
         "00000007-0000-4000-8000-000000000165"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -452,9 +548,12 @@
         "00000007-0000-4000-8000-000000000174",
         "00000007-0000-4000-8000-000000000175"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -478,9 +577,12 @@
         "00000007-0000-4000-8000-000000000184",
         "00000007-0000-4000-8000-000000000185"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -504,9 +606,12 @@
         "00000007-0000-4000-8000-000000000194",
         "00000007-0000-4000-8000-000000000195"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -530,9 +635,12 @@
         "00000007-0000-4000-8000-000000000204",
         "00000007-0000-4000-8000-000000000205"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -556,9 +664,12 @@
         "00000007-0000-4000-8000-000000000214",
         "00000007-0000-4000-8000-000000000215"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -582,9 +693,12 @@
         "00000007-0000-4000-8000-000000000224",
         "00000007-0000-4000-8000-000000000225"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -608,9 +722,12 @@
         "00000007-0000-4000-8000-000000000234",
         "00000007-0000-4000-8000-000000000235"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -634,9 +751,12 @@
         "00000007-0000-4000-8000-000000000244",
         "00000007-0000-4000-8000-000000000245"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -660,9 +780,12 @@
         "00000007-0000-4000-8000-000000000254",
         "00000007-0000-4000-8000-000000000255"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -686,9 +809,12 @@
         "00000007-0000-4000-8000-000000000264",
         "00000007-0000-4000-8000-000000000265"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -712,9 +838,12 @@
         "00000007-0000-4000-8000-000000000274",
         "00000007-0000-4000-8000-000000000275"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -738,9 +867,12 @@
         "00000007-0000-4000-8000-000000000284",
         "00000007-0000-4000-8000-000000000285"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -764,9 +896,12 @@
         "00000007-0000-4000-8000-000000000294",
         "00000007-0000-4000-8000-000000000295"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -790,9 +925,12 @@
         "00000007-0000-4000-8000-000000000304",
         "00000007-0000-4000-8000-000000000305"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -817,6 +955,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -838,9 +979,12 @@
         "00000007-0000-4000-8000-000000000324",
         "00000007-0000-4000-8000-000000000325"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -865,6 +1009,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -887,6 +1034,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -909,6 +1059,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": true,
+      "authoredReview": "A1 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -933,6 +1086,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -959,6 +1114,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -985,6 +1142,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1011,6 +1170,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1043,6 +1204,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1067,6 +1230,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1093,6 +1258,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1119,6 +1286,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1145,6 +1314,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1171,6 +1342,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1197,6 +1370,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1221,6 +1396,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1245,6 +1422,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1271,6 +1450,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1295,6 +1476,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1319,6 +1502,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1345,6 +1530,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1371,6 +1558,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1403,6 +1592,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1427,6 +1618,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1453,6 +1646,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "scalar-triple-volume",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1479,6 +1674,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "scalar-triple-volume",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1505,6 +1702,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "scalar-triple-volume",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1531,6 +1730,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "point-plane-distance",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1557,6 +1758,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1583,6 +1786,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1609,6 +1814,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1635,6 +1842,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "point-plane-distance",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1659,6 +1868,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1681,6 +1892,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1703,6 +1916,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1733,6 +1948,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1765,6 +1982,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1797,6 +2016,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1829,6 +2050,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1861,6 +2084,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1893,6 +2118,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1916,6 +2143,8 @@
       "questionKinds": ["free-form-latex", "numeric"],
       "questionCount": 2,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 1,
       "bossEligibleQuestionIds": [
@@ -1945,6 +2174,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1977,6 +2208,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2009,6 +2242,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2041,6 +2276,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2067,6 +2304,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2099,6 +2338,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2125,6 +2366,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2157,6 +2400,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2189,6 +2434,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2221,6 +2468,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2251,6 +2500,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2275,6 +2526,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -2305,6 +2558,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2331,6 +2586,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2363,6 +2620,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2395,6 +2654,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2427,6 +2688,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2451,6 +2714,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -2481,6 +2746,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2511,6 +2778,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2534,6 +2803,8 @@
       "questionKinds": ["free-form-latex", "numeric"],
       "questionCount": 2,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 1,
       "bossEligibleQuestionIds": [
@@ -2554,6 +2825,8 @@
       "questionKinds": ["free-form-latex", "numeric"],
       "questionCount": 2,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 1,
       "bossEligibleQuestionIds": [
@@ -2574,6 +2847,8 @@
       "questionKinds": ["free-form-latex", "numeric"],
       "questionCount": 2,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 1,
       "bossEligibleQuestionIds": [
@@ -2594,6 +2869,8 @@
       "questionKinds": ["free-form-latex", "numeric"],
       "questionCount": 2,
       "widgetKey": "complex-roots-loci",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 1,
       "bossEligibleQuestionIds": [
@@ -2615,6 +2892,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -2637,6 +2916,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -2661,6 +2942,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2687,6 +2970,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2713,6 +2998,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2739,6 +3026,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2765,6 +3054,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2791,6 +3082,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2823,6 +3116,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2853,6 +3148,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2883,6 +3180,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2913,6 +3212,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2943,6 +3244,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -2973,6 +3276,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3003,6 +3308,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3027,6 +3334,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3053,6 +3362,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3079,6 +3390,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3111,6 +3424,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3135,6 +3450,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3159,6 +3476,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq"],
       "questionCount": 3,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3183,6 +3502,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3207,6 +3528,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3229,6 +3552,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3253,6 +3578,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3279,6 +3606,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3305,6 +3634,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3337,6 +3668,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3361,6 +3694,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3387,6 +3722,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3411,6 +3748,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq"],
       "questionCount": 3,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3441,6 +3780,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3465,6 +3806,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3491,6 +3834,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3523,6 +3868,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3553,6 +3900,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3577,6 +3926,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3609,6 +3960,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3639,6 +3992,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3663,6 +4018,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3689,6 +4046,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "scalar-triple-volume",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3721,6 +4080,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3751,6 +4112,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3781,6 +4144,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3805,6 +4170,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3837,6 +4204,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "matrix-inverse-determinant",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3861,6 +4230,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -3885,6 +4256,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3907,6 +4280,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3929,6 +4304,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3951,6 +4328,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3973,6 +4352,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -3995,6 +4376,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -4025,6 +4408,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4057,6 +4442,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4089,6 +4476,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4121,6 +4510,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4153,6 +4544,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4185,6 +4578,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4217,6 +4612,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4249,6 +4646,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4281,6 +4680,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4313,6 +4714,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4345,6 +4748,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4377,6 +4782,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4409,6 +4816,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4439,6 +4848,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4471,6 +4882,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4503,6 +4916,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4535,6 +4950,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4567,6 +4984,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4599,6 +5018,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4623,6 +5044,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -4645,6 +5068,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -4675,6 +5100,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4707,6 +5134,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4737,6 +5166,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4763,6 +5194,8 @@
       "questionKinds": ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4795,6 +5228,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4825,6 +5260,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4857,6 +5294,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4887,6 +5326,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4919,6 +5360,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4949,6 +5392,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4971,6 +5416,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -5001,6 +5448,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5022,6 +5471,8 @@
       "questionKinds": ["free-form-latex", "numeric"],
       "questionCount": 2,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 1,
       "bossEligibleQuestionIds": [
@@ -5043,6 +5494,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -5073,6 +5526,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5105,6 +5560,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5137,6 +5594,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5169,6 +5628,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5199,6 +5660,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5229,6 +5692,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5253,6 +5718,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -5275,6 +5742,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -5305,6 +5774,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5335,6 +5806,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5365,6 +5838,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "active-recall",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5397,6 +5872,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5429,6 +5906,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "continuity-ivt",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5459,6 +5938,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "continuity-ivt",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5489,6 +5970,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5519,6 +6002,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "continuity-ivt",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5551,6 +6036,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "continuity-ivt",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5581,6 +6068,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5613,6 +6102,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5645,6 +6136,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5675,6 +6168,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5699,6 +6194,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -5721,6 +6218,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -5751,6 +6250,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "implicit-differentiation",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5777,6 +6278,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5809,6 +6312,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5839,6 +6344,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5865,6 +6372,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5897,6 +6406,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5929,6 +6440,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5961,6 +6474,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5993,6 +6508,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6017,6 +6534,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6047,6 +6566,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6071,6 +6592,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6093,6 +6616,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6123,6 +6648,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6153,6 +6680,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6175,6 +6704,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6197,6 +6728,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6219,6 +6752,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6249,6 +6784,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6271,6 +6808,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6301,6 +6840,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6333,6 +6874,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6363,6 +6906,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6395,6 +6940,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6427,6 +6974,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6457,6 +7006,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6489,6 +7040,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6521,6 +7074,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6551,6 +7106,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6575,6 +7132,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -6605,6 +7164,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6635,6 +7196,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6667,6 +7230,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6697,6 +7262,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6729,6 +7296,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "mvt-optimization",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6759,6 +7328,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6789,6 +7360,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6819,6 +7392,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6845,6 +7420,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6871,6 +7448,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6903,6 +7482,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6935,6 +7516,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6967,6 +7550,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -6997,6 +7582,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7021,6 +7608,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7051,6 +7640,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7083,6 +7674,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7115,6 +7708,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7145,6 +7740,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7169,6 +7766,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7191,6 +7790,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7213,6 +7814,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7243,6 +7846,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7275,6 +7880,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7301,6 +7908,8 @@
       "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7333,6 +7942,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7365,6 +7976,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "parameter-gaussian-trainer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7389,6 +8002,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7419,6 +8034,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7451,6 +8068,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7481,6 +8100,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7513,6 +8134,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7545,6 +8168,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7577,6 +8202,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7609,6 +8236,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7641,6 +8270,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7671,6 +8302,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7695,6 +8328,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7717,6 +8352,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7747,6 +8384,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7779,6 +8418,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "curve-sketching",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7811,6 +8452,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "riemann-sum",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7843,6 +8486,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7875,6 +8520,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "riemann-sum",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7899,6 +8546,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -7929,6 +8578,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7961,6 +8612,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -7993,6 +8646,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8025,6 +8680,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8055,6 +8712,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8087,6 +8746,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8117,6 +8778,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8149,6 +8812,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8179,6 +8844,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8209,6 +8876,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8241,6 +8910,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8273,6 +8944,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8303,6 +8976,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8335,6 +9010,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8365,6 +9042,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8387,6 +9066,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -8417,6 +9098,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8449,6 +9132,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8481,6 +9166,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8513,6 +9200,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8537,6 +9226,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -8567,6 +9258,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8589,6 +9282,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -8619,6 +9314,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8643,6 +9340,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -8665,6 +9364,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -8695,6 +9396,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "log-exp",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8727,6 +9430,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8759,6 +9464,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8789,6 +9496,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "log-exp",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8821,6 +9530,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8853,6 +9564,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8883,6 +9596,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8915,6 +9630,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "log-exp",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8947,6 +9664,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -8977,6 +9696,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9009,6 +9730,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "integration-technique",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9041,6 +9764,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "log-exp",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9073,6 +9798,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9105,6 +9832,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "limit-explorer",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9137,6 +9866,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9169,6 +9900,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9201,6 +9934,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "hyperbolic",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9233,6 +9968,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "hyperbolic",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9265,6 +10002,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9297,6 +10036,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9329,6 +10070,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9359,6 +10102,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "hyperbolic",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9389,6 +10134,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9419,6 +10166,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9451,6 +10200,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9483,6 +10234,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9513,6 +10266,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9545,6 +10300,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9577,6 +10334,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "secant-tangent",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9601,6 +10360,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "hyperbolic",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -9622,6 +10383,8 @@
       "questionKinds": ["free-form-latex", "numeric"],
       "questionCount": 2,
       "widgetKey": "hyperbolic",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 1,
       "bossEligibleQuestionIds": [
@@ -9643,6 +10406,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -9665,6 +10430,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -9695,6 +10462,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9727,6 +10496,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9759,6 +10530,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9791,6 +10564,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9823,6 +10598,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9855,6 +10632,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9887,6 +10666,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9919,6 +10700,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9951,6 +10734,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -9981,6 +10766,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -10013,6 +10800,8 @@
       ],
       "questionCount": 5,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -10037,6 +10826,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -10059,6 +10850,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -10081,6 +10874,8 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "revision-gauntlet",
+      "authoredOverlay": false,
+      "authoredQuestionCount": 0,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -10099,13 +10894,13 @@
         "00000007-0000-4000-8000-000000000031",
         "00000007-0000-4000-8000-000000000032",
         "00000007-0000-4000-8000-000000000033",
-        "00000007-0000-4000-8000-000000000034",
         "00000007-0000-4000-8000-000000000035",
         "00000007-0000-4000-8000-000000000041",
         "00000007-0000-4000-8000-000000000042",
         "00000007-0000-4000-8000-000000000043",
-        "00000007-0000-4000-8000-000000000044",
-        "00000007-0000-4000-8000-000000000045"
+        "00000007-0000-4000-8000-000000000045",
+        "00000007-0000-4000-8000-000000000051",
+        "00000007-0000-4000-8000-000000000052"
       ],
       "generatedRecallQuestionIds": []
     },
