@@ -1,0 +1,249 @@
+export type UUID = string;
+export type ISODateString = string;
+export type LocalDateString = string;
+
+export type JsonPrimitive = string | number | boolean | null;
+export type JsonValue = JsonPrimitive | JsonObject | JsonValue[];
+export interface JsonObject {
+  readonly [key: string]: JsonValue;
+}
+
+export type CourseStrand = "algebra" | "calculus" | "revision";
+export type CourseCode = "MATH1131" | "MATH1141" | "shared";
+export type Difficulty = 1 | 2 | 3;
+
+export type ContentType =
+  | "definition"
+  | "theorem"
+  | "proof"
+  | "computation"
+  | "application";
+
+export type InteractivityCandidate =
+  | "drag"
+  | "step-fill"
+  | "plot"
+  | "match"
+  | "compute"
+  | "none";
+
+export type QuestionKind =
+  | "mcq"
+  | "numeric"
+  | "free-form-latex"
+  | "vector"
+  | "matrix"
+  | "step-derivation";
+
+export type AttemptResult = "correct" | "incorrect" | "solution-shown";
+export type AchievementState = "locked" | "in-progress" | "unlocked";
+export type SRSCardState = "new" | "learning" | "review" | "relearning";
+export type SRSReviewGrade = 0 | 1 | 2 | 3 | 4 | 5;
+
+export interface SyncedRecord {
+  id: UUID;
+  createdAt: ISODateString;
+  updatedAt: ISODateString;
+}
+
+export interface SourceRef {
+  sourceId: string;
+  sourceFile: string;
+  pageStart?: number;
+  pageEnd?: number;
+  sectionCode?: string;
+  note?: string;
+}
+
+export interface Topic extends SyncedRecord {
+  code: string;
+  strand: CourseStrand;
+  course: CourseCode;
+  title: string;
+  summary: string;
+  order: number;
+  prerequisiteTopicIds: UUID[];
+  subTopicIds: UUID[];
+  sourceRefs: SourceRef[];
+  masteryUnlockThreshold: number;
+  isExtension: boolean;
+}
+
+export interface SubTopic extends SyncedRecord {
+  topicId: UUID;
+  code: string;
+  title: string;
+  order: number;
+  contentType: ContentType;
+  interactivityCandidate: InteractivityCandidate;
+  priority: Difficulty;
+  sourceRefs: SourceRef[];
+  questionIds: UUID[];
+  lessonMarkdown?: string;
+}
+
+export interface MultipleChoiceOption {
+  id: UUID;
+  label: string;
+  bodyMarkdown: string;
+  bodyLatex?: string;
+}
+
+export interface NumericValidationRule {
+  kind: "numeric";
+  expected: number;
+  tolerance: number;
+  unit?: string;
+}
+
+export interface LatexValidationRule {
+  kind: "latex";
+  acceptedLatex: string[];
+  normalizedAnswer?: string;
+  requireEquivalentExpression: boolean;
+}
+
+export interface MultipleChoiceValidationRule {
+  kind: "mcq";
+  correctOptionIds: UUID[];
+}
+
+export interface VectorValidationRule {
+  kind: "vector";
+  expected: number[];
+  tolerance: number;
+}
+
+export interface MatrixValidationRule {
+  kind: "matrix";
+  expected: number[][];
+  tolerance: number;
+}
+
+export interface StepValidationRule {
+  kind: "step-derivation";
+  steps: {
+    id: UUID;
+    promptMarkdown: string;
+    acceptedLatex: string[];
+    hintMarkdown?: string;
+  }[];
+}
+
+export type QuestionValidationRule =
+  | NumericValidationRule
+  | LatexValidationRule
+  | MultipleChoiceValidationRule
+  | VectorValidationRule
+  | MatrixValidationRule
+  | StepValidationRule;
+
+export interface Question extends SyncedRecord {
+  topicId: UUID;
+  subTopicId: UUID;
+  kind: QuestionKind;
+  difficulty: Difficulty;
+  promptMarkdown: string;
+  promptLatex?: string;
+  options?: MultipleChoiceOption[];
+  validation: QuestionValidationRule;
+  hints: string[];
+  solutionMarkdown: string;
+  solutionLatex?: string;
+  sourceRefs: SourceRef[];
+  tags: string[];
+  isExtension: boolean;
+}
+
+export interface QuestionAttempt extends SyncedRecord {
+  questionId: UUID;
+  topicId: UUID;
+  subTopicId: UUID;
+  result: AttemptResult;
+  submittedAnswer: JsonValue;
+  attemptNumber: number;
+  hintCount: number;
+  solutionShown: boolean;
+  firstTry: boolean;
+  xpAwarded: number;
+  startedAt: ISODateString;
+  completedAt: ISODateString;
+  durationMs: number;
+}
+
+export interface TopicProgressSnapshot {
+  topicId: UUID;
+  masteryPercent: number;
+  correctCount: number;
+  attemptedCount: number;
+  lastStudiedAt?: ISODateString;
+}
+
+export interface UserProgress extends SyncedRecord {
+  totalXp: number;
+  level: number;
+  currentStreakDays: number;
+  lastStudyDate?: LocalDateString;
+  masteredTopicIds: UUID[];
+  unlockedTopicIds: UUID[];
+  completedQuestionIds: UUID[];
+  topicProgress: Record<UUID, TopicProgressSnapshot>;
+}
+
+export type XPEventReason =
+  | "question-first-try"
+  | "question-after-hint"
+  | "question-after-solution"
+  | "daily-streak-bonus"
+  | "achievement";
+
+export interface XPEvent extends SyncedRecord {
+  reason: XPEventReason;
+  amount: number;
+  baseAmount: number;
+  multiplier: number;
+  difficulty?: Difficulty;
+  questionId?: UUID;
+  questionAttemptId?: UUID;
+  achievementId?: UUID;
+  occurredAt: ISODateString;
+}
+
+export interface AchievementCriterion {
+  kind:
+    | "topic-complete"
+    | "questions-correct"
+    | "streak"
+    | "xp-total"
+    | "widget-complete"
+    | "boss-fight";
+  target: number;
+  topicId?: UUID;
+  widgetId?: string;
+  metadata?: JsonObject;
+}
+
+export interface Achievement extends SyncedRecord {
+  key: string;
+  title: string;
+  description: string;
+  state: AchievementState;
+  criteria: AchievementCriterion[];
+  progress: number;
+  unlockedAt?: ISODateString;
+  xpReward: number;
+}
+
+export interface SRSCard extends SyncedRecord {
+  questionId: UUID;
+  topicId: UUID;
+  subTopicId: UUID;
+  state: SRSCardState;
+  dueAt: ISODateString;
+  lastReviewedAt?: ISODateString;
+  easinessFactor: number;
+  intervalDays: number;
+  repetitions: number;
+  lapses: number;
+  lastGrade?: SRSReviewGrade;
+}
