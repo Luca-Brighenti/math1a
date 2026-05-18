@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import type { XPEvent } from "@/lib/content";
-import { V1_STORES } from "@/lib/storage";
+import type { BossFightAttempt, XPEvent } from "@/lib/content";
+import { V1_STORES, V2_STORES } from "@/lib/storage";
 import { LOCAL_SETTINGS_ID, STABLE_INITIAL_TIMESTAMP } from "@/lib/state/defaults";
 import { createDefaultSettings } from "@/lib/state/settingsStore";
 import { useGameStore } from "@/lib/state/gameStore";
@@ -61,5 +61,32 @@ describe("Stage 1 state stores", () => {
       visualStyle: "clean-academic-retro",
       mathInputMode: "latex-with-guidance"
     });
+  });
+
+  it("stores boss fight attempts and unlocks follow-on topics when passed", () => {
+    const completedAt = "2026-05-18T00:10:00.000Z";
+    const attempt: BossFightAttempt = {
+      id: "60000000-0000-4000-8000-000000000001",
+      bossFightId: "60000000-0000-4000-8000-000000000002",
+      questionIds: ["q1"],
+      correctQuestionIds: ["q1"],
+      scorePercent: 100,
+      passed: true,
+      startedAt: "2026-05-18T00:00:00.000Z",
+      completedAt,
+      durationMs: 600000,
+      createdAt: "2026-05-18T00:00:00.000Z",
+      updatedAt: completedAt
+    };
+
+    useGameStore
+      .getState()
+      .completeBossFightAttempt(attempt, ["60000000-0000-4000-8000-000000000003"]);
+
+    expect(Object.keys(useGameStore.getState().bossFightAttemptsById)).toHaveLength(1);
+    expect(useProgressStore.getState().progress.unlockedTopicIds).toContain(
+      "60000000-0000-4000-8000-000000000003"
+    );
+    expect(V2_STORES.bossFightAttempts).toContain("bossFightId");
   });
 });

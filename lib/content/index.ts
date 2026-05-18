@@ -3,6 +3,8 @@ export type {
   AchievementCriterion,
   AchievementState,
   AttemptResult,
+  BossFight,
+  BossFightAttempt,
   ContentType,
   CourseCode,
   CourseStrand,

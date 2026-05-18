@@ -247,6 +247,29 @@ export interface Achievement extends SyncedRecord {
   xpReward: number;
 }
 
+export interface BossFight extends SyncedRecord {
+  key: string;
+  title: string;
+  description: string;
+  topicId: UUID;
+  questionIds: UUID[];
+  timeLimitSeconds: number;
+  passingScorePercent: number;
+  unlockTopicIds: UUID[];
+  sourceRefs: SourceRef[];
+}
+
+export interface BossFightAttempt extends SyncedRecord {
+  bossFightId: UUID;
+  questionIds: UUID[];
+  correctQuestionIds: UUID[];
+  scorePercent: number;
+  passed: boolean;
+  startedAt: ISODateString;
+  completedAt: ISODateString;
+  durationMs: number;
+}
+
 export interface SRSCard extends SyncedRecord {
   questionId: UUID;
   topicId: UUID;

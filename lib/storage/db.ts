@@ -1,6 +1,8 @@
 import Dexie, { type Table } from "dexie";
 import type {
   Achievement,
+  BossFight,
+  BossFightAttempt,
   Question,
   QuestionAttempt,
   SRSCard,
@@ -28,6 +30,12 @@ export const V1_STORES = {
   settings: "id, updatedAt"
 } as const;
 
+export const V2_STORES = {
+  ...V1_STORES,
+  bossFights: "id, key, topicId, updatedAt",
+  bossFightAttempts: "id, bossFightId, passed, scorePercent, completedAt, updatedAt"
+} as const;
+
 export class Math1ADatabase extends Dexie {
   topics!: Table<Topic, UUID>;
   subTopics!: Table<SubTopic, UUID>;
@@ -36,12 +44,19 @@ export class Math1ADatabase extends Dexie {
   userProgress!: Table<UserProgress, UUID>;
   xpEvents!: Table<XPEvent, UUID>;
   achievements!: Table<Achievement, UUID>;
+  bossFights!: Table<BossFight, UUID>;
+  bossFightAttempts!: Table<BossFightAttempt, UUID>;
   srsCards!: Table<SRSCard, UUID>;
   settings!: Table<SettingsSnapshot, UUID>;
 
   constructor() {
     super(DATABASE_NAME);
     this.version(1).stores(V1_STORES);
+    this.version(2)
+      .stores(V2_STORES)
+      .upgrade(() => {
+        // v2 adds boss-fight records; existing local progress remains valid.
+      });
     this.registerFutureMigrationScaffold();
   }
 
