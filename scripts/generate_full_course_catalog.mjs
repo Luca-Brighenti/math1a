@@ -6,6 +6,7 @@ import { A2_AUTHORED_OVERLAYS } from "./content_overlays/a2.mjs";
 import { A3_AUTHORED_OVERLAYS } from "./content_overlays/a3.mjs";
 import { A4_AUTHORED_OVERLAYS } from "./content_overlays/a4.mjs";
 import { A5_AUTHORED_OVERLAYS } from "./content_overlays/a5.mjs";
+import { C1_AUTHORED_OVERLAYS } from "./content_overlays/c1.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -2655,6 +2656,628 @@ const A5_QUESTION_SCENARIOS = {
   ]
 };
 
+const C1_QUESTION_SCENARIOS = {
+  "C1.1": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["(-2,3]"],
+        promptLatex: "\\{x\\in\\mathbb{R}:-2<x\\leq3\\}",
+        promptMarkdown:
+          "Write $\\{x\\in\\mathbb{R}:-2<x\\leq3\\}$ in interval notation.",
+        solutionLatex: "(-2,3]",
+        solutionMarkdown:
+          "The lower endpoint is excluded and the upper endpoint is included."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["(-\\infty,-1)\\cup[2,\\infty)"],
+        promptLatex: "x<-1\\text{ or }x\\geq2",
+        promptMarkdown: "Write $x<-1$ or $x\\geq2$ in interval notation.",
+        solutionLatex: "(-\\infty,-1)\\cup[2,\\infty)",
+        solutionMarkdown: "The word 'or' becomes union; $\\infty$ is never included."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown: "$[a,b]$ contains both endpoints.",
+        distractors: [
+          "$(a,b)$ contains both endpoints.",
+          "$[a,b)$ excludes $a$ and includes $b$."
+        ],
+        promptLatex: "[a,b]",
+        promptMarkdown: "Choose the correct interval-notation statement.",
+        solutionLatex: "a\\leq x\\leq b",
+        solutionMarkdown: "Square brackets mean the endpoint is included."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "2\\in[1,3]",
+        promptMarkdown: "Enter 1 if $2\\in[1,3]$ is true and 0 if it is false.",
+        solutionLatex: "1",
+        solutionMarkdown: "$2$ lies between $1$ and $3$, inclusive."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\mathbb{Q}"],
+        promptLatex: "\\frac{3}{5}",
+        promptMarkdown:
+          "Type the smallest usual number system among $\\mathbb{N},\\mathbb{Z},\\mathbb{Q},\\mathbb{R}$ containing $\\frac35$.",
+        solutionLatex: "\\mathbb{Q}",
+        solutionMarkdown: "$\\frac35$ is rational."
+      })
+  ],
+  "C1.2": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["(-\\infty,-2)\\cup(1,\\infty)"],
+        promptLatex: "(x-1)(x+2)>0",
+        promptMarkdown: "Solve $(x-1)(x+2)>0$.",
+        solutionLatex: "(-\\infty,-2)\\cup(1,\\infty)",
+        solutionMarkdown:
+          "The factors have the same sign outside the roots $-2$ and $1$."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["(-\\infty,-2)\\cup[1,\\infty)"],
+        promptLatex: "\\frac{x-1}{x+2}\\geq0",
+        promptMarkdown: "Solve $\\frac{x-1}{x+2}\\geq0$.",
+        solutionLatex: "(-\\infty,-2)\\cup[1,\\infty)",
+        solutionMarkdown:
+          "$x=-2$ is excluded and $x=1$ is included because equality is allowed."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Zeros of the denominator are sign-chart break points but cannot be included.",
+        distractors: [
+          "Zeros of the denominator are included whenever the inequality has $\\geq$.",
+          "Only numerator zeros matter in rational inequalities."
+        ],
+        promptLatex: "\\frac{p(x)}{q(x)}\\geq0",
+        promptMarkdown: "Choose the correct rational-inequality rule.",
+        solutionLatex: "q(x)\\neq0",
+        solutionMarkdown: "The denominator controls where the expression is undefined."
+      }),
+    (entry) =>
+      c1Step({
+        entry,
+        promptLatex: "(x-1)(x+2)>0",
+        promptMarkdown: "Fill the sign-chart setup for $(x-1)(x+2)>0$.",
+        steps: [
+          {
+            acceptedLatex: ["-2,1", "1,-2"],
+            hintMarkdown: "Set each factor equal to zero.",
+            promptMarkdown: "Critical points."
+          },
+          {
+            acceptedLatex: ["(-\\infty,-2)\\cup(1,\\infty)"],
+            hintMarkdown: "The product is positive outside the two simple roots.",
+            promptMarkdown: "Solution interval."
+          }
+        ],
+        solutionLatex: "(-\\infty,-2)\\cup(1,\\infty)",
+        solutionMarkdown: "A sign chart separates the real line at the critical points."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["[-3,3]"],
+        promptLatex: "x^2\\leq9",
+        promptMarkdown: "Solve $x^2\\leq9$.",
+        solutionLatex: "[-3,3]",
+        solutionMarkdown: "$x^2\\leq9$ is equivalent to $-3\\leq x\\leq3$."
+      })
+  ],
+  "C1.3": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["(1,5)"],
+        promptLatex: "|x-3|<2",
+        promptMarkdown: "Solve $|x-3|<2$.",
+        solutionLatex: "(1,5)",
+        solutionMarkdown: "The expression means $x$ is within distance $2$ of $3$."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["(-\\infty,-1]\\cup[2,\\infty)"],
+        promptLatex: "|2x-1|\\geq3",
+        promptMarkdown: "Solve $|2x-1|\\geq3$.",
+        solutionLatex: "(-\\infty,-1]\\cup[2,\\infty)",
+        solutionMarkdown: "Split into $2x-1\\leq-3$ or $2x-1\\geq3$."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown: "$|x-a|$ is the distance between $x$ and $a$.",
+        distractors: [
+          "$|x-a|$ is always equal to $x-a$.",
+          "$|x|<a$ with $a>0$ gives two outer rays."
+        ],
+        promptLatex: "|x-a|",
+        promptMarkdown: "Choose the correct absolute-value interpretation.",
+        solutionLatex: "\\text{distance from }a",
+        solutionMarkdown:
+          "Distance is the safest interpretation for absolute-value inequalities."
+      }),
+    (entry) =>
+      c1Step({
+        entry,
+        promptLatex: "|2x-1|\\geq3",
+        promptMarkdown: "Fill the split for $|2x-1|\\geq3$.",
+        steps: [
+          {
+            acceptedLatex: ["2x-1\\geq3"],
+            hintMarkdown: "Use the right-hand outer inequality.",
+            promptMarkdown: "First branch."
+          },
+          {
+            acceptedLatex: ["2x-1\\leq-3"],
+            hintMarkdown: "Use the left-hand outer inequality.",
+            promptMarkdown: "Second branch."
+          }
+        ],
+        solutionLatex: "x\\geq2\\text{ or }x\\leq-1",
+        solutionMarkdown:
+          "Greater-than absolute-value inequalities split into two outer cases."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["-7,3", "3,-7"],
+        promptLatex: "|x+2|=5",
+        promptMarkdown:
+          "Solve $|x+2|=5$ and type the two solutions separated by a comma.",
+        solutionLatex: "-7,3",
+        solutionMarkdown: "Split into $x+2=5$ and $x+2=-5$."
+      })
+  ],
+  "C1.4": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["(x+1)^2"],
+        promptLatex: "f(x)=x^2,\\quad g(x)=x+1",
+        promptMarkdown: "Find $(f\\circ g)(x)$.",
+        solutionLatex: "(x+1)^2",
+        solutionMarkdown: "Substitute $g(x)$ into $f$."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["[1,3)\\cup(3,\\infty)"],
+        promptLatex: "f(x)=\\frac{\\sqrt{x-1}}{x-3}",
+        promptMarkdown: "Find the domain of $f(x)=\\frac{\\sqrt{x-1}}{x-3}$.",
+        solutionLatex: "[1,3)\\cup(3,\\infty)",
+        solutionMarkdown: "Require $x\\geq1$ and exclude $x=3$."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A function assigns exactly one output to each input in its domain.",
+        distractors: [
+          "A function can assign two outputs to one input if both outputs are real.",
+          "The codomain must equal the range."
+        ],
+        promptLatex: "f:A\\to B",
+        promptMarkdown: "Choose the correct definition of a function.",
+        solutionLatex: "x\\mapsto f(x)",
+        solutionMarkdown: "Single-valuedness is part of the definition."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 25,
+        promptLatex: "f(x)=x^2,\\quad g(x)=x+1",
+        promptMarkdown: "Compute $(f\\circ g)(4)$.",
+        solutionLatex: "25",
+        solutionMarkdown: "$g(4)=5$ and $f(5)=25$."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["[0,\\infty)"],
+        promptLatex: "f(x)=x^2,\\quad x\\in\\mathbb{R}",
+        promptMarkdown: "Find the range of $f:\\mathbb{R}\\to\\mathbb{R}$, $f(x)=x^2$.",
+        solutionLatex: "[0,\\infty)",
+        solutionMarkdown:
+          "Squares are non-negative and every non-negative value is attained."
+      })
+  ],
+  "C1.5": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\mathbb{R}\\setminus\\{-2,2\\}"],
+        promptLatex: "f(x)=\\frac{x+1}{x^2-4}",
+        promptMarkdown: "Find the domain of $f(x)=\\frac{x+1}{x^2-4}$.",
+        solutionLatex: "\\mathbb{R}\\setminus\\{-2,2\\}",
+        solutionMarkdown: "Exclude the zeros of $x^2-4=(x-2)(x+2)$."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "f(x)=\\frac{x-1}{x+2}",
+        promptMarkdown: "Enter the zero of $f(x)=\\frac{x-1}{x+2}$.",
+        solutionLatex: "1",
+        solutionMarkdown: "The zero comes from the numerator equation $x-1=0$."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A rational function has the form $p(x)/q(x)$ with $q(x)\\neq0$.",
+        distractors: [
+          "A rational function allows the denominator to be zero at isolated points.",
+          "Every function involving a square root is rational."
+        ],
+        promptLatex: "\\frac{p(x)}{q(x)}",
+        promptMarkdown: "Choose the correct rational-function statement.",
+        solutionLatex: "q(x)\\neq0",
+        solutionMarkdown: "Denominator restrictions are part of the domain."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["-2"],
+        promptLatex: "f(x)=\\frac{x-1}{x+2}",
+        promptMarkdown: "Type the excluded $x$ value for $f(x)=\\frac{x-1}{x+2}$.",
+        solutionLatex: "-2",
+        solutionMarkdown: "The denominator is zero at $x=-2$."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 3,
+        promptLatex: "p(x)=2x^3-x+1",
+        promptMarkdown: "Enter the degree of $p(x)=2x^3-x+1$.",
+        solutionLatex: "3",
+        solutionMarkdown: "The highest power of $x$ with non-zero coefficient is $3$."
+      })
+  ],
+  "C1.6": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\frac{1}{2}"],
+        promptLatex: "\\sin\\frac{\\pi}{6}",
+        promptMarkdown: "Compute $\\sin(\\pi/6)$.",
+        solutionLatex: "\\frac{1}{2}",
+        solutionMarkdown: "This is a standard exact trig value."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: [
+          "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
+          "\\frac{5\\pi}{6},\\frac{\\pi}{6}"
+        ],
+        promptLatex: "\\sin x=\\frac12,\\quad 0\\leq x\\leq2\\pi",
+        promptMarkdown: "Solve $\\sin x=\\frac12$ on $0\\leq x\\leq2\\pi$.",
+        solutionLatex: "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
+        solutionMarkdown: "Sine is positive in quadrants I and II."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Sine and cosine have period $2\\pi$; tangent has period $\\pi$.",
+        distractors: [
+          "Sine, cosine, and tangent all have period $2\\pi$.",
+          "Tangent has period $2\\pi$ and cosine has period $\\pi$."
+        ],
+        promptLatex: "\\sin x,\\cos x,\\tan x",
+        promptMarkdown: "Choose the correct period statement.",
+        solutionLatex: "2\\pi,2\\pi,\\pi",
+        solutionMarkdown: "This period distinction matters when solving trig equations."
+      }),
+    (entry) =>
+      c1Step({
+        entry,
+        promptLatex: "\\frac{1-\\cos^2x}{\\sin x}",
+        promptMarkdown:
+          "Fill the identity simplification for $\\frac{1-\\cos^2x}{\\sin x}$.",
+        steps: [
+          {
+            acceptedLatex: ["\\sin^2x"],
+            hintMarkdown: "Use $\\sin^2x+\\cos^2x=1$.",
+            promptMarkdown: "Replacement for $1-\\cos^2x$."
+          },
+          {
+            acceptedLatex: ["\\sin x"],
+            hintMarkdown: "Cancel one factor of $\\sin x$ when $\\sin x\\neq0$.",
+            promptMarkdown: "Simplified expression."
+          }
+        ],
+        solutionLatex: "\\sin x",
+        solutionMarkdown: "The identity reduces the expression before cancellation."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\frac{\\sin x}{\\cos x}"],
+        promptLatex: "\\tan x",
+        promptMarkdown: "Type $\\tan x$ in terms of sine and cosine.",
+        solutionLatex: "\\frac{\\sin x}{\\cos x}",
+        solutionMarkdown: "The quotient identity is $\\tan x=\\sin x/\\cos x$."
+      })
+  ],
+  "C1.7": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\text{elementary}"],
+        promptLatex: "\\sqrt{x^2+1}+\\sin x",
+        promptMarkdown:
+          "Type whether $\\sqrt{x^2+1}+\\sin x$ is elementary or non-elementary.",
+        solutionLatex: "\\text{elementary}",
+        solutionMarkdown:
+          "It is built from polynomials, roots, trig functions, and addition."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\sqrt{x}", "x^{1/2}"],
+        promptLatex: "x^{1/2}",
+        promptMarkdown: "Type $x^{1/2}$ using root notation.",
+        solutionLatex: "\\sqrt{x}",
+        solutionMarkdown: "The square-root function is an elementary function."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Elementary functions are built by finite combinations and compositions of the standard function library.",
+        distractors: [
+          "Only polynomial functions are elementary.",
+          "A quotient of polynomials is not elementary."
+        ],
+        promptLatex: "\\text{elementary functions}",
+        promptMarkdown: "Choose the correct elementary-function description.",
+        solutionLatex: "\\text{finite combinations and compositions}",
+        solutionMarkdown:
+          "Rational, trig, exponential, logarithmic, root, and inverse trig functions are in the standard library."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "f(x)=|x^2-1|",
+        promptMarkdown: "Enter 1 if $f(x)=|x^2-1|$ is elementary and 0 if it is not.",
+        solutionLatex: "1",
+        solutionMarkdown: "Absolute value composed with a polynomial is elementary."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["e^x"],
+        promptLatex: "\\exp x",
+        promptMarkdown: "Type $\\exp x$ in standard exponential notation.",
+        solutionLatex: "e^x",
+        solutionMarkdown:
+          "The exponential function is studied in detail later but belongs to the elementary family."
+      })
+  ],
+  "C1.8": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["y=\\pm\\sqrt{1-x^2}", "\\pm\\sqrt{1-x^2}"],
+        promptLatex: "x^2+y^2=1",
+        promptMarkdown: "Solve $x^2+y^2=1$ for $y$.",
+        solutionLatex: "y=\\pm\\sqrt{1-x^2}",
+        solutionMarkdown: "Move $x^2$ to the right and take both square-root branches."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "x^2+y^2=1",
+        promptMarkdown:
+          "Enter 1 if the full circle defines one function $y=f(x)$ on $[-1,1]$, and 0 if it does not.",
+        solutionLatex: "0",
+        solutionMarkdown: "For many $x$ values there are two possible $y$ values."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "An implicit relation may define local branches even when it is not one global function.",
+        distractors: [
+          "Every equation $F(x,y)=0$ defines a single function $y=f(x)$.",
+          "Implicit relations cannot be graphed."
+        ],
+        promptLatex: "F(x,y)=0",
+        promptMarkdown: "Choose the correct implicit-function statement.",
+        solutionLatex: "\\text{local branches may exist}",
+        solutionMarkdown:
+          "The circle is the standard example: upper and lower branches are separate functions."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\sqrt{1-x^2}"],
+        promptLatex: "x^2+y^2=1,\\quad y\\geq0",
+        promptMarkdown: "Type the upper branch of the unit circle.",
+        solutionLatex: "\\sqrt{1-x^2}",
+        solutionMarkdown: "The upper branch uses the positive square root."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["[-1,1]"],
+        promptLatex: "y=\\sqrt{1-x^2}",
+        promptMarkdown: "Type the domain of the upper unit-circle branch.",
+        solutionLatex: "[-1,1]",
+        solutionMarkdown: "Require $1-x^2\\geq0$."
+      })
+  ],
+  "C1.9": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\lim_{x\\to a}f(x)=f(a)"],
+        promptLatex: "\\text{continuity at }a",
+        promptMarkdown: "Type the equality required for continuity at $a$.",
+        solutionLatex: "\\lim_{x\\to a}f(x)=f(a)",
+        solutionMarkdown: "The value and the limiting value must both exist and agree."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "f(x)=\\frac{x^2-1}{x-1},\\quad x=1",
+        promptMarkdown:
+          "Enter 1 if $f(x)=\\frac{x^2-1}{x-1}$ is continuous at $x=1$, and 0 if it is not.",
+        solutionLatex: "0",
+        solutionMarkdown: "The formula is undefined at $x=1$."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A piecewise function is continuous at a join when the left limit, right limit, and function value agree.",
+        distractors: [
+          "A piecewise function is continuous at every join automatically.",
+          "Continuity requires only that the function value exists."
+        ],
+        promptLatex: "x=a",
+        promptMarkdown: "Choose the correct piecewise-continuity check.",
+        solutionLatex: "\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x)",
+        solutionMarkdown: "Both one-sided behaviours and the actual value matter."
+      }),
+    (entry) =>
+      c1Step({
+        entry,
+        promptLatex: "f(x)=x^2\\ (x<1),\\quad f(x)=kx\\ (x\\geq1)",
+        promptMarkdown:
+          "Fill the continuity condition at $x=1$ for the displayed piecewise function.",
+        steps: [
+          {
+            acceptedLatex: ["1"],
+            hintMarkdown: "Evaluate the left rule $x^2$ at $1$.",
+            promptMarkdown: "Left-hand limit."
+          },
+          {
+            acceptedLatex: ["k=1", "1"],
+            hintMarkdown: "Set the right-hand value $k$ equal to the left limit.",
+            promptMarkdown: "Condition on $k$."
+          }
+        ],
+        solutionLatex: "k=1",
+        solutionMarkdown: "The two pieces meet continuously only when $k=1$."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\mathbb{R}\\setminus\\{1\\}"],
+        promptLatex: "f(x)=\\frac{x^2-1}{x-1}",
+        promptMarkdown: "Type the set where $f(x)=\\frac{x^2-1}{x-1}$ is continuous.",
+        solutionLatex: "\\mathbb{R}\\setminus\\{1\\}",
+        solutionMarkdown:
+          "A rational function is continuous where its denominator is non-zero."
+      })
+  ],
+  "C1.10": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\texttt{plot}(x^2-1,x=-3..3)"],
+        promptLatex: "y=x^2-1",
+        promptMarkdown:
+          "Type a Maple-style command to plot $y=x^2-1$ on $-3\\leq x\\leq3$.",
+        solutionLatex: "\\texttt{plot}(x^2-1,x=-3..3)",
+        solutionMarkdown:
+          "A plot command should include the expression and an $x$ range."
+      }),
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: ["\\texttt{solve}(x^2-1=0,x)"],
+        promptLatex: "x^2-1=0",
+        promptMarkdown: "Type a Maple-style command to solve $x^2-1=0$ for $x$.",
+        solutionLatex: "\\texttt{solve}(x^2-1=0,x)",
+        solutionMarkdown: "Use `solve` for algebraic equations."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Maple output should be checked against domains, restrictions, and graph behaviour.",
+        distractors: [
+          "Maple output replaces the need to state domain restrictions.",
+          "Plotting is only useful after derivatives are introduced."
+        ],
+        promptLatex: "\\texttt{solve},\\ \\texttt{plot}",
+        promptMarkdown: "Choose the correct Maple habit for C1.",
+        solutionLatex: "\\text{check restrictions}",
+        solutionMarkdown:
+          "C1 Maple work supports, but does not replace, domain and inequality reasoning."
+      })
+  ],
+  "C1.P": [
+    (entry) =>
+      c1Latex({
+        entry,
+        acceptedLatex: [
+          "\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}"
+        ],
+        promptLatex: "C1\\text{ checklist}",
+        promptMarkdown: "Type the C1 practice checklist.",
+        solutionLatex:
+          "\\text{domain}\\to\\text{algebra}\\to\\text{graph}\\to\\text{continuity}",
+        solutionMarkdown: "This is the order that prevents hidden domain mistakes."
+      }),
+    (entry) =>
+      c1Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "\\frac{x^2-1}{x-1}=x+1\\quad(x\\neq1)",
+        promptMarkdown:
+          "Enter 1 if the restriction $x\\neq1$ must be kept after cancellation, and 0 otherwise.",
+        solutionLatex: "1",
+        solutionMarkdown: "Cancelling factors does not restore excluded inputs."
+      }),
+    (entry, id) =>
+      c1Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Before using a formula in calculus, check the domain and any excluded points.",
+        distractors: [
+          "After simplifying an expression, old domain restrictions can always be discarded.",
+          "Continuity can be checked without knowing where a function is defined."
+        ],
+        promptLatex: "\\operatorname{Dom}(f)",
+        promptMarkdown: "Choose the safest C1 exam habit.",
+        solutionLatex: "\\text{check the domain first}",
+        solutionMarkdown:
+          "Domain awareness carries into limits, derivatives, and integrals."
+      })
+  ]
+};
+
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
 const records = buildRecords(entries, chapters);
@@ -3067,6 +3690,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildA5Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "C1") {
+    return buildC1Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -3218,6 +3845,19 @@ function buildA5Question(entry, id, entryIndex, questionIndex) {
   });
 }
 
+function buildC1Question(entry, id, entryIndex, questionIndex) {
+  const scenario = c1QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-c1-practice",
+    titleSuffix: "C1 answer help"
+  });
+}
+
 function buildAuthoredChapterQuestion({
   entry,
   entryIndex,
@@ -3296,6 +3936,12 @@ function a4QuestionScenario(entry, id, questionIndex) {
 function a5QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     A5_QUESTION_SCENARIOS[entry.sectionCode] ?? A5_QUESTION_SCENARIOS["A5.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function c1QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    C1_QUESTION_SCENARIOS[entry.sectionCode] ?? C1_QUESTION_SCENARIOS["C1.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -3986,6 +4632,125 @@ function a5Step({
   };
 }
 
+function c1Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: c1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c1Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: c1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c1Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: c1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c1Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: c1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -4022,6 +4787,13 @@ function a5Hints(entry) {
   return [
     `Use the A5 method from ${entry.section}: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.`,
     "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+  ];
+}
+
+function c1Hints(entry) {
+  return [
+    `Use the C1 method from ${entry.section}: check the domain first, then apply the algebra, graph, trig, or continuity rule.`,
+    "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
   ];
 }
 
@@ -4529,6 +5301,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "A5" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    c1AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "C1" && entry.authoredOverlay
+    ).length,
+    c1AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "C1" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -4702,7 +5482,8 @@ function authoredOverlayFor(entry) {
     A2_AUTHORED_OVERLAYS[entry.leafKey] ??
     A3_AUTHORED_OVERLAYS[entry.leafKey] ??
     A4_AUTHORED_OVERLAYS[entry.leafKey] ??
-    A5_AUTHORED_OVERLAYS[entry.leafKey]
+    A5_AUTHORED_OVERLAYS[entry.leafKey] ??
+    C1_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 

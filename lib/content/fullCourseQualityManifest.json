@@ -15,6 +15,8 @@
     "a4AuthoredQuestionLeaves": 22,
     "a5AuthoredLeaves": 25,
     "a5AuthoredQuestionLeaves": 25,
+    "c1AuthoredLeaves": 21,
+    "c1AuthoredQuestionLeaves": 21,
     "generatedBossQuestions": 0,
     "insufficientNonMcqLeaves": 0
   },
@@ -4649,15 +4651,16 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "numeric",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "active-recall",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4683,15 +4686,16 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "numeric",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "active-recall",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4717,22 +4721,22 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001531",
         "00000007-0000-4000-8000-000000001532",
         "00000007-0000-4000-8000-000000001533",
-        "00000007-0000-4000-8000-000000001534",
         "00000007-0000-4000-8000-000000001535"
       ]
     },
@@ -4751,22 +4755,22 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001541",
         "00000007-0000-4000-8000-000000001542",
         "00000007-0000-4000-8000-000000001543",
-        "00000007-0000-4000-8000-000000001544",
         "00000007-0000-4000-8000-000000001545"
       ]
     },
@@ -4785,22 +4789,22 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001551",
         "00000007-0000-4000-8000-000000001552",
         "00000007-0000-4000-8000-000000001553",
-        "00000007-0000-4000-8000-000000001554",
         "00000007-0000-4000-8000-000000001555"
       ]
     },
@@ -4819,22 +4823,22 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001561",
         "00000007-0000-4000-8000-000000001562",
         "00000007-0000-4000-8000-000000001563",
-        "00000007-0000-4000-8000-000000001564",
         "00000007-0000-4000-8000-000000001565"
       ]
     },
@@ -4853,22 +4857,22 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001571",
         "00000007-0000-4000-8000-000000001572",
         "00000007-0000-4000-8000-000000001573",
-        "00000007-0000-4000-8000-000000001574",
         "00000007-0000-4000-8000-000000001575"
       ]
     },
@@ -4887,15 +4891,16 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "numeric",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4921,15 +4926,16 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "numeric",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4958,12 +4964,13 @@
         "numeric",
         "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "numeric"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -4992,12 +4999,13 @@
         "numeric",
         "mcq",
         "free-form-latex",
-        "free-form-latex"
+        "numeric"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5023,22 +5031,22 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001621",
         "00000007-0000-4000-8000-000000001622",
         "00000007-0000-4000-8000-000000001623",
-        "00000007-0000-4000-8000-000000001624",
         "00000007-0000-4000-8000-000000001625"
       ]
     },
@@ -5057,21 +5065,23 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
+        "free-form-latex",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001631",
         "00000007-0000-4000-8000-000000001632",
-        "00000007-0000-4000-8000-000000001633"
+        "00000007-0000-4000-8000-000000001633",
+        "00000007-0000-4000-8000-000000001635"
       ]
     },
     {
@@ -5089,22 +5099,22 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001641",
         "00000007-0000-4000-8000-000000001642",
         "00000007-0000-4000-8000-000000001643",
-        "00000007-0000-4000-8000-000000001644",
         "00000007-0000-4000-8000-000000001645"
       ]
     },
@@ -5123,15 +5133,16 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "numeric",
-        "mcq",
         "free-form-latex",
+        "mcq",
+        "numeric",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5164,8 +5175,9 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5198,8 +5210,9 @@
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -5227,20 +5240,20 @@
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001681",
         "00000007-0000-4000-8000-000000001682",
         "00000007-0000-4000-8000-000000001683",
-        "00000007-0000-4000-8000-000000001684",
         "00000007-0000-4000-8000-000000001685"
       ]
     },
@@ -5261,20 +5274,20 @@
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000001691",
         "00000007-0000-4000-8000-000000001692",
         "00000007-0000-4000-8000-000000001693",
-        "00000007-0000-4000-8000-000000001694",
         "00000007-0000-4000-8000-000000001695"
       ]
     },
@@ -5289,11 +5302,12 @@
         "00000007-0000-4000-8000-000000001702",
         "00000007-0000-4000-8000-000000001703"
       ],
-      "questionKinds": ["free-form-latex", "numeric", "mcq"],
+      "questionKinds": ["free-form-latex", "free-form-latex", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -5316,8 +5330,9 @@
       "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "C1 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
