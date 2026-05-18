@@ -4,6 +4,7 @@ import { BookOpen, Brain, Settings } from "lucide-react";
 import * as React from "react";
 import { Math, MathBlock } from "@/components/math";
 import { Button } from "@/components/ui/button";
+import { InteractiveLab } from "@/components/widgets";
 import { QuestionRunner } from "@/components/widgets/question-runner";
 import { StepDerivation } from "@/components/widgets/step-derivation";
 import {
@@ -108,6 +109,8 @@ export function AppShell() {
               </div>
             </div>
           </section>
+
+          <InteractiveLab />
 
           <div className="rounded-lg border border-border bg-white/82 p-3 shadow-sm">
             <div
