@@ -4,5 +4,6 @@ node_modules/
 dist/
 coverage/
 *.tsbuildinfo
+.codex-next-*.log
 .env*
 !.env.example

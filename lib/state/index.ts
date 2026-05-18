@@ -1,4 +1,10 @@
-export { LOCAL_USER_PROGRESS_ID, createDefaultUserProgress, nowIso } from "./defaults";
+export {
+  LOCAL_SETTINGS_ID,
+  LOCAL_USER_PROGRESS_ID,
+  STABLE_INITIAL_TIMESTAMP,
+  createDefaultUserProgress,
+  nowIso
+} from "./defaults";
 export { useGameStore } from "./gameStore";
 export type { GameStoreState } from "./gameStore";
 export { useProgressStore } from "./progressStore";
