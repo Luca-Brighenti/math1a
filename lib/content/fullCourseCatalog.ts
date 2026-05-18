@@ -6837,7 +6837,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000001945"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "Continuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$."
   },
   {
     id: "00000003-0000-4000-8000-000000000196",
@@ -6866,7 +6866,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000001955"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "For combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions."
   },
   {
     id: "00000003-0000-4000-8000-000000000197",
@@ -6895,7 +6895,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000001965"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "Continuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints."
   },
   {
     id: "00000003-0000-4000-8000-000000000198",
@@ -6925,7 +6925,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000001975"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "Interval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible."
   },
   {
     id: "00000003-0000-4000-8000-000000000199",
@@ -6954,7 +6954,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000001985"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "The intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints."
   },
   {
     id: "00000003-0000-4000-8000-000000000200",
@@ -6983,7 +6983,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000001995"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "To prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval."
   },
   {
     id: "00000003-0000-4000-8000-000000000201",
@@ -7012,7 +7012,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002005"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "The maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded."
   },
   {
     id: "00000003-0000-4000-8000-000000000202",
@@ -7041,7 +7041,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002015"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "Worked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained."
   },
   {
     id: "00000003-0000-4000-8000-000000000203",
@@ -7071,7 +7071,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002025"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+      "C3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion."
   },
   {
     id: "00000003-0000-4000-8000-000000000204",
@@ -17505,10 +17505,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000195",
     inventoryCode: "C3.1-H",
     kind: "theorem",
-    title: "C3.1-H Theorem/proposition family",
+    title: "C3.1 Combining Continuous Functions",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "Continuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$.",
+    bodyLatex:
+      "f,g\\text{ continuous at }a\\Rightarrow f+g,\\ f-g,\\ fg\\text{ continuous at }a",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17536,10 +17537,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000196",
     inventoryCode: "C3.1-C",
     kind: "computation",
-    title: "C3.1-C Worked examples",
+    title: "C3.1 Classifying Continuity of Combined Functions",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "answer",
+      "For combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions.",
+    bodyLatex: "\\lim_{x\\to0^-}f(x)=f(0)=\\lim_{x\\to0^+}f(x)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17567,10 +17568,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000197",
     inventoryCode: "C3.2-D",
     kind: "definition",
-    title: "C3.2-D Definitions",
+    title: "C3.2 Continuity on Open and Closed Intervals",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "Continuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints.",
+    bodyLatex: "\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17598,10 +17599,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000198",
     inventoryCode: "C3.2-C",
     kind: "computation",
-    title: "C3.2-C Worked examples",
+    title: "C3.2 Worked Interval Continuity Checks",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "answer",
+      "Interval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible.",
+    bodyLatex: "\\frac{x^2-16}{x-4}=x+4\\quad(x\\ne4)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17629,10 +17630,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000199",
     inventoryCode: "C3.3-H",
     kind: "theorem",
-    title: "C3.3-H Theorem",
+    title: "C3.3 Intermediate Value Theorem",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints.",
+    bodyLatex:
+      "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)\\Rightarrow \\exists c\\in[a,b]:f(c)=z",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17660,10 +17662,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000200",
     inventoryCode: "C3.3-C",
     kind: "computation",
-    title: "C3.3-C Worked examples",
+    title: "C3.3 Existence and Location Examples",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "answer",
+      "To prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval.",
+    bodyLatex: "F(x)=e^{2x}-\\sin x-4",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17691,10 +17693,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000201",
     inventoryCode: "C3.4-H",
     kind: "theorem",
-    title: "C3.4-H Theorem/corollary family",
+    title: "C3.4 Maximum-Minimum Theorem and Boundedness",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded.",
+    bodyLatex:
+      "\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17722,10 +17725,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000202",
     inventoryCode: "C3.4-C",
     kind: "computation",
-    title: "C3.4-C Worked examples",
+    title: "C3.4 Worked Extrema and Hypothesis Checks",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "answer",
+      "Worked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained.",
+    bodyLatex: "f(x)=x^2-10x+16",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -17753,10 +17756,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000203",
     inventoryCode: "C3.P-Q",
     kind: "computation",
-    title: "C3.P-Q Practice categories",
+    title: "C3.P Chapter 3 Exam Practice Checklist",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-    bodyLatex: "answer",
+      "C3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion.",
+    bodyLatex: "\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27616,18 +27619,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000195",
     inventoryCode: "C3.1-H",
-    title: "Worked example for C3.1-H",
-    promptMarkdown:
-      "Use the notes' theorem/proposition family material to handle: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses.",
+    title: "Prove a quotient is continuous",
+    promptMarkdown: "Explain why $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C3.1 Combining continuous functions.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "Both $x^2+1$ and $x-2$ are polynomials, so they are continuous at $1$.",
+      "The denominator value is $1-2=-1$, which is non-zero.",
+      "The quotient rule for continuous functions applies."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      "Therefore $r$ is continuous at $1$. The same argument would fail at $x=2$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27645,18 +27645,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000196",
     inventoryCode: "C3.1-C",
-    title: "Worked example for C3.1-C",
+    title: "Match a piecewise join",
     promptMarkdown:
-      "Use the notes' worked examples material to handle: prove or classify continuity of combined functions.",
+      "Let $f(x)=e^{ax+b}$ for $x\\ge0$ and $f(x)=\\cos x$ for $x<0$. Find the condition for continuity at $0$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C3.1 Combining continuous functions.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "The left-hand limit is $\\lim_{x\\to0^-}\\cos x=1$.",
+      "The value and right-hand limit are both $e^b$.",
+      "Continuity at $0$ requires $e^b=1$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The condition is $b=0$. There is no restriction on $a$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27674,18 +27671,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000197",
     inventoryCode: "C3.2-D",
-    title: "Worked example for C3.2-D",
+    title: "Check endpoint continuity",
     promptMarkdown:
-      "Use the notes' definitions material to handle: continuity on open, closed, and half-open intervals.",
+      "State the endpoint condition at the left endpoint $a$ for continuity on $[a,b]$.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C3.2 Continuity on intervals.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "At the left endpoint, the interval only approaches from the right.",
+      "Use the right-hand limit $x\\to a^+$.",
+      "Compare that limit with the actual endpoint value $f(a)$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The required condition is $\\lim_{x\\to a^+}f(x)=f(a)$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27703,18 +27697,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000198",
     inventoryCode: "C3.2-C",
-    title: "Worked example for C3.2-C",
+    title: "Choose a removable value",
     promptMarkdown:
-      "Use the notes' worked examples material to handle: determine interval continuity for piecewise and restricted-domain functions.",
+      "Let $f(x)=\\frac{x^2-16}{x-4}$ for $x\\ne4$ and $f(4)=k$. Find $k$ so that $f$ is continuous everywhere.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C3.2 Continuity on intervals.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "For $x\\ne4$, factor and cancel: $\\frac{x^2-16}{x-4}=x+4$.",
+      "The limit as $x\\to4$ is $8$.",
+      "Continuity requires $f(4)=8$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "Choose $k=8$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27732,18 +27723,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000199",
     inventoryCode: "C3.3-H",
-    title: "Worked example for C3.3-H",
-    promptMarkdown:
-      "Use the notes' theorem material to handle: intermediate value theorem and existence of roots/solutions.",
+    title: "Use IVT to guarantee a root",
+    promptMarkdown: "Show that $f(x)=x^3-5x+3$ has a zero in $[0,1]$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C3.3 Intermediate value theorem.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "The polynomial $f$ is continuous on $[0,1]$.",
+      "Compute $f(0)=3$ and $f(1)=-1$.",
+      "Since $0$ lies between $3$ and $-1$, IVT applies."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "There is at least one $c\\in[0,1]$ with $f(c)=0$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27761,18 +27748,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000200",
     inventoryCode: "C3.3-C",
-    title: "Worked example for C3.3-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: prove existence of solutions; locate roots using sign changes and continuity.",
+    title: "Convert an equation into an IVT problem",
+    promptMarkdown: "Show that $e^{2x}=\\sin x+4$ has a positive solution.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C3.3 Intermediate value theorem.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "Define $F(x)=e^{2x}-\\sin x-4$.",
+      "Compute $F(0)=-3$.",
+      "Compute $F(\\pi/2)=e^{\\pi}-5$, which is positive."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      "By IVT, some $c\\in(0,\\pi/2)$ satisfies $F(c)=0$, so $e^{2c}=\\sin c+4$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27790,18 +27774,16 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000201",
     inventoryCode: "C3.4-H",
-    title: "Worked example for C3.4-H",
+    title: "Check the theorem hypotheses",
     promptMarkdown:
-      "Use the notes' theorem/corollary family material to handle: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded.",
+      "Why does $f(x)=\\sin(e^x)+2\\ln(x)/(x-1)$ attain a maximum and minimum on $[2,4]$?",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C3.4 Maximum-minimum theorem.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "Each building block is continuous where it is defined.",
+      "On $[2,4]$, the denominator $x-1$ is never zero and $\\ln x$ is defined.",
+      "The interval $[2,4]$ is closed and bounded."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      "The maximum-minimum theorem guarantees both absolute extrema on $[2,4]$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27819,18 +27801,16 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000202",
     inventoryCode: "C3.4-C",
-    title: "Worked example for C3.4-C",
+    title: "Find extrema from a parabola",
     promptMarkdown:
-      "Use the notes' worked examples material to handle: identify why hypotheses matter; find guaranteed extrema.",
+      "Find the absolute minimum and maximum values of $f(x)=x^2-10x+16$ on $[1,10]$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C3.4 Maximum-minimum theorem.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "Rewrite $f(x)=(x-5)^2-9$, so the vertex is at $x=5$.",
+      "The minimum value is $f(5)=-9$.",
+      "Check endpoints: $f(1)=7$ and $f(10)=16$."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      "The absolute minimum value is $-9$ and the absolute maximum value is $16$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -27848,18 +27828,16 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000203",
     inventoryCode: "C3.P-Q",
-    title: "Worked example for C3.P-Q",
+    title: "Choose the theorem",
     promptMarkdown:
-      "Use the notes' practice categories material to handle: continuity combinations, interval continuity, IVT, maximum-minimum theorem.",
+      "You know $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$. Which theorem proves a root exists?",
     stepsMarkdown: [
-      "Identify the item as a computation task from C3.P Problems for Chapter 3.",
-      "Write the formal anchor first: $f\\text{ continuous at }a$.",
-      "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Name the theorem and verify its hypotheses before using it."
+      "The interval is closed.",
+      "The function is continuous on the interval.",
+      "$0$ lies between the endpoint values."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      "Use IVT to conclude that some $c\\in[a,b]$ satisfies $f(c)=0$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -75819,20 +75797,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.1-H: If $f$ and $g$ are continuous at $a$, type the extra condition needed for $f/g$ to be continuous at $a$.",
+    promptLatex: "\\frac{f}{g}\\text{ continuous at }a",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["g(a)\\ne0", "g(a)\\neq0"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The quotient rule for continuity requires the denominator value to be non-zero.",
+    solutionLatex: "g(a)\\ne0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -75841,7 +75819,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-H"
       }
     ],
-    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -75853,20 +75831,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.1-H: Enter 1 if $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$, and 0 otherwise.",
+    promptLatex: "r(x)=\\frac{x^2+1}{x-2},\\quad x=1",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+      "The numerator and denominator are continuous, and the denominator is $-1$ at $x=1$.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -75875,7 +75853,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-H"
       }
     ],
-    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -75886,40 +75864,39 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000195",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C3.1-H: Choose the correct composition-continuity condition.",
+    promptLatex: "g\\circ f",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000001943-3",
+        id: "00000007-0000-4000-8000-000000001943-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$."
       },
       {
-        id: "00000007-0000-4000-8000-000000001943-4",
+        id: "00000007-0000-4000-8000-000000001943-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "A composition is continuous whenever the outside function is continuous at $a$."
       },
       {
-        id: "00000007-0000-4000-8000-000000001943-5",
+        id: "00000007-0000-4000-8000-000000001943-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "A composition is continuous only when both functions are polynomials."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000001943-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000001943-a"]
     },
     hints: [
-      "Use the theorem role and the section C3.1 Combining continuous functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The output $f(a)$ becomes the input where the outside function must be continuous.",
+    solutionLatex: "g\\text{ continuous at }f(a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -75928,7 +75905,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-H"
       }
     ],
-    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -75940,32 +75917,37 @@ export const fullCourseQuestions: Question[] = [
     kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.1-H: Fill the join check for continuity at $0$ for the displayed piecewise function.",
+    promptLatex: "f(x)=e^{ax+b}\\ (x\\ge0),\\quad f(x)=\\cos x\\ (x<0)",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000010031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000019591",
+          promptMarkdown: "Left-hand limit at $0$.",
+          acceptedLatex: ["1"],
+          hintMarkdown: "The left-hand rule is $\\cos x$."
         },
         {
-          id: "00000012-0000-4000-8000-000000010032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000019592",
+          promptMarkdown: "Right-hand limit and value.",
+          acceptedLatex: ["e^b", "e^{b}"],
+          hintMarkdown: "The right-hand rule and value use $e^{ax+b}$ at $x=0$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000019593",
+          promptMarkdown: "Continuity condition.",
+          acceptedLatex: ["b=0"],
+          hintMarkdown: "Solve $e^b=1$."
         }
       ]
     },
     hints: [
-      "Use the theorem role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "Continuity requires $1=e^b$, so $b=0$; $a$ is unrestricted.",
+    solutionLatex: "b=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -75974,7 +75956,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-H"
       }
     ],
-    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -75983,35 +75965,23 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000195",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.1-H: At a point $a$, type the condition that lets the quotient rule prove $\\tan x$ is continuous there.",
+    promptLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000010041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000010042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["\\cos a\\ne0", "\\cos a\\neq0"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+      "Since $\\tan x=\\sin x/\\cos x$, the denominator must be non-zero.",
+    solutionLatex: "\\cos a\\ne0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76020,7 +75990,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-H"
       }
     ],
-    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+    tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76032,20 +76002,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.1-C: prove or classify continuity of combined functions. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+      "C3.1-C: If $f$ and $g$ are continuous at $a$, type the extra condition needed for $f/g$ to be continuous at $a$.",
+    promptLatex: "\\frac{f}{g}\\text{ continuous at }a",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["g(a)\\ne0", "g(a)\\neq0"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The quotient rule for continuity requires the denominator value to be non-zero.",
+    solutionLatex: "g(a)\\ne0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76054,7 +76024,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-C"
       }
     ],
-    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76066,20 +76036,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.1-C: prove or classify continuity of combined functions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.1-C: Enter 1 if $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$, and 0 otherwise.",
+    promptLatex: "r(x)=\\frac{x^2+1}{x-2},\\quad x=1",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+      "The numerator and denominator are continuous, and the denominator is $-1$ at $x=1$.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76088,7 +76058,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-C"
       }
     ],
-    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76099,40 +76069,39 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000196",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.1-C: prove or classify continuity of combined functions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.1-C: Choose the correct composition-continuity condition.",
+    promptLatex: "g\\circ f",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000001953-3",
+        id: "00000007-0000-4000-8000-000000001953-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$."
       },
       {
-        id: "00000007-0000-4000-8000-000000001953-4",
+        id: "00000007-0000-4000-8000-000000001953-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "A composition is continuous whenever the outside function is continuous at $a$."
       },
       {
-        id: "00000007-0000-4000-8000-000000001953-5",
+        id: "00000007-0000-4000-8000-000000001953-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "A composition is continuous only when both functions are polynomials."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000001953-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000001953-a"]
     },
     hints: [
-      "Use the computation role and the section C3.1 Combining continuous functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The output $f(a)$ becomes the input where the outside function must be continuous.",
+    solutionLatex: "g\\text{ continuous at }f(a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76141,7 +76110,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-C"
       }
     ],
-    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76153,32 +76122,37 @@ export const fullCourseQuestions: Question[] = [
     kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.1-C: prove or classify continuity of combined functions. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.1-C: Fill the join check for continuity at $0$ for the displayed piecewise function.",
+    promptLatex: "f(x)=e^{ax+b}\\ (x\\ge0),\\quad f(x)=\\cos x\\ (x<0)",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000010031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000019691",
+          promptMarkdown: "Left-hand limit at $0$.",
+          acceptedLatex: ["1"],
+          hintMarkdown: "The left-hand rule is $\\cos x$."
         },
         {
-          id: "00000012-0000-4000-8000-000000010032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000019692",
+          promptMarkdown: "Right-hand limit and value.",
+          acceptedLatex: ["e^b", "e^{b}"],
+          hintMarkdown: "The right-hand rule and value use $e^{ax+b}$ at $x=0$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000019693",
+          promptMarkdown: "Continuity condition.",
+          acceptedLatex: ["b=0"],
+          hintMarkdown: "Solve $e^b=1$."
         }
       ]
     },
     hints: [
-      "Use the computation role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "Continuity requires $1=e^b$, so $b=0$; $a$ is unrestricted.",
+    solutionLatex: "b=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76187,7 +76161,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-C"
       }
     ],
-    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76196,35 +76170,23 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000196",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.1-C: prove or classify continuity of combined functions. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.1-C: At a point $a$, type the condition that lets the quotient rule prove $\\tan x$ is continuous there.",
+    promptLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000010041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000010042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["\\cos a\\ne0", "\\cos a\\neq0"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.1 Combining continuous functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+      "Since $\\tan x=\\sin x/\\cos x$, the denominator must be non-zero.",
+    solutionLatex: "\\cos a\\ne0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76233,7 +76195,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.1-C"
       }
     ],
-    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+    tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76245,20 +76207,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.2-D: continuity on open, closed, and half-open intervals. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "x\\in\\mathbb{R}",
+      "C3.2-D: Type the left-endpoint continuity condition for a function on $[a,b]$.",
+    promptLatex: "[a,b]",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\lim_{x\\to a^+}f(x)=f(a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "At the left endpoint of a closed interval, approach from inside the interval.",
+    solutionLatex: "\\lim_{x\\to a^+}f(x)=f(a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76267,7 +76229,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-D"
       }
     ],
-    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76279,20 +76241,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.2-D: continuity on open, closed, and half-open intervals. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.2-D: Enter 1 if $f(x)=|x|$ is continuous at $0$, and 0 otherwise.",
+    promptLatex: "f(x)=|x|,\\quad x=0",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+    solutionMarkdown: "$|x|$ tends to $0$ from both sides and $f(0)=0$.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76301,7 +76262,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-D"
       }
     ],
-    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76312,40 +76273,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000197",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.2-D: continuity on open, closed, and half-open intervals. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C3.2-D: Choose the correct closed-interval continuity statement.",
+    promptLatex: "[a,b]",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000001963-3",
+        id: "00000007-0000-4000-8000-000000001963-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "Continuity on $[a,b]$ means continuity on $(a,b)$ plus right-continuity at $a$ and left-continuity at $b$."
       },
       {
-        id: "00000007-0000-4000-8000-000000001963-4",
+        id: "00000007-0000-4000-8000-000000001963-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Continuity on $[a,b]$ only checks the two endpoints."
       },
       {
-        id: "00000007-0000-4000-8000-000000001963-5",
+        id: "00000007-0000-4000-8000-000000001963-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Continuity on $[a,b]$ uses two-sided limits at both endpoints."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000001963-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000001963-a"]
     },
     hints: [
-      "Use the definition role and the section C3.2 Continuity on intervals.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "Endpoint limits are one-sided because the interval contains points only on one side.",
+    solutionLatex: "\\text{continuous on }(a,b)\\text{ and one-sided at endpoints}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76354,7 +76312,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-D"
       }
     ],
-    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76363,23 +76321,41 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000197",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.2-D: continuity on open, closed, and half-open intervals. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "x\\in\\mathbb{R}",
+      "C3.2-D: Fill the removable-continuity check for $f(x)=\\frac{x^2-16}{x-4}$ with $f(4)=k$.",
+    promptLatex: "f(x)=\\frac{x^2-16}{x-4}\\ (x\\ne4),\\quad f(4)=k",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000019791",
+          promptMarkdown: "Simplified nearby expression.",
+          acceptedLatex: ["x+4"],
+          hintMarkdown: "Factor $x^2-16$ and cancel $x-4$ for nearby $x$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000019792",
+          promptMarkdown: "Limit value.",
+          acceptedLatex: ["8"],
+          hintMarkdown: "Evaluate the simplified expression at $x=4$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000019793",
+          promptMarkdown: "Required value of $k$.",
+          acceptedLatex: ["k=8", "8"],
+          hintMarkdown: "Set the defined value equal to the limiting value."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The removable discontinuity is filled by choosing $k$ equal to the limiting value $8$.",
+    solutionLatex: "k=8",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76388,7 +76364,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-D"
       }
     ],
-    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76400,20 +76376,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.2-D: continuity on open, closed, and half-open intervals. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "x\\in\\mathbb{R}",
+      "C3.2-D: Type the interval set on which $f(x)=\\frac1{x-2}$ is continuous.",
+    promptLatex: "f(x)=\\frac1{x-2}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["(-\\infty,2)\\cup(2,\\infty)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "A rational function is continuous wherever its denominator is non-zero.",
+    solutionLatex: "(-\\infty,2)\\cup(2,\\infty)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76422,7 +76398,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-D"
       }
     ],
-    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+    tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76434,20 +76410,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+      "C3.2-C: Type the left-endpoint continuity condition for a function on $[a,b]$.",
+    promptLatex: "[a,b]",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\lim_{x\\to a^+}f(x)=f(a)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "At the left endpoint of a closed interval, approach from inside the interval.",
+    solutionLatex: "\\lim_{x\\to a^+}f(x)=f(a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76456,7 +76432,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-C"
       }
     ],
-    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76468,20 +76444,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.2-C: Enter 1 if $f(x)=|x|$ is continuous at $0$, and 0 otherwise.",
+    promptLatex: "f(x)=|x|,\\quad x=0",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+    solutionMarkdown: "$|x|$ tends to $0$ from both sides and $f(0)=0$.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76490,7 +76465,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-C"
       }
     ],
-    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76501,40 +76476,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000198",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.2-C: Choose the correct closed-interval continuity statement.",
+    promptLatex: "[a,b]",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000001973-3",
+        id: "00000007-0000-4000-8000-000000001973-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "Continuity on $[a,b]$ means continuity on $(a,b)$ plus right-continuity at $a$ and left-continuity at $b$."
       },
       {
-        id: "00000007-0000-4000-8000-000000001973-4",
+        id: "00000007-0000-4000-8000-000000001973-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Continuity on $[a,b]$ only checks the two endpoints."
       },
       {
-        id: "00000007-0000-4000-8000-000000001973-5",
+        id: "00000007-0000-4000-8000-000000001973-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Continuity on $[a,b]$ uses two-sided limits at both endpoints."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000001973-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000001973-a"]
     },
     hints: [
-      "Use the computation role and the section C3.2 Continuity on intervals.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "Endpoint limits are one-sided because the interval contains points only on one side.",
+    solutionLatex: "\\text{continuous on }(a,b)\\text{ and one-sided at endpoints}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76543,7 +76515,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-C"
       }
     ],
-    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76552,23 +76524,41 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000198",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+      "C3.2-C: Fill the removable-continuity check for $f(x)=\\frac{x^2-16}{x-4}$ with $f(4)=k$.",
+    promptLatex: "f(x)=\\frac{x^2-16}{x-4}\\ (x\\ne4),\\quad f(4)=k",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000019891",
+          promptMarkdown: "Simplified nearby expression.",
+          acceptedLatex: ["x+4"],
+          hintMarkdown: "Factor $x^2-16$ and cancel $x-4$ for nearby $x$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000019892",
+          promptMarkdown: "Limit value.",
+          acceptedLatex: ["8"],
+          hintMarkdown: "Evaluate the simplified expression at $x=4$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000019893",
+          promptMarkdown: "Required value of $k$.",
+          acceptedLatex: ["k=8", "8"],
+          hintMarkdown: "Set the defined value equal to the limiting value."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The removable discontinuity is filled by choosing $k$ equal to the limiting value $8$.",
+    solutionLatex: "k=8",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76577,7 +76567,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-C"
       }
     ],
-    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76589,20 +76579,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+      "C3.2-C: Type the interval set on which $f(x)=\\frac1{x-2}$ is continuous.",
+    promptLatex: "f(x)=\\frac1{x-2}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["(-\\infty,2)\\cup(2,\\infty)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.2 Continuity on intervals.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "A rational function is continuous wherever its denominator is non-zero.",
+    solutionLatex: "(-\\infty,2)\\cup(2,\\infty)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76611,7 +76601,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.2-C"
       }
     ],
-    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+    tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76623,20 +76613,23 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.3-H: intermediate value theorem and existence of roots/solutions. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.3-H: Type the IVT conclusion when $z$ lies between $f(a)$ and $f(b)$.",
+    promptLatex: "f\\text{ continuous on }[a,b]",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: [
+        "\\exists c\\in[a,b]:f(c)=z",
+        "\\exists c\\in[a,b]\\text{ such that }f(c)=z"
+      ],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "IVT guarantees at least one input in the closed interval where the function takes the intermediate value.",
+    solutionLatex: "\\exists c\\in[a,b]:f(c)=z",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76645,7 +76638,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-H"
       }
     ],
-    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76657,20 +76650,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.3-H: intermediate value theorem and existence of roots/solutions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.3-H: Enter 1 if IVT proves $x^3-5x+3$ has a zero in $[0,1]$, and 0 otherwise.",
+    promptLatex: "f(x)=x^3-5x+3,\\quad [0,1]",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+    solutionMarkdown: "The polynomial is continuous, $f(0)=3$, and $f(1)=-1$.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76679,7 +76671,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-H"
       }
     ],
-    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76690,40 +76682,38 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000199",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.3-H: intermediate value theorem and existence of roots/solutions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C3.3-H: Choose the correct IVT hypothesis package.",
+    promptLatex: "\\text{IVT}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000001983-3",
+        id: "00000007-0000-4000-8000-000000001983-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "The function must be continuous on a closed interval, and the target value must lie between the endpoint values."
       },
       {
-        id: "00000007-0000-4000-8000-000000001983-4",
+        id: "00000007-0000-4000-8000-000000001983-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "The function only needs to be defined at the endpoints."
       },
       {
-        id: "00000007-0000-4000-8000-000000001983-5",
+        id: "00000007-0000-4000-8000-000000001983-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The target value must equal one of the endpoint values."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000001983-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000001983-a"]
     },
     hints: [
-      "Use the theorem role and the section C3.3 Intermediate value theorem.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "Continuity on the whole closed interval is the non-negotiable hypothesis.",
+    solutionLatex:
+      "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76732,7 +76722,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-H"
       }
     ],
-    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76744,32 +76734,37 @@ export const fullCourseQuestions: Question[] = [
     kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.3-H: intermediate value theorem and existence of roots/solutions. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.3-H: Fill the IVT setup for proving $e^x=2\\cos x$ has a positive solution.",
+    promptLatex: "e^x=2\\cos x",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000010031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000019991",
+          promptMarkdown: "Continuous function to test.",
+          acceptedLatex: ["e^x-2\\cos x", "g(x)=e^x-2\\cos x"],
+          hintMarkdown: "Move all terms to one side."
         },
         {
-          id: "00000012-0000-4000-8000-000000010032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000019992",
+          promptMarkdown: "Value at $0$.",
+          acceptedLatex: ["-1"],
+          hintMarkdown: "Evaluate $e^0-2\\cos0$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000019993",
+          promptMarkdown: "Value at $\\pi/2$.",
+          acceptedLatex: ["e^{\\pi/2}", "e^{\\frac{\\pi}{2}}"],
+          hintMarkdown: "Evaluate at $\\pi/2$, where $\\cos(\\pi/2)=0$."
         }
       ]
     },
     hints: [
-      "Use the theorem role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The sign change on $[0,\\pi/2]$ gives a root by IVT.",
+    solutionLatex: "g(0)=-1,\\quad g(\\pi/2)=e^{\\pi/2}>0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76778,7 +76773,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-H"
       }
     ],
-    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76787,35 +76782,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000199",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.3-H: intermediate value theorem and existence of roots/solutions. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.3-H: For the fixed-point IVT argument with $g(x)=f(x)-x$, type the final conclusion.",
+    promptLatex: "g(x)=f(x)-x",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000010041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000010042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["f(c)=c"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "A zero of $g$ means $f(c)-c=0$, so $f(c)=c$.",
+    solutionLatex: "f(c)=c",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76824,7 +76806,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-H"
       }
     ],
-    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+    tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76836,20 +76818,23 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+      "C3.3-C: Type the IVT conclusion when $z$ lies between $f(a)$ and $f(b)$.",
+    promptLatex: "f\\text{ continuous on }[a,b]",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: [
+        "\\exists c\\in[a,b]:f(c)=z",
+        "\\exists c\\in[a,b]\\text{ such that }f(c)=z"
+      ],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "IVT guarantees at least one input in the closed interval where the function takes the intermediate value.",
+    solutionLatex: "\\exists c\\in[a,b]:f(c)=z",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76858,7 +76843,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-C"
       }
     ],
-    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76870,20 +76855,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.3-C: Enter 1 if IVT proves $x^3-5x+3$ has a zero in $[0,1]$, and 0 otherwise.",
+    promptLatex: "f(x)=x^3-5x+3,\\quad [0,1]",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+    solutionMarkdown: "The polynomial is continuous, $f(0)=3$, and $f(1)=-1$.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76892,7 +76876,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-C"
       }
     ],
-    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76903,40 +76887,38 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000200",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.3-C: Choose the correct IVT hypothesis package.",
+    promptLatex: "\\text{IVT}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000001993-3",
+        id: "00000007-0000-4000-8000-000000001993-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "The function must be continuous on a closed interval, and the target value must lie between the endpoint values."
       },
       {
-        id: "00000007-0000-4000-8000-000000001993-4",
+        id: "00000007-0000-4000-8000-000000001993-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "The function only needs to be defined at the endpoints."
       },
       {
-        id: "00000007-0000-4000-8000-000000001993-5",
+        id: "00000007-0000-4000-8000-000000001993-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The target value must equal one of the endpoint values."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000001993-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000001993-a"]
     },
     hints: [
-      "Use the computation role and the section C3.3 Intermediate value theorem.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "Continuity on the whole closed interval is the non-negotiable hypothesis.",
+    solutionLatex:
+      "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76945,7 +76927,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-C"
       }
     ],
-    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -76957,32 +76939,37 @@ export const fullCourseQuestions: Question[] = [
     kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.3-C: Fill the IVT setup for proving $e^x=2\\cos x$ has a positive solution.",
+    promptLatex: "e^x=2\\cos x",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000010031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000020091",
+          promptMarkdown: "Continuous function to test.",
+          acceptedLatex: ["e^x-2\\cos x", "g(x)=e^x-2\\cos x"],
+          hintMarkdown: "Move all terms to one side."
         },
         {
-          id: "00000012-0000-4000-8000-000000010032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000020092",
+          promptMarkdown: "Value at $0$.",
+          acceptedLatex: ["-1"],
+          hintMarkdown: "Evaluate $e^0-2\\cos0$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020093",
+          promptMarkdown: "Value at $\\pi/2$.",
+          acceptedLatex: ["e^{\\pi/2}", "e^{\\frac{\\pi}{2}}"],
+          hintMarkdown: "Evaluate at $\\pi/2$, where $\\cos(\\pi/2)=0$."
         }
       ]
     },
     hints: [
-      "Use the computation role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The sign change on $[0,\\pi/2]$ gives a root by IVT.",
+    solutionLatex: "g(0)=-1,\\quad g(\\pi/2)=e^{\\pi/2}>0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -76991,7 +76978,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-C"
       }
     ],
-    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77000,35 +76987,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000200",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.3-C: For the fixed-point IVT argument with $g(x)=f(x)-x$, type the final conclusion.",
+    promptLatex: "g(x)=f(x)-x",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000010041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000010042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["f(c)=c"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.3 Intermediate value theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "A zero of $g$ means $f(c)-c=0$, so $f(c)=c$.",
+    solutionLatex: "f(c)=c",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77037,7 +77011,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.3-C"
       }
     ],
-    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+    tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77048,21 +77022,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000201",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C3.4-H: Type the maximum-minimum theorem inequality conclusion.",
+    promptLatex: "f\\text{ continuous on }[a,b]",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(c)\\le f(x)\\le f(d)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "For all $x\\in[a,b]$, the attained minimum value is no larger than $f(x)$ and the attained maximum value is no smaller.",
+    solutionLatex: "f(c)\\le f(x)\\le f(d)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77071,7 +77044,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-H"
       }
     ],
-    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77083,20 +77056,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.4-H: Enter the absolute minimum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+    promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: -9,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+    solutionMarkdown: "The vertex is at $x=5$ and $f(5)=-9$.",
+    solutionLatex: "-9",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77105,7 +77077,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-H"
       }
     ],
-    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77116,40 +77088,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000201",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C3.4-H: Choose the maximum-minimum theorem statement.",
+    promptLatex: "[a,b]",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002003-3",
+        id: "00000007-0000-4000-8000-000000002003-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "A continuous function on a closed interval attains both an absolute maximum and an absolute minimum."
       },
       {
-        id: "00000007-0000-4000-8000-000000002003-4",
+        id: "00000007-0000-4000-8000-000000002003-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "A continuous function on any open interval attains both extrema."
       },
       {
-        id: "00000007-0000-4000-8000-000000002003-5",
+        id: "00000007-0000-4000-8000-000000002003-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "A function on a closed interval attains both extrema even if it is discontinuous."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002003-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002003-a"]
     },
     hints: [
-      "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+    solutionMarkdown: "Both continuity and closed-interval hypotheses are required.",
+    solutionLatex: "\\text{continuous on a closed interval}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77158,7 +77127,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-H"
       }
     ],
-    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77169,33 +77138,32 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000201",
     kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Proof step-fill. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C3.4-H: Fill why $f(x)=x+1$ on $(0,1)$ does not attain a maximum.",
+    promptLatex: "f(x)=x+1\\text{ on }(0,1)",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000010031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000020191",
+          promptMarkdown: "Least upper target value.",
+          acceptedLatex: ["2"],
+          hintMarkdown: "As $x\\to1^-$, $x+1$ approaches this value."
         },
         {
-          id: "00000012-0000-4000-8000-000000010032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000020192",
+          promptMarkdown: "Reason the maximum-minimum conclusion fails.",
+          acceptedLatex: ["\\text{not attained}", "\\text{no maximum}"],
+          hintMarkdown: "The endpoint $1$ is not in the interval."
         }
       ]
     },
     hints: [
-      "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+      "The interval is open, so the maximum-minimum theorem does not apply.",
+    solutionLatex: "2\\text{ is not attained on }(0,1)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77204,7 +77172,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-H"
       }
     ],
-    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77213,35 +77181,23 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000201",
-    kind: "step-derivation",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.4-H: Enter the absolute maximum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+    promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000010041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000010042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "numeric",
+      expected: 16,
+      tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+      "The endpoint values are $f(1)=7$ and $f(10)=16$, so the maximum value is $16$.",
+    solutionLatex: "16",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77250,7 +77206,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-H"
       }
     ],
-    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+    tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77261,21 +77217,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000202",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.4-C: Type the maximum-minimum theorem inequality conclusion.",
+    promptLatex: "f\\text{ continuous on }[a,b]",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(c)\\le f(x)\\le f(d)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "For all $x\\in[a,b]$, the attained minimum value is no larger than $f(x)$ and the attained maximum value is no smaller.",
+    solutionLatex: "f(c)\\le f(x)\\le f(d)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77284,7 +77239,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-C"
       }
     ],
-    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77296,20 +77251,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.4-C: Enter the absolute minimum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+    promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: -9,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+    solutionMarkdown: "The vertex is at $x=5$ and $f(5)=-9$.",
+    solutionLatex: "-9",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77318,7 +77272,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-C"
       }
     ],
-    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77329,40 +77283,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000202",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.4-C: Choose the maximum-minimum theorem statement.",
+    promptLatex: "[a,b]",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002013-3",
+        id: "00000007-0000-4000-8000-000000002013-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "A continuous function on a closed interval attains both an absolute maximum and an absolute minimum."
       },
       {
-        id: "00000007-0000-4000-8000-000000002013-4",
+        id: "00000007-0000-4000-8000-000000002013-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "A continuous function on any open interval attains both extrema."
       },
       {
-        id: "00000007-0000-4000-8000-000000002013-5",
+        id: "00000007-0000-4000-8000-000000002013-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "A function on a closed interval attains both extrema even if it is discontinuous."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002013-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002013-a"]
     },
     hints: [
-      "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+    solutionMarkdown: "Both continuity and closed-interval hypotheses are required.",
+    solutionLatex: "\\text{continuous on a closed interval}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77371,7 +77322,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-C"
       }
     ],
-    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77380,23 +77331,34 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000202",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.4-C: Fill why $f(x)=x+1$ on $(0,1)$ does not attain a maximum.",
+    promptLatex: "f(x)=x+1\\text{ on }(0,1)",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000020291",
+          promptMarkdown: "Least upper target value.",
+          acceptedLatex: ["2"],
+          hintMarkdown: "As $x\\to1^-$, $x+1$ approaches this value."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020292",
+          promptMarkdown: "Reason the maximum-minimum conclusion fails.",
+          acceptedLatex: ["\\text{not attained}", "\\text{no maximum}"],
+          hintMarkdown: "The endpoint $1$ is not in the interval."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The interval is open, so the maximum-minimum theorem does not apply.",
+    solutionLatex: "2\\text{ is not attained on }(0,1)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77405,7 +77367,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-C"
       }
     ],
-    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77414,23 +77376,23 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000202",
-    kind: "free-form-latex",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+      "C3.4-C: Enter the absolute maximum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+    promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      kind: "numeric",
+      expected: 16,
+      tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "The endpoint values are $f(1)=7$ and $f(10)=16$, so the maximum value is $16$.",
+    solutionLatex: "16",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77439,7 +77401,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.4-C"
       }
     ],
-    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+    tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77450,21 +77412,20 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000203",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Name the theorem and verify its hypotheses before using it.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.P-Q: Type the C3 theorem-use checklist.",
+    promptLatex: "C3\\text{ checklist}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.P Problems for Chapter 3.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+      "C3 questions are won by checking the theorem hypotheses before quoting the result.",
+    solutionLatex: "\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77473,7 +77434,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.P-Q"
       }
     ],
-    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77485,20 +77446,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "12",
+      "C3.P-Q: Enter 1 if a continuous function with $f(1)=-1$ and $f(2)=1$ has a zero in $[1,2]$, and 0 otherwise.",
+    promptLatex: "f(1)=-1,\\quad f(2)=1",
     validation: {
       kind: "numeric",
-      expected: 12,
+      expected: 1,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C3.P Problems for Chapter 3.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "12",
+    solutionMarkdown: "By IVT, $0$ lies between the endpoint values, so a zero exists.",
+    solutionLatex: "1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77507,7 +77467,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.P-Q"
       }
     ],
-    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77518,40 +77478,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000203",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C3.P-Q: Choose the correct theorem-selection habit.",
+    promptLatex: "\\text{C3 theorem choice}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002023-3",
+        id: "00000007-0000-4000-8000-000000002023-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+          "Use IVT for guaranteed intermediate values and maximum-minimum for guaranteed extrema."
       },
       {
-        id: "00000007-0000-4000-8000-000000002023-4",
+        id: "00000007-0000-4000-8000-000000002023-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Use maximum-minimum theorem to prove every root exists."
       },
       {
-        id: "00000007-0000-4000-8000-000000002023-5",
+        id: "00000007-0000-4000-8000-000000002023-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Use IVT to prove a maximum value is attained."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002023-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002023-a"]
     },
     hints: [
-      "Use the computation role and the section C3.P Problems for Chapter 3.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "L",
+    solutionMarkdown: "Intermediate values and extrema are different conclusion types.",
+    solutionLatex: "\\text{match theorem to conclusion}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77560,7 +77516,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.P-Q"
       }
     ],
-    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77571,33 +77527,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000203",
     kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Proof step-fill. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C3.P-Q: Fill the root-existence theorem structure.",
+    promptLatex: "f(a)<0<f(b)",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000010031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000020391",
+          promptMarkdown: "Hypothesis.",
+          acceptedLatex: ["\\text{continuous on }[a,b]"],
+          hintMarkdown: "State the interval-continuity hypothesis."
         },
         {
-          id: "00000012-0000-4000-8000-000000010032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000020392",
+          promptMarkdown: "Intermediate value.",
+          acceptedLatex: ["0"],
+          hintMarkdown: "The target value for a root."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000020393",
+          promptMarkdown: "Conclusion.",
+          acceptedLatex: ["f(c)=0"],
+          hintMarkdown: "A zero means the function value is zero."
         }
       ]
     },
     hints: [
-      "Use the computation role and the section C3.P Problems for Chapter 3.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
-    solutionMarkdown:
-      "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "Once the hypotheses are checked, IVT supplies the root.",
+    solutionLatex: "\\exists c\\in[a,b]:f(c)=0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77606,7 +77566,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.P-Q"
       }
     ],
-    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -77615,35 +77575,23 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000203",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C3.P-Q: Type the boundedness conclusion for a continuous function on $[a,b]$.",
+    promptLatex: "f\\text{ continuous on }[a,b]",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000010041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000010042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["|f(x)|\\le M"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C3.P Problems for Chapter 3.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+      "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
     ],
     solutionMarkdown:
-      "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+      "The boundedness corollary follows from applying maximum-minimum to $|f|$.",
+    solutionLatex: "|f(x)|\\le M",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -77652,7 +77600,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C3.P-Q"
       }
     ],
-    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+    tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style", "authored-c3-practice"],
     isExtension: false
   },
   {
@@ -106134,13 +106082,13 @@ export const fullCourseBossFights: BossFight[] = [
       "00000007-0000-4000-8000-000000001941",
       "00000007-0000-4000-8000-000000001942",
       "00000007-0000-4000-8000-000000001943",
+      "00000007-0000-4000-8000-000000001945",
       "00000007-0000-4000-8000-000000001951",
       "00000007-0000-4000-8000-000000001952",
       "00000007-0000-4000-8000-000000001953",
+      "00000007-0000-4000-8000-000000001955",
       "00000007-0000-4000-8000-000000001961",
-      "00000007-0000-4000-8000-000000001962",
-      "00000007-0000-4000-8000-000000001963",
-      "00000007-0000-4000-8000-000000001964"
+      "00000007-0000-4000-8000-000000001962"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -126705,7 +126653,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001941",
-    title: "C3.1-H answer help",
+    title: "C3.1-H C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126726,7 +126674,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001942",
-    title: "C3.1-H answer help",
+    title: "C3.1-H C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126746,7 +126694,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001943",
-    title: "C3.1-H answer help",
+    title: "C3.1-H C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126766,7 +126714,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001944",
-    title: "C3.1-H answer help",
+    title: "C3.1-H C3 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126786,11 +126734,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001945",
-    title: "C3.1-H answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C3.1-H C3 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -126806,7 +126755,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001951",
-    title: "C3.1-C answer help",
+    title: "C3.1-C C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126827,7 +126776,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001952",
-    title: "C3.1-C answer help",
+    title: "C3.1-C C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126847,7 +126796,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001953",
-    title: "C3.1-C answer help",
+    title: "C3.1-C C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126867,7 +126816,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001954",
-    title: "C3.1-C answer help",
+    title: "C3.1-C C3 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126887,11 +126836,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001955",
-    title: "C3.1-C answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C3.1-C C3 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -126907,7 +126857,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001961",
-    title: "C3.2-D answer help",
+    title: "C3.2-D C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126928,7 +126878,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001962",
-    title: "C3.2-D answer help",
+    title: "C3.2-D C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126948,7 +126898,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001963",
-    title: "C3.2-D answer help",
+    title: "C3.2-D C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -126968,12 +126918,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001964",
-    title: "C3.2-D answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C3.2-D C3 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -126989,7 +126938,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001965",
-    title: "C3.2-D answer help",
+    title: "C3.2-D C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127010,7 +126959,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001971",
-    title: "C3.2-C answer help",
+    title: "C3.2-C C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127031,7 +126980,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001972",
-    title: "C3.2-C answer help",
+    title: "C3.2-C C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127051,7 +127000,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001973",
-    title: "C3.2-C answer help",
+    title: "C3.2-C C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127071,12 +127020,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001974",
-    title: "C3.2-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C3.2-C C3 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -127092,7 +127040,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001975",
-    title: "C3.2-C answer help",
+    title: "C3.2-C C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127113,7 +127061,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001981",
-    title: "C3.3-H answer help",
+    title: "C3.3-H C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127134,7 +127082,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001982",
-    title: "C3.3-H answer help",
+    title: "C3.3-H C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127154,7 +127102,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001983",
-    title: "C3.3-H answer help",
+    title: "C3.3-H C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127174,7 +127122,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001984",
-    title: "C3.3-H answer help",
+    title: "C3.3-H C3 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127194,11 +127142,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001985",
-    title: "C3.3-H answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C3.3-H C3 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -127214,7 +127163,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001991",
-    title: "C3.3-C answer help",
+    title: "C3.3-C C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127235,7 +127184,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001992",
-    title: "C3.3-C answer help",
+    title: "C3.3-C C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127255,7 +127204,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001993",
-    title: "C3.3-C answer help",
+    title: "C3.3-C C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127275,7 +127224,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001994",
-    title: "C3.3-C answer help",
+    title: "C3.3-C C3 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127295,11 +127244,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000001995",
-    title: "C3.3-C answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C3.3-C C3 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -127315,7 +127265,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002001",
-    title: "C3.4-H answer help",
+    title: "C3.4-H C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127336,7 +127286,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002002",
-    title: "C3.4-H answer help",
+    title: "C3.4-H C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127356,7 +127306,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002003",
-    title: "C3.4-H answer help",
+    title: "C3.4-H C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127376,7 +127326,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002004",
-    title: "C3.4-H answer help",
+    title: "C3.4-H C3 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127396,8 +127346,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002005",
-    title: "C3.4-H answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C3.4-H C3 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question."
@@ -127416,7 +127366,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002011",
-    title: "C3.4-C answer help",
+    title: "C3.4-C C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127437,7 +127387,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002012",
-    title: "C3.4-C answer help",
+    title: "C3.4-C C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127457,7 +127407,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002013",
-    title: "C3.4-C answer help",
+    title: "C3.4-C C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127477,12 +127427,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002014",
-    title: "C3.4-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C3.4-C C3 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -127498,12 +127447,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002015",
-    title: "C3.4-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C3.4-C C3 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -127519,7 +127467,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002021",
-    title: "C3.P-Q answer help",
+    title: "C3.P-Q C3 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127540,7 +127488,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002022",
-    title: "C3.P-Q answer help",
+    title: "C3.P-Q C3 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127560,7 +127508,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002023",
-    title: "C3.P-Q answer help",
+    title: "C3.P-Q C3 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127580,7 +127528,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002024",
-    title: "C3.P-Q answer help",
+    title: "C3.P-Q C3 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -127600,11 +127548,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002025",
-    title: "C3.P-Q answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C3.P-Q C3 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -147568,7 +147517,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000195",
     lessonBlockId: "00000004-0000-4000-8000-000000000195",
@@ -147595,7 +147544,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000196",
     lessonBlockId: "00000004-0000-4000-8000-000000000196",
@@ -147622,7 +147571,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "active-recall",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000197",
     lessonBlockId: "00000004-0000-4000-8000-000000000197",
@@ -147650,7 +147599,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000198",
     lessonBlockId: "00000004-0000-4000-8000-000000000198",
@@ -147677,7 +147626,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "continuity-ivt",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000199",
     lessonBlockId: "00000004-0000-4000-8000-000000000199",
@@ -147705,7 +147654,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "continuity-ivt",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000200",
     lessonBlockId: "00000004-0000-4000-8000-000000000200",
@@ -147733,7 +147682,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000201",
     lessonBlockId: "00000004-0000-4000-8000-000000000201",
@@ -147760,7 +147709,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "continuity-ivt",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000202",
     lessonBlockId: "00000004-0000-4000-8000-000000000202",
@@ -147788,7 +147737,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "continuity-ivt",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000010",
     subTopicId: "00000003-0000-4000-8000-000000000203",
     lessonBlockId: "00000004-0000-4000-8000-000000000203",
@@ -240530,7 +240479,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000001945"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "Continuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$."
       },
       {
         id: "00000003-0000-4000-8000-000000000196",
@@ -240559,7 +240508,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000001955"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "For combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions."
       },
       {
         id: "00000003-0000-4000-8000-000000000197",
@@ -240588,7 +240537,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000001965"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "Continuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints."
       },
       {
         id: "00000003-0000-4000-8000-000000000198",
@@ -240618,7 +240567,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000001975"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "Interval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible."
       },
       {
         id: "00000003-0000-4000-8000-000000000199",
@@ -240647,7 +240596,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000001985"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "The intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints."
       },
       {
         id: "00000003-0000-4000-8000-000000000200",
@@ -240676,7 +240625,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000001995"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "To prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval."
       },
       {
         id: "00000003-0000-4000-8000-000000000201",
@@ -240705,7 +240654,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002005"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "The maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded."
       },
       {
         id: "00000003-0000-4000-8000-000000000202",
@@ -240734,7 +240683,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002015"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "Worked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained."
       },
       {
         id: "00000003-0000-4000-8000-000000000203",
@@ -240764,7 +240713,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002025"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions."
+          "C3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion."
       }
     ],
     lessonBlocks: [
@@ -240777,10 +240726,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000195",
         inventoryCode: "C3.1-H",
         kind: "theorem",
-        title: "C3.1-H Theorem/proposition family",
+        title: "C3.1 Combining Continuous Functions",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "Continuity is stable under the main algebraic operations. If $f$ and $g$ are continuous at $a$, then\n\n$$f+g,\\qquad f-g,\\qquad fg$$\n\nare continuous at $a$. The quotient $f/g$ is continuous at $a$ when $g(a)\\ne0$. Composition has its own hypothesis: if $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$.",
+        bodyLatex:
+          "f,g\\text{ continuous at }a\\Rightarrow f+g,\\ f-g,\\ fg\\text{ continuous at }a",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -240808,10 +240758,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000196",
         inventoryCode: "C3.1-C",
         kind: "computation",
-        title: "C3.1-C Worked examples",
+        title: "C3.1 Classifying Continuity of Combined Functions",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. prove or classify continuity of combined functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.1 Combining continuous functions and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "answer",
+          "For combined and piecewise functions, use the theorem when the function is built from known continuous pieces, but check joins separately. At a join point $a$, continuity requires\n\n$$\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x).$$\n\nThis is the common exam move for split functions.",
+        bodyLatex: "\\lim_{x\\to0^-}f(x)=f(0)=\\lim_{x\\to0^+}f(x)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -240839,10 +240789,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000197",
         inventoryCode: "C3.2-D",
         kind: "definition",
-        title: "C3.2-D Definitions",
+        title: "C3.2 Continuity on Open and Closed Intervals",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. continuity on open, closed, and half-open intervals. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "Continuity on an open interval means continuity at every point inside the interval. For a closed interval $[a,b]$, endpoints are checked one-sidedly:\n\n$$\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b).$$\n\nThus $f$ is continuous on $[a,b]$ when it is continuous on $(a,b)$ and continuous from the correct side at both endpoints.",
+        bodyLatex: "\\lim_{x\\to a^+}f(x)=f(a),\\qquad \\lim_{x\\to b^-}f(x)=f(b)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -240870,10 +240820,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000198",
         inventoryCode: "C3.2-C",
         kind: "computation",
-        title: "C3.2-C Worked examples",
+        title: "C3.2 Worked Interval Continuity Checks",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. determine interval continuity for piecewise and restricted-domain functions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.2 Continuity on intervals and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "answer",
+          "Interval-continuity questions combine domain restrictions with join checks. If a formula is changed at one point, compute the limiting value from nearby points and choose the defined value to match it when possible.",
+        bodyLatex: "\\frac{x^2-16}{x-4}=x+4\\quad(x\\ne4)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -240901,10 +240851,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000199",
         inventoryCode: "C3.3-H",
         kind: "theorem",
-        title: "C3.3-H Theorem",
+        title: "C3.3 Intermediate Value Theorem",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. intermediate value theorem and existence of roots/solutions. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The intermediate value theorem says that a continuous function on a closed interval takes every value between its endpoint values. Formally, if $f$ is continuous on $[a,b]$ and $z$ lies between $f(a)$ and $f(b)$, then\n\n$$\\exists c\\in[a,b]\\quad\\text{such that}\\quad f(c)=z.$$\n\nFor root-existence questions, set $z=0$ and look for opposite signs at the endpoints.",
+        bodyLatex:
+          "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)\\Rightarrow \\exists c\\in[a,b]:f(c)=z",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -240932,10 +240883,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000200",
         inventoryCode: "C3.3-C",
         kind: "computation",
-        title: "C3.3-C Worked examples",
+        title: "C3.3 Existence and Location Examples",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. prove existence of solutions; locate roots using sign changes and continuity. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.3 Intermediate value theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "answer",
+          "To prove an equation has a solution, move all terms to one side and apply IVT to the new continuous function. The notes' model is\n\n$$F(x)=e^{2x}-\\sin x-4.$$\n\nIf $F$ changes sign on a closed interval, then the original equation has a solution inside that interval.",
+        bodyLatex: "F(x)=e^{2x}-\\sin x-4",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -240963,10 +240914,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000201",
         inventoryCode: "C3.4-H",
         kind: "theorem",
-        title: "C3.4-H Theorem/corollary family",
+        title: "C3.4 Maximum-Minimum Theorem and Boundedness",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The maximum-minimum theorem gives existence, not a recipe for finding the points. If $f$ is continuous on a closed interval $[a,b]$, then $f$ attains both an absolute minimum and an absolute maximum:\n\n$$\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)\\quad\\text{for all }x\\in[a,b].$$\n\nA corollary is that every continuous function on a closed interval is bounded.",
+        bodyLatex:
+          "\\exists c,d\\in[a,b]\\quad\\text{such that}\\quad f(c)\\le f(x)\\le f(d)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -240994,10 +240946,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000202",
         inventoryCode: "C3.4-C",
         kind: "computation",
-        title: "C3.4-C Worked examples",
+        title: "C3.4 Worked Extrema and Hypothesis Checks",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. identify why hypotheses matter; find guaranteed extrema. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.4 Maximum-minimum theorem and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "answer",
+          "Worked extrema questions in C3 focus on whether the theorem guarantees existence and on simple cases where the graph is easy to read. Hypotheses matter: continuity alone on an open interval does not force a maximum or minimum to be attained.",
+        bodyLatex: "f(x)=x^2-10x+16",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241025,10 +240977,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000203",
         inventoryCode: "C3.P-Q",
         kind: "computation",
-        title: "C3.P-Q Practice categories",
+        title: "C3.P Chapter 3 Exam Practice Checklist",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. continuity combinations, interval continuity, IVT, maximum-minimum theorem. Core method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval. Formal anchor: $f\\text{ continuous at }a$. Common trap: Applying IVT without continuity on a closed interval. Exam move: Name the theorem and verify its hypotheses before using it. This lesson is tied to C3.P Problems for Chapter 3 and is included as an exam-ready study unit for C3. Properties of Continuous Functions.",
-        bodyLatex: "answer",
+          "C3 practice is theorem-driven. The reliable workflow is\n\n$$\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}.$$\n\nCheck continuity, interval type, endpoint values, and domain first. Then name the theorem: combination rule, interval-continuity definition, IVT, maximum-minimum theorem, or boundedness corollary. Only then write the guaranteed conclusion.",
+        bodyLatex: "\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241057,18 +241009,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000195",
         inventoryCode: "C3.1-H",
-        title: "Worked example for C3.1-H",
-        promptMarkdown:
-          "Use the notes' theorem/proposition family material to handle: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses.",
+        title: "Prove a quotient is continuous",
+        promptMarkdown: "Explain why $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C3.1 Combining continuous functions.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "Both $x^2+1$ and $x-2$ are polynomials, so they are continuous at $1$.",
+          "The denominator value is $1-2=-1$, which is non-zero.",
+          "The quotient rule for continuous functions applies."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+          "Therefore $r$ is continuous at $1$. The same argument would fail at $x=2$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241086,18 +241035,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000196",
         inventoryCode: "C3.1-C",
-        title: "Worked example for C3.1-C",
+        title: "Match a piecewise join",
         promptMarkdown:
-          "Use the notes' worked examples material to handle: prove or classify continuity of combined functions.",
+          "Let $f(x)=e^{ax+b}$ for $x\\ge0$ and $f(x)=\\cos x$ for $x<0$. Find the condition for continuity at $0$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C3.1 Combining continuous functions.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "The left-hand limit is $\\lim_{x\\to0^-}\\cos x=1$.",
+          "The value and right-hand limit are both $e^b$.",
+          "Continuity at $0$ requires $e^b=1$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The condition is $b=0$. There is no restriction on $a$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241115,18 +241061,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000197",
         inventoryCode: "C3.2-D",
-        title: "Worked example for C3.2-D",
+        title: "Check endpoint continuity",
         promptMarkdown:
-          "Use the notes' definitions material to handle: continuity on open, closed, and half-open intervals.",
+          "State the endpoint condition at the left endpoint $a$ for continuity on $[a,b]$.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C3.2 Continuity on intervals.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "At the left endpoint, the interval only approaches from the right.",
+          "Use the right-hand limit $x\\to a^+$.",
+          "Compare that limit with the actual endpoint value $f(a)$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The required condition is $\\lim_{x\\to a^+}f(x)=f(a)$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241144,18 +241087,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000198",
         inventoryCode: "C3.2-C",
-        title: "Worked example for C3.2-C",
+        title: "Choose a removable value",
         promptMarkdown:
-          "Use the notes' worked examples material to handle: determine interval continuity for piecewise and restricted-domain functions.",
+          "Let $f(x)=\\frac{x^2-16}{x-4}$ for $x\\ne4$ and $f(4)=k$. Find $k$ so that $f$ is continuous everywhere.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C3.2 Continuity on intervals.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "For $x\\ne4$, factor and cancel: $\\frac{x^2-16}{x-4}=x+4$.",
+          "The limit as $x\\to4$ is $8$.",
+          "Continuity requires $f(4)=8$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "Choose $k=8$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241173,18 +241113,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000199",
         inventoryCode: "C3.3-H",
-        title: "Worked example for C3.3-H",
-        promptMarkdown:
-          "Use the notes' theorem material to handle: intermediate value theorem and existence of roots/solutions.",
+        title: "Use IVT to guarantee a root",
+        promptMarkdown: "Show that $f(x)=x^3-5x+3$ has a zero in $[0,1]$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C3.3 Intermediate value theorem.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "The polynomial $f$ is continuous on $[0,1]$.",
+          "Compute $f(0)=3$ and $f(1)=-1$.",
+          "Since $0$ lies between $3$ and $-1$, IVT applies."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "There is at least one $c\\in[0,1]$ with $f(c)=0$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241202,18 +241138,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000200",
         inventoryCode: "C3.3-C",
-        title: "Worked example for C3.3-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: prove existence of solutions; locate roots using sign changes and continuity.",
+        title: "Convert an equation into an IVT problem",
+        promptMarkdown: "Show that $e^{2x}=\\sin x+4$ has a positive solution.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C3.3 Intermediate value theorem.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "Define $F(x)=e^{2x}-\\sin x-4$.",
+          "Compute $F(0)=-3$.",
+          "Compute $F(\\pi/2)=e^{\\pi}-5$, which is positive."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+          "By IVT, some $c\\in(0,\\pi/2)$ satisfies $F(c)=0$, so $e^{2c}=\\sin c+4$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241231,18 +241164,16 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000201",
         inventoryCode: "C3.4-H",
-        title: "Worked example for C3.4-H",
+        title: "Check the theorem hypotheses",
         promptMarkdown:
-          "Use the notes' theorem/corollary family material to handle: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded.",
+          "Why does $f(x)=\\sin(e^x)+2\\ln(x)/(x-1)$ attain a maximum and minimum on $[2,4]$?",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C3.4 Maximum-minimum theorem.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "Each building block is continuous where it is defined.",
+          "On $[2,4]$, the denominator $x-1$ is never zero and $\\ln x$ is defined.",
+          "The interval $[2,4]$ is closed and bounded."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+          "The maximum-minimum theorem guarantees both absolute extrema on $[2,4]$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241260,18 +241191,16 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000202",
         inventoryCode: "C3.4-C",
-        title: "Worked example for C3.4-C",
+        title: "Find extrema from a parabola",
         promptMarkdown:
-          "Use the notes' worked examples material to handle: identify why hypotheses matter; find guaranteed extrema.",
+          "Find the absolute minimum and maximum values of $f(x)=x^2-10x+16$ on $[1,10]$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C3.4 Maximum-minimum theorem.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "Rewrite $f(x)=(x-5)^2-9$, so the vertex is at $x=5$.",
+          "The minimum value is $f(5)=-9$.",
+          "Check endpoints: $f(1)=7$ and $f(10)=16$."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+          "The absolute minimum value is $-9$ and the absolute maximum value is $16$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241289,18 +241218,16 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000203",
         inventoryCode: "C3.P-Q",
-        title: "Worked example for C3.P-Q",
+        title: "Choose the theorem",
         promptMarkdown:
-          "Use the notes' practice categories material to handle: continuity combinations, interval continuity, IVT, maximum-minimum theorem.",
+          "You know $f$ is continuous on $[a,b]$ and $f(a)<0<f(b)$. Which theorem proves a root exists?",
         stepsMarkdown: [
-          "Identify the item as a computation task from C3.P Problems for Chapter 3.",
-          "Write the formal anchor first: $f\\text{ continuous at }a$.",
-          "Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Name the theorem and verify its hypotheses before using it."
+          "The interval is closed.",
+          "The function is continuous on the interval.",
+          "$0$ lies between the endpoint values."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+          "Use IVT to conclude that some $c\\in[a,b]$ satisfies $f(c)=0$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241557,20 +241484,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.1-H: If $f$ and $g$ are continuous at $a$, type the extra condition needed for $f/g$ to be continuous at $a$.",
+        promptLatex: "\\frac{f}{g}\\text{ continuous at }a",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["g(a)\\ne0", "g(a)\\neq0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The quotient rule for continuity requires the denominator value to be non-zero.",
+        solutionLatex: "g(a)\\ne0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241579,7 +241506,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-H"
           }
         ],
-        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -241591,20 +241518,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.1-H: Enter 1 if $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$, and 0 otherwise.",
+        promptLatex: "r(x)=\\frac{x^2+1}{x-2},\\quad x=1",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+          "The numerator and denominator are continuous, and the denominator is $-1$ at $x=1$.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241613,7 +241540,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-H"
           }
         ],
-        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -241624,40 +241551,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000195",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C3.1-H: Choose the correct composition-continuity condition.",
+        promptLatex: "g\\circ f",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000001943-3",
+            id: "00000007-0000-4000-8000-000000001943-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$."
           },
           {
-            id: "00000007-0000-4000-8000-000000001943-4",
+            id: "00000007-0000-4000-8000-000000001943-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "A composition is continuous whenever the outside function is continuous at $a$."
           },
           {
-            id: "00000007-0000-4000-8000-000000001943-5",
+            id: "00000007-0000-4000-8000-000000001943-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "A composition is continuous only when both functions are polynomials."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000001943-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000001943-a"]
         },
         hints: [
-          "Use the theorem role and the section C3.1 Combining continuous functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The output $f(a)$ becomes the input where the outside function must be continuous.",
+        solutionLatex: "g\\text{ continuous at }f(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241666,7 +241592,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-H"
           }
         ],
-        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -241678,32 +241604,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.1-H: Fill the join check for continuity at $0$ for the displayed piecewise function.",
+        promptLatex: "f(x)=e^{ax+b}\\ (x\\ge0),\\quad f(x)=\\cos x\\ (x<0)",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000010031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000019591",
+              promptMarkdown: "Left-hand limit at $0$.",
+              acceptedLatex: ["1"],
+              hintMarkdown: "The left-hand rule is $\\cos x$."
             },
             {
-              id: "00000012-0000-4000-8000-000000010032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000019592",
+              promptMarkdown: "Right-hand limit and value.",
+              acceptedLatex: ["e^b", "e^{b}"],
+              hintMarkdown: "The right-hand rule and value use $e^{ax+b}$ at $x=0$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000019593",
+              promptMarkdown: "Continuity condition.",
+              acceptedLatex: ["b=0"],
+              hintMarkdown: "Solve $e^b=1$."
             }
           ]
         },
         hints: [
-          "Use the theorem role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "Continuity requires $1=e^b$, so $b=0$; $a$ is unrestricted.",
+        solutionLatex: "b=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241712,7 +241643,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-H"
           }
         ],
-        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -241721,35 +241652,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000195",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.1-H: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.1-H: At a point $a$, type the condition that lets the quotient rule prove $\\tan x$ is continuous there.",
+        promptLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000010041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000010042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["\\cos a\\ne0", "\\cos a\\neq0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-H as a theorem study unit: sums, products, quotients, scalar multiples, and compositions of continuous functions remain continuous under valid hypotheses. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "Since $\\tan x=\\sin x/\\cos x$, the denominator must be non-zero.",
+        solutionLatex: "\\cos a\\ne0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241758,7 +241677,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-H"
           }
         ],
-        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style"],
+        tags: ["C3", "C3.1", "theorem", "C3.1-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -241770,20 +241689,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.1-C: prove or classify continuity of combined functions. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.1-C: If $f$ and $g$ are continuous at $a$, type the extra condition needed for $f/g$ to be continuous at $a$.",
+        promptLatex: "\\frac{f}{g}\\text{ continuous at }a",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["g(a)\\ne0", "g(a)\\neq0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The quotient rule for continuity requires the denominator value to be non-zero.",
+        solutionLatex: "g(a)\\ne0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241792,7 +241711,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-C"
           }
         ],
-        tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.1",
+          "computation",
+          "C3.1-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -241804,20 +241730,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.1-C: prove or classify continuity of combined functions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.1-C: Enter 1 if $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$, and 0 otherwise.",
+        promptLatex: "r(x)=\\frac{x^2+1}{x-2},\\quad x=1",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+          "The numerator and denominator are continuous, and the denominator is $-1$ at $x=1$.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241826,7 +241752,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-C"
           }
         ],
-        tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.1",
+          "computation",
+          "C3.1-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -241837,40 +241770,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000196",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C3.1-C: prove or classify continuity of combined functions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C3.1-C: Choose the correct composition-continuity condition.",
+        promptLatex: "g\\circ f",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000001953-3",
+            id: "00000007-0000-4000-8000-000000001953-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$."
           },
           {
-            id: "00000007-0000-4000-8000-000000001953-4",
+            id: "00000007-0000-4000-8000-000000001953-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "A composition is continuous whenever the outside function is continuous at $a$."
           },
           {
-            id: "00000007-0000-4000-8000-000000001953-5",
+            id: "00000007-0000-4000-8000-000000001953-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "A composition is continuous only when both functions are polynomials."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000001953-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000001953-a"]
         },
         hints: [
-          "Use the computation role and the section C3.1 Combining continuous functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The output $f(a)$ becomes the input where the outside function must be continuous.",
+        solutionLatex: "g\\text{ continuous at }f(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241879,7 +241811,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-C"
           }
         ],
-        tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.1",
+          "computation",
+          "C3.1-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -241891,32 +241830,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.1-C: prove or classify continuity of combined functions. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.1-C: Fill the join check for continuity at $0$ for the displayed piecewise function.",
+        promptLatex: "f(x)=e^{ax+b}\\ (x\\ge0),\\quad f(x)=\\cos x\\ (x<0)",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000010031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000019691",
+              promptMarkdown: "Left-hand limit at $0$.",
+              acceptedLatex: ["1"],
+              hintMarkdown: "The left-hand rule is $\\cos x$."
             },
             {
-              id: "00000012-0000-4000-8000-000000010032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000019692",
+              promptMarkdown: "Right-hand limit and value.",
+              acceptedLatex: ["e^b", "e^{b}"],
+              hintMarkdown: "The right-hand rule and value use $e^{ax+b}$ at $x=0$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000019693",
+              promptMarkdown: "Continuity condition.",
+              acceptedLatex: ["b=0"],
+              hintMarkdown: "Solve $e^b=1$."
             }
           ]
         },
         hints: [
-          "Use the computation role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Continuity requires $1=e^b$, so $b=0$; $a$ is unrestricted.",
+        solutionLatex: "b=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241925,7 +241869,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-C"
           }
         ],
-        tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.1",
+          "computation",
+          "C3.1-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -241934,35 +241885,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000196",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.1-C: prove or classify continuity of combined functions. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.1-C: At a point $a$, type the condition that lets the quotient rule prove $\\tan x$ is continuous there.",
+        promptLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000010041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000010042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["\\cos a\\ne0", "\\cos a\\neq0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.1 Combining continuous functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.1-C as a computation study unit: prove or classify continuity of combined functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "Since $\\tan x=\\sin x/\\cos x$, the denominator must be non-zero.",
+        solutionLatex: "\\cos a\\ne0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -241971,7 +241910,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.1-C"
           }
         ],
-        tags: ["C3", "C3.1", "computation", "C3.1-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.1",
+          "computation",
+          "C3.1-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -241983,20 +241929,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.2-D: continuity on open, closed, and half-open intervals. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C3.2-D: Type the left-endpoint continuity condition for a function on $[a,b]$.",
+        promptLatex: "[a,b]",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\lim_{x\\to a^+}f(x)=f(a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "At the left endpoint of a closed interval, approach from inside the interval.",
+        solutionLatex: "\\lim_{x\\to a^+}f(x)=f(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242005,7 +241951,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-D"
           }
         ],
-        tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "definition",
+          "C3.2-D",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242017,20 +241970,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.2-D: continuity on open, closed, and half-open intervals. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.2-D: Enter 1 if $f(x)=|x|$ is continuous at $0$, and 0 otherwise.",
+        promptLatex: "f(x)=|x|,\\quad x=0",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+        solutionMarkdown: "$|x|$ tends to $0$ from both sides and $f(0)=0$.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242039,7 +241991,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-D"
           }
         ],
-        tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "definition",
+          "C3.2-D",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242051,39 +242010,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "mcq",
         difficulty: 1,
         promptMarkdown:
-          "Concept discrimination. C3.2-D: continuity on open, closed, and half-open intervals. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C3.2-D: Choose the correct closed-interval continuity statement.",
+        promptLatex: "[a,b]",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000001963-3",
+            id: "00000007-0000-4000-8000-000000001963-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "Continuity on $[a,b]$ means continuity on $(a,b)$ plus right-continuity at $a$ and left-continuity at $b$."
           },
           {
-            id: "00000007-0000-4000-8000-000000001963-4",
+            id: "00000007-0000-4000-8000-000000001963-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Continuity on $[a,b]$ only checks the two endpoints."
           },
           {
-            id: "00000007-0000-4000-8000-000000001963-5",
+            id: "00000007-0000-4000-8000-000000001963-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "Continuity on $[a,b]$ uses two-sided limits at both endpoints."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000001963-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000001963-a"]
         },
         hints: [
-          "Use the definition role and the section C3.2 Continuity on intervals.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "Endpoint limits are one-sided because the interval contains points only on one side.",
+        solutionLatex: "\\text{continuous on }(a,b)\\text{ and one-sided at endpoints}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242092,7 +242050,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-D"
           }
         ],
-        tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "definition",
+          "C3.2-D",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242101,23 +242066,41 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000197",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.2-D: continuity on open, closed, and half-open intervals. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C3.2-D: Fill the removable-continuity check for $f(x)=\\frac{x^2-16}{x-4}$ with $f(4)=k$.",
+        promptLatex: "f(x)=\\frac{x^2-16}{x-4}\\ (x\\ne4),\\quad f(4)=k",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000019791",
+              promptMarkdown: "Simplified nearby expression.",
+              acceptedLatex: ["x+4"],
+              hintMarkdown: "Factor $x^2-16$ and cancel $x-4$ for nearby $x$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000019792",
+              promptMarkdown: "Limit value.",
+              acceptedLatex: ["8"],
+              hintMarkdown: "Evaluate the simplified expression at $x=4$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000019793",
+              promptMarkdown: "Required value of $k$.",
+              acceptedLatex: ["k=8", "8"],
+              hintMarkdown: "Set the defined value equal to the limiting value."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The removable discontinuity is filled by choosing $k$ equal to the limiting value $8$.",
+        solutionLatex: "k=8",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242126,7 +242109,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-D"
           }
         ],
-        tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "definition",
+          "C3.2-D",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242138,20 +242128,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.2-D: continuity on open, closed, and half-open intervals. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C3.2-D: Type the interval set on which $f(x)=\\frac1{x-2}$ is continuous.",
+        promptLatex: "f(x)=\\frac1{x-2}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["(-\\infty,2)\\cup(2,\\infty)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-D as a definition study unit: continuity on open, closed, and half-open intervals. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "A rational function is continuous wherever its denominator is non-zero.",
+        solutionLatex: "(-\\infty,2)\\cup(2,\\infty)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242160,7 +242150,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-D"
           }
         ],
-        tags: ["C3", "C3.2", "definition", "C3.2-D", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "definition",
+          "C3.2-D",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242172,20 +242169,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.2-C: Type the left-endpoint continuity condition for a function on $[a,b]$.",
+        promptLatex: "[a,b]",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\lim_{x\\to a^+}f(x)=f(a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "At the left endpoint of a closed interval, approach from inside the interval.",
+        solutionLatex: "\\lim_{x\\to a^+}f(x)=f(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242194,7 +242191,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-C"
           }
         ],
-        tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "computation",
+          "C3.2-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242206,20 +242210,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.2-C: Enter 1 if $f(x)=|x|$ is continuous at $0$, and 0 otherwise.",
+        promptLatex: "f(x)=|x|,\\quad x=0",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+        solutionMarkdown: "$|x|$ tends to $0$ from both sides and $f(0)=0$.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242228,7 +242231,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-C"
           }
         ],
-        tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "computation",
+          "C3.2-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242240,39 +242250,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "mcq",
         difficulty: 1,
         promptMarkdown:
-          "Concept discrimination. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+          "C3.2-C: Choose the correct closed-interval continuity statement.",
+        promptLatex: "[a,b]",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000001973-3",
+            id: "00000007-0000-4000-8000-000000001973-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "Continuity on $[a,b]$ means continuity on $(a,b)$ plus right-continuity at $a$ and left-continuity at $b$."
           },
           {
-            id: "00000007-0000-4000-8000-000000001973-4",
+            id: "00000007-0000-4000-8000-000000001973-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Continuity on $[a,b]$ only checks the two endpoints."
           },
           {
-            id: "00000007-0000-4000-8000-000000001973-5",
+            id: "00000007-0000-4000-8000-000000001973-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "Continuity on $[a,b]$ uses two-sided limits at both endpoints."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000001973-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000001973-a"]
         },
         hints: [
-          "Use the computation role and the section C3.2 Continuity on intervals.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "Endpoint limits are one-sided because the interval contains points only on one side.",
+        solutionLatex: "\\text{continuous on }(a,b)\\text{ and one-sided at endpoints}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242281,7 +242290,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-C"
           }
         ],
-        tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "computation",
+          "C3.2-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242290,23 +242306,41 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000198",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.2-C: Fill the removable-continuity check for $f(x)=\\frac{x^2-16}{x-4}$ with $f(4)=k$.",
+        promptLatex: "f(x)=\\frac{x^2-16}{x-4}\\ (x\\ne4),\\quad f(4)=k",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000019891",
+              promptMarkdown: "Simplified nearby expression.",
+              acceptedLatex: ["x+4"],
+              hintMarkdown: "Factor $x^2-16$ and cancel $x-4$ for nearby $x$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000019892",
+              promptMarkdown: "Limit value.",
+              acceptedLatex: ["8"],
+              hintMarkdown: "Evaluate the simplified expression at $x=4$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000019893",
+              promptMarkdown: "Required value of $k$.",
+              acceptedLatex: ["k=8", "8"],
+              hintMarkdown: "Set the defined value equal to the limiting value."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The removable discontinuity is filled by choosing $k$ equal to the limiting value $8$.",
+        solutionLatex: "k=8",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242315,7 +242349,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-C"
           }
         ],
-        tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "computation",
+          "C3.2-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242327,20 +242368,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.2-C: determine interval continuity for piecewise and restricted-domain functions. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.2-C: Type the interval set on which $f(x)=\\frac1{x-2}$ is continuous.",
+        promptLatex: "f(x)=\\frac1{x-2}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["(-\\infty,2)\\cup(2,\\infty)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.2 Continuity on intervals.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.2-C as a computation study unit: determine interval continuity for piecewise and restricted-domain functions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "A rational function is continuous wherever its denominator is non-zero.",
+        solutionLatex: "(-\\infty,2)\\cup(2,\\infty)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242349,7 +242390,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.2-C"
           }
         ],
-        tags: ["C3", "C3.2", "computation", "C3.2-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.2",
+          "computation",
+          "C3.2-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242361,20 +242409,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.3-H: intermediate value theorem and existence of roots/solutions. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.3-H: Type the IVT conclusion when $z$ lies between $f(a)$ and $f(b)$.",
+        promptLatex: "f\\text{ continuous on }[a,b]",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: [
+            "\\exists c\\in[a,b]:f(c)=z",
+            "\\exists c\\in[a,b]\\text{ such that }f(c)=z"
+          ],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "IVT guarantees at least one input in the closed interval where the function takes the intermediate value.",
+        solutionLatex: "\\exists c\\in[a,b]:f(c)=z",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242383,7 +242434,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-H"
           }
         ],
-        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242395,20 +242446,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.3-H: intermediate value theorem and existence of roots/solutions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.3-H: Enter 1 if IVT proves $x^3-5x+3$ has a zero in $[0,1]$, and 0 otherwise.",
+        promptLatex: "f(x)=x^3-5x+3,\\quad [0,1]",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+        solutionMarkdown: "The polynomial is continuous, $f(0)=3$, and $f(1)=-1$.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242417,7 +242467,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-H"
           }
         ],
-        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242428,40 +242478,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000199",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C3.3-H: intermediate value theorem and existence of roots/solutions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C3.3-H: Choose the correct IVT hypothesis package.",
+        promptLatex: "\\text{IVT}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000001983-3",
+            id: "00000007-0000-4000-8000-000000001983-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "The function must be continuous on a closed interval, and the target value must lie between the endpoint values."
           },
           {
-            id: "00000007-0000-4000-8000-000000001983-4",
+            id: "00000007-0000-4000-8000-000000001983-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The function only needs to be defined at the endpoints."
           },
           {
-            id: "00000007-0000-4000-8000-000000001983-5",
+            id: "00000007-0000-4000-8000-000000001983-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The target value must equal one of the endpoint values."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000001983-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000001983-a"]
         },
         hints: [
-          "Use the theorem role and the section C3.3 Intermediate value theorem.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "Continuity on the whole closed interval is the non-negotiable hypothesis.",
+        solutionLatex:
+          "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242470,7 +242518,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-H"
           }
         ],
-        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242482,32 +242530,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.3-H: intermediate value theorem and existence of roots/solutions. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.3-H: Fill the IVT setup for proving $e^x=2\\cos x$ has a positive solution.",
+        promptLatex: "e^x=2\\cos x",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000010031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000019991",
+              promptMarkdown: "Continuous function to test.",
+              acceptedLatex: ["e^x-2\\cos x", "g(x)=e^x-2\\cos x"],
+              hintMarkdown: "Move all terms to one side."
             },
             {
-              id: "00000012-0000-4000-8000-000000010032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000019992",
+              promptMarkdown: "Value at $0$.",
+              acceptedLatex: ["-1"],
+              hintMarkdown: "Evaluate $e^0-2\\cos0$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000019993",
+              promptMarkdown: "Value at $\\pi/2$.",
+              acceptedLatex: ["e^{\\pi/2}", "e^{\\frac{\\pi}{2}}"],
+              hintMarkdown: "Evaluate at $\\pi/2$, where $\\cos(\\pi/2)=0$."
             }
           ]
         },
         hints: [
-          "Use the theorem role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The sign change on $[0,\\pi/2]$ gives a root by IVT.",
+        solutionLatex: "g(0)=-1,\\quad g(\\pi/2)=e^{\\pi/2}>0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242516,7 +242569,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-H"
           }
         ],
-        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242525,35 +242578,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000199",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.3-H: intermediate value theorem and existence of roots/solutions. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.3-H: For the fixed-point IVT argument with $g(x)=f(x)-x$, type the final conclusion.",
+        promptLatex: "g(x)=f(x)-x",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000010041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000010042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["f(c)=c"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.3-H as a theorem study unit: intermediate value theorem and existence of roots/solutions. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "A zero of $g$ means $f(c)-c=0$, so $f(c)=c$.",
+        solutionLatex: "f(c)=c",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242562,7 +242602,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-H"
           }
         ],
-        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style"],
+        tags: ["C3", "C3.3", "theorem", "C3.3-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242574,20 +242614,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.3-C: Type the IVT conclusion when $z$ lies between $f(a)$ and $f(b)$.",
+        promptLatex: "f\\text{ continuous on }[a,b]",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: [
+            "\\exists c\\in[a,b]:f(c)=z",
+            "\\exists c\\in[a,b]\\text{ such that }f(c)=z"
+          ],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "IVT guarantees at least one input in the closed interval where the function takes the intermediate value.",
+        solutionLatex: "\\exists c\\in[a,b]:f(c)=z",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242596,7 +242639,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-C"
           }
         ],
-        tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.3",
+          "computation",
+          "C3.3-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242608,20 +242658,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.3-C: Enter 1 if IVT proves $x^3-5x+3$ has a zero in $[0,1]$, and 0 otherwise.",
+        promptLatex: "f(x)=x^3-5x+3,\\quad [0,1]",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+        solutionMarkdown: "The polynomial is continuous, $f(0)=3$, and $f(1)=-1$.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242630,7 +242679,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-C"
           }
         ],
-        tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.3",
+          "computation",
+          "C3.3-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242641,40 +242697,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000200",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C3.3-C: Choose the correct IVT hypothesis package.",
+        promptLatex: "\\text{IVT}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000001993-3",
+            id: "00000007-0000-4000-8000-000000001993-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "The function must be continuous on a closed interval, and the target value must lie between the endpoint values."
           },
           {
-            id: "00000007-0000-4000-8000-000000001993-4",
+            id: "00000007-0000-4000-8000-000000001993-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The function only needs to be defined at the endpoints."
           },
           {
-            id: "00000007-0000-4000-8000-000000001993-5",
+            id: "00000007-0000-4000-8000-000000001993-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The target value must equal one of the endpoint values."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000001993-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000001993-a"]
         },
         hints: [
-          "Use the computation role and the section C3.3 Intermediate value theorem.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "Continuity on the whole closed interval is the non-negotiable hypothesis.",
+        solutionLatex:
+          "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242683,7 +242737,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-C"
           }
         ],
-        tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.3",
+          "computation",
+          "C3.3-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242695,32 +242756,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.3-C: Fill the IVT setup for proving $e^x=2\\cos x$ has a positive solution.",
+        promptLatex: "e^x=2\\cos x",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000010031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000020091",
+              promptMarkdown: "Continuous function to test.",
+              acceptedLatex: ["e^x-2\\cos x", "g(x)=e^x-2\\cos x"],
+              hintMarkdown: "Move all terms to one side."
             },
             {
-              id: "00000012-0000-4000-8000-000000010032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000020092",
+              promptMarkdown: "Value at $0$.",
+              acceptedLatex: ["-1"],
+              hintMarkdown: "Evaluate $e^0-2\\cos0$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020093",
+              promptMarkdown: "Value at $\\pi/2$.",
+              acceptedLatex: ["e^{\\pi/2}", "e^{\\frac{\\pi}{2}}"],
+              hintMarkdown: "Evaluate at $\\pi/2$, where $\\cos(\\pi/2)=0$."
             }
           ]
         },
         hints: [
-          "Use the computation role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The sign change on $[0,\\pi/2]$ gives a root by IVT.",
+        solutionLatex: "g(0)=-1,\\quad g(\\pi/2)=e^{\\pi/2}>0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242729,7 +242795,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-C"
           }
         ],
-        tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.3",
+          "computation",
+          "C3.3-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242738,35 +242811,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000200",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.3-C: prove existence of solutions; locate roots using sign changes and continuity. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.3-C: For the fixed-point IVT argument with $g(x)=f(x)-x$, type the final conclusion.",
+        promptLatex: "g(x)=f(x)-x",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000010041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000010042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["f(c)=c"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.3 Intermediate value theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.3-C as a computation study unit: prove existence of solutions; locate roots using sign changes and continuity. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "A zero of $g$ means $f(c)-c=0$, so $f(c)=c$.",
+        solutionLatex: "f(c)=c",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242775,7 +242835,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.3-C"
           }
         ],
-        tags: ["C3", "C3.3", "computation", "C3.3-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.3",
+          "computation",
+          "C3.3-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -242787,20 +242854,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.4-H: Type the maximum-minimum theorem inequality conclusion.",
+        promptLatex: "f\\text{ continuous on }[a,b]",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(c)\\le f(x)\\le f(d)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "For all $x\\in[a,b]$, the attained minimum value is no larger than $f(x)$ and the attained maximum value is no smaller.",
+        solutionLatex: "f(c)\\le f(x)\\le f(d)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242809,7 +242876,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-H"
           }
         ],
-        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242821,20 +242888,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.4-H: Enter the absolute minimum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+        promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: -9,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+        solutionMarkdown: "The vertex is at $x=5$ and $f(5)=-9$.",
+        solutionLatex: "-9",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242843,7 +242909,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-H"
           }
         ],
-        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242854,40 +242920,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000201",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C3.4-H: Choose the maximum-minimum theorem statement.",
+        promptLatex: "[a,b]",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002003-3",
+            id: "00000007-0000-4000-8000-000000002003-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "A continuous function on a closed interval attains both an absolute maximum and an absolute minimum."
           },
           {
-            id: "00000007-0000-4000-8000-000000002003-4",
+            id: "00000007-0000-4000-8000-000000002003-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "A continuous function on any open interval attains both extrema."
           },
           {
-            id: "00000007-0000-4000-8000-000000002003-5",
+            id: "00000007-0000-4000-8000-000000002003-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "A function on a closed interval attains both extrema even if it is discontinuous."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002003-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002003-a"]
         },
         hints: [
-          "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "Both continuity and closed-interval hypotheses are required.",
+        solutionLatex: "\\text{continuous on a closed interval}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242896,7 +242961,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-H"
           }
         ],
-        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242908,32 +242973,32 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.4-H: Fill why $f(x)=x+1$ on $(0,1)$ does not attain a maximum.",
+        promptLatex: "f(x)=x+1\\text{ on }(0,1)",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000010031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000020191",
+              promptMarkdown: "Least upper target value.",
+              acceptedLatex: ["2"],
+              hintMarkdown: "As $x\\to1^-$, $x+1$ approaches this value."
             },
             {
-              id: "00000012-0000-4000-8000-000000010032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000020192",
+              promptMarkdown: "Reason the maximum-minimum conclusion fails.",
+              acceptedLatex: ["\\text{not attained}", "\\text{no maximum}"],
+              hintMarkdown: "The endpoint $1$ is not in the interval."
             }
           ]
         },
         hints: [
-          "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "The interval is open, so the maximum-minimum theorem does not apply.",
+        solutionLatex: "2\\text{ is not attained on }(0,1)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242942,7 +243007,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-H"
           }
         ],
-        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -242951,35 +243016,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000201",
-        kind: "step-derivation",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.4-H: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.4-H: Enter the absolute maximum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+        promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000010041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000010042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "numeric",
+          expected: 16,
+          tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-H as a theorem study unit: maximum-minimum theorem; continuous functions on closed bounded intervals attain maximum and minimum values and are bounded. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "The endpoint values are $f(1)=7$ and $f(10)=16$, so the maximum value is $16$.",
+        solutionLatex: "16",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -242988,7 +243041,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-H"
           }
         ],
-        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style"],
+        tags: ["C3", "C3.4", "theorem", "C3.4-H", "exam-style", "authored-c3-practice"],
         isExtension: false
       },
       {
@@ -243000,20 +243053,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.4-C: Type the maximum-minimum theorem inequality conclusion.",
+        promptLatex: "f\\text{ continuous on }[a,b]",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(c)\\le f(x)\\le f(d)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "For all $x\\in[a,b]$, the attained minimum value is no larger than $f(x)$ and the attained maximum value is no smaller.",
+        solutionLatex: "f(c)\\le f(x)\\le f(d)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243022,7 +243075,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-C"
           }
         ],
-        tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.4",
+          "computation",
+          "C3.4-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243034,20 +243094,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.4-C: Enter the absolute minimum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+        promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: -9,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+        solutionMarkdown: "The vertex is at $x=5$ and $f(5)=-9$.",
+        solutionLatex: "-9",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243056,7 +243115,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-C"
           }
         ],
-        tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.4",
+          "computation",
+          "C3.4-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243067,40 +243133,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000202",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C3.4-C: Choose the maximum-minimum theorem statement.",
+        promptLatex: "[a,b]",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002013-3",
+            id: "00000007-0000-4000-8000-000000002013-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "A continuous function on a closed interval attains both an absolute maximum and an absolute minimum."
           },
           {
-            id: "00000007-0000-4000-8000-000000002013-4",
+            id: "00000007-0000-4000-8000-000000002013-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "A continuous function on any open interval attains both extrema."
           },
           {
-            id: "00000007-0000-4000-8000-000000002013-5",
+            id: "00000007-0000-4000-8000-000000002013-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "A function on a closed interval attains both extrema even if it is discontinuous."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002013-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002013-a"]
         },
         hints: [
-          "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "Both continuity and closed-interval hypotheses are required.",
+        solutionLatex: "\\text{continuous on a closed interval}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243109,7 +243174,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-C"
           }
         ],
-        tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.4",
+          "computation",
+          "C3.4-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243118,23 +243190,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000202",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.4-C: Fill why $f(x)=x+1$ on $(0,1)$ does not attain a maximum.",
+        promptLatex: "f(x)=x+1\\text{ on }(0,1)",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000020291",
+              promptMarkdown: "Least upper target value.",
+              acceptedLatex: ["2"],
+              hintMarkdown: "As $x\\to1^-$, $x+1$ approaches this value."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020292",
+              promptMarkdown: "Reason the maximum-minimum conclusion fails.",
+              acceptedLatex: ["\\text{not attained}", "\\text{no maximum}"],
+              hintMarkdown: "The endpoint $1$ is not in the interval."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The interval is open, so the maximum-minimum theorem does not apply.",
+        solutionLatex: "2\\text{ is not attained on }(0,1)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243143,7 +243227,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-C"
           }
         ],
-        tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.4",
+          "computation",
+          "C3.4-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243152,23 +243243,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000202",
-        kind: "free-form-latex",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C3.4-C: identify why hypotheses matter; find guaranteed extrema. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+          "C3.4-C: Enter the absolute maximum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+        promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          kind: "numeric",
+          expected: 16,
+          tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C3.4 Maximum-minimum theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.4-C as a computation study unit: identify why hypotheses matter; find guaranteed extrema. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "The endpoint values are $f(1)=7$ and $f(10)=16$, so the maximum value is $16$.",
+        solutionLatex: "16",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243177,7 +243268,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.4-C"
           }
         ],
-        tags: ["C3", "C3.4", "computation", "C3.4-C", "exam-style"],
+        tags: [
+          "C3",
+          "C3.4",
+          "computation",
+          "C3.4-C",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243188,21 +243286,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000203",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Name the theorem and verify its hypotheses before using it.",
-        promptLatex: "answer",
+        promptMarkdown: "C3.P-Q: Type the C3 theorem-use checklist.",
+        promptLatex: "C3\\text{ checklist}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-          requireEquivalentExpression: true
+          acceptedLatex: [
+            "\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}"
+          ],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.P Problems for Chapter 3.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "C3 questions are won by checking the theorem hypotheses before quoting the result.",
+        solutionLatex: "\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243211,7 +243310,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.P-Q"
           }
         ],
-        tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+        tags: [
+          "C3",
+          "C3.P",
+          "computation",
+          "C3.P-Q",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243223,20 +243329,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "12",
+          "C3.P-Q: Enter 1 if a continuous function with $f(1)=-1$ and $f(2)=1$ has a zero in $[1,2]$, and 0 otherwise.",
+        promptLatex: "f(1)=-1,\\quad f(2)=1",
         validation: {
           kind: "numeric",
-          expected: 12,
+          expected: 1,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C3.P Problems for Chapter 3.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "12",
+          "By IVT, $0$ lies between the endpoint values, so a zero exists.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243245,7 +243351,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.P-Q"
           }
         ],
-        tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+        tags: [
+          "C3",
+          "C3.P",
+          "computation",
+          "C3.P-Q",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243256,40 +243369,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000203",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C3.P-Q: Choose the correct theorem-selection habit.",
+        promptLatex: "\\text{C3 theorem choice}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002023-3",
+            id: "00000007-0000-4000-8000-000000002023-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval."
+              "Use IVT for guaranteed intermediate values and maximum-minimum for guaranteed extrema."
           },
           {
-            id: "00000007-0000-4000-8000-000000002023-4",
+            id: "00000007-0000-4000-8000-000000002023-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Use maximum-minimum theorem to prove every root exists."
           },
           {
-            id: "00000007-0000-4000-8000-000000002023-5",
+            id: "00000007-0000-4000-8000-000000002023-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Use IVT to prove a maximum value is attained."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002023-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002023-a"]
         },
         hints: [
-          "Use the computation role and the section C3.P Problems for Chapter 3.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "L",
+          "Intermediate values and extrema are different conclusion types.",
+        solutionLatex: "\\text{match theorem to conclusion}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243298,7 +243408,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.P-Q"
           }
         ],
-        tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+        tags: [
+          "C3",
+          "C3.P",
+          "computation",
+          "C3.P-Q",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243309,33 +243426,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000203",
         kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Proof step-fill. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C3.P-Q: Fill the root-existence theorem structure.",
+        promptLatex: "f(a)<0<f(b)",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000010031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000020391",
+              promptMarkdown: "Hypothesis.",
+              acceptedLatex: ["\\text{continuous on }[a,b]"],
+              hintMarkdown: "State the interval-continuity hypothesis."
             },
             {
-              id: "00000012-0000-4000-8000-000000010032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000020392",
+              promptMarkdown: "Intermediate value.",
+              acceptedLatex: ["0"],
+              hintMarkdown: "The target value for a root."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000020393",
+              promptMarkdown: "Conclusion.",
+              acceptedLatex: ["f(c)=0"],
+              hintMarkdown: "A zero means the function value is zero."
             }
           ]
         },
         hints: [
-          "Use the computation role and the section C3.P Problems for Chapter 3.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
-        solutionMarkdown:
-          "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Once the hypotheses are checked, IVT supplies the root.",
+        solutionLatex: "\\exists c\\in[a,b]:f(c)=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243344,7 +243465,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.P-Q"
           }
         ],
-        tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+        tags: [
+          "C3",
+          "C3.P",
+          "computation",
+          "C3.P-Q",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       },
       {
@@ -243353,35 +243481,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000010",
         subTopicId: "00000003-0000-4000-8000-000000000203",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C3.P-Q: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C3.P-Q: Type the boundedness conclusion for a continuous function on $[a,b]$.",
+        promptLatex: "f\\text{ continuous on }[a,b]",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000010041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000010042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["|f(x)|\\le M"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C3.P Problems for Chapter 3.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
+          "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
         ],
         solutionMarkdown:
-          "Use C3.P-Q as a computation study unit: continuity combinations, interval continuity, IVT, maximum-minimum theorem. Start from $f\\text{ continuous at }a$, apply the chapter method (Check value, limit, and equality; use IVT or extreme-value conditions only on the correct interval.), and avoid the common trap: Applying IVT without continuity on a closed interval.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "The boundedness corollary follows from applying maximum-minimum to $|f|$.",
+        solutionLatex: "|f(x)|\\le M",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -243390,7 +243506,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C3.P-Q"
           }
         ],
-        tags: ["C3", "C3.P", "computation", "C3.P-Q", "exam-style"],
+        tags: [
+          "C3",
+          "C3.P",
+          "computation",
+          "C3.P-Q",
+          "exam-style",
+          "authored-c3-practice"
+        ],
         isExtension: false
       }
     ],
@@ -243475,7 +243598,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001941",
-        title: "C3.1-H answer help",
+        title: "C3.1-H C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243496,7 +243619,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001942",
-        title: "C3.1-H answer help",
+        title: "C3.1-H C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243516,7 +243639,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001943",
-        title: "C3.1-H answer help",
+        title: "C3.1-H C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243536,7 +243659,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001944",
-        title: "C3.1-H answer help",
+        title: "C3.1-H C3 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243556,11 +243679,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001945",
-        title: "C3.1-H answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C3.1-H C3 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -243576,7 +243700,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001951",
-        title: "C3.1-C answer help",
+        title: "C3.1-C C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243597,7 +243721,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001952",
-        title: "C3.1-C answer help",
+        title: "C3.1-C C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243617,7 +243741,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001953",
-        title: "C3.1-C answer help",
+        title: "C3.1-C C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243637,7 +243761,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001954",
-        title: "C3.1-C answer help",
+        title: "C3.1-C C3 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243657,11 +243781,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001955",
-        title: "C3.1-C answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C3.1-C C3 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -243677,7 +243802,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001961",
-        title: "C3.2-D answer help",
+        title: "C3.2-D C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243698,7 +243823,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001962",
-        title: "C3.2-D answer help",
+        title: "C3.2-D C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243718,7 +243843,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001963",
-        title: "C3.2-D answer help",
+        title: "C3.2-D C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243738,12 +243863,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001964",
-        title: "C3.2-D answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C3.2-D C3 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -243759,7 +243883,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001965",
-        title: "C3.2-D answer help",
+        title: "C3.2-D C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243780,7 +243904,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001971",
-        title: "C3.2-C answer help",
+        title: "C3.2-C C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243801,7 +243925,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001972",
-        title: "C3.2-C answer help",
+        title: "C3.2-C C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243821,7 +243945,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001973",
-        title: "C3.2-C answer help",
+        title: "C3.2-C C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243841,12 +243965,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001974",
-        title: "C3.2-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C3.2-C C3 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -243862,7 +243985,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001975",
-        title: "C3.2-C answer help",
+        title: "C3.2-C C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243883,7 +244006,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001981",
-        title: "C3.3-H answer help",
+        title: "C3.3-H C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243904,7 +244027,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001982",
-        title: "C3.3-H answer help",
+        title: "C3.3-H C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243924,7 +244047,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001983",
-        title: "C3.3-H answer help",
+        title: "C3.3-H C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243944,7 +244067,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001984",
-        title: "C3.3-H answer help",
+        title: "C3.3-H C3 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -243964,11 +244087,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001985",
-        title: "C3.3-H answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C3.3-H C3 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -243984,7 +244108,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001991",
-        title: "C3.3-C answer help",
+        title: "C3.3-C C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244005,7 +244129,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001992",
-        title: "C3.3-C answer help",
+        title: "C3.3-C C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244025,7 +244149,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001993",
-        title: "C3.3-C answer help",
+        title: "C3.3-C C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244045,7 +244169,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001994",
-        title: "C3.3-C answer help",
+        title: "C3.3-C C3 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244065,11 +244189,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000001995",
-        title: "C3.3-C answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C3.3-C C3 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -244085,7 +244210,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002001",
-        title: "C3.4-H answer help",
+        title: "C3.4-H C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244106,7 +244231,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002002",
-        title: "C3.4-H answer help",
+        title: "C3.4-H C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244126,7 +244251,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002003",
-        title: "C3.4-H answer help",
+        title: "C3.4-H C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244146,7 +244271,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002004",
-        title: "C3.4-H answer help",
+        title: "C3.4-H C3 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244166,8 +244291,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002005",
-        title: "C3.4-H answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C3.4-H C3 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question."
@@ -244186,7 +244311,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002011",
-        title: "C3.4-C answer help",
+        title: "C3.4-C C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244207,7 +244332,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002012",
-        title: "C3.4-C answer help",
+        title: "C3.4-C C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244227,7 +244352,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002013",
-        title: "C3.4-C answer help",
+        title: "C3.4-C C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244247,12 +244372,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002014",
-        title: "C3.4-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C3.4-C C3 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -244268,12 +244392,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002015",
-        title: "C3.4-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C3.4-C C3 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -244289,7 +244412,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002021",
-        title: "C3.P-Q answer help",
+        title: "C3.P-Q C3 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244310,7 +244433,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002022",
-        title: "C3.P-Q answer help",
+        title: "C3.P-Q C3 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244330,7 +244453,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002023",
-        title: "C3.P-Q answer help",
+        title: "C3.P-Q C3 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244350,7 +244473,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002024",
-        title: "C3.P-Q answer help",
+        title: "C3.P-Q C3 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -244370,11 +244493,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002025",
-        title: "C3.P-Q answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C3.P-Q C3 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -244491,13 +244615,13 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         "00000007-0000-4000-8000-000000001941",
         "00000007-0000-4000-8000-000000001942",
         "00000007-0000-4000-8000-000000001943",
+        "00000007-0000-4000-8000-000000001945",
         "00000007-0000-4000-8000-000000001951",
         "00000007-0000-4000-8000-000000001952",
         "00000007-0000-4000-8000-000000001953",
+        "00000007-0000-4000-8000-000000001955",
         "00000007-0000-4000-8000-000000001961",
-        "00000007-0000-4000-8000-000000001962",
-        "00000007-0000-4000-8000-000000001963",
-        "00000007-0000-4000-8000-000000001964"
+        "00000007-0000-4000-8000-000000001962"
       ],
       timeLimitSeconds: 600,
       passingScorePercent: 70,
@@ -244530,18 +244654,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000001941",
           "00000007-0000-4000-8000-000000001942",
-          "00000007-0000-4000-8000-000000001943"
+          "00000007-0000-4000-8000-000000001943",
+          "00000007-0000-4000-8000-000000001945"
         ]
       },
       {
@@ -244562,18 +244688,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000001951",
           "00000007-0000-4000-8000-000000001952",
-          "00000007-0000-4000-8000-000000001953"
+          "00000007-0000-4000-8000-000000001953",
+          "00000007-0000-4000-8000-000000001955"
         ]
       },
       {
@@ -244593,20 +244721,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "active-recall",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000001961",
           "00000007-0000-4000-8000-000000001962",
           "00000007-0000-4000-8000-000000001963",
-          "00000007-0000-4000-8000-000000001964",
           "00000007-0000-4000-8000-000000001965"
         ]
       },
@@ -244627,20 +244755,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000001971",
           "00000007-0000-4000-8000-000000001972",
           "00000007-0000-4000-8000-000000001973",
-          "00000007-0000-4000-8000-000000001974",
           "00000007-0000-4000-8000-000000001975"
         ]
       },
@@ -244662,18 +244790,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "continuity-ivt",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000001981",
           "00000007-0000-4000-8000-000000001982",
-          "00000007-0000-4000-8000-000000001983"
+          "00000007-0000-4000-8000-000000001983",
+          "00000007-0000-4000-8000-000000001985"
         ]
       },
       {
@@ -244694,18 +244824,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "continuity-ivt",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000001991",
           "00000007-0000-4000-8000-000000001992",
-          "00000007-0000-4000-8000-000000001993"
+          "00000007-0000-4000-8000-000000001993",
+          "00000007-0000-4000-8000-000000001995"
         ]
       },
       {
@@ -244726,18 +244858,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "numeric"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002001",
           "00000007-0000-4000-8000-000000002002",
-          "00000007-0000-4000-8000-000000002003"
+          "00000007-0000-4000-8000-000000002003",
+          "00000007-0000-4000-8000-000000002005"
         ]
       },
       {
@@ -244757,20 +244891,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
-          "free-form-latex"
+          "step-derivation",
+          "numeric"
         ],
         questionCount: 5,
         widgetKey: "continuity-ivt",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002011",
           "00000007-0000-4000-8000-000000002012",
           "00000007-0000-4000-8000-000000002013",
-          "00000007-0000-4000-8000-000000002014",
           "00000007-0000-4000-8000-000000002015"
         ]
       },
@@ -244792,18 +244926,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "continuity-ivt",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C3 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002021",
           "00000007-0000-4000-8000-000000002022",
-          "00000007-0000-4000-8000-000000002023"
+          "00000007-0000-4000-8000-000000002023",
+          "00000007-0000-4000-8000-000000002025"
         ]
       }
     ]

@@ -8,6 +8,7 @@ import { A4_AUTHORED_OVERLAYS } from "./content_overlays/a4.mjs";
 import { A5_AUTHORED_OVERLAYS } from "./content_overlays/a5.mjs";
 import { C1_AUTHORED_OVERLAYS } from "./content_overlays/c1.mjs";
 import { C2_AUTHORED_OVERLAYS } from "./content_overlays/c2.mjs";
+import { C3_AUTHORED_OVERLAYS } from "./content_overlays/c3.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -3704,6 +3705,385 @@ const C2_QUESTION_SCENARIOS = {
   ]
 };
 
+const C3_QUESTION_SCENARIOS = {
+  "C3.1": [
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["g(a)\\ne0", "g(a)\\neq0"],
+        promptLatex: "\\frac{f}{g}\\text{ continuous at }a",
+        promptMarkdown:
+          "If $f$ and $g$ are continuous at $a$, type the extra condition needed for $f/g$ to be continuous at $a$.",
+        solutionLatex: "g(a)\\ne0",
+        solutionMarkdown:
+          "The quotient rule for continuity requires the denominator value to be non-zero."
+      }),
+    (entry) =>
+      c3Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "r(x)=\\frac{x^2+1}{x-2},\\quad x=1",
+        promptMarkdown:
+          "Enter 1 if $r(x)=\\frac{x^2+1}{x-2}$ is continuous at $x=1$, and 0 otherwise.",
+        solutionLatex: "1",
+        solutionMarkdown:
+          "The numerator and denominator are continuous, and the denominator is $-1$ at $x=1$."
+      }),
+    (entry, id) =>
+      c3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $g\\circ f$ is continuous at $a$.",
+        distractors: [
+          "A composition is continuous whenever the outside function is continuous at $a$.",
+          "A composition is continuous only when both functions are polynomials."
+        ],
+        promptLatex: "g\\circ f",
+        promptMarkdown: "Choose the correct composition-continuity condition.",
+        solutionLatex: "g\\text{ continuous at }f(a)",
+        solutionMarkdown:
+          "The output $f(a)$ becomes the input where the outside function must be continuous."
+      }),
+    (entry) =>
+      c3Step({
+        entry,
+        promptLatex: "f(x)=e^{ax+b}\\ (x\\ge0),\\quad f(x)=\\cos x\\ (x<0)",
+        promptMarkdown:
+          "Fill the join check for continuity at $0$ for the displayed piecewise function.",
+        steps: [
+          {
+            acceptedLatex: ["1"],
+            hintMarkdown: "The left-hand rule is $\\cos x$.",
+            promptMarkdown: "Left-hand limit at $0$."
+          },
+          {
+            acceptedLatex: ["e^b", "e^{b}"],
+            hintMarkdown: "The right-hand rule and value use $e^{ax+b}$ at $x=0$.",
+            promptMarkdown: "Right-hand limit and value."
+          },
+          {
+            acceptedLatex: ["b=0"],
+            hintMarkdown: "Solve $e^b=1$.",
+            promptMarkdown: "Continuity condition."
+          }
+        ],
+        solutionLatex: "b=0",
+        solutionMarkdown: "Continuity requires $1=e^b$, so $b=0$; $a$ is unrestricted."
+      }),
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["\\cos a\\ne0", "\\cos a\\neq0"],
+        promptLatex: "\\tan x=\\frac{\\sin x}{\\cos x}",
+        promptMarkdown:
+          "At a point $a$, type the condition that lets the quotient rule prove $\\tan x$ is continuous there.",
+        solutionLatex: "\\cos a\\ne0",
+        solutionMarkdown:
+          "Since $\\tan x=\\sin x/\\cos x$, the denominator must be non-zero."
+      })
+  ],
+  "C3.2": [
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["\\lim_{x\\to a^+}f(x)=f(a)"],
+        promptLatex: "[a,b]",
+        promptMarkdown:
+          "Type the left-endpoint continuity condition for a function on $[a,b]$.",
+        solutionLatex: "\\lim_{x\\to a^+}f(x)=f(a)",
+        solutionMarkdown:
+          "At the left endpoint of a closed interval, approach from inside the interval."
+      }),
+    (entry) =>
+      c3Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "f(x)=|x|,\\quad x=0",
+        promptMarkdown: "Enter 1 if $f(x)=|x|$ is continuous at $0$, and 0 otherwise.",
+        solutionLatex: "1",
+        solutionMarkdown: "$|x|$ tends to $0$ from both sides and $f(0)=0$."
+      }),
+    (entry, id) =>
+      c3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Continuity on $[a,b]$ means continuity on $(a,b)$ plus right-continuity at $a$ and left-continuity at $b$.",
+        distractors: [
+          "Continuity on $[a,b]$ only checks the two endpoints.",
+          "Continuity on $[a,b]$ uses two-sided limits at both endpoints."
+        ],
+        promptLatex: "[a,b]",
+        promptMarkdown: "Choose the correct closed-interval continuity statement.",
+        solutionLatex: "\\text{continuous on }(a,b)\\text{ and one-sided at endpoints}",
+        solutionMarkdown:
+          "Endpoint limits are one-sided because the interval contains points only on one side."
+      }),
+    (entry) =>
+      c3Step({
+        entry,
+        promptLatex: "f(x)=\\frac{x^2-16}{x-4}\\ (x\\ne4),\\quad f(4)=k",
+        promptMarkdown:
+          "Fill the removable-continuity check for $f(x)=\\frac{x^2-16}{x-4}$ with $f(4)=k$.",
+        steps: [
+          {
+            acceptedLatex: ["x+4"],
+            hintMarkdown: "Factor $x^2-16$ and cancel $x-4$ for nearby $x$.",
+            promptMarkdown: "Simplified nearby expression."
+          },
+          {
+            acceptedLatex: ["8"],
+            hintMarkdown: "Evaluate the simplified expression at $x=4$.",
+            promptMarkdown: "Limit value."
+          },
+          {
+            acceptedLatex: ["k=8", "8"],
+            hintMarkdown: "Set the defined value equal to the limiting value.",
+            promptMarkdown: "Required value of $k$."
+          }
+        ],
+        solutionLatex: "k=8",
+        solutionMarkdown:
+          "The removable discontinuity is filled by choosing $k$ equal to the limiting value $8$."
+      }),
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["(-\\infty,2)\\cup(2,\\infty)"],
+        promptLatex: "f(x)=\\frac1{x-2}",
+        promptMarkdown:
+          "Type the interval set on which $f(x)=\\frac1{x-2}$ is continuous.",
+        solutionLatex: "(-\\infty,2)\\cup(2,\\infty)",
+        solutionMarkdown:
+          "A rational function is continuous wherever its denominator is non-zero."
+      })
+  ],
+  "C3.3": [
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: [
+          "\\exists c\\in[a,b]:f(c)=z",
+          "\\exists c\\in[a,b]\\text{ such that }f(c)=z"
+        ],
+        promptLatex: "f\\text{ continuous on }[a,b]",
+        promptMarkdown:
+          "Type the IVT conclusion when $z$ lies between $f(a)$ and $f(b)$.",
+        solutionLatex: "\\exists c\\in[a,b]:f(c)=z",
+        solutionMarkdown:
+          "IVT guarantees at least one input in the closed interval where the function takes the intermediate value."
+      }),
+    (entry) =>
+      c3Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "f(x)=x^3-5x+3,\\quad [0,1]",
+        promptMarkdown:
+          "Enter 1 if IVT proves $x^3-5x+3$ has a zero in $[0,1]$, and 0 otherwise.",
+        solutionLatex: "1",
+        solutionMarkdown: "The polynomial is continuous, $f(0)=3$, and $f(1)=-1$."
+      }),
+    (entry, id) =>
+      c3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "The function must be continuous on a closed interval, and the target value must lie between the endpoint values.",
+        distractors: [
+          "The function only needs to be defined at the endpoints.",
+          "The target value must equal one of the endpoint values."
+        ],
+        promptLatex: "\\text{IVT}",
+        promptMarkdown: "Choose the correct IVT hypothesis package.",
+        solutionLatex:
+          "f\\text{ continuous on }[a,b],\\ z\\text{ between }f(a)\\text{ and }f(b)",
+        solutionMarkdown:
+          "Continuity on the whole closed interval is the non-negotiable hypothesis."
+      }),
+    (entry) =>
+      c3Step({
+        entry,
+        promptLatex: "e^x=2\\cos x",
+        promptMarkdown:
+          "Fill the IVT setup for proving $e^x=2\\cos x$ has a positive solution.",
+        steps: [
+          {
+            acceptedLatex: ["e^x-2\\cos x", "g(x)=e^x-2\\cos x"],
+            hintMarkdown: "Move all terms to one side.",
+            promptMarkdown: "Continuous function to test."
+          },
+          {
+            acceptedLatex: ["-1"],
+            hintMarkdown: "Evaluate $e^0-2\\cos0$.",
+            promptMarkdown: "Value at $0$."
+          },
+          {
+            acceptedLatex: ["e^{\\pi/2}", "e^{\\frac{\\pi}{2}}"],
+            hintMarkdown: "Evaluate at $\\pi/2$, where $\\cos(\\pi/2)=0$.",
+            promptMarkdown: "Value at $\\pi/2$."
+          }
+        ],
+        solutionLatex: "g(0)=-1,\\quad g(\\pi/2)=e^{\\pi/2}>0",
+        solutionMarkdown: "The sign change on $[0,\\pi/2]$ gives a root by IVT."
+      }),
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["f(c)=c"],
+        promptLatex: "g(x)=f(x)-x",
+        promptMarkdown:
+          "For the fixed-point IVT argument with $g(x)=f(x)-x$, type the final conclusion.",
+        solutionLatex: "f(c)=c",
+        solutionMarkdown: "A zero of $g$ means $f(c)-c=0$, so $f(c)=c$."
+      })
+  ],
+  "C3.4": [
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["f(c)\\le f(x)\\le f(d)"],
+        promptLatex: "f\\text{ continuous on }[a,b]",
+        promptMarkdown: "Type the maximum-minimum theorem inequality conclusion.",
+        solutionLatex: "f(c)\\le f(x)\\le f(d)",
+        solutionMarkdown:
+          "For all $x\\in[a,b]$, the attained minimum value is no larger than $f(x)$ and the attained maximum value is no smaller."
+      }),
+    (entry) =>
+      c3Numeric({
+        entry,
+        expected: -9,
+        promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
+        promptMarkdown:
+          "Enter the absolute minimum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+        solutionLatex: "-9",
+        solutionMarkdown: "The vertex is at $x=5$ and $f(5)=-9$."
+      }),
+    (entry, id) =>
+      c3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A continuous function on a closed interval attains both an absolute maximum and an absolute minimum.",
+        distractors: [
+          "A continuous function on any open interval attains both extrema.",
+          "A function on a closed interval attains both extrema even if it is discontinuous."
+        ],
+        promptLatex: "[a,b]",
+        promptMarkdown: "Choose the maximum-minimum theorem statement.",
+        solutionLatex: "\\text{continuous on a closed interval}",
+        solutionMarkdown: "Both continuity and closed-interval hypotheses are required."
+      }),
+    (entry) =>
+      c3Step({
+        entry,
+        promptLatex: "f(x)=x+1\\text{ on }(0,1)",
+        promptMarkdown: "Fill why $f(x)=x+1$ on $(0,1)$ does not attain a maximum.",
+        steps: [
+          {
+            acceptedLatex: ["2"],
+            hintMarkdown: "As $x\\to1^-$, $x+1$ approaches this value.",
+            promptMarkdown: "Least upper target value."
+          },
+          {
+            acceptedLatex: ["\\text{not attained}", "\\text{no maximum}"],
+            hintMarkdown: "The endpoint $1$ is not in the interval.",
+            promptMarkdown: "Reason the maximum-minimum conclusion fails."
+          }
+        ],
+        solutionLatex: "2\\text{ is not attained on }(0,1)",
+        solutionMarkdown:
+          "The interval is open, so the maximum-minimum theorem does not apply."
+      }),
+    (entry) =>
+      c3Numeric({
+        entry,
+        expected: 16,
+        promptLatex: "f(x)=x^2-10x+16,\\quad [1,10]",
+        promptMarkdown:
+          "Enter the absolute maximum value of $f(x)=x^2-10x+16$ on $[1,10]$.",
+        solutionLatex: "16",
+        solutionMarkdown:
+          "The endpoint values are $f(1)=7$ and $f(10)=16$, so the maximum value is $16$."
+      })
+  ],
+  "C3.P": [
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}"],
+        promptLatex: "C3\\text{ checklist}",
+        promptMarkdown: "Type the C3 theorem-use checklist.",
+        solutionLatex: "\\text{hypotheses}\\to\\text{theorem}\\to\\text{conclusion}",
+        solutionMarkdown:
+          "C3 questions are won by checking the theorem hypotheses before quoting the result."
+      }),
+    (entry) =>
+      c3Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "f(1)=-1,\\quad f(2)=1",
+        promptMarkdown:
+          "Enter 1 if a continuous function with $f(1)=-1$ and $f(2)=1$ has a zero in $[1,2]$, and 0 otherwise.",
+        solutionLatex: "1",
+        solutionMarkdown:
+          "By IVT, $0$ lies between the endpoint values, so a zero exists."
+      }),
+    (entry, id) =>
+      c3Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use IVT for guaranteed intermediate values and maximum-minimum for guaranteed extrema.",
+        distractors: [
+          "Use maximum-minimum theorem to prove every root exists.",
+          "Use IVT to prove a maximum value is attained."
+        ],
+        promptLatex: "\\text{C3 theorem choice}",
+        promptMarkdown: "Choose the correct theorem-selection habit.",
+        solutionLatex: "\\text{match theorem to conclusion}",
+        solutionMarkdown:
+          "Intermediate values and extrema are different conclusion types."
+      }),
+    (entry) =>
+      c3Step({
+        entry,
+        promptLatex: "f(a)<0<f(b)",
+        promptMarkdown: "Fill the root-existence theorem structure.",
+        steps: [
+          {
+            acceptedLatex: ["\\text{continuous on }[a,b]"],
+            hintMarkdown: "State the interval-continuity hypothesis.",
+            promptMarkdown: "Hypothesis."
+          },
+          {
+            acceptedLatex: ["0"],
+            hintMarkdown: "The target value for a root.",
+            promptMarkdown: "Intermediate value."
+          },
+          {
+            acceptedLatex: ["f(c)=0"],
+            hintMarkdown: "A zero means the function value is zero.",
+            promptMarkdown: "Conclusion."
+          }
+        ],
+        solutionLatex: "\\exists c\\in[a,b]:f(c)=0",
+        solutionMarkdown: "Once the hypotheses are checked, IVT supplies the root."
+      }),
+    (entry) =>
+      c3Latex({
+        entry,
+        acceptedLatex: ["|f(x)|\\le M"],
+        promptLatex: "f\\text{ continuous on }[a,b]",
+        promptMarkdown:
+          "Type the boundedness conclusion for a continuous function on $[a,b]$.",
+        solutionLatex: "|f(x)|\\le M",
+        solutionMarkdown:
+          "The boundedness corollary follows from applying maximum-minimum to $|f|$."
+      })
+  ]
+};
+
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
 const records = buildRecords(entries, chapters);
@@ -4124,6 +4504,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC2Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "C3") {
+    return buildC3Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -4301,6 +4685,19 @@ function buildC2Question(entry, id, entryIndex, questionIndex) {
   });
 }
 
+function buildC3Question(entry, id, entryIndex, questionIndex) {
+  const scenario = c3QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-c3-practice",
+    titleSuffix: "C3 answer help"
+  });
+}
+
 function buildAuthoredChapterQuestion({
   entry,
   entryIndex,
@@ -4391,6 +4788,12 @@ function c1QuestionScenario(entry, id, questionIndex) {
 function c2QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     C2_QUESTION_SCENARIOS[entry.sectionCode] ?? C2_QUESTION_SCENARIOS["C2.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function c3QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    C3_QUESTION_SCENARIOS[entry.sectionCode] ?? C3_QUESTION_SCENARIOS["C3.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -5319,6 +5722,125 @@ function c2Step({
   };
 }
 
+function c3Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: c3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c3Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: c3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c3Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: c3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c3Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: c3Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -5369,6 +5891,13 @@ function c2Hints(entry) {
   return [
     `Use the C2 method from ${entry.section}: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.`,
     "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+  ];
+}
+
+function c3Hints(entry) {
+  return [
+    `Use the C3 method from ${entry.section}: check continuity and interval hypotheses before naming the theorem.`,
+    "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
   ];
 }
 
@@ -5892,6 +6421,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "C2" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    c3AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "C3" && entry.authoredOverlay
+    ).length,
+    c3AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "C3" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -6067,7 +6604,8 @@ function authoredOverlayFor(entry) {
     A4_AUTHORED_OVERLAYS[entry.leafKey] ??
     A5_AUTHORED_OVERLAYS[entry.leafKey] ??
     C1_AUTHORED_OVERLAYS[entry.leafKey] ??
-    C2_AUTHORED_OVERLAYS[entry.leafKey]
+    C2_AUTHORED_OVERLAYS[entry.leafKey] ??
+    C3_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 
