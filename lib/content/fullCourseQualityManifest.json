@@ -7,6 +7,8 @@
     "reviewedReferenceLeaves": 7,
     "a1AuthoredLeaves": 33,
     "a1AuthoredQuestionLeaves": 33,
+    "a2AuthoredLeaves": 31,
+    "a2AuthoredQuestionLeaves": 31,
     "generatedBossQuestions": 0,
     "insufficientNonMcqLeaves": 0
   },
@@ -1083,11 +1085,12 @@
         "00000007-0000-4000-8000-000000000364",
         "00000007-0000-4000-8000-000000000365"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "numeric", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1111,11 +1114,12 @@
         "00000007-0000-4000-8000-000000000374",
         "00000007-0000-4000-8000-000000000375"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "numeric", "mcq", "numeric", "vector"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1139,18 +1143,24 @@
         "00000007-0000-4000-8000-000000000384",
         "00000007-0000-4000-8000-000000000385"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "numeric"
+      ],
       "questionCount": 5,
       "widgetKey": "active-recall",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000381",
         "00000007-0000-4000-8000-000000000382",
         "00000007-0000-4000-8000-000000000383",
-        "00000007-0000-4000-8000-000000000384",
         "00000007-0000-4000-8000-000000000385"
       ]
     },
@@ -1167,18 +1177,24 @@
         "00000007-0000-4000-8000-000000000394",
         "00000007-0000-4000-8000-000000000395"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "numeric"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000391",
         "00000007-0000-4000-8000-000000000392",
         "00000007-0000-4000-8000-000000000393",
-        "00000007-0000-4000-8000-000000000394",
         "00000007-0000-4000-8000-000000000395"
       ]
     },
@@ -1197,21 +1213,23 @@
       ],
       "questionKinds": [
         "free-form-latex",
-        "vector",
+        "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "numeric"
       ],
       "questionCount": 5,
       "widgetKey": "function-inequality-refresher",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000401",
         "00000007-0000-4000-8000-000000000402",
-        "00000007-0000-4000-8000-000000000403"
+        "00000007-0000-4000-8000-000000000403",
+        "00000007-0000-4000-8000-000000000405"
       ]
     },
     {
@@ -1227,18 +1245,24 @@
         "00000007-0000-4000-8000-000000000414",
         "00000007-0000-4000-8000-000000000415"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "numeric"
+      ],
       "questionCount": 5,
       "widgetKey": "active-recall",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000411",
         "00000007-0000-4000-8000-000000000412",
         "00000007-0000-4000-8000-000000000413",
-        "00000007-0000-4000-8000-000000000414",
         "00000007-0000-4000-8000-000000000415"
       ]
     },
@@ -1255,19 +1279,25 @@
         "00000007-0000-4000-8000-000000000424",
         "00000007-0000-4000-8000-000000000425"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000421",
         "00000007-0000-4000-8000-000000000422",
         "00000007-0000-4000-8000-000000000423",
-        "00000007-0000-4000-8000-000000000424",
-        "00000007-0000-4000-8000-000000000425"
+        "00000007-0000-4000-8000-000000000424"
       ]
     },
     {
@@ -1283,19 +1313,25 @@
         "00000007-0000-4000-8000-000000000434",
         "00000007-0000-4000-8000-000000000435"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000431",
         "00000007-0000-4000-8000-000000000432",
         "00000007-0000-4000-8000-000000000433",
-        "00000007-0000-4000-8000-000000000434",
-        "00000007-0000-4000-8000-000000000435"
+        "00000007-0000-4000-8000-000000000434"
       ]
     },
     {
@@ -1311,19 +1347,25 @@
         "00000007-0000-4000-8000-000000000444",
         "00000007-0000-4000-8000-000000000445"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000441",
         "00000007-0000-4000-8000-000000000442",
         "00000007-0000-4000-8000-000000000443",
-        "00000007-0000-4000-8000-000000000444",
-        "00000007-0000-4000-8000-000000000445"
+        "00000007-0000-4000-8000-000000000444"
       ]
     },
     {
@@ -1339,19 +1381,25 @@
         "00000007-0000-4000-8000-000000000454",
         "00000007-0000-4000-8000-000000000455"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000451",
         "00000007-0000-4000-8000-000000000452",
         "00000007-0000-4000-8000-000000000453",
-        "00000007-0000-4000-8000-000000000454",
-        "00000007-0000-4000-8000-000000000455"
+        "00000007-0000-4000-8000-000000000454"
       ]
     },
     {
@@ -1367,19 +1415,25 @@
         "00000007-0000-4000-8000-000000000464",
         "00000007-0000-4000-8000-000000000465"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000461",
         "00000007-0000-4000-8000-000000000462",
         "00000007-0000-4000-8000-000000000463",
-        "00000007-0000-4000-8000-000000000464",
-        "00000007-0000-4000-8000-000000000465"
+        "00000007-0000-4000-8000-000000000464"
       ]
     },
     {
@@ -1396,8 +1450,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "proof-step-fill",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1419,19 +1474,25 @@
         "00000007-0000-4000-8000-000000000484",
         "00000007-0000-4000-8000-000000000485"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000481",
         "00000007-0000-4000-8000-000000000482",
         "00000007-0000-4000-8000-000000000483",
-        "00000007-0000-4000-8000-000000000484",
-        "00000007-0000-4000-8000-000000000485"
+        "00000007-0000-4000-8000-000000000484"
       ]
     },
     {
@@ -1447,19 +1508,25 @@
         "00000007-0000-4000-8000-000000000494",
         "00000007-0000-4000-8000-000000000495"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000491",
         "00000007-0000-4000-8000-000000000492",
         "00000007-0000-4000-8000-000000000493",
-        "00000007-0000-4000-8000-000000000494",
-        "00000007-0000-4000-8000-000000000495"
+        "00000007-0000-4000-8000-000000000494"
       ]
     },
     {
@@ -1476,8 +1543,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "proof-step-fill",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1499,19 +1567,25 @@
         "00000007-0000-4000-8000-000000000514",
         "00000007-0000-4000-8000-000000000515"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000511",
         "00000007-0000-4000-8000-000000000512",
         "00000007-0000-4000-8000-000000000513",
-        "00000007-0000-4000-8000-000000000514",
-        "00000007-0000-4000-8000-000000000515"
+        "00000007-0000-4000-8000-000000000514"
       ]
     },
     {
@@ -1527,19 +1601,25 @@
         "00000007-0000-4000-8000-000000000524",
         "00000007-0000-4000-8000-000000000525"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000521",
         "00000007-0000-4000-8000-000000000522",
         "00000007-0000-4000-8000-000000000523",
-        "00000007-0000-4000-8000-000000000524",
-        "00000007-0000-4000-8000-000000000525"
+        "00000007-0000-4000-8000-000000000524"
       ]
     },
     {
@@ -1555,19 +1635,25 @@
         "00000007-0000-4000-8000-000000000534",
         "00000007-0000-4000-8000-000000000535"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000531",
         "00000007-0000-4000-8000-000000000532",
         "00000007-0000-4000-8000-000000000533",
-        "00000007-0000-4000-8000-000000000534",
-        "00000007-0000-4000-8000-000000000535"
+        "00000007-0000-4000-8000-000000000534"
       ]
     },
     {
@@ -1587,19 +1673,21 @@
         "free-form-latex",
         "vector",
         "mcq",
-        "step-derivation",
+        "numeric",
         "step-derivation"
       ],
       "questionCount": 5,
       "widgetKey": "proof-step-fill",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000541",
         "00000007-0000-4000-8000-000000000542",
-        "00000007-0000-4000-8000-000000000543"
+        "00000007-0000-4000-8000-000000000543",
+        "00000007-0000-4000-8000-000000000544"
       ]
     },
     {
@@ -1615,19 +1703,25 @@
         "00000007-0000-4000-8000-000000000554",
         "00000007-0000-4000-8000-000000000555"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": [
+        "free-form-latex",
+        "vector",
+        "mcq",
+        "numeric",
+        "step-derivation"
+      ],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
         "00000007-0000-4000-8000-000000000551",
         "00000007-0000-4000-8000-000000000552",
         "00000007-0000-4000-8000-000000000553",
-        "00000007-0000-4000-8000-000000000554",
-        "00000007-0000-4000-8000-000000000555"
+        "00000007-0000-4000-8000-000000000554"
       ]
     },
     {
@@ -1643,11 +1737,12 @@
         "00000007-0000-4000-8000-000000000564",
         "00000007-0000-4000-8000-000000000565"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "numeric", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "scalar-triple-volume",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1671,11 +1766,12 @@
         "00000007-0000-4000-8000-000000000574",
         "00000007-0000-4000-8000-000000000575"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "numeric", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "scalar-triple-volume",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1699,11 +1795,12 @@
         "00000007-0000-4000-8000-000000000584",
         "00000007-0000-4000-8000-000000000585"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "numeric", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "scalar-triple-volume",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1727,11 +1824,12 @@
         "00000007-0000-4000-8000-000000000594",
         "00000007-0000-4000-8000-000000000595"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "point-plane-distance",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1755,11 +1853,12 @@
         "00000007-0000-4000-8000-000000000604",
         "00000007-0000-4000-8000-000000000605"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1783,11 +1882,12 @@
         "00000007-0000-4000-8000-000000000614",
         "00000007-0000-4000-8000-000000000615"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1811,11 +1911,12 @@
         "00000007-0000-4000-8000-000000000624",
         "00000007-0000-4000-8000-000000000625"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "line-plane-explorer",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1839,11 +1940,12 @@
         "00000007-0000-4000-8000-000000000634",
         "00000007-0000-4000-8000-000000000635"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      "questionKinds": ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       "questionCount": 5,
       "widgetKey": "point-plane-distance",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 5,
       "nonMcqCount": 4,
       "requiredNonMcqCount": 3,
       "bossEligibleQuestionIds": [
@@ -1868,8 +1970,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1892,8 +1995,9 @@
       "questionKinds": ["free-form-latex", "vector", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [
@@ -1913,11 +2017,12 @@
         "00000007-0000-4000-8000-000000000662",
         "00000007-0000-4000-8000-000000000663"
       ],
-      "questionKinds": ["free-form-latex", "vector", "mcq"],
+      "questionKinds": ["free-form-latex", "numeric", "mcq"],
       "questionCount": 3,
       "widgetKey": "maple-sandbox",
-      "authoredOverlay": false,
-      "authoredQuestionCount": 0,
+      "authoredOverlay": true,
+      "authoredReview": "A2 manual authored exam-quality pass",
+      "authoredQuestionCount": 3,
       "nonMcqCount": 2,
       "requiredNonMcqCount": 2,
       "bossEligibleQuestionIds": [

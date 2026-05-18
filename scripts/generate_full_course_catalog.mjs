@@ -2,6 +2,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { format, resolveConfig } from "prettier";
 import { A1_AUTHORED_OVERLAYS } from "./content_overlays/a1.mjs";
+import { A2_AUTHORED_OVERLAYS } from "./content_overlays/a2.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -437,6 +438,494 @@ const A1_QUESTION_SCENARIOS = {
       })
   ]
 };
+const A2_QUESTION_SCENARIOS = {
+  "A2.1": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: ["\\sqrt{29}"],
+        promptLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
+        promptMarkdown:
+          "For $P=(1,2,-1)$ and $Q=(4,-2,1)$, type the exact distance in LaTeX.",
+        solutionLatex: "\\sqrt{29}",
+        solutionMarkdown:
+          "The displacement is $(3,-4,2)$, so the distance is $\\sqrt{3^2+(-4)^2+2^2}=\\sqrt{29}$."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 7,
+        promptLatex: "\\|(2,-3,6)\\|",
+        promptMarkdown: "Compute the length of $(2,-3,6)$.",
+        solutionLatex: "7",
+        solutionMarkdown: "$\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{49}=7$."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Distance between points is the norm of their displacement vector.",
+        distractors: [
+          "Distance is found by adding the point coordinates before taking a norm.",
+          "Distance is a vector pointing from the first point to the second."
+        ],
+        promptLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
+        promptMarkdown: "Choose the correct interpretation of point distance.",
+        solutionLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
+        solutionMarkdown:
+          "Distance is a scalar, computed as the length of endpoint minus start point."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 13,
+        promptLatex: "\\|(3,4,12)\\|",
+        promptMarkdown: "Compute $\\|(3,4,12)\\|$.",
+        solutionLatex: "13",
+        solutionMarkdown: "$\\sqrt{9+16+144}=13$."
+      }),
+    (entry) =>
+      a2Vector({
+        entry,
+        expected: [3, -4, 2],
+        promptLatex: "(4,-2,1)-(1,2,-1)",
+        promptMarkdown:
+          "Enter the displacement vector from $P=(1,2,-1)$ to $Q=(4,-2,1)$.",
+        solutionLatex: "(3,-4,2)",
+        solutionMarkdown: "$Q-P=(3,-4,2)$."
+      })
+  ],
+  "A2.2": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: ["\\frac{4}{3\\sqrt{5}}"],
+        promptLatex:
+          "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
+        promptMarkdown:
+          "For $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$, type $\\cos\\theta$.",
+        solutionLatex: "\\frac{4}{3\\sqrt{5}}",
+        solutionMarkdown:
+          "$\\mathbf{u}\\cdot\\mathbf{v}=4$, $\\|\\mathbf{u}\\|=3$, and $\\|\\mathbf{v}\\|=\\sqrt5$, so $\\cos\\theta=\\frac{4}{3\\sqrt5}$."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: -7,
+        promptLatex: "(3,-1,4)\\cdot(2,5,-2)",
+        promptMarkdown: "Calculate $(3,-1,4)\\cdot(2,5,-2)$.",
+        solutionLatex: "-7",
+        solutionMarkdown: "$3\\cdot2+(-1)\\cdot5+4\\cdot(-2)=6-5-8=-7$."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "For non-zero vectors, a zero dot product means the angle is $90^\\circ$.",
+        distractors: [
+          "A zero dot product means one vector must be the zero vector.",
+          "A positive dot product always means the vectors are parallel."
+        ],
+        promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}=0",
+        promptMarkdown: "Choose the correct dot-product angle interpretation.",
+        solutionLatex: "\\mathbf{u}\\perp\\mathbf{v}",
+        solutionMarkdown:
+          "For non-zero vectors, $\\mathbf{u}\\cdot\\mathbf{v}=0$ is the orthogonality test."
+      }),
+    (entry) =>
+      a2Step({
+        entry,
+        promptLatex:
+          "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
+        promptMarkdown: "Fill the key objects in the Cauchy-Schwarz inequality.",
+        steps: [
+          {
+            acceptedLatex: ["|\\mathbf{u}\\cdot\\mathbf{v}|"],
+            hintMarkdown: "The left side is the absolute value of the dot product.",
+            promptMarkdown: "Left side of Cauchy-Schwarz."
+          },
+          {
+            acceptedLatex: ["\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|"],
+            hintMarkdown: "The right side is the product of the two lengths.",
+            promptMarkdown: "Right side of Cauchy-Schwarz."
+          }
+        ],
+        solutionLatex:
+          "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
+        solutionMarkdown:
+          "Cauchy-Schwarz bounds the absolute dot product by the product of vector lengths."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "(1,1,0)\\cdot(1,-1,2)",
+        promptMarkdown: "Compute $(1,1,0)\\cdot(1,-1,2)$.",
+        solutionLatex: "0",
+        solutionMarkdown: "$1-1+0=0$, so the vectors are perpendicular."
+      })
+  ],
+  "A2.3": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
+        promptMarkdown:
+          "Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+        solutionLatex:
+          "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
+        solutionMarkdown:
+          "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$."
+      }),
+    (entry) =>
+      a2Vector({
+        entry,
+        expected: [0.6, 1.2, 0],
+        promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
+        promptMarkdown:
+          "Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+        solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
+        solutionMarkdown:
+          "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A point-line distance is the length of the component perpendicular to the line direction.",
+        distractors: [
+          "A point-line distance is the length of the projection onto the line direction.",
+          "A point-line distance is found by dotting the point coordinates with the line point."
+        ],
+        promptLatex:
+          "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
+        promptMarkdown: "Choose the correct point-line distance principle.",
+        solutionLatex:
+          "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
+        solutionMarkdown:
+          "Remove the parallel component; the remaining perpendicular component gives the distance."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "\\operatorname{dist}((1,2,2),\\mathbf{x}=(1,0,0)+t(0,1,0))",
+        promptMarkdown:
+          "Find the distance from $(1,2,2)$ to the line through $(1,0,0)$ with direction $(0,1,0)$.",
+        solutionLatex: "2",
+        solutionMarkdown:
+          "The offset is $(0,2,2)$, its projection on the line direction is $(0,2,0)$, and the perpendicular part has length 2."
+      }),
+    (entry) =>
+      a2Step({
+        entry,
+        promptLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
+        promptMarkdown: "Fill the derivation of the projection coefficient.",
+        steps: [
+          {
+            acceptedLatex: ["(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0"],
+            hintMarkdown: "The residual must be orthogonal to the direction.",
+            promptMarkdown: "Orthogonality equation for the projection residual."
+          },
+          {
+            acceptedLatex: [
+              "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}"
+            ],
+            hintMarkdown: "Solve the dot-product equation for the scalar coefficient.",
+            promptMarkdown: "Projection coefficient."
+          }
+        ],
+        solutionLatex:
+          "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}",
+        solutionMarkdown:
+          "The projection coefficient is forced by the perpendicular-residual condition."
+      })
+  ],
+  "A2.4": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
+        promptMarkdown: "Type the anti-commutativity rule for the cross product.",
+        solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
+        solutionMarkdown:
+          "The order of a cross product controls orientation; reversing the order changes the sign."
+      }),
+    (entry) =>
+      a2Vector({
+        entry,
+        expected: [5, -4, 1],
+        promptLatex: "(1,2,3)\\times(0,1,4)",
+        promptMarkdown: "Enter $(1,2,3)\\times(0,1,4)$.",
+        solutionLatex: "(5,-4,1)",
+        solutionMarkdown:
+          "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area.",
+        distractors: [
+          "The dot product magnitude is the parallelogram area.",
+          "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
+        ],
+        promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
+        promptMarkdown:
+          "Choose the correct geometric meaning of cross-product magnitude.",
+        solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
+        solutionMarkdown:
+          "The cross-product magnitude is the area scale from the sine of the angle between the vectors."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 2.291287847,
+        promptLatex: "\\frac12\\|(1,2,0)\\times(0,1,2)\\|",
+        promptMarkdown:
+          "Enter the triangle area for side vectors $(1,2,0)$ and $(0,1,2)$ as a decimal.",
+        solutionLatex: "\\frac{\\sqrt{21}}{2}",
+        solutionMarkdown:
+          "The cross product is $(4,-2,1)$, so the triangle area is $\\frac12\\sqrt{21}\\approx2.291287847$."
+      }),
+    (entry) =>
+      a2Step({
+        entry,
+        promptLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
+        promptMarkdown: "Fill the perpendicularity checks for a cross product.",
+        steps: [
+          {
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0"],
+            hintMarkdown: "The cross product is perpendicular to the first vector.",
+            promptMarkdown: "Dot check with the first vector."
+          },
+          {
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0"],
+            hintMarkdown: "The cross product is perpendicular to the second vector.",
+            promptMarkdown: "Dot check with the second vector."
+          }
+        ],
+        solutionLatex:
+          "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0",
+        solutionMarkdown: "A correct cross product is normal to both input vectors."
+      })
+  ],
+  "A2.5": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: ["\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})"],
+        promptLatex: "[\\mathbf{a},\\mathbf{b},\\mathbf{c}]",
+        promptMarkdown:
+          "Type the scalar triple product of $\\mathbf{a}$, $\\mathbf{b}$, and $\\mathbf{c}$.",
+        solutionLatex: "\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
+        solutionMarkdown:
+          "Dot one vector with the cross product of the other two to get signed volume."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: -5,
+        promptLatex: "(1,0,2)\\cdot((0,1,1)\\times(2,1,0))",
+        promptMarkdown:
+          "Compute the signed scalar triple product for $(1,0,2)$, $(0,1,1)$, and $(2,1,0)$.",
+        solutionLatex: "-5",
+        solutionMarkdown:
+          "$(0,1,1)\\times(2,1,0)=(-1,2,-2)$, and dotting with $(1,0,2)$ gives $-5$."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "The absolute value of the scalar triple product is parallelepiped volume.",
+        distractors: [
+          "The scalar triple product is a vector perpendicular to a plane.",
+          "A negative scalar triple product means the volume is negative."
+        ],
+        promptLatex: "|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
+        promptMarkdown: "Choose the correct volume interpretation.",
+        solutionLatex: "V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
+        solutionMarkdown:
+          "The sign records orientation; ordinary volume uses absolute value."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 5,
+        promptLatex: "|-5|",
+        promptMarkdown:
+          "If the scalar triple product is $-5$, enter the parallelepiped volume.",
+        solutionLatex: "5",
+        solutionMarkdown: "Volume is the absolute value, so $|-5|=5$."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "(1,0,0)\\cdot((0,1,0)\\times(2,3,0))",
+        promptMarkdown:
+          "Compute the scalar triple product for $(1,0,0)$, $(0,1,0)$, and $(2,3,0)$.",
+        solutionLatex: "0",
+        solutionMarkdown:
+          "All three vectors lie in the $xy$-plane, so the scalar triple product is 0."
+      })
+  ],
+  "A2.6": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: ["3x-y+2z=1"],
+        promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
+        promptMarkdown:
+          "Type the Cartesian equation for the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
+        solutionLatex: "3x-y+2z=1",
+        solutionMarkdown: "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$ expands to $3x-y+2z=1$."
+      }),
+    (entry) =>
+      a2Vector({
+        entry,
+        expected: [2, -2, 1],
+        promptLatex: "(1,1,0)\\times(0,1,2)",
+        promptMarkdown:
+          "Enter a normal vector to the plane spanned by $(1,1,0)$ and $(0,1,2)$.",
+        solutionLatex: "(2,-2,1)",
+        solutionMarkdown:
+          "The cross product of two in-plane directions is a normal vector."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown: "The coefficients in $ax+by+cz=d$ form a normal vector.",
+        distractors: [
+          "The coefficients in $ax+by+cz=d$ form a direction vector in the plane.",
+          "A Cartesian plane equation has no normal vector."
+        ],
+        promptLatex: "ax+by+cz=d",
+        promptMarkdown:
+          "Choose the correct normal-vector reading for a Cartesian plane.",
+        solutionLatex: "\\mathbf{n}=(a,b,c)",
+        solutionMarkdown:
+          "The normal vector is perpendicular to every direction vector in the plane."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 0.666666667,
+        promptLatex: "\\operatorname{dist}((1,2,3),2x-y+2z=4)",
+        promptMarkdown:
+          "Enter the distance from $(1,2,3)$ to $2x-y+2z=4$ as a decimal.",
+        solutionLatex: "\\frac{2}{3}",
+        solutionMarkdown:
+          "The numerator is $|2-2+6-4|=2$ and the normal length is 3, so the distance is $\\frac23$."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "\\operatorname{dist}((0,1,2),x+2y+2z=3)",
+        promptMarkdown: "Compute the distance from $(0,1,2)$ to $x+2y+2z=3$.",
+        solutionLatex: "1",
+        solutionMarkdown:
+          "The numerator is $|0+2+4-3|=3$ and the normal length is 3, so the distance is 1."
+      })
+  ],
+  "A2.7": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: ["\\mathbf{u}\\cdot\\mathbf{v}"],
+        promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
+        promptMarkdown:
+          "A Maple-style dot-product command should represent which mathematical operation?",
+        solutionLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
+        solutionMarkdown:
+          "Software checks the scalar dot product after the mathematical setup is clear."
+      }),
+    (entry) =>
+      a2Vector({
+        entry,
+        expected: [2, -2, 1],
+        promptLatex: "(1,1,0)\\times(0,1,2)",
+        promptMarkdown:
+          "Use component arithmetic to check the Maple-style cross product $(1,1,0)\\times(0,1,2)$. Enter the result.",
+        solutionLatex: "(2,-2,1)",
+        solutionMarkdown: "The checked cross product is $(2,-2,1)$."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use software as an arithmetic check after selecting dot, cross, triple product, projection, or distance.",
+        distractors: [
+          "Use software output without writing the vector formula.",
+          "Use dot products for every A2 geometry computation."
+        ],
+        promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
+        promptMarkdown: "Choose the correct role of Maple-style support in A2.",
+        solutionLatex: "\\mathbf{u}\\times\\mathbf{v}",
+        solutionMarkdown:
+          "The exam skill is choosing the right vector product; software can check the arithmetic."
+      })
+  ],
+  "A2.P": [
+    (entry) =>
+      a2Latex({
+        entry,
+        acceptedLatex: [
+          "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
+          "(\\mathbf{x}-\\mathbf{a})\\cdot\\mathbf{n}=0"
+        ],
+        promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
+        promptMarkdown:
+          "Type the point-normal setup for a plane through point $\\mathbf{a}$ with normal $\\mathbf{n}$.",
+        solutionLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
+        solutionMarkdown:
+          "A point-normal plane equation says the offset from the point is perpendicular to the normal."
+      }),
+    (entry) =>
+      a2Numeric({
+        entry,
+        expected: 5,
+        promptLatex: "|(1,0,2)\\cdot((0,1,1)\\times(2,1,0))|",
+        promptMarkdown:
+          "A scalar triple product is $-5$. Enter the corresponding volume.",
+        solutionLatex: "5",
+        solutionMarkdown:
+          "Volume is the absolute value of the signed scalar triple product."
+      }),
+    (entry, id) =>
+      a2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Dot product handles angles and projections; cross product handles normals and areas; scalar triple product handles volume.",
+        distractors: [
+          "Dot product handles areas and volumes directly.",
+          "Cross product handles projections in $\\mathbb{R}^n$."
+        ],
+        promptLatex:
+          "\\mathbf{u}\\cdot\\mathbf{v},\\quad \\mathbf{u}\\times\\mathbf{v},\\quad \\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
+        promptMarkdown: "Choose the best A2 product-selection summary.",
+        solutionLatex:
+          "\\text{dot: angles/projections},\\ \\text{cross: normals/areas},\\ \\text{triple: volume}",
+        solutionMarkdown:
+          "A2 exam fluency starts with choosing the correct vector product."
+      })
+  ]
+};
 
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
@@ -744,7 +1233,7 @@ function buildRecords(entries, chapters) {
       authoredOverlay: Boolean(authoredOverlay),
       authoredReview: authoredOverlay?.reviewStatus,
       authoredQuestionCount: leafQuestions.filter((question) =>
-        question.tags.includes("authored-a1-practice")
+        question.tags.includes(`authored-${entry.chapterCode.toLowerCase()}-practice`)
       ).length,
       nonMcqCount: leafQuestions.filter((question) => question.kind !== "mcq").length,
       requiredNonMcqCount: requiredNonMcqCount(entry.priority),
@@ -832,6 +1321,10 @@ function buildRecords(entries, chapters) {
 function buildQuestion(entry, id, entryIndex, questionIndex) {
   if (entry.chapterCode === "A1") {
     return buildA1Question(entry, id, entryIndex, questionIndex);
+  }
+
+  if (entry.chapterCode === "A2") {
+    return buildA2Question(entry, id, entryIndex, questionIndex);
   }
 
   const optionBase = id.replace(/^70000000/, "71000000");
@@ -922,6 +1415,39 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
 
 function buildA1Question(entry, id, entryIndex, questionIndex) {
   const scenario = a1QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-a1-practice",
+    titleSuffix: "A1 answer help"
+  });
+}
+
+function buildA2Question(entry, id, entryIndex, questionIndex) {
+  const scenario = a2QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-a2-practice",
+    titleSuffix: "A2 answer help"
+  });
+}
+
+function buildAuthoredChapterQuestion({
+  entry,
+  entryIndex,
+  id,
+  questionIndex,
+  scenario,
+  tag,
+  titleSuffix
+}) {
   const question = {
     id,
     createdAt: CREATED_AT,
@@ -944,7 +1470,7 @@ function buildA1Question(entry, id, entryIndex, questionIndex) {
       entry.contentType,
       entry.code,
       "exam-style",
-      "authored-a1-practice"
+      tag
     ],
     isExtension: entry.priority === 3
   };
@@ -956,7 +1482,7 @@ function buildA1Question(entry, id, entryIndex, questionIndex) {
       createdAt: CREATED_AT,
       updatedAt: CREATED_AT,
       questionId: id,
-      title: `${entry.code} A1 answer help`,
+      title: `${entry.code} ${titleSuffix}`,
       examples: answerExamplesFor(scenario.kind),
       commonMistakes: commonMistakesFor(entry, scenario.kind),
       sourceRefs: [sourceRef(entry.sectionCode, entry.code)]
@@ -967,6 +1493,12 @@ function buildA1Question(entry, id, entryIndex, questionIndex) {
 function a1QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     A1_QUESTION_SCENARIOS[entry.sectionCode] ?? A1_QUESTION_SCENARIOS["A1.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function a2QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    A2_QUESTION_SCENARIOS[entry.sectionCode] ?? A2_QUESTION_SCENARIOS["A2.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -1112,6 +1644,148 @@ function a1Step({
   };
 }
 
+function a2Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: a2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a2Vector({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "vector",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "vector",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a2Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a2Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: a2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a2Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: a2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -1123,8 +1797,15 @@ function a1Hints(entry) {
   ];
 }
 
+function a2Hints(entry) {
+  return [
+    `Use the A2 method from ${entry.section}: choose dot, projection, cross, scalar triple product, or normal-vector form first.`,
+    "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
+  ];
+}
+
 function sectionOrder(sectionCode) {
-  const match = sectionCode.match(/^A1\.(\d+)/);
+  const match = sectionCode.match(/^A[12]\.(\d+)/);
   return match ? Number(match[1]) : 9;
 }
 
@@ -1595,6 +2276,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "A1" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    a2AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "A2" && entry.authoredOverlay
+    ).length,
+    a2AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "A2" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -1763,7 +2452,7 @@ ${cases}
 }
 
 function authoredOverlayFor(entry) {
-  return A1_AUTHORED_OVERLAYS[entry.leafKey];
+  return A1_AUTHORED_OVERLAYS[entry.leafKey] ?? A2_AUTHORED_OVERLAYS[entry.leafKey];
 }
 
 function lessonBody(entry) {

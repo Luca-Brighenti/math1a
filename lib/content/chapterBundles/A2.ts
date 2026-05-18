@@ -104,7 +104,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000365"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vector norm as length in R^n and geometric distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The length, or norm, of a vector is the geometric size of the vector. In $\\mathbb{R}^n$, use the square-root-of-squares rule:\n\n$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+\\cdots+u_n^2}.$$\n\nDistance between points is the length of the displacement vector. If $P$ and $Q$ have position vectors $\\mathbf{p}$ and $\\mathbf{q}$, then $d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|$."
     },
     {
       id: "00000003-0000-4000-8000-000000000038",
@@ -133,7 +133,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000375"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute vector lengths; interpret length geometrically. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Length computations are usually one of two forms: find $\\|\\mathbf{u}\\|$ directly, or first form a displacement vector and then take its length. For points, always subtract before taking the norm:\n\n$$d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|.$$\n\nThe common trap is to square coordinates of the points separately instead of squaring their differences."
     },
     {
       id: "00000003-0000-4000-8000-000000000039",
@@ -163,7 +163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000385"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product definition, arithmetic properties, and angle interpretation. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The dot product combines two vectors into a scalar. Algebraically,\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=u_1v_1+\\cdots+u_nv_n.$$\n\nGeometrically, for non-zero vectors it satisfies\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta.$$\n\nThat formula is how the dot product detects angles, perpendicularity, and projection lengths."
     },
     {
       id: "00000003-0000-4000-8000-000000000040",
@@ -192,7 +192,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000395"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product of two vectors in R^n; angle between non-zero vectors. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "For vectors in $\\mathbb{R}^n$, the dot product is\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i.$$\n\nThe angle between non-zero vectors is defined by $\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}$ with $0\\leq\\theta\\leq\\pi$. The zero vector has no angle with another vector because the denominator would be zero."
     },
     {
       id: "00000003-0000-4000-8000-000000000041",
@@ -221,7 +221,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000405"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The dot product obeys arithmetic laws such as commutativity, distributivity, and scalar compatibility. The geometric formula gives major inequalities, especially Cauchy-Schwarz:\n\n$$|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|.$$\n\nThe triangle inequality follows from these ideas and controls vector lengths under addition."
     },
     {
       id: "00000003-0000-4000-8000-000000000042",
@@ -250,7 +250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000415"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate dot products; use dot product to find angles; verify dot product identities. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Dot product examples have a consistent order: compute the scalar dot product, compute any needed lengths, then substitute into the relevant formula. For angles use\n\n$$\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}.$$\n\nFor identities, expand both sides componentwise or use the dot product laws."
     },
     {
       id: "00000003-0000-4000-8000-000000000043",
@@ -280,7 +280,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000425"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonal vectors, projections, resolving components, and distances to lines. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Orthogonality means a zero dot product. Projection resolves a vector into a part parallel to a direction and a perpendicular remainder:\n\n$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}.$$\n\nDistance from a point to a line is the length of the perpendicular component from the line point to the external point."
     },
     {
       id: "00000003-0000-4000-8000-000000000044",
@@ -310,7 +310,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000435"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. applications of the dot product to orthogonality and projection. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Projection is the main application of the dot product after angle-finding. It decomposes $\\mathbf{a}$ into a component parallel to $\\mathbf{b}$ and a residual component perpendicular to $\\mathbf{b}$:\n\n$$\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}.$$\n\nThe residual is $\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}$."
     },
     {
       id: "00000003-0000-4000-8000-000000000045",
@@ -339,7 +339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000445"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality of vectors and basis-vector orthogonality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Two vectors are orthogonal when their dot product is zero:\n\n$$\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0.$$\n\nThe standard basis vectors are mutually orthogonal because each pair has no overlapping non-zero component. This is why component formulas for lengths and dot products are so clean."
     },
     {
       id: "00000003-0000-4000-8000-000000000046",
@@ -369,7 +369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000455"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a line in R^3 via perpendicular components. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "For a line with point $P$ and direction $\\mathbf{d}$, and an external point $Q$, form $\\mathbf{a}=\\overrightarrow{PQ}$. The distance from $Q$ to the line is the length of the component of $\\mathbf{a}$ perpendicular to $\\mathbf{d}$:\n\n$$d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|.$$\n\nThis formula is safest before cross products are available."
     },
     {
       id: "00000003-0000-4000-8000-000000000047",
@@ -398,7 +398,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000465"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality; scalar projection; vector projection; point-line distance in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The scalar projection of $\\mathbf{a}$ on $\\mathbf{b}$ is the signed length of the component in the $\\mathbf{b}$ direction:\n\n$$\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}.$$\n\nThe vector projection is that length converted back into a vector parallel to $\\mathbf{b}$. Orthogonality and projection are both dot product tools."
     },
     {
       id: "00000003-0000-4000-8000-000000000048",
@@ -426,7 +426,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000473"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The projection coefficient is chosen so the residual is perpendicular to the projection direction. If $\\lambda\\mathbf{b}$ is the parallel part, then\n\n$$(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0.$$\n\nSolving this equation gives $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$, which is exactly the projection formula."
     },
     {
       id: "00000003-0000-4000-8000-000000000049",
@@ -455,7 +455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000485"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Projection computations ask you to find parallel and perpendicular components, then interpret the perpendicular part as a distance when geometry is involved. The key line is\n\n$$\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}.$$\n\nAlways check that the perpendicular component has zero dot product with the direction vector."
     },
     {
       id: "00000003-0000-4000-8000-000000000050",
@@ -485,7 +485,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000495"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product definition, properties, orientation, and geometric meaning. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The cross product is defined for vectors in $\\mathbb{R}^3$. The vector $\\mathbf{u}\\times\\mathbf{v}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$, with direction chosen by the right-hand rule. Its magnitude is\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nThat magnitude is the area of the parallelogram spanned by the two vectors."
     },
     {
       id: "00000003-0000-4000-8000-000000000051",
@@ -512,7 +512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000503"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. arithmetic properties of the cross product. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The cross product is anti-commutative:\n\n$$\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u}).$$\n\nIt distributes over addition and interacts with scalar multiplication in the expected way, but it is not commutative. The order of the vectors matters for orientation."
     },
     {
       id: "00000003-0000-4000-8000-000000000052",
@@ -542,7 +542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000515"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The cross product packages two geometric facts: it points perpendicular to the two input vectors, and its magnitude records the sine-area factor:\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nIf the vectors are parallel, $\\theta=0$ or $\\pi$, so the cross product is $\\mathbf{0}$."
     },
     {
       id: "00000003-0000-4000-8000-000000000053",
@@ -571,7 +571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000525"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. areas of parallelograms and triangles from cross products. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The area of the parallelogram spanned by $\\mathbf{u}$ and $\\mathbf{v}$ is $\\|\\mathbf{u}\\times\\mathbf{v}\\|$. The triangle with those side vectors has half that area:\n\n$$A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|.$$\n\nFor points, first form two side vectors from a common vertex."
     },
     {
       id: "00000003-0000-4000-8000-000000000054",
@@ -600,7 +600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000535"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product in R^3; right-hand orientation; area vector. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The cross product is a vector operation in $\\mathbb{R}^3$. The standard orientation is encoded by\n\n$$\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k},\\quad \\mathbf{j}\\times\\mathbf{k}=\\mathbf{i},\\quad \\mathbf{k}\\times\\mathbf{i}=\\mathbf{j}.$$\n\nReversing the order changes the sign. The result is often called an area vector because its magnitude is an area and its direction is normal to the plane of the inputs."
     },
     {
       id: "00000003-0000-4000-8000-000000000055",
@@ -629,7 +629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000545"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The cross product theorem family covers arithmetic, standard-basis products, perpendicularity, magnitude, and area formulae. A key check is\n\n$$(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0,\\quad (\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0.$$\n\nThis confirms the cross product is normal to the plane spanned by the two vectors."
     },
     {
       id: "00000003-0000-4000-8000-000000000056",
@@ -658,7 +658,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000555"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Cross product computations usually ask for a perpendicular vector, a parallelogram area, or a triangle area. The computation order is: choose two vectors, compute $\\mathbf{u}\\times\\mathbf{v}$, then take the magnitude only if the question asks for area."
     },
     {
       id: "00000003-0000-4000-8000-000000000057",
@@ -687,7 +687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000565"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. scalar triple product and signed/absolute volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The scalar triple product is\n\n$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\nIt is a signed volume. The absolute value is the volume of the parallelepiped spanned by the three vectors. A zero scalar triple product means the three vectors are coplanar."
     },
     {
       id: "00000003-0000-4000-8000-000000000058",
@@ -716,7 +716,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000575"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. scalar triple product; parallelepiped volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The volume of the parallelepiped spanned by three vectors in $\\mathbb{R}^3$ is\n\n$$V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|.$$\n\nThe sign of the scalar triple product records orientation; the absolute value records ordinary volume. If the value is zero, the vectors lie in a common plane."
     },
     {
       id: "00000003-0000-4000-8000-000000000059",
@@ -745,7 +745,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000585"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Scalar triple product computations can be done as a dot-cross calculation or as a determinant with the three vectors as columns. The determinant viewpoint is efficient, but the geometric meaning is still signed volume.\n\nUse $|\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]|$ for parallelepiped volume."
     },
     {
       id: "00000003-0000-4000-8000-000000000060",
@@ -775,7 +775,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000595"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. normal vectors, Cartesian plane equations, and point-plane distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "A plane in $\\mathbb{R}^3$ can be described by a point $\\mathbf{a}$ and a normal vector $\\mathbf{n}$:\n\n$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\nThe normal vector is perpendicular to every direction vector in the plane. Point-plane distance is computed by projecting the point offset onto the normal direction."
     },
     {
       id: "00000003-0000-4000-8000-000000000061",
@@ -805,7 +805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000605"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. equations of planes in R^3 from points, normal vectors, and spanning directions. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "When a plane is given by a point and two spanning directions $\\mathbf{u}$ and $\\mathbf{v}$, find a normal vector with\n\n$$\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}.$$\n\nThen use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$. This converts parametric plane data into Cartesian form."
     },
     {
       id: "00000003-0000-4000-8000-000000000062",
@@ -834,7 +834,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000615"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a plane in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "For a plane through $\\mathbf{a}$ with normal $\\mathbf{n}$, the distance from point $P$ with position vector $\\mathbf{p}$ is\n\n$$d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}.$$\n\nFor a Cartesian plane $ax+by+cz=d_0$, the same formula becomes $\\frac{|ap_x+bp_y+cp_z-d_0|}{\\sqrt{a^2+b^2+c^2}}$."
     },
     {
       id: "00000003-0000-4000-8000-000000000063",
@@ -863,7 +863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000625"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. plane equation via normal vector; distance from point to plane. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "The Cartesian plane $ax+by+cz=d$ has normal vector $(a,b,c)$. A point lies on the plane exactly when its coordinates satisfy the equation. Distance from a point to the plane is the absolute signed normal projection divided by the normal length."
     },
     {
       id: "00000003-0000-4000-8000-000000000064",
@@ -892,7 +892,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000635"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct plane equations from points/vectors; convert plane data; compute point-plane distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Plane computations ask you to construct an equation, convert data, or compute a distance. The point-plane distance formula for $ax+by+cz=d$ and point $(x_0,y_0,z_0)$ is\n\n$$\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}.$$\n\nThe common mistake is using a direction vector instead of a normal vector."
     },
     {
       id: "00000003-0000-4000-8000-000000000065",
@@ -920,7 +920,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000643"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple commands for dot products, cross products, projections, plane equations, and distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Maple-style work in A2 supports dot products, cross products, projections, plane equations, and distances. The local app keeps this as a math.js-backed sandbox, so the mathematical setup still comes first. Use software to check arithmetic after writing the vector formula, such as $\\mathbf{u}\\cdot\\mathbf{v}$ or $\\mathbf{u}\\times\\mathbf{v}$."
     },
     {
       id: "00000003-0000-4000-8000-000000000066",
@@ -947,7 +947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000653"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Maple-assisted vector geometry computations. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Maple-assisted A2 computations are most useful for longer cross products, scalar triple products, and distance checks. The exam-quality workflow is still: choose the vectors, state the formula, compute, and interpret the output as a scalar, vector, area, or volume."
     },
     {
       id: "00000003-0000-4000-8000-000000000067",
@@ -975,7 +975,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000663"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.P Problems for Chapter 2 and is included as an exam-ready study unit for A2. Vector Geometry."
+        "Chapter 2 practice mixes lengths, dot products, projections, cross products, areas, scalar triple products, volumes, plane equations, point-line distances, point-plane distances, and Maple checks. The key exam decision is choosing the right product: dot product for angles and projections, cross product for perpendicular vectors and area, scalar triple product for volume, and a normal vector for planes."
     }
   ],
   lessonBlocks: [
@@ -988,10 +988,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000037",
       inventoryCode: "A2.1-T",
       kind: "definition",
-      title: "A2.1-T Topic",
+      title: "A2.1 Lengths and Distance",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. vector norm as length in R^n and geometric distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The length, or norm, of a vector is the geometric size of the vector. In $\\mathbb{R}^n$, use the square-root-of-squares rule:\n\n$$\\|\\mathbf{u}\\|=\\sqrt{u_1^2+\\cdots+u_n^2}.$$\n\nDistance between points is the length of the displacement vector. If $P$ and $Q$ have position vectors $\\mathbf{p}$ and $\\mathbf{q}$, then $d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|$.",
+      bodyLatex: "\\|\\mathbf{u}\\|=\\sqrt{\\mathbf{u}\\cdot\\mathbf{u}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1019,10 +1019,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000038",
       inventoryCode: "A2.1-C",
       kind: "computation",
-      title: "A2.1-C Worked examples",
+      title: "A2.1 Length Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute vector lengths; interpret length geometrically. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.1 Lengths and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Length computations are usually one of two forms: find $\\|\\mathbf{u}\\|$ directly, or first form a displacement vector and then take its length. For points, always subtract before taking the norm:\n\n$$d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|.$$\n\nThe common trap is to square coordinates of the points separately instead of squaring their differences.",
+      bodyLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1050,10 +1050,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000039",
       inventoryCode: "A2.2-T",
       kind: "definition",
-      title: "A2.2-T Topic",
+      title: "A2.2 Dot Product, Laws, and Angles",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product definition, arithmetic properties, and angle interpretation. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The dot product combines two vectors into a scalar. Algebraically,\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=u_1v_1+\\cdots+u_nv_n.$$\n\nGeometrically, for non-zero vectors it satisfies\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta.$$\n\nThat formula is how the dot product detects angles, perpendicularity, and projection lengths.",
+      bodyLatex:
+        "\\mathbf{u}\\cdot\\mathbf{v}=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1081,10 +1082,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000040",
       inventoryCode: "A2.2-D",
       kind: "definition",
-      title: "A2.2-D Definitions",
+      title: "A2.2 Dot Product and Angle Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. dot product of two vectors in R^n; angle between non-zero vectors. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "For vectors in $\\mathbb{R}^n$, the dot product is\n\n$$\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i.$$\n\nThe angle between non-zero vectors is defined by $\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}$ with $0\\leq\\theta\\leq\\pi$. The zero vector has no angle with another vector because the denominator would be zero.",
+      bodyLatex: "\\mathbf{u}\\cdot\\mathbf{v}=\\sum_{i=1}^n u_iv_i",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1112,10 +1113,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000041",
       inventoryCode: "A2.2-H",
       kind: "theorem",
-      title: "A2.2-H Theorem/proposition family",
+      title: "A2.2 Dot Product Theorems and Inequalities",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The dot product obeys arithmetic laws such as commutativity, distributivity, and scalar compatibility. The geometric formula gives major inequalities, especially Cauchy-Schwarz:\n\n$$|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|.$$\n\nThe triangle inequality follows from these ideas and controls vector lengths under addition.",
+      bodyLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1143,10 +1145,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000042",
       inventoryCode: "A2.2-C",
       kind: "computation",
-      title: "A2.2-C Worked examples",
+      title: "A2.2 Dot Product Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. calculate dot products; use dot product to find angles; verify dot product identities. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.2 The dot product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Dot product examples have a consistent order: compute the scalar dot product, compute any needed lengths, then substitute into the relevant formula. For angles use\n\n$$\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}.$$\n\nFor identities, expand both sides componentwise or use the dot product laws.",
+      bodyLatex:
+        "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1174,10 +1177,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000043",
       inventoryCode: "A2.3-T",
       kind: "definition",
-      title: "A2.3-T Topic",
+      title: "A2.3 Orthogonality, Projections, and Line Distance",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonal vectors, projections, resolving components, and distances to lines. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "Orthogonality means a zero dot product. Projection resolves a vector into a part parallel to a direction and a perpendicular remainder:\n\n$$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}.$$\n\nDistance from a point to a line is the length of the perpendicular component from the line point to the external point.",
+      bodyLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1205,10 +1209,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000044",
       inventoryCode: "A2.3-T",
       kind: "application",
-      title: "A2.3-T Subtopic",
+      title: "A2.3 Projection as a Dot Product Application",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. applications of the dot product to orthogonality and projection. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "model\\to result",
+        "Projection is the main application of the dot product after angle-finding. It decomposes $\\mathbf{a}$ into a component parallel to $\\mathbf{b}$ and a residual component perpendicular to $\\mathbf{b}$:\n\n$$\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}.$$\n\nThe residual is $\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}$.",
+      bodyLatex:
+        "\\mathbf{a}=\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}+\\mathbf{a}_{\\perp}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1236,10 +1241,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000045",
       inventoryCode: "A2.3-T",
       kind: "definition",
-      title: "A2.3-T Subtopic",
+      title: "A2.3 Orthogonal Vectors and Basis Directions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality of vectors and basis-vector orthogonality. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "Two vectors are orthogonal when their dot product is zero:\n\n$$\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0.$$\n\nThe standard basis vectors are mutually orthogonal because each pair has no overlapping non-zero component. This is why component formulas for lengths and dot products are so clean.",
+      bodyLatex: "\\mathbf{u}\\perp\\mathbf{v}\\iff\\mathbf{u}\\cdot\\mathbf{v}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1267,10 +1272,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000046",
       inventoryCode: "A2.3-T",
       kind: "application",
-      title: "A2.3-T Subtopic",
+      title: "A2.3 Distance from a Point to a Line",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a line in R^3 via perpendicular components. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "model\\to result",
+        "For a line with point $P$ and direction $\\mathbf{d}$, and an external point $Q$, form $\\mathbf{a}=\\overrightarrow{PQ}$. The distance from $Q$ to the line is the length of the component of $\\mathbf{a}$ perpendicular to $\\mathbf{d}$:\n\n$$d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|.$$\n\nThis formula is safest before cross products are available.",
+      bodyLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1298,10 +1304,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000047",
       inventoryCode: "A2.3-D",
       kind: "definition",
-      title: "A2.3-D Definitions",
+      title: "A2.3 Projection Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. orthogonality; scalar projection; vector projection; point-line distance in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The scalar projection of $\\mathbf{a}$ on $\\mathbf{b}$ is the signed length of the component in the $\\mathbf{b}$ direction:\n\n$$\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}.$$\n\nThe vector projection is that length converted back into a vector parallel to $\\mathbf{b}$. Orthogonality and projection are both dot product tools.",
+      bodyLatex:
+        "\\operatorname{scal}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\|\\mathbf{b}\\|}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1329,10 +1336,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000048",
       inventoryCode: "A2.3-H",
       kind: "theorem",
-      title: "A2.3-H Theorem/proposition family",
+      title: "A2.3 Projection Uniqueness",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The projection coefficient is chosen so the residual is perpendicular to the projection direction. If $\\lambda\\mathbf{b}$ is the parallel part, then\n\n$$(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0.$$\n\nSolving this equation gives $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$, which is exactly the projection formula.",
+      bodyLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1358,10 +1365,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000049",
       inventoryCode: "A2.3-C",
       kind: "computation",
-      title: "A2.3-C Worked examples",
+      title: "A2.3 Projection and Distance Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.3 Orthogonality and projection and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Projection computations ask you to find parallel and perpendicular components, then interpret the perpendicular part as a distance when geometry is involved. The key line is\n\n$$\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}.$$\n\nAlways check that the perpendicular component has zero dot product with the direction vector.",
+      bodyLatex:
+        "\\mathbf{a}_{\\perp}=\\mathbf{a}-\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1389,10 +1397,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000050",
       inventoryCode: "A2.4-T",
       kind: "definition",
-      title: "A2.4-T Topic",
+      title: "A2.4 Cross Product Definition and Meaning",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product definition, properties, orientation, and geometric meaning. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The cross product is defined for vectors in $\\mathbb{R}^3$. The vector $\\mathbf{u}\\times\\mathbf{v}$ is perpendicular to both $\\mathbf{u}$ and $\\mathbf{v}$, with direction chosen by the right-hand rule. Its magnitude is\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nThat magnitude is the area of the parallelogram spanned by the two vectors.",
+      bodyLatex: "\\mathbf{u}\\times\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1420,10 +1428,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000051",
       inventoryCode: "A2.4-T",
       kind: "theorem",
-      title: "A2.4-T Subtopic",
+      title: "A2.4 Cross Product Arithmetic Properties",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. arithmetic properties of the cross product. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The cross product is anti-commutative:\n\n$$\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u}).$$\n\nIt distributes over addition and interacts with scalar multiplication in the expected way, but it is not commutative. The order of the vectors matters for orientation.",
+      bodyLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1449,10 +1457,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000052",
       inventoryCode: "A2.4-T",
       kind: "theorem",
-      title: "A2.4-T Subtopic",
+      title: "A2.4 Cross Product Geometry",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The cross product packages two geometric facts: it points perpendicular to the two input vectors, and its magnitude records the sine-area factor:\n\n$$\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta.$$\n\nIf the vectors are parallel, $\\theta=0$ or $\\pi$, so the cross product is $\\mathbf{0}$.",
+      bodyLatex:
+        "\\|\\mathbf{u}\\times\\mathbf{v}\\|=\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\sin\\theta",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1480,10 +1489,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000053",
       inventoryCode: "A2.4-T",
       kind: "application",
-      title: "A2.4-T Subtopic",
+      title: "A2.4 Areas from Cross Products",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. areas of parallelograms and triangles from cross products. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "model\\to result",
+        "The area of the parallelogram spanned by $\\mathbf{u}$ and $\\mathbf{v}$ is $\\|\\mathbf{u}\\times\\mathbf{v}\\|$. The triangle with those side vectors has half that area:\n\n$$A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|.$$\n\nFor points, first form two side vectors from a common vertex.",
+      bodyLatex: "A_{\\triangle}=\\frac12\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1511,10 +1520,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000054",
       inventoryCode: "A2.4-D",
       kind: "definition",
-      title: "A2.4-D Definitions",
+      title: "A2.4 Cross Product Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. cross product in R^3; right-hand orientation; area vector. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The cross product is a vector operation in $\\mathbb{R}^3$. The standard orientation is encoded by\n\n$$\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k},\\quad \\mathbf{j}\\times\\mathbf{k}=\\mathbf{i},\\quad \\mathbf{k}\\times\\mathbf{i}=\\mathbf{j}.$$\n\nReversing the order changes the sign. The result is often called an area vector because its magnitude is an area and its direction is normal to the plane of the inputs.",
+      bodyLatex: "\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1542,10 +1551,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000055",
       inventoryCode: "A2.4-H",
       kind: "theorem",
-      title: "A2.4-H Theorem/proposition family",
+      title: "A2.4 Cross Product Theorem Family",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The cross product theorem family covers arithmetic, standard-basis products, perpendicularity, magnitude, and area formulae. A key check is\n\n$$(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0,\\quad (\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0.$$\n\nThis confirms the cross product is normal to the plane spanned by the two vectors.",
+      bodyLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1573,10 +1582,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000056",
       inventoryCode: "A2.4-C",
       kind: "computation",
-      title: "A2.4-C Worked examples",
+      title: "A2.4 Cross Product Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.4 The cross product and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Cross product computations usually ask for a perpendicular vector, a parallelogram area, or a triangle area. The computation order is: choose two vectors, compute $\\mathbf{u}\\times\\mathbf{v}$, then take the magnitude only if the question asks for area.",
+      bodyLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1604,10 +1613,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000057",
       inventoryCode: "A2.5-T",
       kind: "application",
-      title: "A2.5-T Topic",
+      title: "A2.5 Scalar Triple Product and Volume",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. scalar triple product and signed/absolute volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "model\\to result",
+        "The scalar triple product is\n\n$$[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c}).$$\n\nIt is a signed volume. The absolute value is the volume of the parallelepiped spanned by the three vectors. A zero scalar triple product means the three vectors are coplanar.",
+      bodyLatex:
+        "[\\mathbf{a},\\mathbf{b},\\mathbf{c}]=\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1635,10 +1645,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000058",
       inventoryCode: "A2.5-D",
       kind: "definition",
-      title: "A2.5-D Definitions",
+      title: "A2.5 Volume Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. scalar triple product; parallelepiped volume. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The volume of the parallelepiped spanned by three vectors in $\\mathbb{R}^3$ is\n\n$$V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|.$$\n\nThe sign of the scalar triple product records orientation; the absolute value records ordinary volume. If the value is zero, the vectors lie in a common plane.",
+      bodyLatex: "V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1666,10 +1676,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000059",
       inventoryCode: "A2.5-C",
       kind: "computation",
-      title: "A2.5-C Worked examples",
+      title: "A2.5 Triple Product Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.5 Scalar triple product and volume and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Scalar triple product computations can be done as a dot-cross calculation or as a determinant with the three vectors as columns. The determinant viewpoint is efficient, but the geometric meaning is still signed volume.\n\nUse $|\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]|$ for parallelepiped volume.",
+      bodyLatex: "\\det[\\mathbf{a}\\ \\mathbf{b}\\ \\mathbf{c}]",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1697,10 +1707,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000060",
       inventoryCode: "A2.6-T",
       kind: "definition",
-      title: "A2.6-T Topic",
+      title: "A2.6 Normal Vectors, Planes, and Distances",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. normal vectors, Cartesian plane equations, and point-plane distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A plane in $\\mathbb{R}^3$ can be described by a point $\\mathbf{a}$ and a normal vector $\\mathbf{n}$:\n\n$$\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0.$$\n\nThe normal vector is perpendicular to every direction vector in the plane. Point-plane distance is computed by projecting the point offset onto the normal direction.",
+      bodyLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1728,10 +1738,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000061",
       inventoryCode: "A2.6-T",
       kind: "definition",
-      title: "A2.6-T Subtopic",
+      title: "A2.6 Plane Equations from Points and Directions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. equations of planes in R^3 from points, normal vectors, and spanning directions. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "When a plane is given by a point and two spanning directions $\\mathbf{u}$ and $\\mathbf{v}$, find a normal vector with\n\n$$\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}.$$\n\nThen use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$. This converts parametric plane data into Cartesian form.",
+      bodyLatex: "\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1759,10 +1769,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000062",
       inventoryCode: "A2.6-T",
       kind: "application",
-      title: "A2.6-T Subtopic",
+      title: "A2.6 Distance from a Point to a Plane",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. distance between a point and a plane in R^3. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "model\\to result",
+        "For a plane through $\\mathbf{a}$ with normal $\\mathbf{n}$, the distance from point $P$ with position vector $\\mathbf{p}$ is\n\n$$d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}.$$\n\nFor a Cartesian plane $ax+by+cz=d_0$, the same formula becomes $\\frac{|ap_x+bp_y+cp_z-d_0|}{\\sqrt{a^2+b^2+c^2}}$.",
+      bodyLatex:
+        "d=\\frac{|\\mathbf{n}\\cdot(\\mathbf{p}-\\mathbf{a})|}{\\|\\mathbf{n}\\|}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1790,10 +1801,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000063",
       inventoryCode: "A2.6-D",
       kind: "definition",
-      title: "A2.6-D Definitions",
+      title: "A2.6 Plane and Distance Definitions",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. plane equation via normal vector; distance from point to plane. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The Cartesian plane $ax+by+cz=d$ has normal vector $(a,b,c)$. A point lies on the plane exactly when its coordinates satisfy the equation. Distance from a point to the plane is the absolute signed normal projection divided by the normal length.",
+      bodyLatex: "ax+by+cz=d",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1821,10 +1832,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000064",
       inventoryCode: "A2.6-C",
       kind: "computation",
-      title: "A2.6-C Worked examples",
+      title: "A2.6 Plane and Distance Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct plane equations from points/vectors; convert plane data; compute point-plane distance. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.6 Planes in R^3 and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Plane computations ask you to construct an equation, convert data, or compute a distance. The point-plane distance formula for $ax+by+cz=d$ and point $(x_0,y_0,z_0)$ is\n\n$$\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}.$$\n\nThe common mistake is using a direction vector instead of a normal vector.",
+      bodyLatex: "\\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1852,10 +1863,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000065",
       inventoryCode: "A2.7-A",
       kind: "application",
-      title: "A2.7-A Application",
+      title: "A2.7 Maple-Style Vector Geometry Commands",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple commands for dot products, cross products, projections, plane equations, and distances. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "model\\to result",
+        "Maple-style work in A2 supports dot products, cross products, projections, plane equations, and distances. The local app keeps this as a math.js-backed sandbox, so the mathematical setup still comes first. Use software to check arithmetic after writing the vector formula, such as $\\mathbf{u}\\cdot\\mathbf{v}$ or $\\mathbf{u}\\times\\mathbf{v}$.",
+      bodyLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1881,10 +1892,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000066",
       inventoryCode: "A2.7-C",
       kind: "computation",
-      title: "A2.7-C Worked examples",
+      title: "A2.7 Maple-Assisted Geometry Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. Maple-assisted vector geometry computations. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.7 Geometry and Maple and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Maple-assisted A2 computations are most useful for longer cross products, scalar triple products, and distance checks. The exam-quality workflow is still: choose the vectors, state the formula, compute, and interpret the output as a scalar, vector, area, or volume.",
+      bodyLatex: "\\mathbf{n}=\\mathbf{u}\\times\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1910,10 +1921,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000067",
       inventoryCode: "A2.P-Q",
       kind: "computation",
-      title: "A2.P-Q Practice categories",
+      title: "A2 Practice Strategy",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Core method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation. Formal anchor: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$. Common trap: Using a line direction vector where a plane normal is required. Exam move: State the line or plane equation before substituting coordinates. This lesson is tied to A2.P Problems for Chapter 2 and is included as an exam-ready study unit for A2. Vector Geometry.",
-      bodyLatex: "answer",
+        "Chapter 2 practice mixes lengths, dot products, projections, cross products, areas, scalar triple products, volumes, plane equations, point-line distances, point-plane distances, and Maple checks. The key exam decision is choosing the right product: dot product for angles and projections, cross product for perpendicular vectors and area, scalar triple product for volume, and a normal vector for planes.",
+      bodyLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1940,18 +1951,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000037",
       inventoryCode: "A2.1-T",
-      title: "Worked example for A2.1-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: vector norm as length in R^n and geometric distance.",
+      title: "Compute a vector length",
+      promptMarkdown: "Find the length of $\\mathbf{u}=(2,-3,6)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.1 Lengths.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Use $\\|\\mathbf{u}\\|=\\sqrt{2^2+(-3)^2+6^2}$.",
+        "Add the squares: $4+9+36=49$.",
+        "Therefore $\\|\\mathbf{u}\\|=\\sqrt{49}=7$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Length is a scalar. Keep it separate from the vector whose size it measures.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1969,18 +1977,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000038",
       inventoryCode: "A2.1-C",
-      title: "Worked example for A2.1-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: compute vector lengths; interpret length geometrically.",
+      title: "Compute distance between two points",
+      promptMarkdown: "Find the distance from $P=(1,2,-1)$ to $Q=(4,-2,1)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.1 Lengths.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute the displacement $\\mathbf{q}-\\mathbf{p}=(3,-4,2)$.",
+        "Take its length: $\\sqrt{3^2+(-4)^2+2^2}$.",
+        "The distance is $\\sqrt{29}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Distance is the norm of endpoint minus start point, so the order only affects the displacement direction, not the distance.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1998,18 +2003,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000039",
       inventoryCode: "A2.2-T",
-      title: "Worked example for A2.2-T",
+      title: "Find an angle using the dot product",
       promptMarkdown:
-        "Use the notes' topic material to handle: dot product definition, arithmetic properties, and angle interpretation.",
+        "Find the angle between $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.2 The dot product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute $\\mathbf{u}\\cdot\\mathbf{v}=1\\cdot2+2\\cdot0+2\\cdot1=4$.",
+        "Compute $\\|\\mathbf{u}\\|=3$ and $\\|\\mathbf{v}\\|=\\sqrt{5}$.",
+        "Use $\\cos\\theta=\\frac{4}{3\\sqrt{5}}$.",
+        "Therefore $\\theta=\\cos^{-1}\\left(\\frac{4}{3\\sqrt{5}}\\right)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The dot product gives the cosine of the angle only after dividing by both vector lengths.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2027,18 +2031,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000040",
       inventoryCode: "A2.2-D",
-      title: "Worked example for A2.2-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: dot product of two vectors in R^n; angle between non-zero vectors.",
+      title: "Calculate a dot product",
+      promptMarkdown: "Calculate $(3,-1,4)\\cdot(2,5,-2)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.2 The dot product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Multiply matching components.",
+        "$(3,-1,4)\\cdot(2,5,-2)=3\\cdot2+(-1)\\cdot5+4\\cdot(-2)$.",
+        "The result is $6-5-8=-7$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The dot product is a scalar, not a vector.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2056,18 +2056,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000041",
       inventoryCode: "A2.2-H",
-      title: "Worked example for A2.2-H",
+      title: "Verify Cauchy-Schwarz in a case",
       promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality.",
+        "Check Cauchy-Schwarz for $\\mathbf{u}=(1,2)$ and $\\mathbf{v}=(2,-1)$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A2.2 The dot product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute $\\mathbf{u}\\cdot\\mathbf{v}=1\\cdot2+2\\cdot(-1)=0$.",
+        "Compute $\\|\\mathbf{u}\\|=\\sqrt{5}$ and $\\|\\mathbf{v}\\|=\\sqrt{5}$.",
+        "The inequality says $|0|\\leq5$, which is true."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "When proving or using inequalities, keep the absolute value on the dot product.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2085,18 +2083,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000042",
       inventoryCode: "A2.2-C",
-      title: "Worked example for A2.2-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: calculate dot products; use dot product to find angles; verify dot product identities.",
+      title: "Use dot product to test an angle",
+      promptMarkdown: "Determine whether $(1,1,0)$ and $(1,-1,2)$ are perpendicular.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.2 The dot product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute the dot product: $1\\cdot1+1\\cdot(-1)+0\\cdot2=0$.",
+        "Both vectors are non-zero.",
+        "A zero dot product means the vectors are perpendicular."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Orthogonality is a dot product test: non-zero vectors are perpendicular exactly when their dot product is zero.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2114,18 +2109,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000043",
       inventoryCode: "A2.3-T",
-      title: "Worked example for A2.3-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: orthogonal vectors, projections, resolving components, and distances to lines.",
+      title: "Project one vector onto another",
+      promptMarkdown: "Find $\\operatorname{proj}_{(1,2,0)}(3,0,1)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Let $\\mathbf{a}=(3,0,1)$ and $\\mathbf{b}=(1,2,0)$.",
+        "Compute $\\mathbf{a}\\cdot\\mathbf{b}=3$ and $\\mathbf{b}\\cdot\\mathbf{b}=5$.",
+        "The projection is $\\frac{3}{5}(1,2,0)$.",
+        "So $\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\left(\\frac35,\\frac65,0\\right)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The denominator is $\\mathbf{b}\\cdot\\mathbf{b}$, not $\\|\\mathbf{b}\\|$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2143,18 +2136,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000044",
       inventoryCode: "A2.3-T",
-      title: "Worked example for A2.3-T",
+      title: "Find a perpendicular residual",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: applications of the dot product to orthogonality and projection.",
+        "For $\\mathbf{a}=(3,0,1)$ and $\\mathbf{b}=(1,2,0)$, find the residual after projecting $\\mathbf{a}$ onto $\\mathbf{b}$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "From the projection calculation, $\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\left(\\frac35,\\frac65,0\\right)$.",
+        "Subtract from $\\mathbf{a}$.",
+        "$\\mathbf{a}_{\\perp}=\\left(3,0,1\\right)-\\left(\\frac35,\\frac65,0\\right)$.",
+        "Thus $\\mathbf{a}_{\\perp}=\\left(\\frac{12}{5},-\\frac65,1\\right)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Check the result by confirming $\\mathbf{a}_{\\perp}\\cdot\\mathbf{b}=0$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2172,18 +2164,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000045",
       inventoryCode: "A2.3-T",
-      title: "Worked example for A2.3-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: orthogonality of vectors and basis-vector orthogonality.",
+      title: "Find a missing component for orthogonality",
+      promptMarkdown: "Find $k$ so that $(2,k,1)$ is orthogonal to $(3,-1,4)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Set the dot product equal to zero.",
+        "$(2,k,1)\\cdot(3,-1,4)=6-k+4$.",
+        "Solve $10-k=0$.",
+        "Thus $k=10$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Orthogonality problems often become one scalar equation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2201,18 +2190,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000046",
       inventoryCode: "A2.3-T",
-      title: "Worked example for A2.3-T",
+      title: "Compute point-line distance",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: distance between a point and a line in R^3 via perpendicular components.",
+        "Find the distance from $Q=(1,2,2)$ to the line through $P=(1,0,0)$ in direction $(0,1,0)$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute $\\mathbf{a}=\\overrightarrow{PQ}=(0,2,2)$.",
+        "Project onto $\\mathbf{d}=(0,1,0)$: $\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}=(0,2,0)$.",
+        "The perpendicular component is $(0,2,2)-(0,2,0)=(0,0,2)$.",
+        "The distance is $2$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Use the vector from the line to the point, then remove the parallel part.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2230,18 +2218,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000047",
       inventoryCode: "A2.3-D",
-      title: "Worked example for A2.3-D",
+      title: "Compare scalar and vector projections",
       promptMarkdown:
-        "Use the notes' definitions material to handle: orthogonality; scalar projection; vector projection; point-line distance in R^3.",
+        "For $\\mathbf{a}=(3,4)$ and $\\mathbf{b}=(1,0)$, find the scalar and vector projection of $\\mathbf{a}$ on $\\mathbf{b}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "The scalar projection is $\\frac{(3,4)\\cdot(1,0)}{\\|(1,0)\\|}=3$.",
+        "The vector projection is $3(1,0)=(3,0)$.",
+        "The residual is $(0,4)$, perpendicular to $\\mathbf{b}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Scalar projection is a number; vector projection is a vector.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2259,18 +2245,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000048",
       inventoryCode: "A2.3-H",
-      title: "Worked example for A2.3-H",
+      title: "Derive the projection coefficient",
       promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: projection uniqueness as the vector parallel to b whose residual is orthogonal to b.",
+        "Derive the coefficient $\\lambda$ for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Require the residual to be orthogonal: $(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0$.",
+        "Expand: $\\mathbf{a}\\cdot\\mathbf{b}-\\lambda(\\mathbf{b}\\cdot\\mathbf{b})=0$.",
+        "Solve for $\\lambda$: $\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Projection is not a memorised trick; it is the unique parallel vector whose error is perpendicular.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2288,18 +2272,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000049",
       inventoryCode: "A2.3-C",
-      title: "Worked example for A2.3-C",
+      title: "Decompose into parallel and perpendicular parts",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line.",
+        "Decompose $\\mathbf{a}=(2,3)$ into parts parallel and perpendicular to $\\mathbf{b}=(1,1)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.3 Orthogonality and projection.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "$\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{5}{2}(1,1)=\\left(\\frac52,\\frac52\\right)$.",
+        "The perpendicular part is $(2,3)-\\left(\\frac52,\\frac52\\right)=\\left(-\\frac12,\\frac12\\right)$.",
+        "Check: $\\left(-\\frac12,\\frac12\\right)\\cdot(1,1)=0$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A projection answer is incomplete unless you know which part is parallel and which part is perpendicular.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2317,18 +2299,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000050",
       inventoryCode: "A2.4-T",
-      title: "Worked example for A2.4-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: cross product definition, properties, orientation, and geometric meaning.",
+      title: "Compute a cross product",
+      promptMarkdown: "Find $(1,2,3)\\times(0,1,4)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.4 The cross product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Use $\\mathbf{u}\\times\\mathbf{v}=(u_2v_3-u_3v_2,u_3v_1-u_1v_3,u_1v_2-u_2v_1)$.",
+        "Compute $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)$.",
+        "The result is $(5,-4,1)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Check a cross product by dotting it with both original vectors; both dot products should be zero.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2346,18 +2325,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000051",
       inventoryCode: "A2.4-T",
-      title: "Worked example for A2.4-T",
+      title: "Use anti-commutativity",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: arithmetic properties of the cross product.",
+        "If $\\mathbf{u}\\times\\mathbf{v}=(2,-1,5)$, find $\\mathbf{v}\\times\\mathbf{u}$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A2.4 The cross product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Reverse the order of the cross product.",
+        "Use $\\mathbf{v}\\times\\mathbf{u}=-(\\mathbf{u}\\times\\mathbf{v})$.",
+        "Therefore $\\mathbf{v}\\times\\mathbf{u}=(-2,1,-5)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Changing the order changes the sign of the cross product.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2375,18 +2351,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000052",
       inventoryCode: "A2.4-T",
-      title: "Worked example for A2.4-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle.",
+      title: "Detect parallel vectors with a cross product",
+      promptMarkdown: "Use the cross product idea to classify $(1,2,3)$ and $(2,4,6)$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A2.4 The cross product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "The second vector is $2(1,2,3)$.",
+        "The vectors are parallel, so the sine of the angle between them is zero.",
+        "Therefore their cross product is $\\mathbf{0}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A zero cross product for non-zero vectors means the vectors are parallel.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2404,18 +2377,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000053",
       inventoryCode: "A2.4-T",
-      title: "Worked example for A2.4-T",
+      title: "Find a triangle area",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: areas of parallelograms and triangles from cross products.",
+        "Find the area of the triangle with vertices $A=(0,0,0)$, $B=(1,2,0)$, and $C=(0,1,2)$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A2.4 The cross product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Use side vectors $\\overrightarrow{AB}=(1,2,0)$ and $\\overrightarrow{AC}=(0,1,2)$.",
+        "$\\overrightarrow{AB}\\times\\overrightarrow{AC}=(4,-2,1)$.",
+        "The parallelogram area is $\\sqrt{4^2+(-2)^2+1^2}=\\sqrt{21}$.",
+        "The triangle area is $\\frac{\\sqrt{21}}{2}$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Use half the cross-product magnitude for a triangle.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2433,18 +2404,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000054",
       inventoryCode: "A2.4-D",
-      title: "Worked example for A2.4-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: cross product in R^3; right-hand orientation; area vector.",
+      title: "Use standard basis orientation",
+      promptMarkdown: "Find $\\mathbf{j}\\times\\mathbf{i}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.4 The cross product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Known orientation gives $\\mathbf{i}\\times\\mathbf{j}=\\mathbf{k}$.",
+        "Reverse the order to change the sign.",
+        "Thus $\\mathbf{j}\\times\\mathbf{i}=-\\mathbf{k}$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Right-hand orientation is part of the definition, not a diagram-only convention.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2462,18 +2430,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000055",
       inventoryCode: "A2.4-H",
-      title: "Worked example for A2.4-H",
+      title: "Verify perpendicularity of a cross product",
       promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae.",
+        "For $(1,2,3)\\times(0,1,4)=(5,-4,1)$, verify perpendicularity to $(1,2,3)$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from A2.4 The cross product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute $(5,-4,1)\\cdot(1,2,3)$.",
+        "The dot product is $5-8+3=0$.",
+        "Therefore $(5,-4,1)$ is perpendicular to $(1,2,3)$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Dot-product checks are a fast way to catch cross-product arithmetic errors.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2491,18 +2457,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000056",
       inventoryCode: "A2.4-C",
-      title: "Worked example for A2.4-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas.",
+      title: "Find a perpendicular vector",
+      promptMarkdown: "Find a vector perpendicular to $(1,1,0)$ and $(2,0,1)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.4 The cross product.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute the cross product $(1,1,0)\\times(2,0,1)$.",
+        "The result is $(1,-1,-2)$.",
+        "This vector is perpendicular to both input vectors."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Any non-zero scalar multiple of the cross product is also a valid perpendicular vector.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2520,18 +2483,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000057",
       inventoryCode: "A2.5-T",
-      title: "Worked example for A2.5-T",
+      title: "Compute a scalar triple product",
       promptMarkdown:
-        "Use the notes' topic material to handle: scalar triple product and signed/absolute volume.",
+        "Compute $\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})$ for $\\mathbf{a}=(1,0,2)$, $\\mathbf{b}=(0,1,1)$, and $\\mathbf{c}=(2,1,0)$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A2.5 Scalar triple product and volume.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "First compute $\\mathbf{b}\\times\\mathbf{c}=(-1,2,-2)$.",
+        "Dot with $\\mathbf{a}$: $(1,0,2)\\cdot(-1,2,-2)$.",
+        "The scalar triple product is $-1+0-4=-5$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The parallelepiped volume is $|-5|=5$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2549,18 +2509,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000058",
       inventoryCode: "A2.5-D",
-      title: "Worked example for A2.5-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: scalar triple product; parallelepiped volume.",
+      title: "Detect coplanarity",
+      promptMarkdown: "Show that $(1,0,0)$, $(0,1,0)$, and $(2,3,0)$ are coplanar.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.5 Scalar triple product and volume.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute $(0,1,0)\\times(2,3,0)=(0,0,-2)$.",
+        "Dot with $(1,0,0)$ to get 0.",
+        "The scalar triple product is zero."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A zero scalar triple product means zero volume, so the vectors are coplanar.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2578,18 +2535,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000059",
       inventoryCode: "A2.5-C",
-      title: "Worked example for A2.5-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity.",
+      title: "Find a parallelepiped volume",
+      promptMarkdown: "Find the volume spanned by $(1,0,2)$, $(0,1,1)$, and $(2,1,0)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.5 Scalar triple product and volume.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "From the scalar triple product calculation, the signed value is $-5$.",
+        "Volume uses the absolute value.",
+        "Therefore the volume is $5$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Do not report a negative ordinary volume; use the absolute value.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2607,18 +2561,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000060",
       inventoryCode: "A2.6-T",
-      title: "Worked example for A2.6-T",
-      promptMarkdown:
-        "Use the notes' topic material to handle: normal vectors, Cartesian plane equations, and point-plane distances.",
+      title: "Build a plane from a point and normal",
+      promptMarkdown: "Find the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Use $\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0$.",
+        "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$.",
+        "Expand: $3(x-1)-(y-2)+2z=0$.",
+        "The Cartesian equation is $3x-y+2z=1$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A normal vector gives the coefficients of the Cartesian plane equation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2636,18 +2588,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000061",
       inventoryCode: "A2.6-T",
-      title: "Worked example for A2.6-T",
+      title: "Convert spanning directions to a plane equation",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: equations of planes in R^3 from points, normal vectors, and spanning directions.",
+        "Find a Cartesian equation for the plane through $(1,0,0)$ with directions $(1,1,0)$ and $(0,1,2)$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Compute the normal: $(1,1,0)\\times(0,1,2)=(2,-2,1)$.",
+        "Use the point $(1,0,0)$.",
+        "$(2,-2,1)\\cdot((x,y,z)-(1,0,0))=0$.",
+        "So $2x-2y+z=2$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The cross product turns two in-plane directions into a normal vector.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2665,18 +2616,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000062",
       inventoryCode: "A2.6-T",
-      title: "Worked example for A2.6-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: distance between a point and a plane in R^3.",
+      title: "Compute point-plane distance",
+      promptMarkdown: "Find the distance from $(1,2,3)$ to the plane $2x-y+2z=4$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Use normal $\\mathbf{n}=(2,-1,2)$.",
+        "Compute $|2(1)-2+2(3)-4|=|2|=2$.",
+        "Compute $\\|\\mathbf{n}\\|=\\sqrt{2^2+(-1)^2+2^2}=3$.",
+        "The distance is $\\frac{2}{3}$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The absolute value makes distance non-negative.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2694,18 +2642,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000063",
       inventoryCode: "A2.6-D",
-      title: "Worked example for A2.6-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: plane equation via normal vector; distance from point to plane.",
+      title: "Read a normal vector from a plane",
+      promptMarkdown: "For the plane $4x-y+3z=7$, state a normal vector.",
       stepsMarkdown: [
-        "Identify the item as a definition task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Read the coefficients of $x$, $y$, and $z$.",
+        "A normal vector is $(4,-1,3)$.",
+        "Any non-zero scalar multiple of this vector is also normal."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Plane coefficients are normal-vector components.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2723,18 +2667,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000064",
       inventoryCode: "A2.6-C",
-      title: "Worked example for A2.6-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: construct plane equations from points/vectors; convert plane data; compute point-plane distance.",
+      title: "Distance from a point to a Cartesian plane",
+      promptMarkdown: "Find the distance from $(0,1,2)$ to $x+2y+2z=3$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.6 Planes in R^3.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Substitute the point: $0+2(1)+2(2)-3=3$.",
+        "Take absolute value: $|3|=3$.",
+        "Compute the normal length: $\\sqrt{1^2+2^2+2^2}=3$.",
+        "The distance is $1$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Use the normal length in the denominator.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2752,18 +2693,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000065",
       inventoryCode: "A2.7-A",
-      title: "Worked example for A2.7-A",
-      promptMarkdown:
-        "Use the notes' application material to handle: Maple commands for dot products, cross products, projections, plane equations, and distances.",
+      title: "Check a dot product with software",
+      promptMarkdown: "Use a Maple-style workflow to check $(1,2,3)\\cdot(4,0,-1)$.",
       stepsMarkdown: [
-        "Identify the item as a application task from A2.7 Geometry and Maple.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Set up the mathematical calculation: $1\\cdot4+2\\cdot0+3\\cdot(-1)$.",
+        "The value is $1$.",
+        "A software check should reproduce this scalar, not replace the setup."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "For exam work, show the dot product expression before relying on a computed value.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2781,18 +2719,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000066",
       inventoryCode: "A2.7-C",
-      title: "Worked example for A2.7-C",
+      title: "Check a plane normal with software",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: Maple-assisted vector geometry computations.",
+        "Use a Maple-style check for the normal to directions $(1,1,0)$ and $(0,1,2)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.7 Geometry and Maple.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Mathematically, compute $(1,1,0)\\times(0,1,2)$.",
+        "The result is $(2,-2,1)$.",
+        "Software can verify the cross product, then dot checks confirm it is perpendicular to both directions."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A software normal is useful only after you know why a normal is needed.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2810,18 +2746,17 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000067",
       inventoryCode: "A2.P-Q",
-      title: "Worked example for A2.P-Q",
+      title: "Choose the right A2 tool",
       promptMarkdown:
-        "Use the notes' practice categories material to handle: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple.",
+        "A problem asks for the area of a triangle in $\\mathbb{R}^3$. What product should you use first?",
       stepsMarkdown: [
-        "Identify the item as a computation task from A2.P Problems for Chapter 2.",
-        "Write the formal anchor first: $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$.",
-        "Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State the line or plane equation before substituting coordinates."
+        "Form two side vectors from a common vertex.",
+        "Compute their cross product.",
+        "Take half the magnitude for the triangle area.",
+        "Use the dot product only as a check for perpendicularity, not as the area calculation."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A2 exam fluency is mostly product selection followed by careful vector arithmetic.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3640,20 +3575,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.1-T: vector norm as length in R^n and geometric distance. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.1-T: For $P=(1,2,-1)$ and $Q=(4,-2,1)$, type the exact distance in LaTeX.",
+      promptLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sqrt{29}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The displacement is $(3,-4,2)$, so the distance is $\\sqrt{3^2+(-4)^2+2^2}=\\sqrt{29}$.",
+      solutionLatex: "\\sqrt{29}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3662,7 +3597,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-T"
         }
       ],
-      tags: ["A2", "A2.1", "definition", "A2.1-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "definition",
+        "A2.1-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3671,23 +3613,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000037",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.1-T: vector norm as length in R^n and geometric distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.1-T: Compute the length of $(2,-3,6)$.",
+      promptLatex: "\\|(2,-3,6)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+      solutionMarkdown: "$\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{49}=7$.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3696,7 +3636,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-T"
         }
       ],
-      tags: ["A2", "A2.1", "definition", "A2.1-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "definition",
+        "A2.1-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3707,40 +3654,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000037",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.1-T: vector norm as length in R^n and geometric distance. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.1-T: Choose the correct interpretation of point distance.",
+      promptLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000363-3",
+          id: "00000007-0000-4000-8000-000000000363-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "Distance between points is the norm of their displacement vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000363-4",
+          id: "00000007-0000-4000-8000-000000000363-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Distance is found by adding the point coordinates before taking a norm."
         },
         {
-          id: "00000007-0000-4000-8000-000000000363-5",
+          id: "00000007-0000-4000-8000-000000000363-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Distance is a vector pointing from the first point to the second."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000363-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000363-a"]
       },
       hints: [
-        "Use the definition role and the section A2.1 Lengths.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Distance is a scalar, computed as the length of endpoint minus start point.",
+      solutionLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3749,7 +3695,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-T"
         }
       ],
-      tags: ["A2", "A2.1", "definition", "A2.1-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "definition",
+        "A2.1-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3758,23 +3711,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000037",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.1-T: vector norm as length in R^n and geometric distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.1-T: Compute $\\|(3,4,12)\\|$.",
+      promptLatex: "\\|(3,4,12)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 13,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+      solutionMarkdown: "$\\sqrt{9+16+144}=13$.",
+      solutionLatex: "13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3783,7 +3734,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-T"
         }
       ],
-      tags: ["A2", "A2.1", "definition", "A2.1-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "definition",
+        "A2.1-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3795,20 +3753,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.1-T: vector norm as length in R^n and geometric distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.1-T: Enter the displacement vector from $P=(1,2,-1)$ to $Q=(4,-2,1)$.",
+      promptLatex: "(4,-2,1)-(1,2,-1)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 3],
+        expected: [3, -4, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.1-T as a definition study unit: vector norm as length in R^n and geometric distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "$Q-P=(3,-4,2)$.",
+      solutionLatex: "(3,-4,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3817,7 +3774,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-T"
         }
       ],
-      tags: ["A2", "A2.1", "definition", "A2.1-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "definition",
+        "A2.1-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3829,20 +3793,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.1-C: compute vector lengths; interpret length geometrically. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+        "A2.1-C: For $P=(1,2,-1)$ and $Q=(4,-2,1)$, type the exact distance in LaTeX.",
+      promptLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\sqrt{29}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The displacement is $(3,-4,2)$, so the distance is $\\sqrt{3^2+(-4)^2+2^2}=\\sqrt{29}$.",
+      solutionLatex: "\\sqrt{29}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3851,7 +3815,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-C"
         }
       ],
-      tags: ["A2", "A2.1", "computation", "A2.1-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "computation",
+        "A2.1-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3860,23 +3831,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000038",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.1-C: compute vector lengths; interpret length geometrically. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.1-C: Compute the length of $(2,-3,6)$.",
+      promptLatex: "\\|(2,-3,6)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: 7,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+      solutionMarkdown: "$\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{49}=7$.",
+      solutionLatex: "7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3885,7 +3854,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-C"
         }
       ],
-      tags: ["A2", "A2.1", "computation", "A2.1-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "computation",
+        "A2.1-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3896,40 +3872,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000038",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.1-C: compute vector lengths; interpret length geometrically. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A2.1-C: Choose the correct interpretation of point distance.",
+      promptLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000373-3",
+          id: "00000007-0000-4000-8000-000000000373-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "Distance between points is the norm of their displacement vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000373-4",
+          id: "00000007-0000-4000-8000-000000000373-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Distance is found by adding the point coordinates before taking a norm."
         },
         {
-          id: "00000007-0000-4000-8000-000000000373-5",
+          id: "00000007-0000-4000-8000-000000000373-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Distance is a vector pointing from the first point to the second."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000373-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000373-a"]
       },
       hints: [
-        "Use the computation role and the section A2.1 Lengths.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Distance is a scalar, computed as the length of endpoint minus start point.",
+      solutionLatex: "d(P,Q)=\\|\\mathbf{q}-\\mathbf{p}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3938,7 +3913,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-C"
         }
       ],
-      tags: ["A2", "A2.1", "computation", "A2.1-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "computation",
+        "A2.1-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3947,23 +3929,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000038",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.1-C: compute vector lengths; interpret length geometrically. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.1-C: Compute $\\|(3,4,12)\\|$.",
+      promptLatex: "\\|(3,4,12)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 13,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+      solutionMarkdown: "$\\sqrt{9+16+144}=13$.",
+      solutionLatex: "13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3972,7 +3952,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-C"
         }
       ],
-      tags: ["A2", "A2.1", "computation", "A2.1-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "computation",
+        "A2.1-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3984,20 +3971,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.1-C: compute vector lengths; interpret length geometrically. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.1-C: Enter the displacement vector from $P=(1,2,-1)$ to $Q=(4,-2,1)$.",
+      promptLatex: "(4,-2,1)-(1,2,-1)",
       validation: {
         kind: "vector",
-        expected: [1, 5, 3],
+        expected: [3, -4, 2],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.1 Lengths.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.1 Lengths: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.1-C as a computation study unit: compute vector lengths; interpret length geometrically. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "$Q-P=(3,-4,2)$.",
+      solutionLatex: "(3,-4,2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4006,7 +3992,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.1-C"
         }
       ],
-      tags: ["A2", "A2.1", "computation", "A2.1-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.1",
+        "computation",
+        "A2.1-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4018,20 +4011,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.2-T: dot product definition, arithmetic properties, and angle interpretation. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.2-T: For $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$, type $\\cos\\theta$.",
+      promptLatex:
+        "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{4}{3\\sqrt{5}}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{u}\\cdot\\mathbf{v}=4$, $\\|\\mathbf{u}\\|=3$, and $\\|\\mathbf{v}\\|=\\sqrt5$, so $\\cos\\theta=\\frac{4}{3\\sqrt5}$.",
+      solutionLatex: "\\frac{4}{3\\sqrt{5}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4040,7 +4034,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-T"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4049,23 +4050,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000039",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-T: dot product definition, arithmetic properties, and angle interpretation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-T: Calculate $(3,-1,4)\\cdot(2,5,-2)$.",
+      promptLatex: "(3,-1,4)\\cdot(2,5,-2)",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: -7,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+      solutionMarkdown: "$3\\cdot2+(-1)\\cdot5+4\\cdot(-2)=6-5-8=-7$.",
+      solutionLatex: "-7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4074,7 +4073,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-T"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4085,40 +4091,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000039",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.2-T: dot product definition, arithmetic properties, and angle interpretation. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.2-T: Choose the correct dot-product angle interpretation.",
+      promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000383-3",
+          id: "00000007-0000-4000-8000-000000000383-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "For non-zero vectors, a zero dot product means the angle is $90^\\circ$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000383-4",
+          id: "00000007-0000-4000-8000-000000000383-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A zero dot product means one vector must be the zero vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000383-5",
+          id: "00000007-0000-4000-8000-000000000383-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A positive dot product always means the vectors are parallel."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000383-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000383-a"]
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "For non-zero vectors, $\\mathbf{u}\\cdot\\mathbf{v}=0$ is the orthogonality test.",
+      solutionLatex: "\\mathbf{u}\\perp\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4127,7 +4130,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-T"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4136,23 +4146,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000039",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-T: dot product definition, arithmetic properties, and angle interpretation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-T: Fill the key objects in the Cauchy-Schwarz inequality.",
+      promptLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000003921",
+            promptMarkdown: "Left side of Cauchy-Schwarz.",
+            acceptedLatex: ["|\\mathbf{u}\\cdot\\mathbf{v}|"],
+            hintMarkdown: "The left side is the absolute value of the dot product."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000003922",
+            promptMarkdown: "Right side of Cauchy-Schwarz.",
+            acceptedLatex: ["\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|"],
+            hintMarkdown: "The right side is the product of the two lengths."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "Cauchy-Schwarz bounds the absolute dot product by the product of vector lengths.",
+      solutionLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4161,7 +4184,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-T"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4170,23 +4200,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000039",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-T: dot product definition, arithmetic properties, and angle interpretation. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-T: Compute $(1,1,0)\\cdot(1,-1,2)$.",
+      promptLatex: "(1,1,0)\\cdot(1,-1,2)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-T as a definition study unit: dot product definition, arithmetic properties, and angle interpretation. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "$1-1+0=0$, so the vectors are perpendicular.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4195,7 +4223,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-T"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4207,20 +4242,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.2-D: dot product of two vectors in R^n; angle between non-zero vectors. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.2-D: For $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$, type $\\cos\\theta$.",
+      promptLatex:
+        "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{4}{3\\sqrt{5}}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{u}\\cdot\\mathbf{v}=4$, $\\|\\mathbf{u}\\|=3$, and $\\|\\mathbf{v}\\|=\\sqrt5$, so $\\cos\\theta=\\frac{4}{3\\sqrt5}$.",
+      solutionLatex: "\\frac{4}{3\\sqrt{5}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4229,7 +4265,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-D"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4238,23 +4281,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000040",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-D: dot product of two vectors in R^n; angle between non-zero vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-D: Calculate $(3,-1,4)\\cdot(2,5,-2)$.",
+      promptLatex: "(3,-1,4)\\cdot(2,5,-2)",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: -7,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+      solutionMarkdown: "$3\\cdot2+(-1)\\cdot5+4\\cdot(-2)=6-5-8=-7$.",
+      solutionLatex: "-7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4263,7 +4304,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-D"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4274,40 +4322,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000040",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.2-D: dot product of two vectors in R^n; angle between non-zero vectors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.2-D: Choose the correct dot-product angle interpretation.",
+      promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000393-3",
+          id: "00000007-0000-4000-8000-000000000393-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "For non-zero vectors, a zero dot product means the angle is $90^\\circ$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000393-4",
+          id: "00000007-0000-4000-8000-000000000393-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A zero dot product means one vector must be the zero vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000393-5",
+          id: "00000007-0000-4000-8000-000000000393-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A positive dot product always means the vectors are parallel."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000393-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000393-a"]
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "For non-zero vectors, $\\mathbf{u}\\cdot\\mathbf{v}=0$ is the orthogonality test.",
+      solutionLatex: "\\mathbf{u}\\perp\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4316,7 +4361,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-D"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4325,23 +4377,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000040",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-D: dot product of two vectors in R^n; angle between non-zero vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-D: Fill the key objects in the Cauchy-Schwarz inequality.",
+      promptLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004021",
+            promptMarkdown: "Left side of Cauchy-Schwarz.",
+            acceptedLatex: ["|\\mathbf{u}\\cdot\\mathbf{v}|"],
+            hintMarkdown: "The left side is the absolute value of the dot product."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004022",
+            promptMarkdown: "Right side of Cauchy-Schwarz.",
+            acceptedLatex: ["\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|"],
+            hintMarkdown: "The right side is the product of the two lengths."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "Cauchy-Schwarz bounds the absolute dot product by the product of vector lengths.",
+      solutionLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4350,7 +4415,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-D"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4359,23 +4431,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000040",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-D: dot product of two vectors in R^n; angle between non-zero vectors. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-D: Compute $(1,1,0)\\cdot(1,-1,2)$.",
+      promptLatex: "(1,1,0)\\cdot(1,-1,2)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-D as a definition study unit: dot product of two vectors in R^n; angle between non-zero vectors. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "$1-1+0=0$, so the vectors are perpendicular.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4384,7 +4454,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-D"
         }
       ],
-      tags: ["A2", "A2.2", "definition", "A2.2-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "definition",
+        "A2.2-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4396,20 +4473,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.2-H: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. State the line or plane equation before substituting coordinates.",
-      promptLatex: "P\\Rightarrow Q",
+        "A2.2-H: For $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$, type $\\cos\\theta$.",
+      promptLatex:
+        "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{4}{3\\sqrt{5}}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{u}\\cdot\\mathbf{v}=4$, $\\|\\mathbf{u}\\|=3$, and $\\|\\mathbf{v}\\|=\\sqrt5$, so $\\cos\\theta=\\frac{4}{3\\sqrt5}$.",
+      solutionLatex: "\\frac{4}{3\\sqrt{5}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4418,7 +4496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-H"
         }
       ],
-      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style"],
+      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -4427,23 +4505,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000041",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-H: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-H: Calculate $(3,-1,4)\\cdot(2,5,-2)$.",
+      promptLatex: "(3,-1,4)\\cdot(2,5,-2)",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: -7,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+      solutionMarkdown: "$3\\cdot2+(-1)\\cdot5+4\\cdot(-2)=6-5-8=-7$.",
+      solutionLatex: "-7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4452,7 +4528,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-H"
         }
       ],
-      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style"],
+      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -4463,40 +4539,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000041",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.2-H: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.2-H: Choose the correct dot-product angle interpretation.",
+      promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000403-3",
+          id: "00000007-0000-4000-8000-000000000403-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "For non-zero vectors, a zero dot product means the angle is $90^\\circ$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000403-4",
+          id: "00000007-0000-4000-8000-000000000403-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A zero dot product means one vector must be the zero vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000403-5",
+          id: "00000007-0000-4000-8000-000000000403-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A positive dot product always means the vectors are parallel."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000403-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000403-a"]
       },
       hints: [
-        "Use the theorem role and the section A2.2 The dot product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "For non-zero vectors, $\\mathbf{u}\\cdot\\mathbf{v}=0$ is the orthogonality test.",
+      solutionLatex: "\\mathbf{u}\\perp\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4505,7 +4578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-H"
         }
       ],
-      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style"],
+      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -4516,33 +4589,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000041",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. A2.2-H: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.2-H: Fill the key objects in the Cauchy-Schwarz inequality.",
+      promptLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000003031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000004121",
+            promptMarkdown: "Left side of Cauchy-Schwarz.",
+            acceptedLatex: ["|\\mathbf{u}\\cdot\\mathbf{v}|"],
+            hintMarkdown: "The left side is the absolute value of the dot product."
           },
           {
-            id: "00000012-0000-4000-8000-000000003032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000004122",
+            promptMarkdown: "Right side of Cauchy-Schwarz.",
+            acceptedLatex: ["\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|"],
+            hintMarkdown: "The right side is the product of the two lengths."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Cauchy-Schwarz bounds the absolute dot product by the product of vector lengths.",
+      solutionLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4551,7 +4625,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-H"
         }
       ],
-      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style"],
+      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -4560,35 +4634,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000041",
-      kind: "step-derivation",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. A2.2-H: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.2-H: Compute $(1,1,0)\\cdot(1,-1,2)$.",
+      promptLatex: "(1,1,0)\\cdot(1,-1,2)",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000003041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000003042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "numeric",
+        expected: 0,
+        tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-H as a theorem study unit: dot product arithmetic laws; cosine rule for triangles; cosine-angle relation; Cauchy-Schwarz inequality; Minkowski/triangle inequality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "$1-1+0=0$, so the vectors are perpendicular.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4597,7 +4657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-H"
         }
       ],
-      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style"],
+      tags: ["A2", "A2.2", "theorem", "A2.2-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -4609,20 +4669,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.2-C: calculate dot products; use dot product to find angles; verify dot product identities. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+        "A2.2-C: For $\\mathbf{u}=(1,2,2)$ and $\\mathbf{v}=(2,0,1)$, type $\\cos\\theta$.",
+      promptLatex:
+        "\\cos\\theta=\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{4}{3\\sqrt{5}}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "$\\mathbf{u}\\cdot\\mathbf{v}=4$, $\\|\\mathbf{u}\\|=3$, and $\\|\\mathbf{v}\\|=\\sqrt5$, so $\\cos\\theta=\\frac{4}{3\\sqrt5}$.",
+      solutionLatex: "\\frac{4}{3\\sqrt{5}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4631,7 +4692,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-C"
         }
       ],
-      tags: ["A2", "A2.2", "computation", "A2.2-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "computation",
+        "A2.2-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4640,23 +4708,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000042",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-C: calculate dot products; use dot product to find angles; verify dot product identities. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-C: Calculate $(3,-1,4)\\cdot(2,5,-2)$.",
+      promptLatex: "(3,-1,4)\\cdot(2,5,-2)",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: -7,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+      solutionMarkdown: "$3\\cdot2+(-1)\\cdot5+4\\cdot(-2)=6-5-8=-7$.",
+      solutionLatex: "-7",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4665,7 +4731,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-C"
         }
       ],
-      tags: ["A2", "A2.2", "computation", "A2.2-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "computation",
+        "A2.2-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4676,40 +4749,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000042",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.2-C: calculate dot products; use dot product to find angles; verify dot product identities. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A2.2-C: Choose the correct dot-product angle interpretation.",
+      promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000413-3",
+          id: "00000007-0000-4000-8000-000000000413-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "For non-zero vectors, a zero dot product means the angle is $90^\\circ$."
         },
         {
-          id: "00000007-0000-4000-8000-000000000413-4",
+          id: "00000007-0000-4000-8000-000000000413-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A zero dot product means one vector must be the zero vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000413-5",
+          id: "00000007-0000-4000-8000-000000000413-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A positive dot product always means the vectors are parallel."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000413-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000413-a"]
       },
       hints: [
-        "Use the computation role and the section A2.2 The dot product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "For non-zero vectors, $\\mathbf{u}\\cdot\\mathbf{v}=0$ is the orthogonality test.",
+      solutionLatex: "\\mathbf{u}\\perp\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4718,7 +4788,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-C"
         }
       ],
-      tags: ["A2", "A2.2", "computation", "A2.2-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "computation",
+        "A2.2-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4727,23 +4804,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000042",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-C: calculate dot products; use dot product to find angles; verify dot product identities. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-C: Fill the key objects in the Cauchy-Schwarz inequality.",
+      promptLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004221",
+            promptMarkdown: "Left side of Cauchy-Schwarz.",
+            acceptedLatex: ["|\\mathbf{u}\\cdot\\mathbf{v}|"],
+            hintMarkdown: "The left side is the absolute value of the dot product."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004222",
+            promptMarkdown: "Right side of Cauchy-Schwarz.",
+            acceptedLatex: ["\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|"],
+            hintMarkdown: "The right side is the product of the two lengths."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "Cauchy-Schwarz bounds the absolute dot product by the product of vector lengths.",
+      solutionLatex:
+        "|\\mathbf{u}\\cdot\\mathbf{v}|\\leq\\|\\mathbf{u}\\|\\|\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4752,7 +4842,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-C"
         }
       ],
-      tags: ["A2", "A2.2", "computation", "A2.2-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "computation",
+        "A2.2-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4761,23 +4858,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000042",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.2-C: calculate dot products; use dot product to find angles; verify dot product identities. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.2-C: Compute $(1,1,0)\\cdot(1,-1,2)$.",
+      promptLatex: "(1,1,0)\\cdot(1,-1,2)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.2 The dot product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.2 The dot product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.2-C as a computation study unit: calculate dot products; use dot product to find angles; verify dot product identities. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "$1-1+0=0$, so the vectors are perpendicular.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4786,7 +4881,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.2-C"
         }
       ],
-      tags: ["A2", "A2.2", "computation", "A2.2-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.2",
+        "computation",
+        "A2.2-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4798,20 +4900,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.3-T: orthogonal vectors, projections, resolving components, and distances to lines. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.3-T: Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$.",
+      solutionLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4820,7 +4925,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4832,20 +4944,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: orthogonal vectors, projections, resolving components, and distances to lines. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+      promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [0.6, 1.2, 0],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$.",
+      solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4854,7 +4966,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4865,40 +4984,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000043",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.3-T: orthogonal vectors, projections, resolving components, and distances to lines. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.3-T: Choose the correct point-line distance principle.",
+      promptLatex:
+        "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000423-3",
+          id: "00000007-0000-4000-8000-000000000423-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "A point-line distance is the length of the component perpendicular to the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000423-4",
+          id: "00000007-0000-4000-8000-000000000423-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A point-line distance is the length of the projection onto the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000423-5",
+          id: "00000007-0000-4000-8000-000000000423-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A point-line distance is found by dotting the point coordinates with the line point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000423-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000423-a"]
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Remove the parallel component; the remaining perpendicular component gives the distance.",
+      solutionLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4907,7 +5027,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4916,23 +5043,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000043",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: orthogonal vectors, projections, resolving components, and distances to lines. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Find the distance from $(1,2,2)$ to the line through $(1,0,0)$ with direction $(0,1,0)$.",
+      promptLatex: "\\operatorname{dist}((1,2,2),\\mathbf{x}=(1,0,0)+t(0,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The offset is $(0,2,2)$, its projection on the line direction is $(0,2,0)$, and the perpendicular part has length 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4941,7 +5068,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4950,23 +5084,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000043",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.3-T: orthogonal vectors, projections, resolving components, and distances to lines. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.3-T: Fill the derivation of the projection coefficient.",
+      promptLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004331",
+            promptMarkdown: "Orthogonality equation for the projection residual.",
+            acceptedLatex: ["(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0"],
+            hintMarkdown: "The residual must be orthogonal to the direction."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004332",
+            promptMarkdown: "Projection coefficient.",
+            acceptedLatex: [
+              "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}"
+            ],
+            hintMarkdown: "Solve the dot-product equation for the scalar coefficient."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonal vectors, projections, resolving components, and distances to lines. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The projection coefficient is forced by the perpendicular-residual condition.",
+      solutionLatex:
+        "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4975,7 +5123,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4987,20 +5142,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.3-T: applications of the dot product to orthogonality and projection. State the line or plane equation before substituting coordinates.",
-      promptLatex: "model\\to result",
+        "A2.3-T: Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$.",
+      solutionLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5009,7 +5167,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5021,20 +5186,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: applications of the dot product to orthogonality and projection. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+      promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [0.6, 1.2, 0],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$.",
+      solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5043,7 +5208,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5054,40 +5226,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000044",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.3-T: applications of the dot product to orthogonality and projection. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "A2.3-T: Choose the correct point-line distance principle.",
+      promptLatex:
+        "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000433-3",
+          id: "00000007-0000-4000-8000-000000000433-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "A point-line distance is the length of the component perpendicular to the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000433-4",
+          id: "00000007-0000-4000-8000-000000000433-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A point-line distance is the length of the projection onto the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000433-5",
+          id: "00000007-0000-4000-8000-000000000433-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A point-line distance is found by dotting the point coordinates with the line point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000433-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000433-a"]
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Remove the parallel component; the remaining perpendicular component gives the distance.",
+      solutionLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5096,7 +5269,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5105,23 +5285,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000044",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: applications of the dot product to orthogonality and projection. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Find the distance from $(1,2,2)$ to the line through $(1,0,0)$ with direction $(0,1,0)$.",
+      promptLatex: "\\operatorname{dist}((1,2,2),\\mathbf{x}=(1,0,0)+t(0,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The offset is $(0,2,2)$, its projection on the line direction is $(0,2,0)$, and the perpendicular part has length 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5130,7 +5310,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5139,23 +5326,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000044",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.3-T: applications of the dot product to orthogonality and projection. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.3-T: Fill the derivation of the projection coefficient.",
+      promptLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004431",
+            promptMarkdown: "Orthogonality equation for the projection residual.",
+            acceptedLatex: ["(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0"],
+            hintMarkdown: "The residual must be orthogonal to the direction."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004432",
+            promptMarkdown: "Projection coefficient.",
+            acceptedLatex: [
+              "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}"
+            ],
+            hintMarkdown: "Solve the dot-product equation for the scalar coefficient."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: applications of the dot product to orthogonality and projection. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The projection coefficient is forced by the perpendicular-residual condition.",
+      solutionLatex:
+        "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5164,7 +5365,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5176,20 +5384,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.3-T: orthogonality of vectors and basis-vector orthogonality. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.3-T: Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$.",
+      solutionLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5198,7 +5409,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5210,20 +5428,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: orthogonality of vectors and basis-vector orthogonality. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+      promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [0.6, 1.2, 0],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$.",
+      solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5232,7 +5450,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5243,40 +5468,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000045",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.3-T: orthogonality of vectors and basis-vector orthogonality. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.3-T: Choose the correct point-line distance principle.",
+      promptLatex:
+        "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000443-3",
+          id: "00000007-0000-4000-8000-000000000443-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "A point-line distance is the length of the component perpendicular to the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000443-4",
+          id: "00000007-0000-4000-8000-000000000443-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A point-line distance is the length of the projection onto the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000443-5",
+          id: "00000007-0000-4000-8000-000000000443-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A point-line distance is found by dotting the point coordinates with the line point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000443-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000443-a"]
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Remove the parallel component; the remaining perpendicular component gives the distance.",
+      solutionLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5285,7 +5511,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5294,23 +5527,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000045",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: orthogonality of vectors and basis-vector orthogonality. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Find the distance from $(1,2,2)$ to the line through $(1,0,0)$ with direction $(0,1,0)$.",
+      promptLatex: "\\operatorname{dist}((1,2,2),\\mathbf{x}=(1,0,0)+t(0,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The offset is $(0,2,2)$, its projection on the line direction is $(0,2,0)$, and the perpendicular part has length 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5319,7 +5552,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5328,23 +5568,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000045",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.3-T: orthogonality of vectors and basis-vector orthogonality. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.3-T: Fill the derivation of the projection coefficient.",
+      promptLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004531",
+            promptMarkdown: "Orthogonality equation for the projection residual.",
+            acceptedLatex: ["(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0"],
+            hintMarkdown: "The residual must be orthogonal to the direction."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004532",
+            promptMarkdown: "Projection coefficient.",
+            acceptedLatex: [
+              "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}"
+            ],
+            hintMarkdown: "Solve the dot-product equation for the scalar coefficient."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a definition study unit: orthogonality of vectors and basis-vector orthogonality. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The projection coefficient is forced by the perpendicular-residual condition.",
+      solutionLatex:
+        "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5353,7 +5607,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5365,20 +5626,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.3-T: distance between a point and a line in R^3 via perpendicular components. State the line or plane equation before substituting coordinates.",
-      promptLatex: "model\\to result",
+        "A2.3-T: Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$.",
+      solutionLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5387,7 +5651,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5399,20 +5670,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: distance between a point and a line in R^3 via perpendicular components. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+      promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [0.6, 1.2, 0],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$.",
+      solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5421,7 +5692,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5432,40 +5710,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000046",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.3-T: distance between a point and a line in R^3 via perpendicular components. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "A2.3-T: Choose the correct point-line distance principle.",
+      promptLatex:
+        "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000453-3",
+          id: "00000007-0000-4000-8000-000000000453-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "A point-line distance is the length of the component perpendicular to the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000453-4",
+          id: "00000007-0000-4000-8000-000000000453-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A point-line distance is the length of the projection onto the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000453-5",
+          id: "00000007-0000-4000-8000-000000000453-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A point-line distance is found by dotting the point coordinates with the line point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000453-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000453-a"]
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Remove the parallel component; the remaining perpendicular component gives the distance.",
+      solutionLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5474,7 +5753,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5483,23 +5769,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000046",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-T: distance between a point and a line in R^3 via perpendicular components. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-T: Find the distance from $(1,2,2)$ to the line through $(1,0,0)$ with direction $(0,1,0)$.",
+      promptLatex: "\\operatorname{dist}((1,2,2),\\mathbf{x}=(1,0,0)+t(0,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The offset is $(0,2,2)$, its projection on the line direction is $(0,2,0)$, and the perpendicular part has length 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5508,7 +5794,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5517,23 +5810,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000046",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.3-T: distance between a point and a line in R^3 via perpendicular components. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.3-T: Fill the derivation of the projection coefficient.",
+      promptLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004631",
+            promptMarkdown: "Orthogonality equation for the projection residual.",
+            acceptedLatex: ["(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0"],
+            hintMarkdown: "The residual must be orthogonal to the direction."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004632",
+            promptMarkdown: "Projection coefficient.",
+            acceptedLatex: [
+              "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}"
+            ],
+            hintMarkdown: "Solve the dot-product equation for the scalar coefficient."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-T as a application study unit: distance between a point and a line in R^3 via perpendicular components. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The projection coefficient is forced by the perpendicular-residual condition.",
+      solutionLatex:
+        "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5542,7 +5849,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-T"
         }
       ],
-      tags: ["A2", "A2.3", "application", "A2.3-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "application",
+        "A2.3-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5554,20 +5868,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.3-D: orthogonality; scalar projection; vector projection; point-line distance in R^3. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.3-D: Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$.",
+      solutionLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5576,7 +5893,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-D"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5588,20 +5912,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-D: orthogonality; scalar projection; vector projection; point-line distance in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-D: Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+      promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [0.6, 1.2, 0],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$.",
+      solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5610,7 +5934,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-D"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5621,40 +5952,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000047",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.3-D: orthogonality; scalar projection; vector projection; point-line distance in R^3. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.3-D: Choose the correct point-line distance principle.",
+      promptLatex:
+        "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000463-3",
+          id: "00000007-0000-4000-8000-000000000463-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "A point-line distance is the length of the component perpendicular to the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000463-4",
+          id: "00000007-0000-4000-8000-000000000463-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A point-line distance is the length of the projection onto the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000463-5",
+          id: "00000007-0000-4000-8000-000000000463-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A point-line distance is found by dotting the point coordinates with the line point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000463-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000463-a"]
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Remove the parallel component; the remaining perpendicular component gives the distance.",
+      solutionLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5663,7 +5995,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-D"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5672,23 +6011,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000047",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-D: orthogonality; scalar projection; vector projection; point-line distance in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-D: Find the distance from $(1,2,2)$ to the line through $(1,0,0)$ with direction $(0,1,0)$.",
+      promptLatex: "\\operatorname{dist}((1,2,2),\\mathbf{x}=(1,0,0)+t(0,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The offset is $(0,2,2)$, its projection on the line direction is $(0,2,0)$, and the perpendicular part has length 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5697,7 +6036,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-D"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5706,23 +6052,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000047",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.3-D: orthogonality; scalar projection; vector projection; point-line distance in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.3-D: Fill the derivation of the projection coefficient.",
+      promptLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004731",
+            promptMarkdown: "Orthogonality equation for the projection residual.",
+            acceptedLatex: ["(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0"],
+            hintMarkdown: "The residual must be orthogonal to the direction."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004732",
+            promptMarkdown: "Projection coefficient.",
+            acceptedLatex: [
+              "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}"
+            ],
+            hintMarkdown: "Solve the dot-product equation for the scalar coefficient."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-D as a definition study unit: orthogonality; scalar projection; vector projection; point-line distance in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The projection coefficient is forced by the perpendicular-residual condition.",
+      solutionLatex:
+        "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5731,7 +6091,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-D"
         }
       ],
-      tags: ["A2", "A2.3", "definition", "A2.3-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "definition",
+        "A2.3-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5743,20 +6110,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A2.3-H: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. State the line or plane equation before substituting coordinates.",
-      promptLatex: "P\\Rightarrow Q",
+        "A2.3-H: Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$.",
+      solutionLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5765,7 +6135,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-H"
         }
       ],
-      tags: ["A2", "A2.3", "theorem", "A2.3-H", "exam-style"],
+      tags: ["A2", "A2.3", "theorem", "A2.3-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -5777,20 +6147,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A2.3-H: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-H: Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+      promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 3],
+        expected: [0.6, 1.2, 0],
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,3)",
+        "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$.",
+      solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5799,7 +6169,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-H"
         }
       ],
-      tags: ["A2", "A2.3", "theorem", "A2.3-H", "exam-style"],
+      tags: ["A2", "A2.3", "theorem", "A2.3-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -5810,40 +6180,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000048",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A2.3-H: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.3-H: Choose the correct point-line distance principle.",
+      promptLatex:
+        "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000473-3",
+          id: "00000007-0000-4000-8000-000000000473-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "A point-line distance is the length of the component perpendicular to the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000473-4",
+          id: "00000007-0000-4000-8000-000000000473-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A point-line distance is the length of the projection onto the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000473-5",
+          id: "00000007-0000-4000-8000-000000000473-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A point-line distance is found by dotting the point coordinates with the line point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000473-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000473-a"]
       },
       hints: [
-        "Use the theorem role and the section A2.3 Orthogonality and projection.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-H as a theorem study unit: projection uniqueness as the vector parallel to b whose residual is orthogonal to b. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Remove the parallel component; the remaining perpendicular component gives the distance.",
+      solutionLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5852,7 +6223,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-H"
         }
       ],
-      tags: ["A2", "A2.3", "theorem", "A2.3-H", "exam-style"],
+      tags: ["A2", "A2.3", "theorem", "A2.3-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -5864,20 +6235,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.3-C: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+        "A2.3-C: Type the vector projection formula for projecting $\\mathbf{a}$ onto non-zero $\\mathbf{b}$.",
+      promptLatex: "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Choose the coefficient so the residual is perpendicular to $\\mathbf{b}$.",
+      solutionLatex:
+        "\\operatorname{proj}_{\\mathbf{b}}\\mathbf{a}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}\\mathbf{b}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5886,7 +6260,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-C"
         }
       ],
-      tags: ["A2", "A2.3", "computation", "A2.3-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "computation",
+        "A2.3-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5898,20 +6279,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-C: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-C: Enter $\\operatorname{proj}_{(1,2,0)}(3,0,1)$ as decimal components.",
+      promptLatex: "\\operatorname{proj}_{(1,2,0)}(3,0,1)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [0.6, 1.2, 0],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The coefficient is $\\frac{(3,0,1)\\cdot(1,2,0)}{(1,2,0)\\cdot(1,2,0)}=\\frac35$, so the projection is $(0.6,1.2,0)$.",
+      solutionLatex: "\\left(\\frac35,\\frac65,0\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5920,7 +6301,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-C"
         }
       ],
-      tags: ["A2", "A2.3", "computation", "A2.3-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "computation",
+        "A2.3-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5931,40 +6319,41 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000049",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.3-C: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A2.3-C: Choose the correct point-line distance principle.",
+      promptLatex:
+        "\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000483-3",
+          id: "00000007-0000-4000-8000-000000000483-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "A point-line distance is the length of the component perpendicular to the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000483-4",
+          id: "00000007-0000-4000-8000-000000000483-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A point-line distance is the length of the projection onto the line direction."
         },
         {
-          id: "00000007-0000-4000-8000-000000000483-5",
+          id: "00000007-0000-4000-8000-000000000483-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A point-line distance is found by dotting the point coordinates with the line point."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000483-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000483-a"]
       },
       hints: [
-        "Use the computation role and the section A2.3 Orthogonality and projection.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Remove the parallel component; the remaining perpendicular component gives the distance.",
+      solutionLatex:
+        "d=\\left\\|\\mathbf{a}-\\operatorname{proj}_{\\mathbf{d}}\\mathbf{a}\\right\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5973,7 +6362,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-C"
         }
       ],
-      tags: ["A2", "A2.3", "computation", "A2.3-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "computation",
+        "A2.3-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5982,23 +6378,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000049",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.3-C: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.3-C: Find the distance from $(1,2,2)$ to the line through $(1,0,0)$ with direction $(0,1,0)$.",
+      promptLatex: "\\operatorname{dist}((1,2,2),\\mathbf{x}=(1,0,0)+t(0,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The offset is $(0,2,2)$, its projection on the line direction is $(0,2,0)$, and the perpendicular part has length 2.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6007,7 +6403,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-C"
         }
       ],
-      tags: ["A2", "A2.3", "computation", "A2.3-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "computation",
+        "A2.3-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6016,23 +6419,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000049",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.3-C: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.3-C: Fill the derivation of the projection coefficient.",
+      promptLatex: "(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000004931",
+            promptMarkdown: "Orthogonality equation for the projection residual.",
+            acceptedLatex: ["(\\mathbf{a}-\\lambda\\mathbf{b})\\cdot\\mathbf{b}=0"],
+            hintMarkdown: "The residual must be orthogonal to the direction."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000004932",
+            promptMarkdown: "Projection coefficient.",
+            acceptedLatex: [
+              "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}"
+            ],
+            hintMarkdown: "Solve the dot-product equation for the scalar coefficient."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A2.3 Orthogonality and projection.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.3 Orthogonality and projection: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.3-C as a computation study unit: test orthogonality; compute projections; decompose vectors into parallel/perpendicular parts; find distance from a point to a line. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The projection coefficient is forced by the perpendicular-residual condition.",
+      solutionLatex:
+        "\\lambda=\\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{b}}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6041,7 +6458,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.3-C"
         }
       ],
-      tags: ["A2", "A2.3", "computation", "A2.3-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.3",
+        "computation",
+        "A2.3-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6052,21 +6476,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000050",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A2.4-T: cross product definition, properties, orientation, and geometric meaning. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.4-T: Type the anti-commutativity rule for the cross product.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The order of a cross product controls orientation; reversing the order changes the sign.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6075,7 +6500,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6086,21 +6518,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000050",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-T: cross product definition, properties, orientation, and geometric meaning. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-T: Enter $(1,2,3)\\times(0,1,4)$.",
+      promptLatex: "(1,2,3)\\times(0,1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [5, -4, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$.",
+      solutionLatex: "(5,-4,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6109,7 +6540,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6121,39 +6559,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.4-T: cross product definition, properties, orientation, and geometric meaning. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.4-T: Choose the correct geometric meaning of cross-product magnitude.",
+      promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000493-3",
+          id: "00000007-0000-4000-8000-000000000493-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000493-4",
+          id: "00000007-0000-4000-8000-000000000493-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The dot product magnitude is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000493-5",
+          id: "00000007-0000-4000-8000-000000000493-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000493-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000493-a"]
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The cross-product magnitude is the area scale from the sine of the angle between the vectors.",
+      solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6162,7 +6599,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6171,23 +6615,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000050",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.4-T: cross product definition, properties, orientation, and geometric meaning. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.4-T: Enter the triangle area for side vectors $(1,2,0)$ and $(0,1,2)$ as a decimal.",
+      promptLatex: "\\frac12\\|(1,2,0)\\times(0,1,2)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2.291287847,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The cross product is $(4,-2,1)$, so the triangle area is $\\frac12\\sqrt{21}\\approx2.291287847$.",
+      solutionLatex: "\\frac{\\sqrt{21}}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6196,7 +6640,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6205,23 +6656,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000050",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-T: cross product definition, properties, orientation, and geometric meaning. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-T: Fill the perpendicularity checks for a cross product.",
+      promptLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000005041",
+            promptMarkdown: "Dot check with the first vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0"],
+            hintMarkdown: "The cross product is perpendicular to the first vector."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000005042",
+            promptMarkdown: "Dot check with the second vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0"],
+            hintMarkdown: "The cross product is perpendicular to the second vector."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.4-T as a definition study unit: cross product definition, properties, orientation, and geometric meaning. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "A correct cross product is normal to both input vectors.",
+      solutionLatex:
+        "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6230,7 +6692,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6241,21 +6710,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000051",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. A2.4-T: arithmetic properties of the cross product. State the line or plane equation before substituting coordinates.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.4-T: Type the anti-commutativity rule for the cross product.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The order of a cross product controls orientation; reversing the order changes the sign.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6264,7 +6734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6275,21 +6745,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000051",
       kind: "vector",
       difficulty: 2,
-      promptMarkdown:
-        "Vector answer. A2.4-T: arithmetic properties of the cross product. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-T: Enter $(1,2,3)\\times(0,1,4)$.",
+      promptLatex: "(1,2,3)\\times(0,1,4)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 3],
+        expected: [5, -4, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,3)",
+        "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$.",
+      solutionLatex: "(5,-4,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6298,7 +6767,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6310,39 +6779,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. A2.4-T: arithmetic properties of the cross product. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+        "A2.4-T: Choose the correct geometric meaning of cross-product magnitude.",
+      promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000503-3",
+          id: "00000007-0000-4000-8000-000000000503-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000503-4",
+          id: "00000007-0000-4000-8000-000000000503-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The dot product magnitude is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000503-5",
+          id: "00000007-0000-4000-8000-000000000503-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000503-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000503-a"]
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: arithmetic properties of the cross product. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The cross-product magnitude is the area scale from the sine of the angle between the vectors.",
+      solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6351,7 +6819,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6362,21 +6830,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000052",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A2.4-T: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. State the line or plane equation before substituting coordinates.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.4-T: Type the anti-commutativity rule for the cross product.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The order of a cross product controls orientation; reversing the order changes the sign.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6385,7 +6854,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6396,21 +6865,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000052",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-T: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-T: Enter $(1,2,3)\\times(0,1,4)$.",
+      promptLatex: "(1,2,3)\\times(0,1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [5, -4, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$.",
+      solutionLatex: "(5,-4,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6419,7 +6887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6431,39 +6899,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.4-T: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+        "A2.4-T: Choose the correct geometric meaning of cross-product magnitude.",
+      promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000513-3",
+          id: "00000007-0000-4000-8000-000000000513-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000513-4",
+          id: "00000007-0000-4000-8000-000000000513-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The dot product magnitude is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000513-5",
+          id: "00000007-0000-4000-8000-000000000513-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000513-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000513-a"]
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The cross-product magnitude is the area scale from the sine of the angle between the vectors.",
+      solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6472,7 +6939,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6481,23 +6948,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000052",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.4-T: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.4-T: Enter the triangle area for side vectors $(1,2,0)$ and $(0,1,2)$ as a decimal.",
+      promptLatex: "\\frac12\\|(1,2,0)\\times(0,1,2)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2.291287847,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The cross product is $(4,-2,1)$, so the triangle area is $\\frac12\\sqrt{21}\\approx2.291287847$.",
+      solutionLatex: "\\frac{\\sqrt{21}}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6506,7 +6973,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6515,23 +6982,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000052",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-T: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-T: Fill the perpendicularity checks for a cross product.",
+      promptLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000005241",
+            promptMarkdown: "Dot check with the first vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0"],
+            hintMarkdown: "The cross product is perpendicular to the first vector."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000005242",
+            promptMarkdown: "Dot check with the second vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0"],
+            hintMarkdown: "The cross product is perpendicular to the second vector."
+          }
+        ]
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.4-T as a theorem study unit: geometric interpretation of the cross product as a perpendicular vector with magnitude tied to sine of the angle. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "A correct cross product is normal to both input vectors.",
+      solutionLatex:
+        "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6540,7 +7018,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-T", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6551,21 +7029,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000053",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A2.4-T: areas of parallelograms and triangles from cross products. State the line or plane equation before substituting coordinates.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "A2.4-T: Type the anti-commutativity rule for the cross product.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The order of a cross product controls orientation; reversing the order changes the sign.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6574,7 +7053,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "application", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "application",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6585,21 +7071,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000053",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-T: areas of parallelograms and triangles from cross products. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-T: Enter $(1,2,3)\\times(0,1,4)$.",
+      promptLatex: "(1,2,3)\\times(0,1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [5, -4, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$.",
+      solutionLatex: "(5,-4,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6608,7 +7093,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "application", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "application",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6620,39 +7112,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.4-T: areas of parallelograms and triangles from cross products. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+        "A2.4-T: Choose the correct geometric meaning of cross-product magnitude.",
+      promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000523-3",
+          id: "00000007-0000-4000-8000-000000000523-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000523-4",
+          id: "00000007-0000-4000-8000-000000000523-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The dot product magnitude is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000523-5",
+          id: "00000007-0000-4000-8000-000000000523-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000523-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000523-a"]
       },
       hints: [
-        "Use the application role and the section A2.4 The cross product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The cross-product magnitude is the area scale from the sine of the angle between the vectors.",
+      solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6661,7 +7152,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "application", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "application",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6670,23 +7168,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000053",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.4-T: areas of parallelograms and triangles from cross products. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.4-T: Enter the triangle area for side vectors $(1,2,0)$ and $(0,1,2)$ as a decimal.",
+      promptLatex: "\\frac12\\|(1,2,0)\\times(0,1,2)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2.291287847,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The cross product is $(4,-2,1)$, so the triangle area is $\\frac12\\sqrt{21}\\approx2.291287847$.",
+      solutionLatex: "\\frac{\\sqrt{21}}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6695,7 +7193,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "application", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "application",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6704,23 +7209,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000053",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-T: areas of parallelograms and triangles from cross products. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-T: Fill the perpendicularity checks for a cross product.",
+      promptLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000005341",
+            promptMarkdown: "Dot check with the first vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0"],
+            hintMarkdown: "The cross product is perpendicular to the first vector."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000005342",
+            promptMarkdown: "Dot check with the second vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0"],
+            hintMarkdown: "The cross product is perpendicular to the second vector."
+          }
+        ]
       },
       hints: [
-        "Use the application role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.4-T as a application study unit: areas of parallelograms and triangles from cross products. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "A correct cross product is normal to both input vectors.",
+      solutionLatex:
+        "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6729,7 +7245,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-T"
         }
       ],
-      tags: ["A2", "A2.4", "application", "A2.4-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "application",
+        "A2.4-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6740,21 +7263,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000054",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A2.4-D: cross product in R^3; right-hand orientation; area vector. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.4-D: Type the anti-commutativity rule for the cross product.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The order of a cross product controls orientation; reversing the order changes the sign.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6763,7 +7287,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-D"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6774,21 +7305,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000054",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-D: cross product in R^3; right-hand orientation; area vector. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-D: Enter $(1,2,3)\\times(0,1,4)$.",
+      promptLatex: "(1,2,3)\\times(0,1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [5, -4, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$.",
+      solutionLatex: "(5,-4,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6797,7 +7327,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-D"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6809,39 +7346,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.4-D: cross product in R^3; right-hand orientation; area vector. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.4-D: Choose the correct geometric meaning of cross-product magnitude.",
+      promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000533-3",
+          id: "00000007-0000-4000-8000-000000000533-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000533-4",
+          id: "00000007-0000-4000-8000-000000000533-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The dot product magnitude is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000533-5",
+          id: "00000007-0000-4000-8000-000000000533-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000533-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000533-a"]
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The cross-product magnitude is the area scale from the sine of the angle between the vectors.",
+      solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6850,7 +7386,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-D"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6859,23 +7402,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000054",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.4-D: cross product in R^3; right-hand orientation; area vector. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.4-D: Enter the triangle area for side vectors $(1,2,0)$ and $(0,1,2)$ as a decimal.",
+      promptLatex: "\\frac12\\|(1,2,0)\\times(0,1,2)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2.291287847,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The cross product is $(4,-2,1)$, so the triangle area is $\\frac12\\sqrt{21}\\approx2.291287847$.",
+      solutionLatex: "\\frac{\\sqrt{21}}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6884,7 +7427,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-D"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6893,23 +7443,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000054",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-D: cross product in R^3; right-hand orientation; area vector. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-D: Fill the perpendicularity checks for a cross product.",
+      promptLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000005441",
+            promptMarkdown: "Dot check with the first vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0"],
+            hintMarkdown: "The cross product is perpendicular to the first vector."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000005442",
+            promptMarkdown: "Dot check with the second vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0"],
+            hintMarkdown: "The cross product is perpendicular to the second vector."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.4-D as a definition study unit: cross product in R^3; right-hand orientation; area vector. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "A correct cross product is normal to both input vectors.",
+      solutionLatex:
+        "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6918,7 +7479,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-D"
         }
       ],
-      tags: ["A2", "A2.4", "definition", "A2.4-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "definition",
+        "A2.4-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6929,21 +7497,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000055",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A2.4-H: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. State the line or plane equation before substituting coordinates.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.4-H: Type the anti-commutativity rule for the cross product.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The order of a cross product controls orientation; reversing the order changes the sign.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6952,7 +7521,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-H"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6963,21 +7532,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000055",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-H: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-H: Enter $(1,2,3)\\times(0,1,4)$.",
+      promptLatex: "(1,2,3)\\times(0,1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [5, -4, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$.",
+      solutionLatex: "(5,-4,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6986,7 +7554,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-H"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -6998,39 +7566,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.4-H: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+        "A2.4-H: Choose the correct geometric meaning of cross-product magnitude.",
+      promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000543-3",
+          id: "00000007-0000-4000-8000-000000000543-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000543-4",
+          id: "00000007-0000-4000-8000-000000000543-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The dot product magnitude is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000543-5",
+          id: "00000007-0000-4000-8000-000000000543-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000543-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000543-a"]
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The cross-product magnitude is the area scale from the sine of the angle between the vectors.",
+      solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7039,7 +7606,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-H"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -7048,35 +7615,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000055",
-      kind: "step-derivation",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. A2.4-H: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "A2.4-H: Enter the triangle area for side vectors $(1,2,0)$ and $(0,1,2)$ as a decimal.",
+      promptLatex: "\\frac12\\|(1,2,0)\\times(0,1,2)\\|",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000003031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000003032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "numeric",
+        expected: 2.291287847,
+        tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "The cross product is $(4,-2,1)$, so the triangle area is $\\frac12\\sqrt{21}\\approx2.291287847$.",
+      solutionLatex: "\\frac{\\sqrt{21}}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7085,7 +7640,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-H"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -7096,33 +7651,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000055",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. A2.4-H: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "A2.4-H: Fill the perpendicularity checks for a cross product.",
+      promptLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000003041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000005541",
+            promptMarkdown: "Dot check with the first vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0"],
+            hintMarkdown: "The cross product is perpendicular to the first vector."
           },
           {
-            id: "00000012-0000-4000-8000-000000003042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000005542",
+            promptMarkdown: "Dot check with the second vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0"],
+            hintMarkdown: "The cross product is perpendicular to the second vector."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.4-H as a theorem study unit: cross product arithmetic properties; standard-basis cross products; perpendicularity; magnitude relation; area formulae. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "A correct cross product is normal to both input vectors.",
+      solutionLatex:
+        "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7131,7 +7685,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-H"
         }
       ],
-      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style"],
+      tags: ["A2", "A2.4", "theorem", "A2.4-H", "exam-style", "authored-a2-practice"],
       isExtension: false
     },
     {
@@ -7142,21 +7696,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000056",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. A2.4-C: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+      promptMarkdown: "A2.4-C: Type the anti-commutativity rule for the cross product.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The order of a cross product controls orientation; reversing the order changes the sign.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}=-(\\mathbf{v}\\times\\mathbf{u})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7165,7 +7720,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-C"
         }
       ],
-      tags: ["A2", "A2.4", "computation", "A2.4-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "computation",
+        "A2.4-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7176,21 +7738,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000056",
       kind: "vector",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-C: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-C: Enter $(1,2,3)\\times(0,1,4)$.",
+      promptLatex: "(1,2,3)\\times(0,1,4)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [5, -4, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The component calculation gives $(2\\cdot4-3\\cdot1,3\\cdot0-1\\cdot4,1\\cdot1-2\\cdot0)=(5,-4,1)$.",
+      solutionLatex: "(5,-4,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7199,7 +7760,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-C"
         }
       ],
-      tags: ["A2", "A2.4", "computation", "A2.4-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "computation",
+        "A2.4-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7211,39 +7779,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.4-C: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A2.4-C: Choose the correct geometric meaning of cross-product magnitude.",
+      promptLatex: "\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000553-3",
+          id: "00000007-0000-4000-8000-000000000553-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The magnitude of $\\mathbf{u}\\times\\mathbf{v}$ is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000553-4",
+          id: "00000007-0000-4000-8000-000000000553-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The dot product magnitude is the parallelogram area."
         },
         {
-          id: "00000007-0000-4000-8000-000000000553-5",
+          id: "00000007-0000-4000-8000-000000000553-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "The cross product is defined in exactly the same way in every $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000553-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000553-a"]
       },
       hints: [
-        "Use the computation role and the section A2.4 The cross product.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The cross-product magnitude is the area scale from the sine of the angle between the vectors.",
+      solutionLatex: "\\text{area}=\\|\\mathbf{u}\\times\\mathbf{v}\\|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7252,7 +7819,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-C"
         }
       ],
-      tags: ["A2", "A2.4", "computation", "A2.4-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "computation",
+        "A2.4-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7261,23 +7835,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000056",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.4-C: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.4-C: Enter the triangle area for side vectors $(1,2,0)$ and $(0,1,2)$ as a decimal.",
+      promptLatex: "\\frac12\\|(1,2,0)\\times(0,1,2)\\|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 2.291287847,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The cross product is $(4,-2,1)$, so the triangle area is $\\frac12\\sqrt{21}\\approx2.291287847$.",
+      solutionLatex: "\\frac{\\sqrt{21}}{2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7286,7 +7860,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-C"
         }
       ],
-      tags: ["A2", "A2.4", "computation", "A2.4-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "computation",
+        "A2.4-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7295,23 +7876,34 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000056",
-      kind: "vector",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.4-C: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.4-C: Fill the perpendicularity checks for a cross product.",
+      promptLatex: "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000005641",
+            promptMarkdown: "Dot check with the first vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=0"],
+            hintMarkdown: "The cross product is perpendicular to the first vector."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000005642",
+            promptMarkdown: "Dot check with the second vector.",
+            acceptedLatex: ["(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0"],
+            hintMarkdown: "The cross product is perpendicular to the second vector."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section A2.4 The cross product.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.4 The cross product: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.4-C as a computation study unit: compute cross products; find vectors perpendicular to two vectors; calculate parallelogram and triangle areas. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+      solutionMarkdown: "A correct cross product is normal to both input vectors.",
+      solutionLatex:
+        "(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{u}=(\\mathbf{u}\\times\\mathbf{v})\\cdot\\mathbf{v}=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7320,7 +7912,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.4-C"
         }
       ],
-      tags: ["A2", "A2.4", "computation", "A2.4-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.4",
+        "computation",
+        "A2.4-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7332,20 +7931,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.5-T: scalar triple product and signed/absolute volume. State the line or plane equation before substituting coordinates.",
-      promptLatex: "model\\to result",
+        "A2.5-T: Type the scalar triple product of $\\mathbf{a}$, $\\mathbf{b}$, and $\\mathbf{c}$.",
+      promptLatex: "[\\mathbf{a},\\mathbf{b},\\mathbf{c}]",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Dot one vector with the cross product of the other two to get signed volume.",
+      solutionLatex: "\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7354,7 +7953,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-T"
         }
       ],
-      tags: ["A2", "A2.5", "application", "A2.5-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "application",
+        "A2.5-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7363,23 +7969,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000057",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-T: scalar triple product and signed/absolute volume. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-T: Compute the signed scalar triple product for $(1,0,2)$, $(0,1,1)$, and $(2,1,0)$.",
+      promptLatex: "(1,0,2)\\cdot((0,1,1)\\times(2,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: -5,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "$(0,1,1)\\times(2,1,0)=(-1,2,-2)$, and dotting with $(1,0,2)$ gives $-5$.",
+      solutionLatex: "-5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7388,7 +7994,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-T"
         }
       ],
-      tags: ["A2", "A2.5", "application", "A2.5-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "application",
+        "A2.5-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7399,40 +8012,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000057",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.5-T: scalar triple product and signed/absolute volume. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "A2.5-T: Choose the correct volume interpretation.",
+      promptLatex: "|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000563-3",
+          id: "00000007-0000-4000-8000-000000000563-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The absolute value of the scalar triple product is parallelepiped volume."
         },
         {
-          id: "00000007-0000-4000-8000-000000000563-4",
+          id: "00000007-0000-4000-8000-000000000563-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The scalar triple product is a vector perpendicular to a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000563-5",
+          id: "00000007-0000-4000-8000-000000000563-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A negative scalar triple product means the volume is negative."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000563-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000563-a"]
       },
       hints: [
-        "Use the application role and the section A2.5 Scalar triple product and volume.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The sign records orientation; ordinary volume uses absolute value.",
+      solutionLatex: "V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7441,7 +8052,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-T"
         }
       ],
-      tags: ["A2", "A2.5", "application", "A2.5-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "application",
+        "A2.5-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7450,23 +8068,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000057",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-T: scalar triple product and signed/absolute volume. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-T: If the scalar triple product is $-5$, enter the parallelepiped volume.",
+      promptLatex: "|-5|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+      solutionMarkdown: "Volume is the absolute value, so $|-5|=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7475,7 +8092,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-T"
         }
       ],
-      tags: ["A2", "A2.5", "application", "A2.5-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "application",
+        "A2.5-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7484,23 +8108,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000057",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-T: scalar triple product and signed/absolute volume. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-T: Compute the scalar triple product for $(1,0,0)$, $(0,1,0)$, and $(2,3,0)$.",
+      promptLatex: "(1,0,0)\\cdot((0,1,0)\\times(2,3,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-T as a application study unit: scalar triple product and signed/absolute volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "All three vectors lie in the $xy$-plane, so the scalar triple product is 0.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7509,7 +8133,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-T"
         }
       ],
-      tags: ["A2", "A2.5", "application", "A2.5-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "application",
+        "A2.5-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7521,20 +8152,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.5-D: scalar triple product; parallelepiped volume. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.5-D: Type the scalar triple product of $\\mathbf{a}$, $\\mathbf{b}$, and $\\mathbf{c}$.",
+      promptLatex: "[\\mathbf{a},\\mathbf{b},\\mathbf{c}]",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Dot one vector with the cross product of the other two to get signed volume.",
+      solutionLatex: "\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7543,7 +8174,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-D"
         }
       ],
-      tags: ["A2", "A2.5", "definition", "A2.5-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "definition",
+        "A2.5-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7552,23 +8190,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000058",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-D: scalar triple product; parallelepiped volume. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-D: Compute the signed scalar triple product for $(1,0,2)$, $(0,1,1)$, and $(2,1,0)$.",
+      promptLatex: "(1,0,2)\\cdot((0,1,1)\\times(2,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: -5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "$(0,1,1)\\times(2,1,0)=(-1,2,-2)$, and dotting with $(1,0,2)$ gives $-5$.",
+      solutionLatex: "-5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7577,7 +8215,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-D"
         }
       ],
-      tags: ["A2", "A2.5", "definition", "A2.5-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "definition",
+        "A2.5-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7588,40 +8233,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000058",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.5-D: scalar triple product; parallelepiped volume. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "A2.5-D: Choose the correct volume interpretation.",
+      promptLatex: "|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000573-3",
+          id: "00000007-0000-4000-8000-000000000573-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The absolute value of the scalar triple product is parallelepiped volume."
         },
         {
-          id: "00000007-0000-4000-8000-000000000573-4",
+          id: "00000007-0000-4000-8000-000000000573-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The scalar triple product is a vector perpendicular to a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000573-5",
+          id: "00000007-0000-4000-8000-000000000573-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A negative scalar triple product means the volume is negative."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000573-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000573-a"]
       },
       hints: [
-        "Use the definition role and the section A2.5 Scalar triple product and volume.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The sign records orientation; ordinary volume uses absolute value.",
+      solutionLatex: "V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7630,7 +8273,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-D"
         }
       ],
-      tags: ["A2", "A2.5", "definition", "A2.5-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "definition",
+        "A2.5-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7639,23 +8289,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000058",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-D: scalar triple product; parallelepiped volume. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-D: If the scalar triple product is $-5$, enter the parallelepiped volume.",
+      promptLatex: "|-5|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+      solutionMarkdown: "Volume is the absolute value, so $|-5|=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7664,7 +8313,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-D"
         }
       ],
-      tags: ["A2", "A2.5", "definition", "A2.5-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "definition",
+        "A2.5-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7673,23 +8329,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000058",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-D: scalar triple product; parallelepiped volume. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-D: Compute the scalar triple product for $(1,0,0)$, $(0,1,0)$, and $(2,3,0)$.",
+      promptLatex: "(1,0,0)\\cdot((0,1,0)\\times(2,3,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-D as a definition study unit: scalar triple product; parallelepiped volume. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "All three vectors lie in the $xy$-plane, so the scalar triple product is 0.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7698,7 +8354,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-D"
         }
       ],
-      tags: ["A2", "A2.5", "definition", "A2.5-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "definition",
+        "A2.5-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7710,20 +8373,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.5-C: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+        "A2.5-C: Type the scalar triple product of $\\mathbf{a}$, $\\mathbf{b}$, and $\\mathbf{c}$.",
+      promptLatex: "[\\mathbf{a},\\mathbf{b},\\mathbf{c}]",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Dot one vector with the cross product of the other two to get signed volume.",
+      solutionLatex: "\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7732,7 +8395,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-C"
         }
       ],
-      tags: ["A2", "A2.5", "computation", "A2.5-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "computation",
+        "A2.5-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7741,23 +8411,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000059",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-C: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-C: Compute the signed scalar triple product for $(1,0,2)$, $(0,1,1)$, and $(2,1,0)$.",
+      promptLatex: "(1,0,2)\\cdot((0,1,1)\\times(2,1,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 2, 3],
+        kind: "numeric",
+        expected: -5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "$(0,1,1)\\times(2,1,0)=(-1,2,-2)$, and dotting with $(1,0,2)$ gives $-5$.",
+      solutionLatex: "-5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7766,7 +8436,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-C"
         }
       ],
-      tags: ["A2", "A2.5", "computation", "A2.5-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "computation",
+        "A2.5-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7777,40 +8454,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000059",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. A2.5-C: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A2.5-C: Choose the correct volume interpretation.",
+      promptLatex: "|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000583-3",
+          id: "00000007-0000-4000-8000-000000000583-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "The absolute value of the scalar triple product is parallelepiped volume."
         },
         {
-          id: "00000007-0000-4000-8000-000000000583-4",
+          id: "00000007-0000-4000-8000-000000000583-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The scalar triple product is a vector perpendicular to a plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000583-5",
+          id: "00000007-0000-4000-8000-000000000583-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A negative scalar triple product means the volume is negative."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000583-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000583-a"]
       },
       hints: [
-        "Use the computation role and the section A2.5 Scalar triple product and volume.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The sign records orientation; ordinary volume uses absolute value.",
+      solutionLatex: "V=|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7819,7 +8494,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-C"
         }
       ],
-      tags: ["A2", "A2.5", "computation", "A2.5-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "computation",
+        "A2.5-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7828,23 +8510,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000059",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-C: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-C: If the scalar triple product is $-5$, enter the parallelepiped volume.",
+      promptLatex: "|-5|",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+      solutionMarkdown: "Volume is the absolute value, so $|-5|=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7853,7 +8534,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-C"
         }
       ],
-      tags: ["A2", "A2.5", "computation", "A2.5-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "computation",
+        "A2.5-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7862,23 +8550,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000059",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.5-C: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.5-C: Compute the scalar triple product for $(1,0,0)$, $(0,1,0)$, and $(2,3,0)$.",
+      promptLatex: "(1,0,0)\\cdot((0,1,0)\\times(2,3,0))",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.5 Scalar triple product and volume.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.5 Scalar triple product and volume: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.5-C as a computation study unit: compute scalar triple products; find volumes of parallelepipeds; detect coplanarity. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "All three vectors lie in the $xy$-plane, so the scalar triple product is 0.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7887,7 +8575,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.5-C"
         }
       ],
-      tags: ["A2", "A2.5", "computation", "A2.5-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.5",
+        "computation",
+        "A2.5-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7899,20 +8594,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.6-T: normal vectors, Cartesian plane equations, and point-plane distances. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.6-T: Type the Cartesian equation for the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
+      promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3x-y+2z=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+      solutionMarkdown: "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$ expands to $3x-y+2z=1$.",
+      solutionLatex: "3x-y+2z=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7921,7 +8615,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7933,20 +8634,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-T: normal vectors, Cartesian plane equations, and point-plane distances. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-T: Enter a normal vector to the plane spanned by $(1,1,0)$ and $(0,1,2)$.",
+      promptLatex: "(1,1,0)\\times(0,1,2)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [2, -2, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The cross product of two in-plane directions is a normal vector.",
+      solutionLatex: "(2,-2,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7955,7 +8656,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -7967,39 +8675,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.6-T: normal vectors, Cartesian plane equations, and point-plane distances. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.6-T: Choose the correct normal-vector reading for a Cartesian plane.",
+      promptLatex: "ax+by+cz=d",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000593-3",
+          id: "00000007-0000-4000-8000-000000000593-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+          bodyMarkdown: "The coefficients in $ax+by+cz=d$ form a normal vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000593-4",
+          id: "00000007-0000-4000-8000-000000000593-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The coefficients in $ax+by+cz=d$ form a direction vector in the plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000593-5",
+          id: "00000007-0000-4000-8000-000000000593-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian plane equation has no normal vector."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000593-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000593-a"]
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The normal vector is perpendicular to every direction vector in the plane.",
+      solutionLatex: "\\mathbf{n}=(a,b,c)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8008,7 +8714,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8017,23 +8730,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000060",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-T: normal vectors, Cartesian plane equations, and point-plane distances. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-T: Enter the distance from $(1,2,3)$ to $2x-y+2z=4$ as a decimal.",
+      promptLatex: "\\operatorname{dist}((1,2,3),2x-y+2z=4)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 0.666666667,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The numerator is $|2-2+6-4|=2$ and the normal length is 3, so the distance is $\\frac23$.",
+      solutionLatex: "\\frac{2}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8042,7 +8755,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8051,23 +8771,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000060",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.6-T: normal vectors, Cartesian plane equations, and point-plane distances. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.6-T: Compute the distance from $(0,1,2)$ to $x+2y+2z=3$.",
+      promptLatex: "\\operatorname{dist}((0,1,2),x+2y+2z=3)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: normal vectors, Cartesian plane equations, and point-plane distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The numerator is $|0+2+4-3|=3$ and the normal length is 3, so the distance is 1.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8076,7 +8795,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8088,20 +8814,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.6-T: equations of planes in R^3 from points, normal vectors, and spanning directions. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.6-T: Type the Cartesian equation for the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
+      promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3x-y+2z=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+      solutionMarkdown: "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$ expands to $3x-y+2z=1$.",
+      solutionLatex: "3x-y+2z=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8110,7 +8835,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8122,20 +8854,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-T: equations of planes in R^3 from points, normal vectors, and spanning directions. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-T: Enter a normal vector to the plane spanned by $(1,1,0)$ and $(0,1,2)$.",
+      promptLatex: "(1,1,0)\\times(0,1,2)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [2, -2, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The cross product of two in-plane directions is a normal vector.",
+      solutionLatex: "(2,-2,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8144,7 +8876,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8156,39 +8895,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.6-T: equations of planes in R^3 from points, normal vectors, and spanning directions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.6-T: Choose the correct normal-vector reading for a Cartesian plane.",
+      promptLatex: "ax+by+cz=d",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000603-3",
+          id: "00000007-0000-4000-8000-000000000603-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+          bodyMarkdown: "The coefficients in $ax+by+cz=d$ form a normal vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000603-4",
+          id: "00000007-0000-4000-8000-000000000603-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The coefficients in $ax+by+cz=d$ form a direction vector in the plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000603-5",
+          id: "00000007-0000-4000-8000-000000000603-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian plane equation has no normal vector."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000603-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000603-a"]
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The normal vector is perpendicular to every direction vector in the plane.",
+      solutionLatex: "\\mathbf{n}=(a,b,c)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8197,7 +8934,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8206,23 +8950,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000061",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-T: equations of planes in R^3 from points, normal vectors, and spanning directions. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-T: Enter the distance from $(1,2,3)$ to $2x-y+2z=4$ as a decimal.",
+      promptLatex: "\\operatorname{dist}((1,2,3),2x-y+2z=4)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 0.666666667,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The numerator is $|2-2+6-4|=2$ and the normal length is 3, so the distance is $\\frac23$.",
+      solutionLatex: "\\frac{2}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8231,7 +8975,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8240,23 +8991,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000061",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.6-T: equations of planes in R^3 from points, normal vectors, and spanning directions. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.6-T: Compute the distance from $(0,1,2)$ to $x+2y+2z=3$.",
+      promptLatex: "\\operatorname{dist}((0,1,2),x+2y+2z=3)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a definition study unit: equations of planes in R^3 from points, normal vectors, and spanning directions. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The numerator is $|0+2+4-3|=3$ and the normal length is 3, so the distance is 1.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8265,7 +9015,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8277,20 +9034,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.6-T: distance between a point and a plane in R^3. State the line or plane equation before substituting coordinates.",
-      promptLatex: "model\\to result",
+        "A2.6-T: Type the Cartesian equation for the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
+      promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3x-y+2z=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+      solutionMarkdown: "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$ expands to $3x-y+2z=1$.",
+      solutionLatex: "3x-y+2z=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8299,7 +9055,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "application", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "application",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8311,20 +9074,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-T: distance between a point and a plane in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-T: Enter a normal vector to the plane spanned by $(1,1,0)$ and $(0,1,2)$.",
+      promptLatex: "(1,1,0)\\times(0,1,2)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [2, -2, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The cross product of two in-plane directions is a normal vector.",
+      solutionLatex: "(2,-2,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8333,7 +9096,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "application", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "application",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8345,39 +9115,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.6-T: distance between a point and a plane in R^3. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+        "A2.6-T: Choose the correct normal-vector reading for a Cartesian plane.",
+      promptLatex: "ax+by+cz=d",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000613-3",
+          id: "00000007-0000-4000-8000-000000000613-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+          bodyMarkdown: "The coefficients in $ax+by+cz=d$ form a normal vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000613-4",
+          id: "00000007-0000-4000-8000-000000000613-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The coefficients in $ax+by+cz=d$ form a direction vector in the plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000613-5",
+          id: "00000007-0000-4000-8000-000000000613-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian plane equation has no normal vector."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000613-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000613-a"]
       },
       hints: [
-        "Use the application role and the section A2.6 Planes in R^3.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The normal vector is perpendicular to every direction vector in the plane.",
+      solutionLatex: "\\mathbf{n}=(a,b,c)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8386,7 +9154,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "application", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "application",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8395,23 +9170,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000062",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-T: distance between a point and a plane in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-T: Enter the distance from $(1,2,3)$ to $2x-y+2z=4$ as a decimal.",
+      promptLatex: "\\operatorname{dist}((1,2,3),2x-y+2z=4)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 0.666666667,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The numerator is $|2-2+6-4|=2$ and the normal length is 3, so the distance is $\\frac23$.",
+      solutionLatex: "\\frac{2}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8420,7 +9195,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "application", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "application",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8429,23 +9211,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000062",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.6-T: distance between a point and a plane in R^3. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.6-T: Compute the distance from $(0,1,2)$ to $x+2y+2z=3$.",
+      promptLatex: "\\operatorname{dist}((0,1,2),x+2y+2z=3)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-T as a application study unit: distance between a point and a plane in R^3. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The numerator is $|0+2+4-3|=3$ and the normal length is 3, so the distance is 1.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8454,7 +9235,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-T"
         }
       ],
-      tags: ["A2", "A2.6", "application", "A2.6-T", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "application",
+        "A2.6-T",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8466,20 +9254,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.6-D: plane equation via normal vector; distance from point to plane. State the line or plane equation before substituting coordinates.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.6-D: Type the Cartesian equation for the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
+      promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3x-y+2z=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+      solutionMarkdown: "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$ expands to $3x-y+2z=1$.",
+      solutionLatex: "3x-y+2z=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8488,7 +9275,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-D"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8500,20 +9294,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-D: plane equation via normal vector; distance from point to plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-D: Enter a normal vector to the plane spanned by $(1,1,0)$ and $(0,1,2)$.",
+      promptLatex: "(1,1,0)\\times(0,1,2)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [2, -2, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The cross product of two in-plane directions is a normal vector.",
+      solutionLatex: "(2,-2,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8522,7 +9316,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-D"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8534,39 +9335,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.6-D: plane equation via normal vector; distance from point to plane. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "A2.6-D: Choose the correct normal-vector reading for a Cartesian plane.",
+      promptLatex: "ax+by+cz=d",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000623-3",
+          id: "00000007-0000-4000-8000-000000000623-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+          bodyMarkdown: "The coefficients in $ax+by+cz=d$ form a normal vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000623-4",
+          id: "00000007-0000-4000-8000-000000000623-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The coefficients in $ax+by+cz=d$ form a direction vector in the plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000623-5",
+          id: "00000007-0000-4000-8000-000000000623-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian plane equation has no normal vector."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000623-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000623-a"]
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The normal vector is perpendicular to every direction vector in the plane.",
+      solutionLatex: "\\mathbf{n}=(a,b,c)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8575,7 +9374,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-D"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8584,23 +9390,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000063",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-D: plane equation via normal vector; distance from point to plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-D: Enter the distance from $(1,2,3)$ to $2x-y+2z=4$ as a decimal.",
+      promptLatex: "\\operatorname{dist}((1,2,3),2x-y+2z=4)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 0.666666667,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The numerator is $|2-2+6-4|=2$ and the normal length is 3, so the distance is $\\frac23$.",
+      solutionLatex: "\\frac{2}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8609,7 +9415,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-D"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8618,23 +9431,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000063",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.6-D: plane equation via normal vector; distance from point to plane. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.6-D: Compute the distance from $(0,1,2)$ to $x+2y+2z=3$.",
+      promptLatex: "\\operatorname{dist}((0,1,2),x+2y+2z=3)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-D as a definition study unit: plane equation via normal vector; distance from point to plane. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The numerator is $|0+2+4-3|=3$ and the normal length is 3, so the distance is 1.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8643,7 +9455,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-D"
         }
       ],
-      tags: ["A2", "A2.6", "definition", "A2.6-D", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "definition",
+        "A2.6-D",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8655,20 +9474,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. A2.6-C: construct plane equations from points/vectors; convert plane data; compute point-plane distance. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+        "A2.6-C: Type the Cartesian equation for the plane through $(1,2,0)$ with normal $(3,-1,2)$.",
+      promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["3x-y+2z=1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+      solutionMarkdown: "$(3,-1,2)\\cdot((x,y,z)-(1,2,0))=0$ expands to $3x-y+2z=1$.",
+      solutionLatex: "3x-y+2z=1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8677,7 +9495,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-C"
         }
       ],
-      tags: ["A2", "A2.6", "computation", "A2.6-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "computation",
+        "A2.6-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8689,20 +9514,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-C: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-C: Enter a normal vector to the plane spanned by $(1,1,0)$ and $(0,1,2)$.",
+      promptLatex: "(1,1,0)\\times(0,1,2)",
       validation: {
         kind: "vector",
-        expected: [1, 2, 3],
+        expected: [2, -2, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,2,3)",
+        "The cross product of two in-plane directions is a normal vector.",
+      solutionLatex: "(2,-2,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8711,7 +9536,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-C"
         }
       ],
-      tags: ["A2", "A2.6", "computation", "A2.6-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "computation",
+        "A2.6-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8723,39 +9555,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 1,
       promptMarkdown:
-        "Concept discrimination. A2.6-C: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+        "A2.6-C: Choose the correct normal-vector reading for a Cartesian plane.",
+      promptLatex: "ax+by+cz=d",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000633-3",
+          id: "00000007-0000-4000-8000-000000000633-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+          bodyMarkdown: "The coefficients in $ax+by+cz=d$ form a normal vector."
         },
         {
-          id: "00000007-0000-4000-8000-000000000633-4",
+          id: "00000007-0000-4000-8000-000000000633-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "The coefficients in $ax+by+cz=d$ form a direction vector in the plane."
         },
         {
-          id: "00000007-0000-4000-8000-000000000633-5",
+          id: "00000007-0000-4000-8000-000000000633-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A Cartesian plane equation has no normal vector."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000633-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000633-a"]
       },
       hints: [
-        "Use the computation role and the section A2.6 Planes in R^3.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The normal vector is perpendicular to every direction vector in the plane.",
+      solutionLatex: "\\mathbf{n}=(a,b,c)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8764,7 +9594,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-C"
         }
       ],
-      tags: ["A2", "A2.6", "computation", "A2.6-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "computation",
+        "A2.6-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8773,23 +9610,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000064",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Vector answer. A2.6-C: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.6-C: Enter the distance from $(1,2,3)$ to $2x-y+2z=4$ as a decimal.",
+      promptLatex: "\\operatorname{dist}((1,2,3),2x-y+2z=4)",
       validation: {
-        kind: "vector",
-        expected: [1, 4, 3],
+        kind: "numeric",
+        expected: 0.666666667,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,4,3)",
+        "The numerator is $|2-2+6-4|=2$ and the normal length is 3, so the distance is $\\frac23$.",
+      solutionLatex: "\\frac{2}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8798,7 +9635,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-C"
         }
       ],
-      tags: ["A2", "A2.6", "computation", "A2.6-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "computation",
+        "A2.6-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8807,23 +9651,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000064",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Vector answer. A2.6-C: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      promptMarkdown: "A2.6-C: Compute the distance from $(0,1,2)$ to $x+2y+2z=3$.",
+      promptLatex: "\\operatorname{dist}((0,1,2),x+2y+2z=3)",
       validation: {
-        kind: "vector",
-        expected: [1, 5, 3],
+        kind: "numeric",
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.6 Planes in R^3.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.6 Planes in R^3: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.6-C as a computation study unit: construct plane equations from points/vectors; convert plane data; compute point-plane distance. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(1,5,3)",
+        "The numerator is $|0+2+4-3|=3$ and the normal length is 3, so the distance is 1.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8832,7 +9675,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.6-C"
         }
       ],
-      tags: ["A2", "A2.6", "computation", "A2.6-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.6",
+        "computation",
+        "A2.6-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8844,20 +9694,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A2.7-A: Maple commands for dot products, cross products, projections, plane equations, and distances. State the line or plane equation before substituting coordinates.",
-      promptLatex: "model\\to result",
+        "A2.7-A: A Maple-style dot-product command should represent which mathematical operation?",
+      promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{u}\\cdot\\mathbf{v}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section A2.7 Geometry and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.7 Geometry and Maple: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Software checks the scalar dot product after the mathematical setup is clear.",
+      solutionLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8866,7 +9716,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.7-A"
         }
       ],
-      tags: ["A2", "A2.7", "application", "A2.7-A", "exam-style"],
+      tags: [
+        "A2",
+        "A2.7",
+        "application",
+        "A2.7-A",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8878,20 +9735,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A2.7-A: Maple commands for dot products, cross products, projections, plane equations, and distances. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.7-A: Use component arithmetic to check the Maple-style cross product $(1,1,0)\\times(0,1,2)$. Enter the result.",
+      promptLatex: "(1,1,0)\\times(0,1,2)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 3],
+        expected: [2, -2, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section A2.7 Geometry and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.7 Geometry and Maple: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,3)",
+      solutionMarkdown: "The checked cross product is $(2,-2,1)$.",
+      solutionLatex: "(2,-2,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8900,7 +9756,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.7-A"
         }
       ],
-      tags: ["A2", "A2.7", "application", "A2.7-A", "exam-style"],
+      tags: [
+        "A2",
+        "A2.7",
+        "application",
+        "A2.7-A",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8911,40 +9774,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000065",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A2.7-A: Maple commands for dot products, cross products, projections, plane equations, and distances. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "A2.7-A: Choose the correct role of Maple-style support in A2.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000643-3",
+          id: "00000007-0000-4000-8000-000000000643-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "Use software as an arithmetic check after selecting dot, cross, triple product, projection, or distance."
         },
         {
-          id: "00000007-0000-4000-8000-000000000643-4",
+          id: "00000007-0000-4000-8000-000000000643-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Use software output without writing the vector formula."
         },
         {
-          id: "00000007-0000-4000-8000-000000000643-5",
+          id: "00000007-0000-4000-8000-000000000643-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Use dot products for every A2 geometry computation."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000643-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000643-a"]
       },
       hints: [
-        "Use the application role and the section A2.7 Geometry and Maple.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.7 Geometry and Maple: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.7-A as a application study unit: Maple commands for dot products, cross products, projections, plane equations, and distances. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The exam skill is choosing the right vector product; software can check the arithmetic.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8953,7 +9813,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.7-A"
         }
       ],
-      tags: ["A2", "A2.7", "application", "A2.7-A", "exam-style"],
+      tags: [
+        "A2",
+        "A2.7",
+        "application",
+        "A2.7-A",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8965,20 +9832,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A2.7-C: Maple-assisted vector geometry computations. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+        "A2.7-C: A Maple-style dot-product command should represent which mathematical operation?",
+      promptLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\mathbf{u}\\cdot\\mathbf{v}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.7 Geometry and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.7 Geometry and Maple: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "Software checks the scalar dot product after the mathematical setup is clear.",
+      solutionLatex: "\\mathbf{u}\\cdot\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -8987,7 +9854,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.7-C"
         }
       ],
-      tags: ["A2", "A2.7", "computation", "A2.7-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.7",
+        "computation",
+        "A2.7-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -8999,20 +9873,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "vector",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A2.7-C: Maple-assisted vector geometry computations. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.7-C: Use component arithmetic to check the Maple-style cross product $(1,1,0)\\times(0,1,2)$. Enter the result.",
+      promptLatex: "(1,1,0)\\times(0,1,2)",
       validation: {
         kind: "vector",
-        expected: [2, 2, 3],
+        expected: [2, -2, 1],
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.7 Geometry and Maple.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.7 Geometry and Maple: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
-      solutionMarkdown:
-        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,3)",
+      solutionMarkdown: "The checked cross product is $(2,-2,1)$.",
+      solutionLatex: "(2,-2,1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9021,7 +9894,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.7-C"
         }
       ],
-      tags: ["A2", "A2.7", "computation", "A2.7-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.7",
+        "computation",
+        "A2.7-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -9032,40 +9912,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000066",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A2.7-C: Maple-assisted vector geometry computations. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A2.7-C: Choose the correct role of Maple-style support in A2.",
+      promptLatex: "\\mathbf{u}\\times\\mathbf{v}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000653-3",
+          id: "00000007-0000-4000-8000-000000000653-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "Use software as an arithmetic check after selecting dot, cross, triple product, projection, or distance."
         },
         {
-          id: "00000007-0000-4000-8000-000000000653-4",
+          id: "00000007-0000-4000-8000-000000000653-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Use software output without writing the vector formula."
         },
         {
-          id: "00000007-0000-4000-8000-000000000653-5",
+          id: "00000007-0000-4000-8000-000000000653-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Use dot products for every A2 geometry computation."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000653-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000653-a"]
       },
       hints: [
-        "Use the computation role and the section A2.7 Geometry and Maple.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.7 Geometry and Maple: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.7-C as a computation study unit: Maple-assisted vector geometry computations. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "The exam skill is choosing the right vector product; software can check the arithmetic.",
+      solutionLatex: "\\mathbf{u}\\times\\mathbf{v}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9074,7 +9951,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.7-C"
         }
       ],
-      tags: ["A2", "A2.7", "computation", "A2.7-C", "exam-style"],
+      tags: [
+        "A2",
+        "A2.7",
+        "computation",
+        "A2.7-C",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -9086,20 +9970,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. A2.P-Q: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. State the line or plane equation before substituting coordinates.",
-      promptLatex: "answer",
+        "A2.P-Q: Type the point-normal setup for a plane through point $\\mathbf{a}$ with normal $\\mathbf{n}$.",
+      promptLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["\\mathbf{u}+\\mathbf{v}", "u+v"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
+          "(\\mathbf{x}-\\mathbf{a})\\cdot\\mathbf{n}=0"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section A2.P Problems for Chapter 2.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.P Problems for Chapter 2: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A point-normal plane equation says the offset from the point is perpendicular to the normal.",
+      solutionLatex: "\\mathbf{n}\\cdot(\\mathbf{x}-\\mathbf{a})=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9108,7 +9995,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.P-Q"
         }
       ],
-      tags: ["A2", "A2.P", "computation", "A2.P-Q", "exam-style"],
+      tags: [
+        "A2",
+        "A2.P",
+        "computation",
+        "A2.P-Q",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -9117,23 +10011,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000003",
       subTopicId: "00000003-0000-4000-8000-000000000067",
-      kind: "vector",
+      kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Vector answer. A2.P-Q: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Enter the resulting vector components.",
-      promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2.P-Q: A scalar triple product is $-5$. Enter the corresponding volume.",
+      promptLatex: "|(1,0,2)\\cdot((0,1,1)\\times(2,1,0))|",
       validation: {
-        kind: "vector",
-        expected: [2, 2, 3],
+        kind: "numeric",
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section A2.P Problems for Chapter 2.",
-        "Write the formal object first, then simplify or compute."
+        "Use the A2 method from A2.P Problems for Chapter 2: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "(2,2,3)",
+        "Volume is the absolute value of the signed scalar triple product.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9142,7 +10036,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.P-Q"
         }
       ],
-      tags: ["A2", "A2.P", "computation", "A2.P-Q", "exam-style"],
+      tags: [
+        "A2",
+        "A2.P",
+        "computation",
+        "A2.P-Q",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     },
     {
@@ -9153,40 +10054,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000067",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. A2.P-Q: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "A2.P-Q: Choose the best A2 product-selection summary.",
+      promptLatex:
+        "\\mathbf{u}\\cdot\\mathbf{v},\\quad \\mathbf{u}\\times\\mathbf{v},\\quad \\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000000663-3",
+          id: "00000007-0000-4000-8000-000000000663-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation."
+            "Dot product handles angles and projections; cross product handles normals and areas; scalar triple product handles volume."
         },
         {
-          id: "00000007-0000-4000-8000-000000000663-4",
+          id: "00000007-0000-4000-8000-000000000663-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Dot product handles areas and volumes directly."
         },
         {
-          id: "00000007-0000-4000-8000-000000000663-5",
+          id: "00000007-0000-4000-8000-000000000663-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Cross product handles projections in $\\mathbb{R}^n$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000000663-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000000663-a"]
       },
       hints: [
-        "Use the computation role and the section A2.P Problems for Chapter 2.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the A2 method from A2.P Problems for Chapter 2: choose dot, projection, cross, scalar triple product, or normal-vector form first.",
+        "Check whether the answer should be a scalar, vector, area, volume, or equation before submitting."
       ],
       solutionMarkdown:
-        "Use A2.P-Q as a computation study unit: lengths, dot products, projections, cross products, areas, scalar triple products, volumes, planes, distances, Maple. Start from $\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}$, apply the chapter method (Choose a point and direction or normal vector, then use dot/cross products for distance, area, or orientation.), and avoid the common trap: Using a line direction vector where a plane normal is required.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\mathbf{u}+\\mathbf{v}",
+        "A2 exam fluency starts with choosing the correct vector product.",
+      solutionLatex:
+        "\\text{dot: angles/projections},\\ \\text{cross: normals/areas},\\ \\text{triple: volume}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -9195,7 +10095,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "A2.P-Q"
         }
       ],
-      tags: ["A2", "A2.P", "computation", "A2.P-Q", "exam-style"],
+      tags: [
+        "A2",
+        "A2.P",
+        "computation",
+        "A2.P-Q",
+        "exam-style",
+        "authored-a2-practice"
+      ],
       isExtension: false
     }
   ],
@@ -9368,7 +10275,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000361",
-      title: "A2.1-T answer help",
+      title: "A2.1-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9390,8 +10297,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000362",
-      title: "A2.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.1-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9411,7 +10318,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000363",
-      title: "A2.1-T answer help",
+      title: "A2.1-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9432,8 +10339,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000364",
-      title: "A2.1-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.1-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9453,7 +10360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000365",
-      title: "A2.1-T answer help",
+      title: "A2.1-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9474,7 +10381,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000371",
-      title: "A2.1-C answer help",
+      title: "A2.1-C A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9496,8 +10403,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000372",
-      title: "A2.1-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.1-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9517,7 +10424,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000373",
-      title: "A2.1-C answer help",
+      title: "A2.1-C A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9538,8 +10445,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000374",
-      title: "A2.1-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.1-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9559,7 +10466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000375",
-      title: "A2.1-C answer help",
+      title: "A2.1-C A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9580,7 +10487,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000381",
-      title: "A2.2-T answer help",
+      title: "A2.2-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9602,8 +10509,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000382",
-      title: "A2.2-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9623,7 +10530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000383",
-      title: "A2.2-T answer help",
+      title: "A2.2-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9644,8 +10551,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000384",
-      title: "A2.2-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9665,8 +10572,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000385",
-      title: "A2.2-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9686,7 +10593,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000391",
-      title: "A2.2-D answer help",
+      title: "A2.2-D A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9708,8 +10615,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000392",
-      title: "A2.2-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9729,7 +10636,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000393",
-      title: "A2.2-D answer help",
+      title: "A2.2-D A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9750,8 +10657,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000394",
-      title: "A2.2-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-D A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9771,8 +10678,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000395",
-      title: "A2.2-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9792,7 +10699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000401",
-      title: "A2.2-H answer help",
+      title: "A2.2-H A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9814,8 +10721,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000402",
-      title: "A2.2-H answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-H A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9835,7 +10742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000403",
-      title: "A2.2-H answer help",
+      title: "A2.2-H A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9856,7 +10763,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000404",
-      title: "A2.2-H answer help",
+      title: "A2.2-H A2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9877,8 +10784,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000405",
-      title: "A2.2-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "A2.2-H A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9898,7 +10805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000411",
-      title: "A2.2-C answer help",
+      title: "A2.2-C A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9920,8 +10827,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000412",
-      title: "A2.2-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9941,7 +10848,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000413",
-      title: "A2.2-C answer help",
+      title: "A2.2-C A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9962,8 +10869,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000414",
-      title: "A2.2-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-C A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -9983,8 +10890,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000415",
-      title: "A2.2-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.2-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10004,7 +10911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000421",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10026,7 +10933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000422",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10047,7 +10954,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000423",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10068,8 +10975,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000424",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10089,8 +10996,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000425",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10110,7 +11017,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000431",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10132,7 +11039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000432",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10153,7 +11060,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000433",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10174,8 +11081,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000434",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10195,8 +11102,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000435",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10216,7 +11123,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000441",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10238,7 +11145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000442",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10259,7 +11166,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000443",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10280,8 +11187,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000444",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10301,8 +11208,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000445",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10322,7 +11229,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000451",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10344,7 +11251,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000452",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10365,7 +11272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000453",
-      title: "A2.3-T answer help",
+      title: "A2.3-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10386,8 +11293,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000454",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10407,8 +11314,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000455",
-      title: "A2.3-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10428,7 +11335,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000461",
-      title: "A2.3-D answer help",
+      title: "A2.3-D A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10450,7 +11357,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000462",
-      title: "A2.3-D answer help",
+      title: "A2.3-D A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10471,7 +11378,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000463",
-      title: "A2.3-D answer help",
+      title: "A2.3-D A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10492,8 +11399,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000464",
-      title: "A2.3-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10513,8 +11420,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000465",
-      title: "A2.3-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-D A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10534,7 +11441,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000471",
-      title: "A2.3-H answer help",
+      title: "A2.3-H A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10556,7 +11463,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000472",
-      title: "A2.3-H answer help",
+      title: "A2.3-H A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10577,7 +11484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000473",
-      title: "A2.3-H answer help",
+      title: "A2.3-H A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10598,7 +11505,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000481",
-      title: "A2.3-C answer help",
+      title: "A2.3-C A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10620,7 +11527,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000482",
-      title: "A2.3-C answer help",
+      title: "A2.3-C A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10641,7 +11548,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000483",
-      title: "A2.3-C answer help",
+      title: "A2.3-C A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10662,8 +11569,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000484",
-      title: "A2.3-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10683,8 +11590,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000485",
-      title: "A2.3-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.3-C A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10704,7 +11611,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000491",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10726,7 +11633,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000492",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10747,7 +11654,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000493",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10768,8 +11675,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000494",
-      title: "A2.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10789,8 +11696,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000495",
-      title: "A2.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10810,7 +11717,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000501",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10832,7 +11739,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000502",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10853,7 +11760,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000503",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10874,7 +11781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000511",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10896,7 +11803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000512",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10917,7 +11824,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000513",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -10938,8 +11845,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000514",
-      title: "A2.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10959,8 +11866,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000515",
-      title: "A2.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -10980,7 +11887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000521",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11002,7 +11909,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000522",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11023,7 +11930,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000523",
-      title: "A2.4-T answer help",
+      title: "A2.4-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11044,8 +11951,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000524",
-      title: "A2.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11065,8 +11972,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000525",
-      title: "A2.4-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-T A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11086,7 +11993,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000531",
-      title: "A2.4-D answer help",
+      title: "A2.4-D A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11108,7 +12015,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000532",
-      title: "A2.4-D answer help",
+      title: "A2.4-D A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11129,7 +12036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000533",
-      title: "A2.4-D answer help",
+      title: "A2.4-D A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11150,8 +12057,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000534",
-      title: "A2.4-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11171,8 +12078,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000535",
-      title: "A2.4-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-D A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11192,7 +12099,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000541",
-      title: "A2.4-H answer help",
+      title: "A2.4-H A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11214,7 +12121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000542",
-      title: "A2.4-H answer help",
+      title: "A2.4-H A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11235,7 +12142,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000543",
-      title: "A2.4-H answer help",
+      title: "A2.4-H A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11256,8 +12163,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000544",
-      title: "A2.4-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "A2.4-H A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11277,7 +12184,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000545",
-      title: "A2.4-H answer help",
+      title: "A2.4-H A2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11298,7 +12205,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000551",
-      title: "A2.4-C answer help",
+      title: "A2.4-C A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11320,7 +12227,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000552",
-      title: "A2.4-C answer help",
+      title: "A2.4-C A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11341,7 +12248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000553",
-      title: "A2.4-C answer help",
+      title: "A2.4-C A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11362,8 +12269,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000554",
-      title: "A2.4-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11383,8 +12290,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000555",
-      title: "A2.4-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.4-C A2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11404,7 +12311,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000561",
-      title: "A2.5-T answer help",
+      title: "A2.5-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11426,8 +12333,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000562",
-      title: "A2.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11447,7 +12354,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000563",
-      title: "A2.5-T answer help",
+      title: "A2.5-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11468,8 +12375,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000564",
-      title: "A2.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11489,8 +12396,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000565",
-      title: "A2.5-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11510,7 +12417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000571",
-      title: "A2.5-D answer help",
+      title: "A2.5-D A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11532,8 +12439,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000572",
-      title: "A2.5-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11553,7 +12460,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000573",
-      title: "A2.5-D answer help",
+      title: "A2.5-D A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11574,8 +12481,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000574",
-      title: "A2.5-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11595,8 +12502,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000575",
-      title: "A2.5-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11616,7 +12523,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000581",
-      title: "A2.5-C answer help",
+      title: "A2.5-C A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11638,8 +12545,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000582",
-      title: "A2.5-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11659,7 +12566,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000583",
-      title: "A2.5-C answer help",
+      title: "A2.5-C A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11680,8 +12587,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000584",
-      title: "A2.5-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11701,8 +12608,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000585",
-      title: "A2.5-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.5-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11722,7 +12629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000591",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11744,7 +12651,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000592",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11765,7 +12672,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000593",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11786,8 +12693,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000594",
-      title: "A2.6-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11807,8 +12714,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000595",
-      title: "A2.6-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11828,7 +12735,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000601",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11850,7 +12757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000602",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11871,7 +12778,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000603",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11892,8 +12799,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000604",
-      title: "A2.6-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11913,8 +12820,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000605",
-      title: "A2.6-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11934,7 +12841,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000611",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11956,7 +12863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000612",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11977,7 +12884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000613",
-      title: "A2.6-T answer help",
+      title: "A2.6-T A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -11998,8 +12905,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000614",
-      title: "A2.6-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12019,8 +12926,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000615",
-      title: "A2.6-T answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-T A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12040,7 +12947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000621",
-      title: "A2.6-D answer help",
+      title: "A2.6-D A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12062,7 +12969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000622",
-      title: "A2.6-D answer help",
+      title: "A2.6-D A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12083,7 +12990,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000623",
-      title: "A2.6-D answer help",
+      title: "A2.6-D A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12104,8 +13011,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000624",
-      title: "A2.6-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12125,8 +13032,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000625",
-      title: "A2.6-D answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-D A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12146,7 +13053,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000631",
-      title: "A2.6-C answer help",
+      title: "A2.6-C A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12168,7 +13075,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000632",
-      title: "A2.6-C answer help",
+      title: "A2.6-C A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12189,7 +13096,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000633",
-      title: "A2.6-C answer help",
+      title: "A2.6-C A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12210,8 +13117,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000634",
-      title: "A2.6-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12231,8 +13138,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000635",
-      title: "A2.6-C answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.6-C A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12252,7 +13159,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000641",
-      title: "A2.7-A answer help",
+      title: "A2.7-A A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12274,7 +13181,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000642",
-      title: "A2.7-A answer help",
+      title: "A2.7-A A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12295,7 +13202,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000643",
-      title: "A2.7-A answer help",
+      title: "A2.7-A A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12316,7 +13223,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000651",
-      title: "A2.7-C answer help",
+      title: "A2.7-C A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12338,7 +13245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000652",
-      title: "A2.7-C answer help",
+      title: "A2.7-C A2 answer help",
       examples: ["1, -2, 3", "(1,0,4)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12359,7 +13266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000653",
-      title: "A2.7-C answer help",
+      title: "A2.7-C A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12380,7 +13287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000661",
-      title: "A2.P-Q answer help",
+      title: "A2.P-Q A2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12402,8 +13309,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000662",
-      title: "A2.P-Q answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      title: "A2.P-Q A2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12423,7 +13330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000663",
-      title: "A2.P-Q answer help",
+      title: "A2.P-Q A2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -12578,11 +13485,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000364",
         "00000007-0000-4000-8000-000000000365"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "numeric", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12606,11 +13514,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000374",
         "00000007-0000-4000-8000-000000000375"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "numeric", "mcq", "numeric", "vector"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -12634,18 +13543,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000384",
         "00000007-0000-4000-8000-000000000385"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "numeric"
+      ],
       questionCount: 5,
       widgetKey: "active-recall",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000381",
         "00000007-0000-4000-8000-000000000382",
         "00000007-0000-4000-8000-000000000383",
-        "00000007-0000-4000-8000-000000000384",
         "00000007-0000-4000-8000-000000000385"
       ]
     },
@@ -12662,18 +13577,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000394",
         "00000007-0000-4000-8000-000000000395"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "numeric"
+      ],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000391",
         "00000007-0000-4000-8000-000000000392",
         "00000007-0000-4000-8000-000000000393",
-        "00000007-0000-4000-8000-000000000394",
         "00000007-0000-4000-8000-000000000395"
       ]
     },
@@ -12692,21 +13613,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "vector",
+        "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000401",
         "00000007-0000-4000-8000-000000000402",
-        "00000007-0000-4000-8000-000000000403"
+        "00000007-0000-4000-8000-000000000403",
+        "00000007-0000-4000-8000-000000000405"
       ]
     },
     {
@@ -12722,18 +13645,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000414",
         "00000007-0000-4000-8000-000000000415"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "numeric"
+      ],
       questionCount: 5,
       widgetKey: "active-recall",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000411",
         "00000007-0000-4000-8000-000000000412",
         "00000007-0000-4000-8000-000000000413",
-        "00000007-0000-4000-8000-000000000414",
         "00000007-0000-4000-8000-000000000415"
       ]
     },
@@ -12750,19 +13679,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000424",
         "00000007-0000-4000-8000-000000000425"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000421",
         "00000007-0000-4000-8000-000000000422",
         "00000007-0000-4000-8000-000000000423",
-        "00000007-0000-4000-8000-000000000424",
-        "00000007-0000-4000-8000-000000000425"
+        "00000007-0000-4000-8000-000000000424"
       ]
     },
     {
@@ -12778,19 +13707,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000434",
         "00000007-0000-4000-8000-000000000435"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000431",
         "00000007-0000-4000-8000-000000000432",
         "00000007-0000-4000-8000-000000000433",
-        "00000007-0000-4000-8000-000000000434",
-        "00000007-0000-4000-8000-000000000435"
+        "00000007-0000-4000-8000-000000000434"
       ]
     },
     {
@@ -12806,19 +13735,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000444",
         "00000007-0000-4000-8000-000000000445"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000441",
         "00000007-0000-4000-8000-000000000442",
         "00000007-0000-4000-8000-000000000443",
-        "00000007-0000-4000-8000-000000000444",
-        "00000007-0000-4000-8000-000000000445"
+        "00000007-0000-4000-8000-000000000444"
       ]
     },
     {
@@ -12834,19 +13763,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000454",
         "00000007-0000-4000-8000-000000000455"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000451",
         "00000007-0000-4000-8000-000000000452",
         "00000007-0000-4000-8000-000000000453",
-        "00000007-0000-4000-8000-000000000454",
-        "00000007-0000-4000-8000-000000000455"
+        "00000007-0000-4000-8000-000000000454"
       ]
     },
     {
@@ -12862,19 +13791,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000464",
         "00000007-0000-4000-8000-000000000465"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000461",
         "00000007-0000-4000-8000-000000000462",
         "00000007-0000-4000-8000-000000000463",
-        "00000007-0000-4000-8000-000000000464",
-        "00000007-0000-4000-8000-000000000465"
+        "00000007-0000-4000-8000-000000000464"
       ]
     },
     {
@@ -12891,8 +13820,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "proof-step-fill",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -12914,19 +13844,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000484",
         "00000007-0000-4000-8000-000000000485"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000481",
         "00000007-0000-4000-8000-000000000482",
         "00000007-0000-4000-8000-000000000483",
-        "00000007-0000-4000-8000-000000000484",
-        "00000007-0000-4000-8000-000000000485"
+        "00000007-0000-4000-8000-000000000484"
       ]
     },
     {
@@ -12942,19 +13872,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000494",
         "00000007-0000-4000-8000-000000000495"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000491",
         "00000007-0000-4000-8000-000000000492",
         "00000007-0000-4000-8000-000000000493",
-        "00000007-0000-4000-8000-000000000494",
-        "00000007-0000-4000-8000-000000000495"
+        "00000007-0000-4000-8000-000000000494"
       ]
     },
     {
@@ -12971,8 +13901,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "proof-step-fill",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -12994,19 +13925,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000514",
         "00000007-0000-4000-8000-000000000515"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000511",
         "00000007-0000-4000-8000-000000000512",
         "00000007-0000-4000-8000-000000000513",
-        "00000007-0000-4000-8000-000000000514",
-        "00000007-0000-4000-8000-000000000515"
+        "00000007-0000-4000-8000-000000000514"
       ]
     },
     {
@@ -13022,19 +13953,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000524",
         "00000007-0000-4000-8000-000000000525"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000521",
         "00000007-0000-4000-8000-000000000522",
         "00000007-0000-4000-8000-000000000523",
-        "00000007-0000-4000-8000-000000000524",
-        "00000007-0000-4000-8000-000000000525"
+        "00000007-0000-4000-8000-000000000524"
       ]
     },
     {
@@ -13050,19 +13981,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000534",
         "00000007-0000-4000-8000-000000000535"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000531",
         "00000007-0000-4000-8000-000000000532",
         "00000007-0000-4000-8000-000000000533",
-        "00000007-0000-4000-8000-000000000534",
-        "00000007-0000-4000-8000-000000000535"
+        "00000007-0000-4000-8000-000000000534"
       ]
     },
     {
@@ -13078,23 +14009,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000544",
         "00000007-0000-4000-8000-000000000545"
       ],
-      questionKinds: [
-        "free-form-latex",
-        "vector",
-        "mcq",
-        "step-derivation",
-        "step-derivation"
-      ],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "proof-step-fill",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000541",
         "00000007-0000-4000-8000-000000000542",
-        "00000007-0000-4000-8000-000000000543"
+        "00000007-0000-4000-8000-000000000543",
+        "00000007-0000-4000-8000-000000000544"
       ]
     },
     {
@@ -13110,19 +14037,19 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000554",
         "00000007-0000-4000-8000-000000000555"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "step-derivation"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000000551",
         "00000007-0000-4000-8000-000000000552",
         "00000007-0000-4000-8000-000000000553",
-        "00000007-0000-4000-8000-000000000554",
-        "00000007-0000-4000-8000-000000000555"
+        "00000007-0000-4000-8000-000000000554"
       ]
     },
     {
@@ -13138,11 +14065,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000564",
         "00000007-0000-4000-8000-000000000565"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "numeric", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "scalar-triple-volume",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13166,11 +14094,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000574",
         "00000007-0000-4000-8000-000000000575"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "numeric", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "scalar-triple-volume",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13194,11 +14123,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000584",
         "00000007-0000-4000-8000-000000000585"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "numeric", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "scalar-triple-volume",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13222,11 +14152,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000594",
         "00000007-0000-4000-8000-000000000595"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "point-plane-distance",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13250,11 +14181,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000604",
         "00000007-0000-4000-8000-000000000605"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13278,11 +14210,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000614",
         "00000007-0000-4000-8000-000000000615"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13306,11 +14239,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000624",
         "00000007-0000-4000-8000-000000000625"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "line-plane-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13334,11 +14268,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000634",
         "00000007-0000-4000-8000-000000000635"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+      questionKinds: ["free-form-latex", "vector", "mcq", "numeric", "numeric"],
       questionCount: 5,
       widgetKey: "point-plane-distance",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
@@ -13363,8 +14298,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13387,8 +14323,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "vector", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -13408,11 +14345,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000000662",
         "00000007-0000-4000-8000-000000000663"
       ],
-      questionKinds: ["free-form-latex", "vector", "mcq"],
+      questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "A2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
