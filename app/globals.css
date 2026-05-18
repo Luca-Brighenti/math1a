@@ -3,13 +3,14 @@
 @tailwind utilities;
 
 :root {
-  --background: 48 33% 97%;
+  --background: 48 29% 97%;
   --foreground: 210 18% 13%;
   --border: 212 18% 84%;
   --primary: 174 56% 25%;
   --primary-foreground: 48 33% 97%;
   --muted: 200 20% 91%;
   --muted-foreground: 210 14% 33%;
+  --accent-soft: 42 94% 84%;
 }
 
 * {
@@ -21,4 +22,22 @@ body {
   margin: 0;
   background: hsl(var(--background));
   color: hsl(var(--foreground));
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
 }
