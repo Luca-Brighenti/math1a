@@ -1,5 +1,6 @@
 import { create } from "zustand";
 import type { Achievement, UUID, XPEvent } from "@/lib/content";
+import { calculateLevelFromTotalXp } from "@/lib/game";
 import { nowIso } from "./defaults";
 
 export interface GameStoreState {
@@ -23,13 +24,18 @@ export const useGameStore = create<GameStoreState>()((set) => ({
   level: 0,
   currentStreakDays: 0,
   addXPEvent: (event) =>
-    set((state) => ({
-      xpEventsById: {
-        ...state.xpEventsById,
-        [event.id]: event
-      },
-      totalXp: state.totalXp + event.amount
-    })),
+    set((state) => {
+      const totalXp = state.totalXp + event.amount;
+
+      return {
+        xpEventsById: {
+          ...state.xpEventsById,
+          [event.id]: event
+        },
+        totalXp,
+        level: calculateLevelFromTotalXp(totalXp)
+      };
+    }),
   setLevel: (level) => set({ level: Math.max(0, level) }),
   setStreakDays: (currentStreakDays) =>
     set({ currentStreakDays: Math.max(0, currentStreakDays) }),
