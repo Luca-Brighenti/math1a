@@ -14,4 +14,16 @@ export {
   levelThreshold,
   toLocalDateString
 } from "./xp";
+export {
+  achievementCatalog,
+  completedWidgetIdsFromXpEvents,
+  evaluateAchievements
+} from "./achievements";
+export { bossFightQuestions, bossFights, scoreBossFight } from "./bossFights";
+export {
+  buildDailyWarmupPlan,
+  pickUnsolvedQuestionFromMasteredTopic
+} from "./dailyWarmup";
+export type { AchievementEvaluationContext } from "./achievements";
+export type { DailyWarmupPlan } from "./dailyWarmup";
 export type { LevelProgress, QuestionXpAward, QuestionXpInput } from "./xp";
