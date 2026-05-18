@@ -22,6 +22,21 @@ const WIDGET_COPY: Record<
       "Lines and planes are affine sets: a fixed point plus one or more direction vectors. The parameter controls how far you move along the direction.",
     fn: "x"
   },
+  "scalar-triple-volume": {
+    title: "Scalar Triple Product and Volume Lab",
+    challenge: "Increase the height parameter until the volume checkpoint is met.",
+    explain:
+      "The scalar triple product measures signed volume. Its absolute value is the volume of the parallelepiped spanned by the three vectors.",
+    fn: "abs(x^3-x)"
+  },
+  "point-plane-distance": {
+    title: "Point-Plane Distance Lab",
+    challenge:
+      "Move the point away from the plane until the distance threshold is met.",
+    explain:
+      "Point-plane distance is the absolute signed projection of the point offset onto the plane normal, divided by the normal length.",
+    fn: "abs(x-1)"
+  },
   "complex-roots-loci": {
     title: "Complex Roots and Loci",
     challenge: "Adjust the modulus until the root radius matches the displayed target.",
@@ -36,6 +51,13 @@ const WIDGET_COPY: Record<
       "A 2 by 2 matrix is invertible exactly when its determinant is non-zero. The determinant also gives the signed area scale.",
     fn: "x^2-1"
   },
+  "parameter-gaussian-trainer": {
+    title: "Parameter System and Gaussian Elimination Trainer",
+    challenge: "Move the parameter away from the singular case before row reducing.",
+    explain:
+      "Gaussian elimination preserves the solution set while exposing pivots, free variables, inconsistent rows, and parameter cases.",
+    fn: "x^2-4"
+  },
   "function-inequality-refresher": {
     title: "Function and Inequality Refresher",
     challenge: "Set the boundary so the sign chart changes at the root.",
@@ -49,6 +71,34 @@ const WIDGET_COPY: Record<
     explain:
       "The Intermediate Value Theorem applies on a continuous closed interval when the target value lies between the endpoint values.",
     fn: "x^3-x"
+  },
+  "limit-explorer": {
+    title: "Limit Explorer",
+    challenge: "Reduce the tolerance until the output band is visibly controlled.",
+    explain:
+      "A limit statement says function values can be forced into any epsilon band by choosing inputs close enough to the point.",
+    fn: "sin(x)/x"
+  },
+  "secant-tangent": {
+    title: "Secant to Tangent Explorer",
+    challenge: "Move h near zero and watch the secant slope settle.",
+    explain:
+      "The derivative is the limiting slope of secant lines. The visual target is convergence, not just a small h.",
+    fn: "x^2"
+  },
+  "implicit-differentiation": {
+    title: "Implicit Differentiation Walk-through",
+    challenge: "Move through the derivative balance without treating y as constant.",
+    explain:
+      "Implicit differentiation applies the chain rule to y-dependent terms and then solves algebraically for dy/dx.",
+    fn: "sqrt(abs(1-x^2))"
+  },
+  "related-rates": {
+    title: "Related Rates Scenario",
+    challenge: "Adjust one rate and watch the linked rate respond.",
+    explain:
+      "Related rates start from a geometric equation, differentiate with respect to time, then substitute known instantaneous values.",
+    fn: "sqrt(abs(x))"
   },
   "mvt-optimization": {
     title: "MVT and Optimisation Explorer",
@@ -80,6 +130,13 @@ const WIDGET_COPY: Record<
       "Integration questions start by choosing the technique: Riemann sum, FTC, substitution, parts, or comparison for improper integrals.",
     fn: "x^2"
   },
+  "riemann-sum": {
+    title: "Riemann Sum Lab",
+    challenge: "Move n high enough that the rectangular approximation stabilises.",
+    explain:
+      "Riemann sums approximate signed area with rectangles. The definite integral is the limiting value as the mesh gets finer.",
+    fn: "x^2"
+  },
   "log-exp": {
     title: "Log and Exponential Explorer",
     challenge: "Move the input and compare exponential growth with logarithmic growth.",
@@ -100,6 +157,13 @@ const WIDGET_COPY: Record<
     explain:
       "The sandbox is local and math.js-backed. It supports arithmetic-style expressions and clearly marks unsupported Maple features.",
     fn: "x"
+  },
+  "revision-gauntlet": {
+    title: "Revision Gauntlet",
+    challenge: "Raise the checkpoint and then attempt the linked mixed questions.",
+    explain:
+      "Revision mode mixes algebra and calculus prompts so recall, computation, and proof setup are practised in exam order.",
+    fn: "x^3-3*x"
   },
   "proof-step-fill": {
     title: "Proof Step Trainer",

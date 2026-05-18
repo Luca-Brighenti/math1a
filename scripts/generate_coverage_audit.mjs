@@ -6,11 +6,18 @@ const leafPattern =
 
 const root = process.cwd();
 const inventoryPath = join(root, "content_inventory.md");
-const catalogPath = join(root, "lib", "content", "fullCourseCatalog.ts");
+const qualityManifestPath = join(
+  root,
+  "lib",
+  "content",
+  "fullCourseQualityManifest.json"
+);
 const outputPath = join(root, "coverage_audit.md");
 
 const inventoryEntries = parseInventory(readFileSync(inventoryPath, "utf8"));
-const catalogEntries = parseGeneratedInventory(readFileSync(catalogPath, "utf8"));
+const catalogEntries = parseGeneratedInventory(
+  readFileSync(qualityManifestPath, "utf8")
+);
 const catalogByLeafKey = new Map(catalogEntries.map((entry) => [entry.leafKey, entry]));
 const audited = inventoryEntries.map((entry) => ({
   entry,
@@ -90,26 +97,12 @@ function parseInventory(markdown) {
 }
 
 function parseGeneratedInventory(source) {
-  const exportName = "export const fullCourseInventoryEntries";
-  const start = source.indexOf(exportName);
-  const endMarker = "\n];\n\nexport const fullCourseQuestionsByTopicId";
-
-  if (start === -1) {
-    throw new Error("Could not find fullCourseInventoryEntries export.");
+  const manifest = JSON.parse(source);
+  if (!Array.isArray(manifest.entries)) {
+    throw new Error("Could not find quality manifest entries.");
   }
 
-  const assignmentStart = source.indexOf("=", start + exportName.length);
-  const arrayStart = assignmentStart === -1 ? -1 : source.indexOf("[", assignmentStart);
-  const arrayEnd = source.indexOf(endMarker, arrayStart);
-  if (arrayStart === -1 || arrayEnd === -1) {
-    throw new Error("Could not parse fullCourseInventoryEntries JSON array.");
-  }
-
-  return JSON.parse(toJsonArrayLiteral(source.slice(arrayStart, arrayEnd + 2)));
-}
-
-function toJsonArrayLiteral(value) {
-  return value.replace(/([{,]\s*)([A-Za-z_$][\w$]*):/g, '$1"$2":');
+  return manifest.entries;
 }
 
 function classifyFromCatalog(entry, catalogEntry) {
@@ -128,7 +121,7 @@ function classifyFromCatalog(entry, catalogEntry) {
     taughtIn: `Full-course catalog lesson: ${entry.chapter} / ${entry.section}.`,
     widget: `Widget key: ${catalogEntry.widgetKey}.`,
     questions: `${catalogEntry.questionCount} SRS-eligible practice questions with hints and worked solutions.`,
-    gap: "None flagged by the generated coverage gate."
+    gap: "None flagged by the coverage gate."
   };
 }
 
@@ -150,7 +143,7 @@ function renderAudit(auditedEntries, summary) {
     "",
     "Stage: full product coverage gate.",
     "",
-    "This file maps every Stage 0 inventory leaf to the canonical full-course catalog. A row is `Covered` only when the generated content catalog contains a lesson record, widget mapping, and the required priority-based question count for that exact inventory code.",
+    "This file maps every Stage 0 inventory leaf to the canonical full-course catalog. A row is `Covered` only when the content catalog contains a lesson record, widget mapping, and the required priority-based question count for that exact inventory leaf.",
     "",
     "## Summary",
     "",
@@ -160,9 +153,9 @@ function renderAudit(auditedEntries, summary) {
     `- Gaps to close: ${summary.gap}`,
     "",
     "Status meanings:",
-    "- `Covered`: the leaf has a generated lesson block, worked example, practice set, widget mapping, and question coverage.",
+    "- `Covered`: the leaf has a lesson block, worked example, practice set, widget mapping, and question coverage.",
     "- `Partial`: reserved for future audits where a leaf has teaching coverage but lacks required practice depth.",
-    "- `Gap`: no canonical generated content record exists for this inventory leaf.",
+    "- `Gap`: no canonical content record exists for this inventory leaf.",
     "",
     "## Leaf Mapping",
     ""

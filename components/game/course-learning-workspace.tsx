@@ -1,17 +1,30 @@
 "use client";
 
-import { Download, Search, Upload, UserRound } from "lucide-react";
+import {
+  BadgeCheck,
+  BookOpenCheck,
+  Download,
+  Keyboard,
+  Search,
+  Upload,
+  UserRound
+} from "lucide-react";
+import dynamic from "next/dynamic";
 import * as React from "react";
-import { FullCourseTopicWidget } from "@/components/widgets";
+import { Math as InlineMath } from "@/components/math";
 import type {
   BossFight,
+  ContentQualityStatus,
+  LatexInputExample,
   LessonBlock,
   PracticeSet,
   Question,
   Topic,
   UUID,
+  WidgetChallenge,
   WorkedExample
 } from "@/lib/content";
+import type { CourseSearchIndexEntry } from "@/lib/content/fullCourseIndex";
 import {
   createProgressBackup,
   makeProfileStorageKey,
@@ -23,22 +36,47 @@ import {
 
 type LessonTab = "learn" | "examples" | "practice" | "widget" | "boss" | "review";
 
+const FullCourseTopicWidget = dynamic(
+  () =>
+    import("@/components/widgets/full-course-topic").then(
+      (module) => module.FullCourseTopicWidget
+    ),
+  {
+    loading: () => (
+      <div className="rounded-md border border-border bg-background p-4 text-sm text-muted-foreground">
+        Loading widget...
+      </div>
+    ),
+    ssr: false
+  }
+);
+
 interface CourseLearningWorkspaceProps {
   activeTopic: Topic;
   bossFights: BossFight[];
+  error: string;
   examples: WorkedExample[];
+  latexInputExamples: LatexInputExample[];
   lessons: LessonBlock[];
+  loading: boolean;
   onSelectQuestionIndex: (index: number) => void;
   onSelectTopic: (topicId: UUID) => void;
   practiceSets: PracticeSet[];
+  qualityEntries: {
+    leafKey: string;
+    chapterCode: string;
+    status: ContentQualityStatus;
+    questionIds: UUID[];
+    nonMcqCount: number;
+    requiredNonMcqCount: number;
+  }[];
   questions: Question[];
   searchPool: {
-    lessons: LessonBlock[];
-    questions: Question[];
+    entries: CourseSearchIndexEntry[];
     topics: Topic[];
-    workedExamples: WorkedExample[];
   };
   topics: Topic[];
+  widgetChallenges: WidgetChallenge[];
 }
 
 const TABS: { id: LessonTab; label: string }[] = [
@@ -53,28 +91,47 @@ const TABS: { id: LessonTab; label: string }[] = [
 export function CourseLearningWorkspace({
   activeTopic,
   bossFights,
+  error,
   examples,
+  latexInputExamples,
   lessons,
+  loading,
   onSelectQuestionIndex,
   onSelectTopic,
   practiceSets,
+  qualityEntries,
   questions,
   searchPool,
-  topics
+  topics,
+  widgetChallenges
 }: CourseLearningWorkspaceProps) {
   const [tab, setTab] = React.useState<LessonTab>("learn");
-  const firstLesson = lessons[0];
-  const widgetKey = firstLesson?.widgetKey ?? "active-recall";
+  const [onboardingDismissed, setOnboardingDismissed] = React.useState(() => {
+    if (typeof window === "undefined") {
+      return true;
+    }
+
+    return (
+      window.localStorage.getItem("math1a-study-quest:onboarding-complete") === "true"
+    );
+  });
+
+  function dismissOnboarding() {
+    window.localStorage.setItem("math1a-study-quest:onboarding-complete", "true");
+    setOnboardingDismissed(true);
+  }
 
   return (
     <section className="rounded-lg border border-border bg-white/82 p-4 shadow-sm">
       <div className="flex flex-col gap-4 xl:flex-row">
         <div className="min-w-0 flex-1">
-          <CourseSearch
-            onSelectTopic={onSelectTopic}
-            searchPool={searchPool}
-            topics={topics}
-          />
+          <CourseSearch onSelectTopic={onSelectTopic} searchPool={searchPool} />
+          {!onboardingDismissed ? (
+            <OnboardingPanel
+              latexInputExamples={latexInputExamples}
+              onDismiss={dismissOnboarding}
+            />
+          ) : null}
           <div
             aria-label="Lesson sections"
             className="mt-4 flex gap-2 overflow-x-auto"
@@ -95,23 +152,35 @@ export function CourseLearningWorkspace({
           </div>
 
           <div className="mt-4" role="tabpanel">
-            {tab === "learn" ? <LearnPanel lessons={lessons} /> : null}
-            {tab === "examples" ? <ExamplesPanel examples={examples} /> : null}
-            {tab === "practice" ? (
+            {loading ? <LoadingPanel /> : null}
+            {!loading && error ? <ErrorPanel message={error} /> : null}
+            {!loading && !error && tab === "learn" ? (
+              <LearnPanel lessons={lessons} qualityEntries={qualityEntries} />
+            ) : null}
+            {!loading && !error && tab === "examples" ? (
+              <ExamplesPanel examples={examples} />
+            ) : null}
+            {!loading && !error && tab === "practice" ? (
               <PracticePanel
                 onSelectQuestionIndex={onSelectQuestionIndex}
                 practiceSets={practiceSets}
                 questions={questions}
               />
             ) : null}
-            {tab === "widget" ? <FullCourseTopicWidget widgetKey={widgetKey} /> : null}
-            {tab === "boss" ? (
+            {!loading && !error && tab === "widget" ? (
+              <WidgetPanel key={activeTopic.id} widgetChallenges={widgetChallenges} />
+            ) : null}
+            {!loading && !error && tab === "boss" ? (
               <BossSummary
                 bossFight={bossFights.find((fight) => fight.topicId === activeTopic.id)}
               />
             ) : null}
-            {tab === "review" ? (
-              <ReviewPanel activeTopic={activeTopic} questions={questions} />
+            {!loading && !error && tab === "review" ? (
+              <ReviewPanel
+                activeTopic={activeTopic}
+                latexInputExamples={latexInputExamples}
+                questions={questions}
+              />
             ) : null}
           </div>
         </div>
@@ -127,12 +196,10 @@ export function CourseLearningWorkspace({
 
 function CourseSearch({
   onSelectTopic,
-  searchPool,
-  topics
+  searchPool
 }: {
   onSelectTopic: (topicId: UUID) => void;
   searchPool: CourseLearningWorkspaceProps["searchPool"];
-  topics: Topic[];
 }) {
   const [query, setQuery] = React.useState("");
   const normalized = query.trim().toLowerCase();
@@ -141,7 +208,7 @@ function CourseSearch({
       return [];
     }
 
-    const topicResults = topics
+    const topicResults = searchPool.topics
       .filter((topic) =>
         `${topic.code} ${topic.title} ${topic.summary}`
           .toLowerCase()
@@ -153,35 +220,22 @@ function CourseSearch({
         title: `${topic.code} ${topic.title}`,
         type: "Topic"
       }));
-    const lessonResults = searchPool.lessons
-      .filter((lesson) =>
-        `${lesson.inventoryCode} ${lesson.title} ${lesson.bodyMarkdown}`
+    const contentResults = searchPool.entries
+      .filter((entry) =>
+        `${entry.chapterCode} ${entry.code} ${entry.title} ${entry.contentType} ${entry.widgetKey} ${entry.qualityStatus}`
           .toLowerCase()
           .includes(normalized)
       )
-      .slice(0, 8)
-      .map((lesson) => ({
-        id: lesson.id,
-        topicId: lesson.topicId,
-        title: `${lesson.inventoryCode} ${lesson.title}`,
-        type: "Lesson"
-      }));
-    const questionResults = searchPool.questions
-      .filter((question) =>
-        `${question.promptMarkdown} ${question.solutionMarkdown} ${question.tags.join(" ")}`
-          .toLowerCase()
-          .includes(normalized)
-      )
-      .slice(0, 8)
-      .map((question) => ({
-        id: question.id,
-        topicId: question.topicId,
-        title: question.promptMarkdown,
-        type: "Question"
+      .slice(0, 10)
+      .map((entry) => ({
+        id: entry.id,
+        topicId: entry.topicId,
+        title: `${entry.code} ${entry.title}`,
+        type: `${entry.contentType} · ${entry.qualityStatus}`
       }));
 
-    return [...topicResults, ...lessonResults, ...questionResults].slice(0, 12);
-  }, [normalized, searchPool.lessons, searchPool.questions, topics]);
+    return [...topicResults, ...contentResults].slice(0, 12);
+  }, [normalized, searchPool.entries, searchPool.topics]);
 
   return (
     <div className="rounded-md border border-border bg-background p-3">
@@ -217,42 +271,171 @@ function CourseSearch({
   );
 }
 
-function LearnPanel({ lessons }: { lessons: LessonBlock[] }) {
+function OnboardingPanel({
+  latexInputExamples,
+  onDismiss
+}: {
+  latexInputExamples: LatexInputExample[];
+  onDismiss: () => void;
+}) {
+  const examples = latexInputExamples.slice(0, 6);
+
   return (
-    <div className="grid gap-3">
-      {lessons.slice(0, 12).map((lesson) => (
-        <article
-          className="rounded-md border border-border bg-background p-3"
-          key={lesson.id}
+    <section className="mt-4 rounded-md border border-primary/30 bg-primary/5 p-3">
+      <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
+        <div>
+          <p className="flex items-center gap-2 text-sm font-semibold">
+            <BookOpenCheck className="size-4 text-primary" aria-hidden="true" />
+            First run setup
+          </p>
+          <p className="mt-1 text-sm leading-6 text-muted-foreground">
+            Pick a local profile in the right rail, export progress for backups, and
+            type answers with ordinary LaTeX syntax. Progress stays on this device.
+          </p>
+        </div>
+        <button
+          className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          onClick={onDismiss}
+          type="button"
         >
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded border border-border bg-white px-2 py-1 font-mono text-xs text-primary">
-              {lesson.inventoryCode}
-            </span>
-            <span className="rounded border border-border bg-white px-2 py-1 text-xs">
-              {lesson.kind}
+          Start studying
+        </button>
+      </div>
+      <div className="mt-3 grid gap-2 md:grid-cols-2 xl:grid-cols-3">
+        {examples.map((example) => (
+          <div
+            className="rounded border border-border bg-white px-3 py-2 text-sm"
+            key={example.id}
+          >
+            <span className="font-medium">{example.label}</span>
+            <code className="mt-1 block font-mono text-xs">{example.latex}</code>
+            <span className="mt-1 block text-xs text-muted-foreground">
+              {example.renderedHint}
             </span>
           </div>
-          <h3 className="mt-2 text-base font-semibold">{lesson.title}</h3>
-          <p className="mt-2 text-sm leading-6 text-muted-foreground">
-            {lesson.bodyMarkdown}
-          </p>
-        </article>
-      ))}
-      {lessons.length > 12 ? (
-        <p className="text-sm text-muted-foreground">
-          Showing 12 of {lessons.length} lesson blocks for this chapter. Use search for
-          a specific leaf.
-        </p>
-      ) : null}
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function LoadingPanel() {
+  return (
+    <div
+      aria-live="polite"
+      className="rounded-md border border-border bg-background p-4"
+    >
+      <div className="h-4 w-40 rounded bg-muted" />
+      <div className="mt-3 h-20 rounded bg-muted/70" />
+    </div>
+  );
+}
+
+function ErrorPanel({ message }: { message: string }) {
+  return (
+    <div
+      aria-live="assertive"
+      className="rounded-md border border-red-300 bg-red-50 p-4 text-sm text-red-950"
+    >
+      <p className="font-semibold">Chapter content could not be loaded.</p>
+      <p className="mt-1">{message}</p>
+      <p className="mt-2">
+        Select another chapter, then return here. If this persists, rebuild the local
+        content bundles with <code className="font-mono">npm run generate:content</code>
+        .
+      </p>
+    </div>
+  );
+}
+
+function EmptyPanel({ label }: { label: string }) {
+  return (
+    <div className="rounded-md border border-border bg-background p-4 text-sm text-muted-foreground">
+      No {label} is available for this chapter yet.
+    </div>
+  );
+}
+
+function LearnPanel({
+  lessons,
+  qualityEntries
+}: {
+  lessons: LessonBlock[];
+  qualityEntries: CourseLearningWorkspaceProps["qualityEntries"];
+}) {
+  if (lessons.length === 0) {
+    return <EmptyPanel label="lesson content" />;
+  }
+
+  const statusCounts = qualityEntries.reduce<Record<ContentQualityStatus, number>>(
+    (counts, entry) => ({
+      ...counts,
+      [entry.status]: (counts[entry.status] ?? 0) + 1
+    }),
+    {
+      authored: 0,
+      "exam-ready": 0,
+      generated: 0,
+      reviewed: 0,
+      "reviewed-reference": 0
+    }
+  );
+
+  return (
+    <div className="grid gap-3">
+      <dl className="grid gap-2 rounded-md border border-border bg-background p-3 text-sm md:grid-cols-3">
+        <Metric label="Exam-ready leaves" value={statusCounts["exam-ready"]} />
+        <Metric label="Reviewed reference" value={statusCounts["reviewed-reference"]} />
+        <Metric label="Generated leaves" value={statusCounts.generated} />
+      </dl>
+      {lessons.map((lesson) => {
+        const linkedQuality = qualityEntries.find((entry) =>
+          entry.leafKey.startsWith(`${lesson.inventoryCode}#`)
+        );
+
+        return (
+          <article
+            className="rounded-md border border-border bg-background p-3"
+            key={lesson.id}
+          >
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded border border-border bg-white px-2 py-1 font-mono text-xs text-primary">
+                {lesson.inventoryCode}
+              </span>
+              <span className="rounded border border-border bg-white px-2 py-1 text-xs">
+                {lesson.kind}
+              </span>
+              {linkedQuality ? (
+                <span className="inline-flex items-center gap-1 rounded border border-primary/30 bg-primary/5 px-2 py-1 text-xs text-primary">
+                  <BadgeCheck className="size-3" aria-hidden="true" />
+                  {linkedQuality.status}
+                </span>
+              ) : null}
+            </div>
+            <h3 className="mt-2 text-base font-semibold">{lesson.title}</h3>
+            <p className="mt-2 text-sm leading-6 text-muted-foreground">
+              {lesson.bodyMarkdown}
+            </p>
+            {lesson.bodyLatex ? (
+              <div className="mt-3 rounded border border-border bg-white px-3 py-2 text-sm">
+                Formal anchor: <InlineMath latex={lesson.bodyLatex} />
+              </div>
+            ) : null}
+          </article>
+        );
+      })}
     </div>
   );
 }
 
 function ExamplesPanel({ examples }: { examples: WorkedExample[] }) {
+  if (examples.length === 0) {
+    return <EmptyPanel label="worked examples" />;
+  }
+
   return (
     <div className="grid gap-3">
-      {examples.slice(0, 8).map((example) => (
+      {examples.map((example) => (
         <article
           className="rounded-md border border-border bg-background p-3"
           key={example.id}
@@ -287,14 +470,38 @@ function PracticePanel({
   practiceSets: PracticeSet[];
   questions: Question[];
 }) {
+  if (practiceSets.length === 0 || questions.length === 0) {
+    return <EmptyPanel label="practice questions" />;
+  }
+
+  const kindCounts = questions.reduce<Record<string, number>>((counts, question) => {
+    counts[question.kind] = (counts[question.kind] ?? 0) + 1;
+    return counts;
+  }, {});
+  const nonMcqCount = questions.filter((question) => question.kind !== "mcq").length;
+
   return (
     <div className="space-y-3">
       <div className="rounded-md border border-border bg-background p-3 text-sm leading-6">
-        {practiceSets.length} practice sets, {questions.length} questions, all SRS
-        eligible after the first correct attempt.
+        <p className="font-semibold">Mixed exam-style practice</p>
+        <p className="mt-1 text-muted-foreground">
+          {practiceSets.length} practice sets, {questions.length} questions,{" "}
+          {nonMcqCount} typed or structured answers. Correct answers become SRS cards
+          after the first successful attempt.
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {Object.entries(kindCounts).map(([kind, count]) => (
+            <span
+              className="rounded border border-border bg-white px-2 py-1 font-mono text-xs"
+              key={kind}
+            >
+              {kind}: {count}
+            </span>
+          ))}
+        </div>
       </div>
       <div className="grid gap-2 md:grid-cols-2">
-        {questions.slice(0, 12).map((question, index) => (
+        {questions.map((question, index) => (
           <button
             className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-left text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             key={question.id}
@@ -308,6 +515,59 @@ function PracticePanel({
           </button>
         ))}
       </div>
+    </div>
+  );
+}
+
+function WidgetPanel({ widgetChallenges }: { widgetChallenges: WidgetChallenge[] }) {
+  const [selectedWidgetKey, setSelectedWidgetKey] = React.useState(
+    widgetChallenges[0]?.widgetKey ?? "active-recall"
+  );
+  const selectedChallenge =
+    widgetChallenges.find((challenge) => challenge.widgetKey === selectedWidgetKey) ??
+    widgetChallenges[0];
+
+  return (
+    <div className="space-y-3">
+      {widgetChallenges.length > 0 ? (
+        <div className="rounded-md border border-border bg-background p-3">
+          <p className="flex items-center gap-2 text-sm font-semibold">
+            <Keyboard className="size-4 text-primary" aria-hidden="true" />
+            Widget challenges
+          </p>
+          <div className="mt-3 flex gap-2 overflow-x-auto">
+            {widgetChallenges.map((challenge) => (
+              <button
+                aria-pressed={challenge.widgetKey === selectedWidgetKey}
+                className="min-h-11 shrink-0 rounded-md border border-border bg-white px-3 py-2 text-left text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
+                key={challenge.id}
+                onClick={() => setSelectedWidgetKey(challenge.widgetKey)}
+                type="button"
+              >
+                <span className="block font-medium">{challenge.title}</span>
+                <span className="mt-1 block font-mono text-xs">
+                  {challenge.widgetKey}
+                </span>
+              </button>
+            ))}
+          </div>
+          {selectedChallenge ? (
+            <div className="mt-3 rounded border border-border bg-white px-3 py-2 text-sm">
+              <p>{selectedChallenge.promptMarkdown}</p>
+              <p className="mt-1 text-muted-foreground">
+                Completion: {selectedChallenge.successConditionMarkdown} +{" "}
+                {selectedChallenge.xp} XP.
+              </p>
+            </div>
+          ) : null}
+        </div>
+      ) : (
+        <div className="rounded-md border border-border bg-background p-3 text-sm text-muted-foreground">
+          No visual widget is required for this reference chapter. Use the Learn and
+          Review tabs for notation and workflow checks.
+        </div>
+      )}
+      <FullCourseTopicWidget widgetKey={selectedWidgetKey} />
     </div>
   );
 }
@@ -334,19 +594,47 @@ function BossSummary({ bossFight }: { bossFight?: BossFight }) {
 
 function ReviewPanel({
   activeTopic,
+  latexInputExamples,
   questions
 }: {
   activeTopic: Topic;
+  latexInputExamples: LatexInputExample[];
   questions: Question[];
 }) {
   return (
-    <div className="rounded-md border border-border bg-background p-3 text-sm leading-6">
-      <p className="font-semibold">{activeTopic.code} review plan</p>
-      <p className="mt-2 text-muted-foreground">
-        Correct answers create SRS cards. This chapter currently exposes{" "}
-        {questions.length} reviewable prompts across definitions, theorems,
-        computations, applications, and proofs.
-      </p>
+    <div className="space-y-3">
+      <div className="rounded-md border border-border bg-background p-3 text-sm leading-6">
+        <p className="flex items-center gap-2 font-semibold">
+          <BookOpenCheck className="size-4 text-primary" aria-hidden="true" />
+          {activeTopic.code} review plan
+        </p>
+        <p className="mt-2 text-muted-foreground">
+          Correct answers create SRS cards. This chapter exposes {questions.length}{" "}
+          reviewable prompts across definitions, theorems, computations, applications,
+          and proofs. Daily Warmup uses due cards first, then adds one mastered-topic
+          mixed question.
+        </p>
+      </div>
+      <div className="rounded-md border border-border bg-background p-3">
+        <p className="text-sm font-semibold">LaTeX answer patterns</p>
+        <div className="mt-3 grid gap-2 md:grid-cols-2">
+          {latexInputExamples.map((example) => (
+            <div
+              className="rounded border border-border bg-white px-3 py-2 text-sm"
+              key={example.id}
+            >
+              <span className="font-medium">{example.label}</span>
+              <code className="mt-1 block font-mono text-xs">{example.latex}</code>
+              <span className="mt-2 block">
+                Preview: <InlineMath latex={example.latex} />
+              </span>
+              <span className="mt-1 block text-xs text-muted-foreground">
+                {example.renderedHint}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
@@ -443,6 +731,7 @@ function ProfileBackupPanel() {
   function importBackup() {
     try {
       const parsed = parseProgressBackup(backupText);
+      useProgressStore.setState({ attemptsById: {} });
       applyProgress(parsed.progress);
       parsed.attempts.forEach(upsertAttempt);
       useGameStore.setState({
@@ -462,8 +751,12 @@ function ProfileBackupPanel() {
         parsed.activeProfileId
       );
       setMessage("Progress backup imported.");
-    } catch {
-      setMessage("Could not import this backup.");
+    } catch (error) {
+      setMessage(
+        error instanceof Error
+          ? `Could not import this backup: ${error.message}`
+          : "Could not import this backup."
+      );
     }
   }
 
@@ -473,12 +766,35 @@ function ProfileBackupPanel() {
     const stored = window.localStorage.getItem(makeProfileStorageKey(nextProfileId));
     if (stored) {
       setBackupText(stored);
-      const parsed = parseProgressBackup(stored);
-      applyProgress(parsed.progress);
-      parsed.attempts.forEach(upsertAttempt);
-      setMessage(`Loaded local profile ${nextProfileId}.`);
+      try {
+        const parsed = parseProgressBackup(stored);
+        useProgressStore.setState({ attemptsById: {} });
+        applyProgress(parsed.progress);
+        parsed.attempts.forEach(upsertAttempt);
+        useGameStore.setState({
+          xpEventsById: Object.fromEntries(
+            parsed.xpEvents.map((event) => [event.id, event])
+          ),
+          achievementsById: Object.fromEntries(
+            parsed.achievements.map((achievement) => [achievement.id, achievement])
+          ),
+          bossFightAttemptsById: Object.fromEntries(
+            parsed.bossFightAttempts.map((attempt) => [attempt.id, attempt])
+          )
+        });
+        setMessage(`Loaded local profile ${nextProfileId}.`);
+      } catch (error) {
+        resetProgress();
+        useGameStore.getState().resetGameState();
+        setMessage(
+          error instanceof Error
+            ? `Profile backup was corrupt: ${error.message}`
+            : "Profile backup was corrupt. Started an empty local profile."
+        );
+      }
     } else {
       resetProgress();
+      useGameStore.getState().resetGameState();
       setMessage(`Started empty local profile ${nextProfileId}.`);
     }
   }

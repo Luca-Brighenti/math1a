@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 import type { QuestionValidationRule } from "@/lib/content";
-import { validateAgainstRule, validateLatexAnswer } from "@/lib/math/validation";
+import {
+  parseVectorInput,
+  validateAgainstRule,
+  validateLatexAnswer
+} from "@/lib/math/validation";
 
 describe("math validation", () => {
   it("checks numeric answers inside tolerance", async () => {
@@ -30,6 +34,31 @@ describe("math validation", () => {
       correct: true,
       normalizedAnswer: [5, -1, -5]
     });
+    expect(parseVectorInput("\\langle 5,-1,-5\\rangle")).toEqual([5, -1, -5]);
+  });
+
+  it("checks matrix answers in plain and LaTeX notation", async () => {
+    const rule: QuestionValidationRule = {
+      kind: "matrix",
+      expected: [
+        [1, 0],
+        [0, 1]
+      ],
+      tolerance: 0.001
+    };
+
+    await expect(validateAgainstRule(rule, "1,0;0,1")).resolves.toMatchObject({
+      correct: true,
+      normalizedAnswer: [
+        [1, 0],
+        [0, 1]
+      ]
+    });
+    await expect(
+      validateAgainstRule(rule, "\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}")
+    ).resolves.toMatchObject({
+      correct: true
+    });
   });
 
   it("accepts exact and equivalent LaTeX forms", async () => {
@@ -41,6 +70,49 @@ describe("math validation", () => {
 
     await expect(
       validateLatexAnswer("\\frac{x^2-1}{x-1}", ["x+1"], true)
+    ).resolves.toMatchObject({
+      correct: true
+    });
+    await expect(
+      validateLatexAnswer("x\\le 2", ["x\\leq 2"], false)
+    ).resolves.toMatchObject({
+      correct: true
+    });
+    await expect(
+      validateLatexAnswer("(0,\\infty)", ["(0,\\infty)"], false)
+    ).resolves.toMatchObject({
+      correct: true
+    });
+  });
+
+  it("returns targeted LaTeX mistake feedback", async () => {
+    await expect(
+      validateLatexAnswer("frac{x}{2}", ["\\frac{x}{2}"], false)
+    ).resolves.toMatchObject({
+      correct: false,
+      feedback: "Start fractions with \\frac{numerator}{denominator}."
+    });
+  });
+
+  it("checks step-derivation answer maps", async () => {
+    const rule: QuestionValidationRule = {
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "step-1",
+          promptMarkdown: "Differentiate x^2.",
+          acceptedLatex: ["2x"]
+        },
+        {
+          id: "step-2",
+          promptMarkdown: "State the conclusion.",
+          acceptedLatex: ["f'(x)=2x"]
+        }
+      ]
+    };
+
+    await expect(
+      validateAgainstRule(rule, { "step-1": "2x", "step-2": "f'(x)=2x" })
     ).resolves.toMatchObject({
       correct: true
     });

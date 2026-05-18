@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import type { Achievement, BossFightAttempt, XPEvent } from "@/lib/content";
-import { V1_STORES, V2_STORES, V3_STORES } from "@/lib/storage";
+import { V1_STORES, V2_STORES, V3_STORES, V4_STORES } from "@/lib/storage";
 import {
   LOCAL_SETTINGS_ID,
   STABLE_INITIAL_TIMESTAMP,
@@ -130,5 +130,9 @@ describe("Stage 1 state stores", () => {
     expect(V3_STORES.chapters).toContain("code");
     expect(V3_STORES.lessonBlocks).toContain("inventoryCode");
     expect(V3_STORES.practiceSets).toContain("subTopicId");
+    expect(V4_STORES.questionGroups).toContain("chapterCode");
+    expect(V4_STORES.widgetChallenges).toContain("widgetKey");
+    expect(V4_STORES.answerHelp).toContain("questionId");
+    expect(V4_STORES.latexInputExamples).toContain("category");
   });
 });

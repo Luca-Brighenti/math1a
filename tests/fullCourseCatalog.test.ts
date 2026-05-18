@@ -3,15 +3,20 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   fullCourseBossFights,
+  fullCourseAnswerHelp,
   fullCourseInventoryEntries,
+  fullCourseLatexInputExamples,
   fullCourseLessonBlocks,
   fullCoursePracticeSets,
+  fullCourseQuestionGroups,
   fullCourseQuestions,
   fullCourseSubTopics,
   fullCourseTopics,
+  fullCourseWidgetChallenges,
   fullCourseWorkedExamples,
   parseContentInventory
 } from "@/lib/content";
+import qualityManifest from "@/lib/content/fullCourseQualityManifest.json";
 import { validateQuestionAnswer } from "@/lib/math/validation";
 
 describe("full course content catalog", () => {
@@ -60,6 +65,9 @@ describe("full course content catalog", () => {
       expect(practiceSet?.srsEligible, entry.code).toBe(true);
       expect(practiceSet?.questionIds, entry.code).toHaveLength(expectedCount);
       expect(entry.questionIds, entry.code).toHaveLength(expectedCount);
+      expect(nonMcqQuestionCount(entry.questionIds), entry.code).toBeGreaterThanOrEqual(
+        expectedNonMcqQuestionCount(entry.priority)
+      );
       for (const questionId of practiceSet?.questionIds ?? []) {
         expect(questionIds.has(questionId), `${entry.code} ${questionId}`).toBe(true);
       }
@@ -78,6 +86,8 @@ describe("full course content catalog", () => {
       expect(question.hints.length, question.id).toBeGreaterThan(0);
       expect(question.solutionMarkdown.trim().length, question.id).toBeGreaterThan(0);
       expect(question.tags.length, question.id).toBeGreaterThan(0);
+      expect(question.tags, question.id).toContain("exam-style");
+      expect(question.tags, question.id).not.toContain("generated-role-recall");
       expect(JSON.parse(JSON.stringify(question))).toEqual(question);
 
       if (question.validation.kind === "mcq") {
@@ -88,17 +98,20 @@ describe("full course content catalog", () => {
             question.id
           ).toBe(true);
         }
-        const outcome = await validateQuestionAnswer(
-          question,
-          question.validation.correctOptionIds[0] ?? ""
-        );
-        expect(outcome.correct, question.id).toBe(true);
       }
+
+      const outcome = await validateQuestionAnswer(
+        question,
+        correctSubmittedAnswer(question)
+      );
+      expect(outcome.correct, question.id).toBe(true);
     }
   });
 
   it("builds one 10-question boss fight for every examinable chapter", () => {
-    const questionIds = new Set(fullCourseQuestions.map((question) => question.id));
+    const questionsById = new Map(
+      fullCourseQuestions.map((question) => [question.id, question])
+    );
     const topicIds = new Set(fullCourseTopics.map((topic) => topic.id));
 
     expect(fullCourseBossFights).toHaveLength(16);
@@ -108,9 +121,38 @@ describe("full course content catalog", () => {
       expect(fight.passingScorePercent).toBe(70);
       expect(topicIds.has(fight.topicId), fight.key).toBe(true);
       for (const questionId of fight.questionIds) {
-        expect(questionIds.has(questionId), `${fight.key} ${questionId}`).toBe(true);
+        const question = questionsById.get(questionId);
+        expect(question, `${fight.key} ${questionId}`).toBeDefined();
+        expect(question?.kind, `${fight.key} ${questionId}`).not.toBe(
+          "step-derivation"
+        );
+        expect(question?.tags, `${fight.key} ${questionId}`).toContain("exam-style");
+        expect(question?.tags, `${fight.key} ${questionId}`).not.toContain(
+          "generated-role-recall"
+        );
       }
     }
+  });
+
+  it("exposes product-quality overlays, chapter widgets, and input help", () => {
+    expect(fullCourseQuestionGroups).toHaveLength(16);
+    expect(fullCourseWidgetChallenges.length).toBeGreaterThanOrEqual(16);
+    expect(fullCourseAnswerHelp).toHaveLength(fullCourseQuestions.length);
+    expect(fullCourseLatexInputExamples).toHaveLength(10);
+    expect(qualityManifest.totals).toMatchObject({
+      totalLeaves: 357,
+      generatedExamLeaves: 0,
+      generatedBossQuestions: 0,
+      insufficientNonMcqLeaves: 0
+    });
+    expect(
+      qualityManifest.entries.filter(
+        (entry) =>
+          entry.chapterCode !== "A0" &&
+          entry.chapterCode !== "C0" &&
+          entry.status !== "exam-ready"
+      )
+    ).toHaveLength(0);
   });
 });
 
@@ -122,5 +164,45 @@ function expectedQuestionCount(priority: 1 | 2 | 3) {
       return 3;
     case 3:
       return 2;
+  }
+}
+
+function expectedNonMcqQuestionCount(priority: 1 | 2 | 3) {
+  switch (priority) {
+    case 1:
+      return 3;
+    case 2:
+      return 2;
+    case 3:
+      return 1;
+  }
+}
+
+function nonMcqQuestionCount(questionIds: string[]) {
+  const questionsById = new Map(
+    fullCourseQuestions.map((question) => [question.id, question])
+  );
+  return questionIds.filter((questionId) => {
+    const question = questionsById.get(questionId);
+    return question && question.kind !== "mcq";
+  }).length;
+}
+
+function correctSubmittedAnswer(question: (typeof fullCourseQuestions)[number]) {
+  switch (question.validation.kind) {
+    case "mcq":
+      return question.validation.correctOptionIds[0] ?? "";
+    case "numeric":
+      return String(question.validation.expected);
+    case "latex":
+      return question.validation.acceptedLatex[0] ?? "";
+    case "vector":
+      return question.validation.expected.join(", ");
+    case "matrix":
+      return question.validation.expected.map((row) => row.join(", ")).join("; ");
+    case "step-derivation":
+      return Object.fromEntries(
+        question.validation.steps.map((step) => [step.id, step.acceptedLatex[0] ?? ""])
+      );
   }
 }

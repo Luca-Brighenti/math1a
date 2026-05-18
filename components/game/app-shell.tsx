@@ -7,17 +7,12 @@ import { Math, MathBlock } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import {
   fullCourseBossFights,
-  fullCourseLessonBlocks,
-  fullCourseLessonBlocksByTopicId,
-  fullCoursePracticeSetsByTopicId,
-  fullCourseQuestions,
-  fullCourseQuestionsByTopicId,
-  fullCourseTopics,
-  fullCourseWorkedExamples,
-  fullCourseWorkedExamplesByTopicId
-} from "@/lib/content";
+  fullCourseSearchIndex,
+  fullCourseTopics
+} from "@/lib/content/fullCourseIndex";
 import { derivativeDerivationSteps } from "@/lib/content/stage2Demo";
 import type { UUID } from "@/lib/content";
+import { useChapterContent } from "@/lib/content/useChapterContent";
 import { useProgressStore, useSettingsStore } from "@/lib/state";
 import { CourseLearningWorkspace } from "./course-learning-workspace";
 import { SkillTree } from "./skill-tree";
@@ -36,7 +31,10 @@ const DailyReviewRail = dynamic(
   { loading: RailSkeleton, ssr: false }
 );
 const InteractiveLab = dynamic(
-  () => import("@/components/widgets").then((module) => module.InteractiveLab),
+  () =>
+    import("@/components/widgets/interactive-lab").then(
+      (module) => module.InteractiveLab
+    ),
   { loading: SectionSkeleton, ssr: false }
 );
 const QuestionRunner = dynamic(
@@ -68,22 +66,13 @@ export function AppShell() {
   const setTopicMastery = useProgressStore((state) => state.setTopicMastery);
   const activeTopic =
     fullCourseTopics.find((topic) => topic.id === activeTopicId) ?? fullCourseTopics[0];
-  const activeTopicQuestions = activeTopic
-    ? (fullCourseQuestionsByTopicId[activeTopic.id] ?? [])
-    : [];
+  const chapterContent = useChapterContent(activeTopic?.code ?? "A1");
+  const activeTopicQuestions = chapterContent.bundle?.questions ?? [];
   const activeQuestion =
-    activeTopicQuestions[activeQuestionIndex] ??
-    activeTopicQuestions[0] ??
-    fullCourseQuestions[0];
-  const lessons = activeTopic
-    ? (fullCourseLessonBlocksByTopicId[activeTopic.id] ?? [])
-    : [];
-  const examples = activeTopic
-    ? (fullCourseWorkedExamplesByTopicId[activeTopic.id] ?? [])
-    : [];
-  const practiceSets = activeTopic
-    ? (fullCoursePracticeSetsByTopicId[activeTopic.id] ?? [])
-    : [];
+    activeTopicQuestions[activeQuestionIndex] ?? activeTopicQuestions[0] ?? null;
+  const lessons = chapterContent.bundle?.lessonBlocks ?? [];
+  const examples = chapterContent.bundle?.workedExamples ?? [];
+  const practiceSets = chapterContent.bundle?.practiceSets ?? [];
 
   React.useEffect(() => {
     void hydrateSettings();
@@ -95,7 +84,7 @@ export function AppShell() {
     }
   }
 
-  if (!activeQuestion || !activeTopic) {
+  if (!activeTopic) {
     return null;
   }
 
@@ -171,22 +160,25 @@ export function AppShell() {
           <CourseLearningWorkspace
             activeTopic={activeTopic}
             bossFights={fullCourseBossFights}
+            error={chapterContent.error}
             examples={examples}
+            latexInputExamples={chapterContent.bundle?.latexInputExamples ?? []}
             lessons={lessons}
+            loading={chapterContent.loading}
             onSelectQuestionIndex={setActiveQuestionIndex}
             onSelectTopic={(topicId) => {
               setActiveTopicId(topicId);
               setActiveQuestionIndex(0);
             }}
             practiceSets={practiceSets}
+            qualityEntries={chapterContent.bundle?.qualityEntries ?? []}
             questions={activeTopicQuestions}
             searchPool={{
-              lessons: fullCourseLessonBlocks,
-              questions: fullCourseQuestions,
-              topics: fullCourseTopics,
-              workedExamples: fullCourseWorkedExamples
+              entries: fullCourseSearchIndex,
+              topics: fullCourseTopics
             }}
             topics={fullCourseTopics}
+            widgetChallenges={chapterContent.bundle?.widgetChallenges ?? []}
           />
 
           <DeferredMount fallback={<SectionSkeleton />}>
@@ -219,15 +211,19 @@ export function AppShell() {
           </div>
 
           <DeferredMount fallback={<SectionSkeleton />}>
-            <QuestionRunner
-              key={activeQuestion.id}
-              onAnswered={(correct) => {
-                if (correct) {
-                  setTopicMastery(activeQuestion.topicId, 75);
-                }
-              }}
-              question={activeQuestion}
-            />
+            {activeQuestion ? (
+              <QuestionRunner
+                key={activeQuestion.id}
+                onAnswered={(correct) => {
+                  if (correct) {
+                    setTopicMastery(activeQuestion.topicId, 75);
+                  }
+                }}
+                question={activeQuestion}
+              />
+            ) : (
+              <SectionSkeleton />
+            )}
           </DeferredMount>
 
           <DeferredMount fallback={<SectionSkeleton />}>
@@ -244,7 +240,7 @@ export function AppShell() {
           <DeferredMount fallback={<RailSkeleton />}>
             <DailyReviewRail
               cards={[]}
-              questions={fullCourseQuestions}
+              questions={activeTopicQuestions}
               topics={fullCourseTopics}
             />
           </DeferredMount>

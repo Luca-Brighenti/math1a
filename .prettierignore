@@ -1,9 +1,12 @@
 .next
 node_modules
 coverage
+playwright-report
+test-results
 content/raw
 content_inventory.md
 coverage_audit.md
 STAGE_0_1_REVIEW.md
 .claude
 *.log
+.lighthouse-*.json

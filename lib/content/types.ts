@@ -39,6 +39,12 @@ export type QuestionKind =
   | "step-derivation";
 
 export type CoverageStatus = "covered" | "partial" | "gap";
+export type ContentQualityStatus =
+  | "generated"
+  | "authored"
+  | "reviewed"
+  | "reviewed-reference"
+  | "exam-ready";
 export type LessonBlockKind =
   | "concept"
   | "definition"
@@ -152,6 +158,42 @@ export interface PracticeSet extends SyncedRecord {
   sourceRefs: SourceRef[];
 }
 
+export interface WidgetChallenge extends SyncedRecord {
+  chapterCode: string;
+  topicId: UUID;
+  widgetKey: string;
+  title: string;
+  promptMarkdown: string;
+  successConditionMarkdown: string;
+  xp: number;
+  sourceRefs: SourceRef[];
+}
+
+export interface AnswerHelp extends SyncedRecord {
+  questionId: UUID;
+  title: string;
+  examples: string[];
+  commonMistakes: string[];
+  sourceRefs: SourceRef[];
+}
+
+export interface LatexInputExample extends SyncedRecord {
+  category:
+    | "fraction"
+    | "root"
+    | "power"
+    | "vector"
+    | "matrix"
+    | "trig"
+    | "limit"
+    | "derivative"
+    | "integral"
+    | "complex";
+  label: string;
+  latex: string;
+  renderedHint: string;
+}
+
 export interface MultipleChoiceOption {
   id: UUID;
   label: string;
@@ -223,6 +265,47 @@ export interface Question extends SyncedRecord {
   sourceRefs: SourceRef[];
   tags: string[];
   isExtension: boolean;
+}
+
+export interface QuestionGroup extends SyncedRecord {
+  chapterCode: string;
+  topicId: UUID;
+  title: string;
+  descriptionMarkdown: string;
+  questionIds: UUID[];
+  sourceRefs: SourceRef[];
+  tags: string[];
+}
+
+export interface ContentQualityEntry {
+  leafKey: string;
+  code: string;
+  chapterCode: string;
+  sectionCode: string;
+  status: ContentQualityStatus;
+  questionIds: UUID[];
+  questionKinds: QuestionKind[];
+  questionCount: number;
+  widgetKey: string;
+  nonMcqCount: number;
+  requiredNonMcqCount: number;
+  bossEligibleQuestionIds: UUID[];
+}
+
+export interface ChapterContentBundle {
+  chapter: Chapter;
+  topic: Topic;
+  subTopics: SubTopic[];
+  lessonBlocks: LessonBlock[];
+  workedExamples: WorkedExample[];
+  practiceSets: PracticeSet[];
+  questions: Question[];
+  questionGroups: QuestionGroup[];
+  widgetChallenges: WidgetChallenge[];
+  answerHelp: AnswerHelp[];
+  latexInputExamples: LatexInputExample[];
+  bossFight?: BossFight;
+  qualityEntries: ContentQualityEntry[];
 }
 
 export interface QuestionAttempt extends SyncedRecord {

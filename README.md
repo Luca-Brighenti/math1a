@@ -9,10 +9,11 @@ Gamified, local-first study app for UNSW MATH1A algebra and calculus. The app is
 - Stage 2: responsive shell, KaTeX math components, step derivations, and question runner.
 - Stage 3: algebra and calculus widgets for complex numbers, vectors, matrices, systems, limits, secants, Riemann sums, implicit differentiation, and related rates.
 - Stage 4: skill tree gating, boss fights, achievements, and daily warmup.
-- Full product catalog: 357 inventory leaves generate chapter lessons, worked examples, practice sets, SRS-eligible questions, widgets, and boss fights.
+- Full product catalog: 357 inventory leaves generate chapter lessons, worked examples, practice sets, SRS-eligible mixed questions, widget challenges, and boss fights.
+- Polish gate: an authored-overlay quality manifest marks A0/C0 as reviewed references and all examinable leaves as exam-ready, with non-MCQ practice minimums enforced.
 - Stage 5: tests, coverage audit, README, deployment notes, and Lighthouse verification.
 
-The current audit is intentionally strict. `coverage_audit.md` maps every inventory leaf to generated UI/widget/question coverage and currently reports `357 covered, 0 partial, 0 gaps`.
+The current audits are intentionally strict. `coverage_audit.md` maps every inventory leaf to UI/widget/question coverage and currently reports `357 covered, 0 partial, 0 gaps`. `npm run audit:quality` fails if an examinable leaf is still generated, if non-MCQ minimums are missed, or if boss fights draw generated recall-only questions.
 
 ## Setup
 
@@ -41,6 +42,8 @@ npm test
 npm run build
 npm run audit:content
 npm run audit:coverage
+npm run audit:quality
+npm run test:e2e
 ```
 
 ## Architecture
@@ -52,9 +55,14 @@ flowchart TD
   RawNotes --> Inventory["content_inventory.md"]
   Inventory --> CatalogGen["scripts/generate_full_course_catalog.mjs"]
   CatalogGen --> Catalog["lib/content/fullCourseCatalog.ts"]
+  CatalogGen --> Bundles["lib/content/chapterBundles/*.ts"]
+  CatalogGen --> Quality["lib/content/fullCourseQualityManifest.json"]
   Catalog --> Coverage["coverage_audit.md"]
+  Quality --> QualityAudit["npm run audit:quality"]
 
-  Content["lib/content"] --> AppShell["components/game/AppShell"]
+  Content["lib/content/fullCourseIndex.ts"] --> AppShell["components/game/AppShell"]
+  Bundles --> ChapterHook["useChapterContent(chapterCode)"]
+  ChapterHook --> AppShell
   Content --> Questions["QuestionRunner"]
   Content --> Boss["BossFightArena"]
 
@@ -82,7 +90,7 @@ Key design constraints:
 - `components/math`: KaTeX wrappers and math error boundaries.
 - `components/widgets`: interactive topic widgets, one folder per widget.
 - `components/game`: XP bar, skill tree, achievements, daily review, boss fights, course learning workspace, shell.
-- `lib/content`: typed topics, questions, inventory parser, and generated full-course catalog.
+- `lib/content`: typed topics, questions, inventory parser, compact course index, generated full-course catalog, and lazy chapter bundles.
 - `lib/game`: XP formulae, achievements, boss fights, daily warmup planning.
 - `lib/srs`: SM-2 scheduling.
 - `lib/state`: Zustand stores.
@@ -107,7 +115,7 @@ Key design constraints:
 npm run generate:content
 ```
 
-5. Add bespoke widgets or richer question types where a topic needs more than the generated active-recall scaffold.
+5. Add or update authored-overlay records, bespoke widgets, and richer question types where a topic needs more than the default checkpoint.
 6. Run:
 
 ```powershell
@@ -116,10 +124,12 @@ npm run lint
 npm run format:check
 npm run audit:content
 npm run audit:coverage
+npm run audit:quality
 npm test
+npm run test:e2e
 ```
 
-The coverage audit should stay at `357 covered, 0 partial, 0 gaps`. The generated catalog handles repeated inventory codes by stable leaf keys, so every leaf gets its own records and question IDs.
+The coverage audit should stay at `357 covered, 0 partial, 0 gaps`, and the quality audit should report `0 generated exam leaves`. The catalog handles repeated inventory codes by stable leaf keys, so every leaf gets its own records and question IDs.
 
 ## Adding Widgets
 
@@ -158,6 +168,6 @@ User progress will remain browser-local because it lives in IndexedDB. A Vercel 
 
 ## Notes For Future Stages
 
-- The generated catalog is complete for coverage, but high-value topics can still be upgraded from active-recall scaffolds into richer bespoke lessons and widgets.
+- The generated catalog remains the coverage spine; chapter bundles and quality manifests are the enforcement layer for authored, exam-ready content.
 - Maple-style commands are local and math.js-backed only; do not add external CAS or AI services.
 - Multi-device sync is intentionally excluded until a backend decision is made.

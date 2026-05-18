@@ -5,6 +5,7 @@ import * as React from "react";
 import { Math as InlineMath, MathBlock } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import type {
+  JsonObject,
   JsonValue,
   Question,
   QuestionAttempt,
@@ -149,7 +150,7 @@ export function QuestionRunner({
         {renderAnswerInput(question, answer, setAnswer)}
       </div>
 
-      <LatexInputGuide visible={question.kind === "free-form-latex"} />
+      <AnswerInputGuide answer={answer} question={question} />
 
       {hintCount > 0 ? (
         <div className="mt-4 space-y-2" aria-live="polite">
@@ -272,8 +273,6 @@ function renderAnswerInput(
         />
       );
     case "free-form-latex":
-    case "step-derivation":
-    case "matrix":
       return (
         <textarea
           aria-label="LaTeX answer"
@@ -283,29 +282,122 @@ function renderAnswerInput(
           value={typeof answer === "string" ? answer : ""}
         />
       );
+    case "matrix":
+      return (
+        <textarea
+          aria-label="Matrix answer"
+          className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+          onChange={(event) => setAnswer(event.target.value)}
+          placeholder="1, 0; 0, 1"
+          value={typeof answer === "string" ? answer : ""}
+        />
+      );
+    case "step-derivation":
+      if (question.validation.kind !== "step-derivation") {
+        return null;
+      }
+
+      return (
+        <fieldset className="space-y-3">
+          <legend className="sr-only">Derivation steps</legend>
+          {question.validation.steps.map((step, index) => {
+            const stepAnswer = isJsonObject(answer) ? answer[step.id] : "";
+            return (
+              <label className="grid gap-2 text-sm" key={step.id}>
+                <span className="font-medium">
+                  Step {index + 1}: {step.promptMarkdown}
+                </span>
+                <textarea
+                  aria-label={`Derivation step ${index + 1}`}
+                  className="min-h-20 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
+                  onChange={(event) => {
+                    const previous = isJsonObject(answer) ? answer : {};
+                    setAnswer({
+                      ...previous,
+                      [step.id]: event.target.value
+                    });
+                  }}
+                  placeholder={step.acceptedLatex[0] ?? "\\text{step}"}
+                  value={typeof stepAnswer === "string" ? stepAnswer : ""}
+                />
+                {step.hintMarkdown ? (
+                  <span className="text-xs text-muted-foreground">
+                    Hint after a miss: {step.hintMarkdown}
+                  </span>
+                ) : null}
+              </label>
+            );
+          })}
+        </fieldset>
+      );
   }
 }
 
-function LatexInputGuide({ visible }: { visible: boolean }) {
-  if (!visible) {
+function AnswerInputGuide({
+  answer,
+  question
+}: {
+  answer: JsonValue;
+  question: Question;
+}) {
+  const showLatexGuide =
+    question.kind === "free-form-latex" || question.kind === "step-derivation";
+  const showMatrixGuide = question.kind === "matrix";
+  const showVectorGuide = question.kind === "vector";
+
+  if (!showLatexGuide && !showMatrixGuide && !showVectorGuide) {
     return null;
   }
 
   return (
-    <div className="mt-3 grid gap-2 rounded-md border border-border bg-background px-3 py-3 text-sm sm:grid-cols-3">
-      <span>
-        Fraction{" "}
-        <code className="font-mono">
-          \frac{"{a}"}
-          {"{b}"}
-        </code>
-      </span>
-      <span>
-        Power <code className="font-mono">x^2</code>
-      </span>
-      <span>
-        Root <code className="font-mono">\sqrt{"{x}"}</code>
-      </span>
+    <div className="mt-3 rounded-md border border-border bg-background px-3 py-3 text-sm">
+      <div className="grid gap-2 sm:grid-cols-3">
+        <span>
+          Fraction{" "}
+          <code className="font-mono">
+            \frac{"{a}"}
+            {"{b}"}
+          </code>
+        </span>
+        <span>
+          Vector <code className="font-mono">(1,-2,3)</code>
+        </span>
+        <span>
+          Matrix <code className="font-mono">1,0;0,1</code>
+        </span>
+        <span>
+          Trig <code className="font-mono">\sin x</code>
+        </span>
+        <span>
+          Limit <code className="font-mono">\lim_{"{x\\to a}"} f(x)</code>
+        </span>
+        <span>
+          Integral <code className="font-mono">\int x\,dx</code>
+        </span>
+      </div>
+      {question.kind === "free-form-latex" &&
+      typeof answer === "string" &&
+      answer.trim().length > 0 ? (
+        <div className="mt-3 rounded border border-border bg-white px-3 py-2">
+          <span className="text-xs text-muted-foreground">Live preview</span>
+          <MathBlock className="mt-2" latex={answer} />
+        </div>
+      ) : null}
+      {showMatrixGuide ? (
+        <p className="mt-3 text-xs text-muted-foreground">
+          Rows are separated by semicolons. A LaTeX matrix such as{" "}
+          <code className="font-mono">
+            \begin{"{pmatrix}"}1&amp;0\\0&amp;1\end{"{pmatrix}"}
+          </code>{" "}
+          is also accepted.
+        </p>
+      ) : null}
+      {showVectorGuide ? (
+        <p className="mt-3 text-xs text-muted-foreground">
+          Use comma-separated components. Brackets, parentheses, and angle brackets are
+          accepted.
+        </p>
+      ) : null}
     </div>
   );
 }
@@ -315,9 +407,22 @@ function defaultAnswerForQuestion(question: Question): JsonValue {
     return question.options?.[0]?.id ?? "";
   }
 
+  if (
+    question.kind === "step-derivation" &&
+    question.validation.kind === "step-derivation"
+  ) {
+    return Object.fromEntries(
+      question.validation.steps.map((step) => [step.id, ""])
+    ) as JsonObject;
+  }
+
   return "";
 }
 
 function createUuid(): UUID {
   return crypto.randomUUID();
+}
+
+function isJsonObject(value: JsonValue): value is JsonObject {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
 }

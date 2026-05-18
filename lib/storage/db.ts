@@ -1,19 +1,23 @@
 import Dexie, { type Table } from "dexie";
 import type {
   Achievement,
+  AnswerHelp,
   BossFight,
   BossFightAttempt,
   Chapter,
+  LatexInputExample,
   LessonBlock,
   PracticeSet,
   Question,
   QuestionAttempt,
+  QuestionGroup,
   SRSCard,
   SettingsSnapshot,
   SubTopic,
   Topic,
   UserProgress,
   UUID,
+  WidgetChallenge,
   WorkedExample,
   XPEvent
 } from "@/lib/content";
@@ -49,6 +53,14 @@ export const V3_STORES = {
   practiceSets: "id, chapterId, topicId, subTopicId, inventoryCode, updatedAt"
 } as const;
 
+export const V4_STORES = {
+  ...V3_STORES,
+  questionGroups: "id, chapterCode, topicId, updatedAt",
+  widgetChallenges: "id, chapterCode, topicId, widgetKey, updatedAt",
+  answerHelp: "id, questionId, updatedAt",
+  latexInputExamples: "id, category, updatedAt"
+} as const;
+
 export class Math1ADatabase extends Dexie {
   chapters!: Table<Chapter, UUID>;
   topics!: Table<Topic, UUID>;
@@ -57,6 +69,10 @@ export class Math1ADatabase extends Dexie {
   workedExamples!: Table<WorkedExample, UUID>;
   practiceSets!: Table<PracticeSet, UUID>;
   questions!: Table<Question, UUID>;
+  questionGroups!: Table<QuestionGroup, UUID>;
+  widgetChallenges!: Table<WidgetChallenge, UUID>;
+  answerHelp!: Table<AnswerHelp, UUID>;
+  latexInputExamples!: Table<LatexInputExample, UUID>;
   questionAttempts!: Table<QuestionAttempt, UUID>;
   userProgress!: Table<UserProgress, UUID>;
   xpEvents!: Table<XPEvent, UUID>;
@@ -79,11 +95,16 @@ export class Math1ADatabase extends Dexie {
       .upgrade(() => {
         // v3 adds full-course teaching records generated from the audited notes.
       });
+    this.version(4)
+      .stores(V4_STORES)
+      .upgrade(() => {
+        // v4 adds authored-overlay records and input-help metadata; progress rows are unchanged.
+      });
     this.registerFutureMigrationScaffold();
   }
 
   private registerFutureMigrationScaffold() {
-    // Add `this.version(2).stores({...}).upgrade(...)` here when the JSON record contract changes.
+    // Add `this.version(5).stores({...}).upgrade(...)` here when the JSON record contract changes.
   }
 }
 

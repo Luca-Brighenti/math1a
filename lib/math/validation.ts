@@ -82,7 +82,10 @@ export async function validateLatexAnswer(
     }
   }
 
-  return fail(submittedAnswer, "Not quite. Check the algebraic form.");
+  return fail(
+    submittedAnswer,
+    latexMistakeFeedback(submittedAnswer) ?? "Not quite. Check the algebraic form."
+  );
 }
 
 export function normalizeLatexForComparison(latex: string) {
@@ -91,6 +94,18 @@ export function normalizeLatexForComparison(latex: string) {
     .replace(/\\displaystyle/g, "")
     .replace(/\\left|\\right/g, "")
     .replace(/\\dfrac|\\tfrac/g, "\\frac")
+    .replace(/\\leq?/g, "<=")
+    .replace(/≤/g, "<=")
+    .replace(/\\geq?/g, ">=")
+    .replace(/≥/g, ">=")
+    .replace(/\\neq/g, "!=")
+    .replace(/\\infty/g, "infty")
+    .replace(/\\cup/g, "U")
+    .replace(/\\cap/g, "n")
+    .replace(/\\,/g, "")
+    .replace(/\\mathrm\{([^{}]+)\}/g, "$1")
+    .replace(/\\operatorname\{([^{}]+)\}/g, "$1")
+    .replace(/\\exp/g, "e^")
     .replace(/\s+/g, "")
     .replace(/[{}]/g, "");
 }
@@ -104,7 +119,9 @@ export function parseVectorInput(value: JsonValue): number[] | null {
     return null;
   }
 
-  const cleaned = value.replace(/[()[\]]/g, "");
+  const cleaned = normalizeStructuredInput(value)
+    .replace(/\\langle|\\rangle/g, "")
+    .replace(/[()[\]<>]/g, "");
   const entries = cleaned
     .split(/[,;\s]+/)
     .map((entry) => entry.trim())
@@ -264,7 +281,10 @@ function latexToMathExpression(latex: string) {
     .replace(/\\cos/g, "cos")
     .replace(/\\tan/g, "tan")
     .replace(/\\ln/g, "log")
+    .replace(/\\log/g, "log")
     .replace(/\\exp/g, "exp")
+    .replace(/\\mathrm\{([^{}]+)\}/g, "$1")
+    .replace(/\\operatorname\{([^{}]+)\}/g, "$1")
     .replace(/[{}]/g, "")
     .replace(/\s+/g, "");
 }
@@ -297,12 +317,52 @@ function parseMatrixInput(value: JsonValue): number[][] | null {
     return null;
   }
 
-  const rows = value
-    .split(";")
+  const normalized = normalizeStructuredInput(value)
+    .replace(/\]\s*,\s*\[/g, ";")
+    .replace(/^\s*\[\s*\[?/, "")
+    .replace(/\]?\s*\]\s*$/, "");
+  const rows = normalized
+    .split(/[;\n]+/)
     .map((row) => parseVectorInput(row))
     .filter((row): row is number[] => row !== null);
 
   return rows.length > 0 ? rows : null;
+}
+
+function normalizeStructuredInput(value: string) {
+  return value
+    .replace(/\\begin\{(?:p|b|B|v|V)?matrix\}/g, "")
+    .replace(/\\end\{(?:p|b|B|v|V)?matrix\}/g, "")
+    .replace(/\\left|\\right/g, "")
+    .replace(/\\\\/g, ";")
+    .replace(/&/g, ",");
+}
+
+function latexMistakeFeedback(answer: string) {
+  const openBraces = [...answer].filter((character) => character === "{").length;
+  const closeBraces = [...answer].filter((character) => character === "}").length;
+
+  if (openBraces !== closeBraces) {
+    return "Check your braces: every { needs a matching }.";
+  }
+
+  if (/(^|[^\\])frac\{/.test(answer)) {
+    return "Start fractions with \\frac{numerator}{denominator}.";
+  }
+
+  if (/\\frac(?!\{)/.test(answer)) {
+    return "Use braces after \\frac, for example \\frac{x+1}{2}.";
+  }
+
+  if (/\\sqrt(?!\{)/.test(answer)) {
+    return "Use braces after \\sqrt, for example \\sqrt{x+1}.";
+  }
+
+  if (/\^[A-Za-z0-9]{2,}/.test(answer)) {
+    return "Wrap multi-character exponents in braces, for example x^{10}.";
+  }
+
+  return null;
 }
 
 function closeNumber(left: unknown, right: unknown) {
