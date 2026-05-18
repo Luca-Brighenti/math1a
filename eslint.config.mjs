@@ -7,12 +7,7 @@ const eslintConfig = [
   ...nextTypeScript,
   prettier,
   {
-    ignores: [
-      ".next/**",
-      "node_modules/**",
-      "coverage/**",
-      "content/raw/**"
-    ]
+    ignores: [".next/**", "node_modules/**", "coverage/**", "content/raw/**"]
   }
 ];
 

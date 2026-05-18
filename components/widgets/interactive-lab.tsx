@@ -1,15 +1,48 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import * as React from "react";
-import { ComplexPlaneWidget } from "./complex-plane";
-import { ImplicitDifferentiationWidget } from "./implicit-differentiation";
-import { LimitExplorerWidget } from "./limit-explorer";
-import { LinearSystemSolverWidget } from "./linear-system-solver";
-import { MatrixTransformerWidget } from "./matrix-transformer";
-import { RelatedRatesWidget } from "./related-rates";
-import { RiemannSumWidget } from "./riemann-sum";
-import { SecantTangentWidget } from "./secant-tangent";
-import { VectorPlaygroundWidget } from "./vector-playground";
+
+const ComplexPlaneWidget = dynamic(
+  () => import("./complex-plane").then((module) => module.ComplexPlaneWidget),
+  { loading: LoadingWidget, ssr: false }
+);
+const ImplicitDifferentiationWidget = dynamic(
+  () =>
+    import("./implicit-differentiation").then(
+      (module) => module.ImplicitDifferentiationWidget
+    ),
+  { loading: LoadingWidget, ssr: false }
+);
+const LimitExplorerWidget = dynamic(
+  () => import("./limit-explorer").then((module) => module.LimitExplorerWidget),
+  { loading: LoadingWidget, ssr: false }
+);
+const LinearSystemSolverWidget = dynamic(
+  () =>
+    import("./linear-system-solver").then((module) => module.LinearSystemSolverWidget),
+  { loading: LoadingWidget, ssr: false }
+);
+const MatrixTransformerWidget = dynamic(
+  () => import("./matrix-transformer").then((module) => module.MatrixTransformerWidget),
+  { loading: LoadingWidget, ssr: false }
+);
+const RelatedRatesWidget = dynamic(
+  () => import("./related-rates").then((module) => module.RelatedRatesWidget),
+  { loading: LoadingWidget, ssr: false }
+);
+const RiemannSumWidget = dynamic(
+  () => import("./riemann-sum").then((module) => module.RiemannSumWidget),
+  { loading: LoadingWidget, ssr: false }
+);
+const SecantTangentWidget = dynamic(
+  () => import("./secant-tangent").then((module) => module.SecantTangentWidget),
+  { loading: LoadingWidget, ssr: false }
+);
+const VectorPlaygroundWidget = dynamic(
+  () => import("./vector-playground").then((module) => module.VectorPlaygroundWidget),
+  { loading: LoadingWidget, ssr: false }
+);
 
 type WidgetKey =
   | "complex"
@@ -27,6 +60,14 @@ interface WidgetDefinition {
   label: string;
   strand: "Algebra" | "Calculus";
   render: () => React.ReactNode;
+}
+
+function LoadingWidget() {
+  return (
+    <div className="flex min-h-[260px] items-center justify-center rounded-lg border border-border bg-white/82 p-4 text-sm text-muted-foreground">
+      Loading widget...
+    </div>
+  );
 }
 
 const WIDGETS: WidgetDefinition[] = [

@@ -5,5 +5,7 @@ dist/
 coverage/
 *.tsbuildinfo
 .codex-next-*.log
+.lighthouse-*.json
+.tmp*/
 .env*
 !.env.example
