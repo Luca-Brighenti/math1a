@@ -15,7 +15,10 @@ import {
   STAGE2_TOPIC_IDS
 } from "@/lib/content/stage2Demo";
 import type { UUID } from "@/lib/content";
+import { bossFightQuestions } from "@/lib/game";
 import { useProgressStore, useSettingsStore } from "@/lib/state";
+import { AchievementPanel } from "./achievement-panel";
+import { BossFightArena } from "./boss-fight-arena";
 import { DailyReviewRail } from "./daily-review-rail";
 import { SkillTree } from "./skill-tree";
 import { XPBar } from "./xp-bar";
@@ -112,6 +115,8 @@ export function AppShell() {
 
           <InteractiveLab />
 
+          <BossFightArena />
+
           <div className="rounded-lg border border-border bg-white/82 p-3 shadow-sm">
             <div
               className="flex items-center gap-2 overflow-x-auto"
@@ -154,9 +159,12 @@ export function AppShell() {
         <aside className="min-w-0 rounded-lg border border-border bg-white/72 p-3 shadow-sm lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-auto">
           <DailyReviewRail
             cards={stage2WarmupCards}
-            questions={stage2Questions}
+            questions={[...stage2Questions, ...bossFightQuestions]}
             topics={stage2Topics}
           />
+          <section className="mt-5 border-t border-border pt-4">
+            <AchievementPanel />
+          </section>
           <section className="mt-5 space-y-3 border-t border-border pt-4">
             <div className="flex items-center justify-between">
               <h2 className="text-sm font-semibold">Session Focus</h2>
