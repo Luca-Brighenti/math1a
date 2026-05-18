@@ -7,6 +7,7 @@ import { A3_AUTHORED_OVERLAYS } from "./content_overlays/a3.mjs";
 import { A4_AUTHORED_OVERLAYS } from "./content_overlays/a4.mjs";
 import { A5_AUTHORED_OVERLAYS } from "./content_overlays/a5.mjs";
 import { C1_AUTHORED_OVERLAYS } from "./content_overlays/c1.mjs";
+import { C2_AUTHORED_OVERLAYS } from "./content_overlays/c2.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -3278,6 +3279,431 @@ const C1_QUESTION_SCENARIOS = {
   ]
 };
 
+const C2_QUESTION_SCENARIOS = {
+  "C2.1": [
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["2"],
+        promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
+        promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+        solutionLatex: "2",
+        solutionMarkdown:
+          "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients."
+      }),
+    (entry) =>
+      c2Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
+        promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+        solutionLatex: "0",
+        solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows."
+      }),
+    (entry, id) =>
+      c2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients.",
+        distractors: [
+          "For equal degrees, the limit is always $0$.",
+          "For equal degrees, add the leading coefficients."
+        ],
+        promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
+        promptMarkdown: "Choose the correct rational-limit rule at infinity.",
+        solutionLatex: "\\frac{a_n}{b_n}",
+        solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish."
+      }),
+    (entry) =>
+      c2Step({
+        entry,
+        promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
+        promptMarkdown:
+          "Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+        steps: [
+          {
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator.",
+            promptMarkdown: "Expression after rationalising."
+          },
+          {
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$.",
+            promptMarkdown: "Limit value."
+          }
+        ],
+        solutionLatex: "\\frac12",
+        solutionMarkdown:
+          "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$."
+      }),
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["0"],
+        promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
+        promptMarkdown:
+          "If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+        solutionLatex: "0",
+        solutionMarkdown:
+          "Both bounding functions tend to $0$, so the pinching theorem gives the limit."
+      })
+  ],
+  "C2.2": [
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["|f(x)-L|<\\epsilon"],
+        promptLatex: "\\lim_{x\\to\\infty}f(x)=L",
+        promptMarkdown:
+          "In the epsilon-M definition, type the output condition that must hold after $x>M$.",
+        solutionLatex: "|f(x)-L|<\\epsilon",
+        solutionMarkdown:
+          "The graph must lie inside the vertical $\\epsilon$-band around $L$."
+      }),
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["x>M"],
+        promptLatex: "\\forall\\epsilon>0\\ \\exists M",
+        promptMarkdown:
+          "Type the threshold condition on $x$ in the epsilon-M definition.",
+        solutionLatex: "x>M",
+        solutionMarkdown:
+          "The definition controls the tail of the graph to the right of $M$."
+      }),
+    (entry, id) =>
+      c2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "For every epsilon greater than zero, there is an M such that $x>M$ forces $f(x)$ inside the epsilon band.",
+        distractors: [
+          "There is one fixed epsilon that works for every limit.",
+          "The value $M$ must be the same for all choices of epsilon."
+        ],
+        promptLatex: "\\epsilon\\text{-}M",
+        promptMarkdown: "Choose the correct meaning of the formal definition.",
+        solutionLatex:
+          "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
+        solutionMarkdown:
+          "The tolerance is chosen first; the threshold may depend on that tolerance."
+      }),
+    (entry) =>
+      c2Step({
+        entry,
+        promptLatex: "\\lim_{x\\to\\infty}f(x)=L",
+        promptMarkdown: "Fill the quantifier structure for the epsilon-M definition.",
+        steps: [
+          {
+            acceptedLatex: ["\\epsilon>0"],
+            hintMarkdown: "The tolerance is chosen before the threshold.",
+            promptMarkdown: "First chosen quantity."
+          },
+          {
+            acceptedLatex: ["M"],
+            hintMarkdown: "The threshold may depend on $\\epsilon$.",
+            promptMarkdown: "Threshold quantity."
+          }
+        ],
+        solutionLatex:
+          "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
+        solutionMarkdown:
+          "The order is tolerance first, threshold second, then every sufficiently large $x$."
+      }),
+    (entry) =>
+      c2Numeric({
+        entry,
+        expected: 10,
+        promptLatex: "\\frac1x<0.1",
+        promptMarkdown:
+          "For $f(x)=1/x$ and $\\epsilon=0.1$, enter a suitable threshold $M$.",
+        solutionLatex: "10",
+        solutionMarkdown: "The condition $1/x<0.1$ is guaranteed when $x>10$."
+      })
+  ],
+  "C2.3": [
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["M>\\frac{1}{\\epsilon}", "M=\\frac{1}{\\epsilon}"],
+        promptLatex: "\\lim_{x\\to\\infty}\\frac1x=0",
+        promptMarkdown:
+          "For the proof of $\\lim_{x\\to\\infty}\\frac1x=0$, type a suitable condition on $M$.",
+        solutionLatex: "M>\\frac1\\epsilon",
+        solutionMarkdown: "If $x>M>1/\\epsilon$, then $1/x<\\epsilon$."
+      }),
+    (entry) =>
+      c2Numeric({
+        entry,
+        expected: 100,
+        promptLatex: "\\epsilon=0.01,\\quad f(x)=\\frac1x",
+        promptMarkdown:
+          "For $f(x)=1/x$ and $\\epsilon=0.01$, enter the standard threshold $M$.",
+        solutionLatex: "100",
+        solutionMarkdown: "Choose $M=1/\\epsilon=100$."
+      }),
+    (entry, id) =>
+      c2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Work backwards from $|f(x)-L|<\\epsilon$, then present the proof forwards from 'let $\\epsilon>0$'.",
+        distractors: [
+          "Start by choosing a numerical value for epsilon.",
+          "Assume the limit is true and quote a graph."
+        ],
+        promptLatex: "|f(x)-L|<\\epsilon",
+        promptMarkdown: "Choose the reliable epsilon-M proof habit.",
+        solutionLatex: "\\text{work backwards, write forwards}",
+        solutionMarkdown:
+          "The scratch work finds a threshold; the final proof verifies it."
+      }),
+    (entry) =>
+      c2Step({
+        entry,
+        promptLatex: "\\lim_{x\\to\\infty}\\frac1x=0",
+        promptMarkdown: "Fill the key inequalities in the proof that $1/x\\to0$.",
+        steps: [
+          {
+            acceptedLatex: ["\\frac{1}{x}<\\epsilon", "1/x<\\epsilon"],
+            hintMarkdown: "For $x>0$, the absolute value is just $1/x$.",
+            promptMarkdown: "Target inequality."
+          },
+          {
+            acceptedLatex: ["x>\\frac{1}{\\epsilon}", "x>1/\\epsilon"],
+            hintMarkdown: "Solve the target inequality for $x$.",
+            promptMarkdown: "Sufficient condition on $x$."
+          }
+        ],
+        solutionLatex: "M=\\frac1\\epsilon",
+        solutionMarkdown:
+          "Let $\\epsilon>0$ and choose $M=1/\\epsilon$. Then $x>M$ implies $1/x<\\epsilon$."
+      }),
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["0"],
+        promptLatex: "\\lim_{x\\to\\infty}\\frac1{x^2}",
+        promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac1{x^2}$.",
+        solutionLatex: "0",
+        solutionMarkdown:
+          "The reciprocal square tends to zero; an epsilon-M proof can use $M>1/\\sqrt{\\epsilon}$."
+      })
+  ],
+  "C2.4": [
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)+g(x))=L+M"],
+        promptLatex: "f(x)\\to L,\\quad g(x)\\to M",
+        promptMarkdown:
+          "Type the sum law conclusion when $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$.",
+        solutionLatex: "\\lim_{x\\to\\infty}(f(x)+g(x))=L+M",
+        solutionMarkdown:
+          "The sum law follows by splitting the error into two small pieces."
+      }),
+    (entry) =>
+      c2Numeric({
+        entry,
+        expected: 5,
+        promptLatex: "\\lim f(x)=2,\\quad \\lim g(x)=3",
+        promptMarkdown:
+          "If $\\lim f(x)=2$ and $\\lim g(x)=3$, enter $\\lim(f(x)+g(x))$.",
+        solutionLatex: "5",
+        solutionMarkdown: "The sum limit is $2+3=5$."
+      }),
+    (entry, id) =>
+      c2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use $\\epsilon/2$ for each term, then take the larger threshold.",
+        distractors: [
+          "Use the same $M$ without checking both functions.",
+          "Use $2\\epsilon$ for each term and hope the total is smaller than $\\epsilon$."
+        ],
+        promptLatex: "|f+g-(L+M)|",
+        promptMarkdown: "Choose the standard proof move for the sum law.",
+        solutionLatex: "\\frac\\epsilon2+\\frac\\epsilon2=\\epsilon",
+        solutionMarkdown:
+          "The triangle inequality reduces the proof to two separate limit estimates."
+      }),
+    (entry) =>
+      c2Step({
+        entry,
+        promptLatex: "|f(x)+g(x)-(L+M)|",
+        promptMarkdown: "Fill the proof split for the sum law.",
+        steps: [
+          {
+            acceptedLatex: ["|f(x)-L|+|g(x)-M|"],
+            hintMarkdown: "Apply the triangle inequality.",
+            promptMarkdown: "Upper bound after splitting."
+          },
+          {
+            acceptedLatex: ["\\epsilon"],
+            hintMarkdown: "Each part is made less than $\\epsilon/2$.",
+            promptMarkdown: "Final total error."
+          }
+        ],
+        solutionLatex: "|f(x)-L|+|g(x)-M|<\\epsilon",
+        solutionMarkdown:
+          "Choose the maximum of the two thresholds so both estimates hold."
+      })
+  ],
+  "C2.5": [
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: [
+          "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+          "\\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)"
+        ],
+        promptLatex: "\\lim_{x\\to a}f(x)",
+        promptMarkdown:
+          "Type the one-sided equality condition required for a two-sided limit to exist.",
+        solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+        solutionMarkdown:
+          "The two-sided limit exists only when left and right limiting values agree."
+      }),
+    (entry) =>
+      c2Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "\\lim_{x\\to1}(x^2+1)",
+        promptMarkdown: "Evaluate $\\lim_{x\\to1}(x^2+1)$.",
+        solutionLatex: "2",
+        solutionMarkdown: "The polynomial is continuous, so substitute $x=1$."
+      }),
+    (entry, id) =>
+      c2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A two-sided limit exists only when left and right limits exist and are equal.",
+        distractors: [
+          "A two-sided limit exists whenever the function value exists.",
+          "A two-sided limit only needs the right-hand limit."
+        ],
+        promptLatex: "\\lim_{x\\to a}f(x)",
+        promptMarkdown: "Choose the correct two-sided limit condition.",
+        solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+        solutionMarkdown:
+          "The function value at $a$ is relevant to continuity, not to existence of the limit by itself."
+      }),
+    (entry) =>
+      c2Step({
+        entry,
+        promptLatex: "\\lim_{x\\to1}\\frac{x^2-1}{x-1}",
+        promptMarkdown:
+          "Fill the removable-discontinuity calculation for $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+        steps: [
+          {
+            acceptedLatex: ["x+1"],
+            hintMarkdown: "Factor $x^2-1$ and cancel for $x\\ne1$.",
+            promptMarkdown: "Simplified nearby expression."
+          },
+          {
+            acceptedLatex: ["2"],
+            hintMarkdown: "Now take the limit of $x+1$ at $x=1$.",
+            promptMarkdown: "Limit value."
+          }
+        ],
+        solutionLatex: "2",
+        solutionMarkdown:
+          "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$."
+      }),
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["0"],
+        promptLatex: "\\lim_{x\\to0}x\\sin\\frac1x",
+        promptMarkdown: "Use pinching to evaluate $\\lim_{x\\to0}x\\sin(1/x)$.",
+        solutionLatex: "0",
+        solutionMarkdown:
+          "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$."
+      })
+  ],
+  "C2.6": [
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["\\texttt{limit}(1/x,x=\\texttt{infinity})"],
+        promptLatex: "\\lim_{x\\to\\infty}\\frac1x",
+        promptMarkdown:
+          "Type a Maple-style command for $\\lim_{x\\to\\infty}\\frac1x$.",
+        solutionLatex: "\\texttt{limit}(1/x,x=\\texttt{infinity})",
+        solutionMarkdown:
+          "Use `infinity` for the direction $x\\to\\infty$ in this local Maple-style syntax."
+      }),
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: ["\\texttt{limit}(f(x),x=a,\\texttt{left})"],
+        promptLatex: "\\lim_{x\\to a^-}f(x)",
+        promptMarkdown: "Type a Maple-style command for a left-hand limit at $a$.",
+        solutionLatex: "\\texttt{limit}(f(x),x=a,\\texttt{left})",
+        solutionMarkdown:
+          "One-sided commands must state the side of approach explicitly."
+      }),
+    (entry, id) =>
+      c2Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Maple output must still be interpreted with one-sided, domain, and graph checks.",
+        distractors: [
+          "A Maple limit output automatically proves continuity.",
+          "Graphing replaces the need to simplify an indeterminate form."
+        ],
+        promptLatex: "\\texttt{limit}",
+        promptMarkdown: "Choose the correct software-checking habit for C2.",
+        solutionLatex: "\\text{check one-sided behaviour and domains}",
+        solutionMarkdown:
+          "Software is a check; the exam answer needs the mathematical reason."
+      })
+  ],
+  "C2.P": [
+    (entry) =>
+      c2Latex({
+        entry,
+        acceptedLatex: [
+          "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}"
+        ],
+        promptLatex: "C2\\text{ checklist}",
+        promptMarkdown: "Type the C2 practice checklist.",
+        solutionLatex:
+          "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}",
+        solutionMarkdown:
+          "Classifying the limit form first prevents invalid theorem use."
+      }),
+    (entry) =>
+      c2Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "\\lim_{x\\to\\infty}\\frac1x",
+        promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac1x$.",
+        solutionLatex: "0",
+        solutionMarkdown: "The reciprocal tends to $0$."
+      }),
+    (entry, id) =>
+      c2Mcq({
+        entry,
+        id,
+        correctMarkdown: "Identify the indeterminate form before applying limit laws.",
+        distractors: [
+          "Apply quotient laws even when the denominator limit is zero.",
+          "Treat $\\infty-\\infty$ as exactly $0$."
+        ],
+        promptLatex: "\\infty-\\infty",
+        promptMarkdown: "Choose the safest C2 exam habit.",
+        solutionLatex: "\\text{transform before evaluating}",
+        solutionMarkdown:
+          "Indeterminate forms are prompts to simplify, rationalise, factor, or pinch."
+      })
+  ]
+};
+
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
 const records = buildRecords(entries, chapters);
@@ -3694,6 +4120,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC1Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "C2") {
+    return buildC2Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -3858,6 +4288,19 @@ function buildC1Question(entry, id, entryIndex, questionIndex) {
   });
 }
 
+function buildC2Question(entry, id, entryIndex, questionIndex) {
+  const scenario = c2QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-c2-practice",
+    titleSuffix: "C2 answer help"
+  });
+}
+
 function buildAuthoredChapterQuestion({
   entry,
   entryIndex,
@@ -3942,6 +4385,12 @@ function a5QuestionScenario(entry, id, questionIndex) {
 function c1QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     C1_QUESTION_SCENARIOS[entry.sectionCode] ?? C1_QUESTION_SCENARIOS["C1.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function c2QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    C2_QUESTION_SCENARIOS[entry.sectionCode] ?? C2_QUESTION_SCENARIOS["C2.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -4751,6 +5200,125 @@ function c1Step({
   };
 }
 
+function c2Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: c2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c2Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: c2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c2Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: c2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c2Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: c2Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -4794,6 +5362,13 @@ function c1Hints(entry) {
   return [
     `Use the C1 method from ${entry.section}: check the domain first, then apply the algebra, graph, trig, or continuity rule.`,
     "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+  ];
+}
+
+function c2Hints(entry) {
+  return [
+    `Use the C2 method from ${entry.section}: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.`,
+    "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
   ];
 }
 
@@ -5309,6 +5884,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "C1" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    c2AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "C2" && entry.authoredOverlay
+    ).length,
+    c2AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "C2" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -5483,7 +6066,8 @@ function authoredOverlayFor(entry) {
     A3_AUTHORED_OVERLAYS[entry.leafKey] ??
     A4_AUTHORED_OVERLAYS[entry.leafKey] ??
     A5_AUTHORED_OVERLAYS[entry.leafKey] ??
-    C1_AUTHORED_OVERLAYS[entry.leafKey]
+    C1_AUTHORED_OVERLAYS[entry.leafKey] ??
+    C2_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 

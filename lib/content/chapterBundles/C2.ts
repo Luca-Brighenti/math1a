@@ -95,7 +95,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001725"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. limit as x tends to infinity; large-x behaviour. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "A limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists."
     },
     {
       id: "00000003-0000-4000-8000-000000000174",
@@ -124,7 +124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001735"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic rules for limits at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Limit laws at infinity let you combine already-known finite limits. If\n\n$$\\lim_{x\\to\\infty}f(x)=L\\qquad\\text{and}\\qquad\\lim_{x\\to\\infty}g(x)=M,$$\n\nthen sums, differences, scalar multiples, and products behave as expected. Quotients also work when the denominator limit is non-zero:\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=\\frac{L}{M}\\quad(M\\ne0).$$\n\nThe trap is applying these rules before removing an indeterminate form."
     },
     {
       id: "00000003-0000-4000-8000-000000000175",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001745"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. the pinching theorem at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "The pinching theorem is used when a function is hard to evaluate directly but can be trapped between two simpler functions. If eventually\n\n$$g(x)\\le f(x)\\le h(x)$$\n\nand\n\n$$\\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L,$$\n\nthen $\\lim_{x\\to\\infty}f(x)=L$. The word eventually matters: the inequalities only need to hold for all sufficiently large $x$."
     },
     {
       id: "00000003-0000-4000-8000-000000000176",
@@ -183,7 +183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001755"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)/g(x), especially rational-function growth comparisons. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "For rational functions at infinity, compare the highest powers of $x$. Divide numerator and denominator by the highest power in the denominator. If the numerator has lower degree, the limit is $0$. If the degrees are equal, the limit is the ratio of leading coefficients. If the numerator has higher degree, the function usually diverges instead of approaching a finite number."
     },
     {
       id: "00000003-0000-4000-8000-000000000177",
@@ -213,7 +213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001765"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Differences such as $\\infty-\\infty$ are indeterminate. The usual C2 move is to transform the expression before taking the limit. For square-root differences, multiply by the conjugate:\n\n$$\\sqrt{x^2+x}-x=\\frac{(x^2+x)-x^2}{\\sqrt{x^2+x}+x}=\\frac{x}{\\sqrt{x^2+x}+x}.$$\n\nAfter the transformation, divide by the dominant power of $x$."
     },
     {
       id: "00000003-0000-4000-8000-000000000178",
@@ -243,7 +243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001775"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. indeterminate forms and how to transform them before evaluation. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "An indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation."
     },
     {
       id: "00000003-0000-4000-8000-000000000179",
@@ -272,7 +272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001785"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic limit rules; pinching theorem; indeterminate-form handling. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "The C2 theorem toolkit at infinity has two roles. Limit laws combine functions whose limits are already known. The pinching theorem proves a limit by trapping a function between two functions with the same limit. Indeterminate-form work sits before these theorems: transform the expression until the theorem hypotheses are actually available."
     },
     {
       id: "00000003-0000-4000-8000-000000000180",
@@ -301,7 +301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001795"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits."
+        "Most C2 infinity-limit computations fall into one of three exam patterns: compare dominant powers, rationalise a difference, or apply the pinching theorem. A clean solution names the pattern first, then performs the algebra that makes the limit law valid."
     },
     {
       id: "00000003-0000-4000-8000-000000000181",
@@ -331,7 +331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001805"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits."
+        "The formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$."
     },
     {
       id: "00000003-0000-4000-8000-000000000182",
@@ -360,7 +360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001815"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret epsilon/M bands geometrically. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits."
+        "The inequality\n\n$$|f(x)-L|<\\epsilon$$\n\nmeans the graph lies inside the horizontal strip\n\n$$L-\\epsilon<f(x)<L+\\epsilon.$$\n\nThe definition asks for a vertical strip target first, then a horizontal threshold $M$ that makes the right-hand tail of the graph stay inside that target."
     },
     {
       id: "00000003-0000-4000-8000-000000000183",
@@ -387,7 +387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001823"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits."
+        "An epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given."
     },
     {
       id: "00000003-0000-4000-8000-000000000184",
@@ -417,7 +417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001835"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct epsilon/M proofs for rational and reciprocal functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits."
+        "For rational or reciprocal functions, choose $M$ large enough to make every denominator estimate legal. It is common to use a maximum such as\n\n$$M=\\max\\{1,1/\\epsilon\\}$$\n\nso the proof can say both $x>1$ and $x>1/\\epsilon$ when needed."
     },
     {
       id: "00000003-0000-4000-8000-000000000185",
@@ -443,7 +443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001842"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. MATH1141-only proofs of limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits."
+        "The MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold."
     },
     {
       id: "00000003-0000-4000-8000-000000000186",
@@ -471,7 +471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001853"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits."
+        "The theorem family includes sum, difference, scalar multiple, product, quotient, and order-preserving laws. The quotient law requires the denominator limit to be non-zero. The order law says that if $f(x)\\le g(x)$ eventually and both limits exist, then the limiting values keep the same order."
     },
     {
       id: "00000003-0000-4000-8000-000000000187",
@@ -500,7 +500,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001865"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand limit; right-hand limit; two-sided limit; continuity via limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "A right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$."
     },
     {
       id: "00000003-0000-4000-8000-000000000188",
@@ -529,7 +529,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001875"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand, right-hand and two-sided limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "One-sided notation records the direction of approach. The symbol $x\\to a^-$ means values less than $a$ approach $a$; $x\\to a^+$ means values greater than $a$ approach $a$. A two-sided limit can only be claimed after both sides have been checked."
     },
     {
       id: "00000003-0000-4000-8000-000000000189",
@@ -558,7 +558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001885"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. limits and continuous functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "For a continuous function, limits can be evaluated by substitution:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nPolynomials are continuous everywhere, and rational functions are continuous where their denominators are non-zero. This rule is powerful only after the function is known to be continuous at the point."
     },
     {
       id: "00000003-0000-4000-8000-000000000190",
@@ -587,7 +587,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001895"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. rules for limits at a point. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Pointwise limit laws mirror the rules at infinity. Once $f(x)\\to L$ and $g(x)\\to M$ as $x\\to a$, you can combine them using sums, differences, scalar multiples, products, and quotients when $M\\ne0$. The main exam trap is using the quotient rule when the denominator limit is zero."
     },
     {
       id: "00000003-0000-4000-8000-000000000191",
@@ -616,7 +616,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001905"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "The pointwise theorem family includes algebraic limit laws, continuous-function substitution, continuous composition, and the pinching theorem. Composition needs the outside function to be continuous at the limiting value. Pinching works near $a$ when the inequalities hold for $x$ sufficiently close to $a$."
     },
     {
       id: "00000003-0000-4000-8000-000000000192",
@@ -645,7 +645,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001915"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits."
+        "Point-limit examples often involve substitution, one-sided comparison, cancellation of a removable factor, or pinching. When a formula is undefined at the target point, simplify only for nearby $x$, keep the excluded point in mind, and then take the limit."
     },
     {
       id: "00000003-0000-4000-8000-000000000193",
@@ -672,7 +672,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001923"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple limit syntax and graph-supported limit exploration. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.6 Maple notes and is included as an exam-ready study unit for C2. Limits."
+        "Maple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem."
     },
     {
       id: "00000003-0000-4000-8000-000000000194",
@@ -700,7 +700,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001933"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.P Problems for Chapter 2 and is included as an exam-ready study unit for C2. Limits."
+        "A reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value."
     }
   ],
   lessonBlocks: [
@@ -713,10 +713,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000173",
       inventoryCode: "C2.1-D",
       kind: "definition",
-      title: "C2.1-D Definitions",
+      title: "C2.1 Limits at Infinity and Large-x Behaviour",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. limit as x tends to infinity; large-x behaviour. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists.",
+      bodyLatex: "\\lim_{x\\to\\infty}f(x)=L",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -744,10 +744,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000174",
       inventoryCode: "C2.1-T",
       kind: "theorem",
-      title: "C2.1-T Subtopic",
+      title: "C2.1 Basic Rules for Limits at Infinity",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic rules for limits at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "P\\Rightarrow Q",
+        "Limit laws at infinity let you combine already-known finite limits. If\n\n$$\\lim_{x\\to\\infty}f(x)=L\\qquad\\text{and}\\qquad\\lim_{x\\to\\infty}g(x)=M,$$\n\nthen sums, differences, scalar multiples, and products behave as expected. Quotients also work when the denominator limit is non-zero:\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=\\frac{L}{M}\\quad(M\\ne0).$$\n\nThe trap is applying these rules before removing an indeterminate form.",
+      bodyLatex:
+        "\\lim_{x\\to\\infty}(f(x)+g(x))=\\lim_{x\\to\\infty}f(x)+\\lim_{x\\to\\infty}g(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -775,10 +776,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000175",
       inventoryCode: "C2.1-T",
       kind: "theorem",
-      title: "C2.1-T Subtopic",
+      title: "C2.1 Pinching Theorem at Infinity",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. the pinching theorem at infinity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The pinching theorem is used when a function is hard to evaluate directly but can be trapped between two simpler functions. If eventually\n\n$$g(x)\\le f(x)\\le h(x)$$\n\nand\n\n$$\\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L,$$\n\nthen $\\lim_{x\\to\\infty}f(x)=L$. The word eventually matters: the inequalities only need to hold for all sufficiently large $x$.",
+      bodyLatex:
+        "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -806,10 +808,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000176",
       inventoryCode: "C2.1-T",
       kind: "computation",
-      title: "C2.1-T Subtopic",
+      title: "C2.1 Rational Growth Comparisons",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)/g(x), especially rational-function growth comparisons. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "answer",
+        "For rational functions at infinity, compare the highest powers of $x$. Divide numerator and denominator by the highest power in the denominator. If the numerator has lower degree, the limit is $0$. If the degrees are equal, the limit is the ratio of leading coefficients. If the numerator has higher degree, the function usually diverges instead of approaching a finite number.",
+      bodyLatex: "\\lim_{x\\to\\infty}\\frac{a_nx^n+\\cdots}{b_mx^m+\\cdots}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -837,10 +839,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000177",
       inventoryCode: "C2.1-T",
       kind: "computation",
-      title: "C2.1-T Subtopic",
+      title: "C2.1 Difference Forms and Rationalisation",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "answer",
+        "Differences such as $\\infty-\\infty$ are indeterminate. The usual C2 move is to transform the expression before taking the limit. For square-root differences, multiply by the conjugate:\n\n$$\\sqrt{x^2+x}-x=\\frac{(x^2+x)-x^2}{\\sqrt{x^2+x}+x}=\\frac{x}{\\sqrt{x^2+x}+x}.$$\n\nAfter the transformation, divide by the dominant power of $x$.",
+      bodyLatex: "\\sqrt{x^2+x}-x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -868,10 +870,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000178",
       inventoryCode: "C2.1-T",
       kind: "definition",
-      title: "C2.1-T Subtopic",
+      title: "C2.1 Indeterminate Forms",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. indeterminate forms and how to transform them before evaluation. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "An indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation.",
+      bodyLatex: "\\frac{\\infty}{\\infty},\\quad \\infty-\\infty,\\quad \\frac{0}{0}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -899,10 +901,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000179",
       inventoryCode: "C2.1-H",
       kind: "theorem",
-      title: "C2.1-H Theorem/proposition family",
+      title: "C2.1 Theorem Family for Infinity Limits",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. basic limit rules; pinching theorem; indeterminate-form handling. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The C2 theorem toolkit at infinity has two roles. Limit laws combine functions whose limits are already known. The pinching theorem proves a limit by trapping a function between two functions with the same limit. Indeterminate-form work sits before these theorems: transform the expression until the theorem hypotheses are actually available.",
+      bodyLatex: "\\lim_{x\\to\\infty}f(x)=L,\\quad \\lim_{x\\to\\infty}g(x)=M",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -930,10 +932,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000180",
       inventoryCode: "C2.1-C",
       kind: "computation",
-      title: "C2.1-C Worked examples",
+      title: "C2.1 Worked Limit Patterns at Infinity",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.1 Limits at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "answer",
+        "Most C2 infinity-limit computations fall into one of three exam patterns: compare dominant powers, rationalise a difference, or apply the pinching theorem. A clean solution names the pattern first, then performs the algebra that makes the limit law valid.",
+      bodyLatex:
+        "\\text{dominant terms}\\quad\\text{rationalisation}\\quad\\text{pinching}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -961,10 +964,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000181",
       inventoryCode: "C2.2-D",
       kind: "definition",
-      title: "C2.2-D Definition",
+      title: "C2.2 Epsilon-M Definition of a Limit at Infinity",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$.",
+      bodyLatex:
+        "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -992,10 +996,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000182",
       inventoryCode: "C2.2-C",
       kind: "computation",
-      title: "C2.2-C Worked examples",
+      title: "C2.2 Geometric Meaning of Epsilon Bands",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. interpret epsilon/M bands geometrically. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.2 Definition of limit at infinity and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "answer",
+        "The inequality\n\n$$|f(x)-L|<\\epsilon$$\n\nmeans the graph lies inside the horizontal strip\n\n$$L-\\epsilon<f(x)<L+\\epsilon.$$\n\nThe definition asks for a vertical strip target first, then a horizontal threshold $M$ that makes the right-hand tail of the graph stay inside that target.",
+      bodyLatex: "L-\\epsilon<f(x)<L+\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1023,10 +1027,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000183",
       inventoryCode: "C2.3-P",
       kind: "proof",
-      title: "C2.3-P Proof topic",
+      title: "C2.3 Proving Limits from the Definition",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "\\therefore Q",
+        "An epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given.",
+      bodyLatex: "|f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1052,10 +1056,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000184",
       inventoryCode: "C2.3-C",
       kind: "computation",
-      title: "C2.3-C Worked examples",
+      title: "C2.3 Constructing Epsilon-M Proofs",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. construct epsilon/M proofs for rational and reciprocal functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.3 Proving limits from the definition and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "answer",
+        "For rational or reciprocal functions, choose $M$ large enough to make every denominator estimate legal. It is common to use a maximum such as\n\n$$M=\\max\\{1,1/\\epsilon\\}$$\n\nso the proof can say both $x>1$ and $x>1/\\epsilon$ when needed.",
+      bodyLatex: "M=\\max\\{1,1/\\epsilon\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1083,10 +1087,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000185",
       inventoryCode: "C2.4-P",
       kind: "proof",
-      title: "C2.4-P Proof topic",
+      title: "C2.4 Proofs of Basic Limit Laws",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. MATH1141-only proofs of limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "\\therefore Q",
+        "The MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold.",
+      bodyLatex: "\\frac{\\epsilon}{2}+\\frac{\\epsilon}{2}=\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1111,10 +1115,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000186",
       inventoryCode: "C2.4-H",
       kind: "theorem",
-      title: "C2.4-H Theorems",
+      title: "C2.4 Algebraic Limit Laws and Order Law",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.4 Proofs of basic limit results and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The theorem family includes sum, difference, scalar multiple, product, quotient, and order-preserving laws. The quotient law requires the denominator limit to be non-zero. The order law says that if $f(x)\\le g(x)$ eventually and both limits exist, then the limiting values keep the same order.",
+      bodyLatex:
+        "\\lim(f\\pm g)=L\\pm M,\\quad \\lim(fg)=LM,\\quad \\lim\\frac fg=\\frac LM",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1140,10 +1145,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000187",
       inventoryCode: "C2.5-D",
       kind: "definition",
-      title: "C2.5-D Definitions",
+      title: "C2.5 One-Sided, Two-Sided, and Continuity Limits",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand limit; right-hand limit; two-sided limit; continuity via limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "A right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$.",
+      bodyLatex:
+        "\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1171,10 +1177,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000188",
       inventoryCode: "C2.5-T",
       kind: "definition",
-      title: "C2.5-T Subtopic",
+      title: "C2.5 Left-Hand, Right-Hand, and Two-Sided Limits",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. left-hand, right-hand and two-sided limits. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "One-sided notation records the direction of approach. The symbol $x\\to a^-$ means values less than $a$ approach $a$; $x\\to a^+$ means values greater than $a$ approach $a$. A two-sided limit can only be claimed after both sides have been checked.",
+      bodyLatex: "\\lim_{x\\to a^-}f(x),\\quad \\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1202,10 +1208,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000189",
       inventoryCode: "C2.5-T",
       kind: "theorem",
-      title: "C2.5-T Subtopic",
+      title: "C2.5 Limits and Continuous Functions",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. limits and continuous functions. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "P\\Rightarrow Q",
+        "For a continuous function, limits can be evaluated by substitution:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nPolynomials are continuous everywhere, and rational functions are continuous where their denominators are non-zero. This rule is powerful only after the function is known to be continuous at the point.",
+      bodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1233,10 +1239,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000190",
       inventoryCode: "C2.5-T",
       kind: "theorem",
-      title: "C2.5-T Subtopic",
+      title: "C2.5 Rules for Limits at a Point",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. rules for limits at a point. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "P\\Rightarrow Q",
+        "Pointwise limit laws mirror the rules at infinity. Once $f(x)\\to L$ and $g(x)\\to M$ as $x\\to a$, you can combine them using sums, differences, scalar multiples, products, and quotients when $M\\ne0$. The main exam trap is using the quotient rule when the denominator limit is zero.",
+      bodyLatex:
+        "\\lim_{x\\to a}(f(x)g(x))=\\left(\\lim_{x\\to a}f(x)\\right)\\left(\\lim_{x\\to a}g(x)\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1264,10 +1271,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000191",
       inventoryCode: "C2.5-H",
       kind: "theorem",
-      title: "C2.5-H Theorems/proposition family",
+      title: "C2.5 Composition, Substitution, and Pinching at a Point",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The pointwise theorem family includes algebraic limit laws, continuous-function substitution, continuous composition, and the pinching theorem. Composition needs the outside function to be continuous at the limiting value. Pinching works near $a$ when the inequalities hold for $x$ sufficiently close to $a$.",
+      bodyLatex:
+        "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to a}g(x)=\\lim_{x\\to a}h(x)=L",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1295,10 +1303,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000192",
       inventoryCode: "C2.5-C",
       kind: "computation",
-      title: "C2.5-C Worked examples",
+      title: "C2.5 Worked Point-Limit Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.5 Limits at a point and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "answer",
+        "Point-limit examples often involve substitution, one-sided comparison, cancellation of a removable factor, or pinching. When a formula is undefined at the target point, simplify only for nearby $x$, keep the excluded point in mind, and then take the limit.",
+      bodyLatex: "\\frac{x^2-1}{x-1}=x+1\\quad(x\\ne1)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1326,10 +1334,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000193",
       inventoryCode: "C2.6-A",
       kind: "application",
-      title: "C2.6-A Application",
+      title: "C2.6 Maple Syntax for Limit Exploration",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. Maple limit syntax and graph-supported limit exploration. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.6 Maple notes and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "model\\to result",
+        "Maple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem.",
+      bodyLatex: "\\texttt{limit}(f(x),x=a)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1355,10 +1363,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000194",
       inventoryCode: "C2.P-Q",
       kind: "computation",
-      title: "C2.P-Q Practice categories",
+      title: "C2.P Chapter 2 Exam Practice Checklist",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Core method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required. Formal anchor: $\\lim_{x\\to a}f(x)=L$. Common trap: Substituting into a discontinuous expression without simplification. Exam move: State whether the limit is two-sided, one-sided, infinite, or does not exist. This lesson is tied to C2.P Problems for Chapter 2 and is included as an exam-ready study unit for C2. Limits.",
-      bodyLatex: "answer",
+        "A reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value.",
+      bodyLatex:
+        "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1385,18 +1394,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000173",
       inventoryCode: "C2.1-D",
-      title: "Worked example for C2.1-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: limit as x tends to infinity; large-x behaviour.",
+      title: "Read a horizontal asymptote from a formula",
+      promptMarkdown: "Find $\\lim_{x\\to\\infty}\\frac{3x+1}{x+5}$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "For large $x$, the highest powers dominate the numerator and denominator.",
+        "Divide top and bottom by $x$ to get $\\frac{3+1/x}{1+5/x}$.",
+        "As $x\\to\\infty$, the terms $1/x$ and $5/x$ approach $0$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The limit is $3$, so $y=3$ is the right-hand horizontal asymptote.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1414,18 +1420,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000174",
       inventoryCode: "C2.1-T",
-      title: "Worked example for C2.1-T",
+      title: "Use finite limit laws",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: basic rules for limits at infinity.",
+        "Suppose $\\lim_{x\\to\\infty}f(x)=2$ and $\\lim_{x\\to\\infty}g(x)=-1$. Find $\\lim_{x\\to\\infty}(3f(x)-g(x))$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Use the scalar multiple rule on $3f(x)$.",
+        "Use the difference rule for $3f(x)-g(x)$.",
+        "Substitute the known limits: $3(2)-(-1)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $7$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1443,18 +1446,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000175",
       inventoryCode: "C2.1-T",
-      title: "Worked example for C2.1-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: the pinching theorem at infinity.",
+      title: "Pinch an oscillating expression",
+      promptMarkdown: "Find $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Use $-1\\le\\sin x\\le1$.",
+        "For $x>0$, divide by $x$ to get $-1/x\\le\\sin x/x\\le1/x$.",
+        "Both bounding functions tend to $0$ as $x\\to\\infty$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "By the pinching theorem, $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}=0$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1472,18 +1472,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000176",
       inventoryCode: "C2.1-T",
-      title: "Worked example for C2.1-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: limits of the form f(x)/g(x), especially rational-function growth comparisons.",
+      title: "Compare leading degrees",
+      promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2-x+1}{5x^2+3}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "The top and bottom both have degree $2$.",
+        "Divide by $x^2$ to get $\\frac{2-1/x+1/x^2}{5+3/x^2}$.",
+        "The lower-power terms vanish as $x\\to\\infty$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $\\frac25$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1501,18 +1497,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000177",
       inventoryCode: "C2.1-T",
-      title: "Worked example for C2.1-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods.",
+      title: "Rationalise a root difference",
+      promptMarkdown: "Find $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Multiply by the conjugate $\\sqrt{x^2+x}+x$.",
+        "Simplify the numerator to $x$.",
+        "Divide numerator and denominator by $x$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The expression becomes $\\frac{1}{\\sqrt{1+1/x}+1}$, so the limit is $\\frac12$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1530,18 +1523,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000178",
       inventoryCode: "C2.1-T",
-      title: "Worked example for C2.1-T",
+      title: "Recognise before evaluating",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: indeterminate forms and how to transform them before evaluation.",
+        "Explain why $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+1}-x\\right)$ should not be evaluated by saying $\\infty-\\infty=0$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Both terms grow without bound.",
+        "The displayed form is $\\infty-\\infty$, which is indeterminate.",
+        "Rationalise before taking the limit."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The expression equals $\\frac{1}{\\sqrt{x^2+1}+x}$ and tends to $0$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1559,18 +1550,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000179",
       inventoryCode: "C2.1-H",
-      title: "Worked example for C2.1-H",
+      title: "Choose the theorem before computing",
       promptMarkdown:
-        "Use the notes' theorem/proposition family material to handle: basic limit rules; pinching theorem; indeterminate-form handling.",
+        "For $-1/x\\le f(x)\\le1/x$, identify the theorem and find $\\lim_{x\\to\\infty}f(x)$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "The function is trapped between two bounding functions.",
+        "Both $-1/x$ and $1/x$ tend to $0$.",
+        "The relevant theorem is the pinching theorem."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $0$ by the pinching theorem.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1588,18 +1576,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000180",
       inventoryCode: "C2.1-C",
-      title: "Worked example for C2.1-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms.",
+      title: "Pick the right infinity-limit method",
+      promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac{x\\cos x}{x^2+1}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C2.1 Limits at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Since $-1\\le\\cos x\\le1$, multiply by $x/(x^2+1)$ for large positive $x$.",
+        "This gives $-\\frac{x}{x^2+1}\\le\\frac{x\\cos x}{x^2+1}\\le\\frac{x}{x^2+1}$.",
+        "Both bounds tend to $0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $0$ by pinching.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1617,18 +1601,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000181",
       inventoryCode: "C2.2-D",
-      title: "Worked example for C2.2-D",
+      title: "Decode the quantifiers",
       promptMarkdown:
-        "Use the notes' definition material to handle: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers.",
+        "In the definition of $\\lim_{x\\to\\infty}f(x)=L$, what must be true after $x>M$?",
       stepsMarkdown: [
-        "Identify the item as a definition task from C2.2 Definition of limit at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Start with an arbitrary tolerance $\\epsilon>0$.",
+        "Choose a threshold $M$.",
+        "For every $x>M$, the output must stay in the band around $L$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The required inequality is $|f(x)-L|<\\epsilon$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1646,18 +1627,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000182",
       inventoryCode: "C2.2-C",
-      title: "Worked example for C2.2-C",
+      title: "Find a threshold for a strip",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: interpret epsilon/M bands geometrically.",
+        "For $f(x)=1/x$ and $L=0$, find a suitable $M$ when $\\epsilon=0.01$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C2.2 Definition of limit at infinity.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "The condition is $|1/x-0|<0.01$.",
+        "For $x>0$, this is $1/x<0.01$.",
+        "Solving gives $x>100$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "A valid threshold is $M=100$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1675,18 +1653,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000183",
       inventoryCode: "C2.3-P",
-      title: "Worked example for C2.3-P",
-      promptMarkdown:
-        "Use the notes' proof topic material to handle: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon.",
+      title: "Prove a reciprocal limit",
+      promptMarkdown: "Prove $\\lim_{x\\to\\infty}\\frac1x=0$.",
       stepsMarkdown: [
-        "Identify the item as a proof task from C2.3 Proving limits from the definition.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "We need $|1/x-0|<\\epsilon$.",
+        "For $x>0$, this is $1/x<\\epsilon$.",
+        "It is enough to require $x>1/\\epsilon$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant proof, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Choose $M=1/\\epsilon$. If $x>M$, then $|1/x-0|<\\epsilon$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1704,18 +1678,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000184",
       inventoryCode: "C2.3-C",
-      title: "Worked example for C2.3-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: construct epsilon/M proofs for rational and reciprocal functions.",
+      title: "Handle a denominator estimate",
+      promptMarkdown: "Prove $\\lim_{x\\to\\infty}\\frac{2}{x+1}=0$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C2.3 Proving limits from the definition.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "For $x>0$, $x+1>x$, so $0<\\frac{2}{x+1}<\\frac2x$.",
+        "It is enough to force $2/x<\\epsilon$.",
+        "Choose $M=2/\\epsilon$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "If $x>M$, then $\\left|\\frac{2}{x+1}-0\\right|<\\epsilon$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1733,18 +1703,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000185",
       inventoryCode: "C2.4-P",
-      title: "Worked example for C2.4-P",
+      title: "Prove the sum law structure",
       promptMarkdown:
-        "Use the notes' proof topic material to handle: MATH1141-only proofs of limit laws.",
+        "If $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$, outline why $f(x)+g(x)\\to L+M$.",
       stepsMarkdown: [
-        "Identify the item as a proof task from C2.4 Proofs of basic limit results.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Use the triangle inequality to split the error.",
+        "Make $|f(x)-L|<\\epsilon/2$ and $|g(x)-M|<\\epsilon/2$.",
+        "Take the larger of the two required thresholds."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant proof, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The total error is less than $\\epsilon/2+\\epsilon/2=\\epsilon$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1762,18 +1730,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000186",
       inventoryCode: "C2.4-H",
-      title: "Worked example for C2.4-H",
+      title: "Check a quotient-law hypothesis",
       promptMarkdown:
-        "Use the notes' theorems material to handle: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws.",
+        "If $f(x)\\to3$ and $g(x)\\to0$, can the quotient law alone find $\\lim f(x)/g(x)$?",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C2.4 Proofs of basic limit results.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "The quotient law requires the denominator limit to be non-zero.",
+        "Here the denominator limit is $0$.",
+        "The theorem does not apply."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "More information is needed; the quotient law alone is invalid.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1791,18 +1757,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000187",
       inventoryCode: "C2.5-D",
-      title: "Worked example for C2.5-D",
+      title: "Compare one-sided limits",
       promptMarkdown:
-        "Use the notes' definitions material to handle: left-hand limit; right-hand limit; two-sided limit; continuity via limits.",
+        "For $f(x)=\\begin{cases}1,&x<0\\\\2,&x\\ge0\\end{cases}$, decide whether $\\lim_{x\\to0}f(x)$ exists.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C2.5 Limits at a point.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "The left-hand limit is $1$.",
+        "The right-hand limit is $2$.",
+        "The one-sided limits are not equal."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The two-sided limit does not exist.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1820,18 +1783,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000188",
       inventoryCode: "C2.5-T",
-      title: "Worked example for C2.5-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: left-hand, right-hand and two-sided limits.",
+      title: "Use direction of approach",
+      promptMarkdown: "Find the one-sided limits of $f(x)=|x|/x$ at $0$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C2.5 Limits at a point.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "For $x>0$, $|x|/x=1$.",
+        "For $x<0$, $|x|/x=-1$.",
+        "The two one-sided limits differ."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "$\\lim_{x\\to0^+}|x|/x=1$, $\\lim_{x\\to0^-}|x|/x=-1$, so the two-sided limit does not exist.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1849,18 +1809,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000189",
       inventoryCode: "C2.5-T",
-      title: "Worked example for C2.5-T",
-      promptMarkdown:
-        "Use the notes' subtopic material to handle: limits and continuous functions.",
+      title: "Use continuity by substitution",
+      promptMarkdown: "Find $\\lim_{x\\to2}(x^2+3x)$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C2.5 Limits at a point.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "The function is a polynomial, so it is continuous everywhere.",
+        "Substitute $x=2$.",
+        "Compute $2^2+3(2)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $10$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1878,18 +1834,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000190",
       inventoryCode: "C2.5-T",
-      title: "Worked example for C2.5-T",
+      title: "Apply pointwise laws",
       promptMarkdown:
-        "Use the notes' subtopic material to handle: rules for limits at a point.",
+        "If $\\lim_{x\\to a}f(x)=4$ and $\\lim_{x\\to a}g(x)=2$, find $\\lim_{x\\to a}\\frac{f(x)-g(x)}{g(x)}$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C2.5 Limits at a point.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Use the difference law in the numerator.",
+        "Check the denominator limit is $2\\ne0$.",
+        "Apply the quotient law."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $\\frac{4-2}{2}=1$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1907,18 +1860,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000191",
       inventoryCode: "C2.5-H",
-      title: "Worked example for C2.5-H",
-      promptMarkdown:
-        "Use the notes' theorems/proposition family material to handle: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution.",
+      title: "Pinch near a point",
+      promptMarkdown: "Use pinching to find $\\lim_{x\\to0}x\\sin(1/x)$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C2.5 Limits at a point.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Use $-1\\le\\sin(1/x)\\le1$.",
+        "Multiply by $|x|$ in the equivalent bound $-|x|\\le x\\sin(1/x)\\le |x|$.",
+        "Both $-|x|$ and $|x|$ tend to $0$ as $x\\to0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $0$ by the pinching theorem.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1936,18 +1885,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000192",
       inventoryCode: "C2.5-C",
-      title: "Worked example for C2.5-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity.",
+      title: "Remove a factor before the limit",
+      promptMarkdown: "Find $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C2.5 Limits at a point.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Factor $x^2-1=(x-1)(x+1)$.",
+        "For $x\\ne1$, cancel the common factor.",
+        "The nearby expression is $x+1$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The limit is $2$, even though the original expression is undefined at $x=1$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1965,18 +1911,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000193",
       inventoryCode: "C2.6-A",
-      title: "Worked example for C2.6-A",
+      title: "Pair software output with reasoning",
       promptMarkdown:
-        "Use the notes' application material to handle: Maple limit syntax and graph-supported limit exploration.",
+        "What should you check after software reports a two-sided limit for a piecewise expression?",
       stepsMarkdown: [
-        "Identify the item as a application task from C2.6 Maple notes.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "Check the left-hand and right-hand rules near the joining point.",
+        "Confirm the function is defined where continuity is being claimed.",
+        "Use the software output as a check, not as the proof."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "For C2, software is useful only when paired with one-sided and domain reasoning.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1994,18 +1938,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000194",
       inventoryCode: "C2.P-Q",
-      title: "Worked example for C2.P-Q",
+      title: "Classify a mixed limit problem",
       promptMarkdown:
-        "Use the notes' practice categories material to handle: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple.",
+        "Describe the method for $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+x}-x\\right)$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C2.P Problems for Chapter 2.",
-        "Write the formal anchor first: $\\lim_{x\\to a}f(x)=L$.",
-        "Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: State whether the limit is two-sided, one-sided, infinite, or does not exist."
+        "The expression has the form $\\infty-\\infty$.",
+        "Choose rationalisation using the conjugate.",
+        "After rationalising, divide by the dominant power of $x$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $\\frac12$, and the method is rationalisation.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2588,21 +2529,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000173",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-D: limit as x tends to infinity; large-x behaviour. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.1-D: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2611,7 +2551,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-D"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -2622,21 +2569,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000173",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.1-D: limit as x tends to infinity; large-x behaviour. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.1-D: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2645,7 +2590,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-D"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -2656,40 +2608,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000173",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-D: limit as x tends to infinity; large-x behaviour. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.1-D: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001723-3",
+          id: "00000007-0000-4000-8000-000000001723-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001723-4",
+          id: "00000007-0000-4000-8000-000000001723-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001723-5",
+          id: "00000007-0000-4000-8000-000000001723-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001723-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001723-a"]
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2698,7 +2646,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-D"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -2707,23 +2662,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000173",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-D: limit as x tends to infinity; large-x behaviour. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.1-D: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000017391",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000017392",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2732,7 +2699,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-D"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -2744,20 +2718,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-D: limit as x tends to infinity; large-x behaviour. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.1-D: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-D as a definition study unit: limit as x tends to infinity; large-x behaviour. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2766,7 +2740,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-D"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -2777,21 +2758,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000174",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: basic rules for limits at infinity. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2800,7 +2780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -2811,21 +2791,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000174",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.1-T: basic rules for limits at infinity. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2834,7 +2812,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -2845,40 +2823,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000174",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-T: basic rules for limits at infinity. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.1-T: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001733-3",
+          id: "00000007-0000-4000-8000-000000001733-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001733-4",
+          id: "00000007-0000-4000-8000-000000001733-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001733-5",
+          id: "00000007-0000-4000-8000-000000001733-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001733-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001733-a"]
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2887,7 +2861,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -2899,32 +2873,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.1-T: basic rules for limits at infinity. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-T: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000017491",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000017492",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2933,7 +2907,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -2942,35 +2916,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000174",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.1-T: basic rules for limits at infinity. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-T: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: basic rules for limits at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2979,7 +2941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -2990,21 +2952,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000175",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: the pinching theorem at infinity. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3013,7 +2974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3024,21 +2985,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000175",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.1-T: the pinching theorem at infinity. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3047,7 +3006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3058,40 +3017,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000175",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-T: the pinching theorem at infinity. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.1-T: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001743-3",
+          id: "00000007-0000-4000-8000-000000001743-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001743-4",
+          id: "00000007-0000-4000-8000-000000001743-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001743-5",
+          id: "00000007-0000-4000-8000-000000001743-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001743-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001743-a"]
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3100,7 +3055,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3109,23 +3064,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000175",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: the pinching theorem at infinity. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-T: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000017591",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000017592",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
+          }
+        ]
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3134,7 +3101,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3146,20 +3113,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: the pinching theorem at infinity. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-T: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a theorem study unit: the pinching theorem at infinity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3168,7 +3135,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3179,21 +3146,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000176",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: limits of the form f(x)/g(x), especially rational-function growth comparisons. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3202,7 +3168,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3211,26 +3184,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000176",
-      kind: "matrix",
+      kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Matrix answer. C2.1-T: limits of the form f(x)/g(x), especially rational-function growth comparisons. Enter rows separated by semicolons.",
-      promptLatex: "A^{-1}A=I",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
-        kind: "matrix",
-        expected: [
-          [1, 2],
-          [0, 1]
-        ],
+        kind: "numeric",
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3239,7 +3207,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3250,40 +3225,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000176",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-T: limits of the form f(x)/g(x), especially rational-function growth comparisons. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.1-T: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001753-3",
+          id: "00000007-0000-4000-8000-000000001753-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001753-4",
+          id: "00000007-0000-4000-8000-000000001753-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001753-5",
+          id: "00000007-0000-4000-8000-000000001753-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001753-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001753-a"]
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3292,7 +3263,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3301,26 +3279,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000176",
-      kind: "matrix",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Matrix answer. C2.1-T: limits of the form f(x)/g(x), especially rational-function growth comparisons. Enter rows separated by semicolons.",
-      promptLatex: "A^{-1}A=I",
+        "C2.1-T: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
-        kind: "matrix",
-        expected: [
-          [1, 4],
-          [0, 1]
-        ],
-        tolerance: 0.001
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000017691",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000017692",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3329,7 +3316,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3338,26 +3332,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000176",
-      kind: "matrix",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Matrix answer. C2.1-T: limits of the form f(x)/g(x), especially rational-function growth comparisons. Enter rows separated by semicolons.",
-      promptLatex: "A^{-1}A=I",
+        "C2.1-T: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
-        kind: "matrix",
-        expected: [
-          [1, 5],
-          [0, 1]
-        ],
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)/g(x), especially rational-function growth comparisons. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This matrix response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3366,7 +3357,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3377,21 +3375,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000177",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3400,7 +3397,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3411,21 +3415,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000177",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.1-T: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3434,7 +3436,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3445,40 +3454,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000177",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-T: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.1-T: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001763-3",
+          id: "00000007-0000-4000-8000-000000001763-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001763-4",
+          id: "00000007-0000-4000-8000-000000001763-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001763-5",
+          id: "00000007-0000-4000-8000-000000001763-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001763-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001763-a"]
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3487,7 +3492,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3499,32 +3511,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.1-T: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-T: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000017791",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000017792",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3533,7 +3545,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3542,35 +3561,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000177",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.1-T: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-T: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a computation study unit: limits of the form f(x)-g(x), especially rationalisation and dominant-term methods. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3579,7 +3586,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3590,21 +3604,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000178",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: indeterminate forms and how to transform them before evaluation. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3613,7 +3626,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3624,21 +3644,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000178",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.1-T: indeterminate forms and how to transform them before evaluation. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.1-T: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3647,7 +3665,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3658,40 +3683,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000178",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-T: indeterminate forms and how to transform them before evaluation. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.1-T: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001773-3",
+          id: "00000007-0000-4000-8000-000000001773-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001773-4",
+          id: "00000007-0000-4000-8000-000000001773-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001773-5",
+          id: "00000007-0000-4000-8000-000000001773-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001773-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001773-a"]
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3700,7 +3721,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3709,23 +3737,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000178",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: indeterminate forms and how to transform them before evaluation. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.1-T: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000017891",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000017892",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3734,7 +3774,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3746,20 +3793,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-T: indeterminate forms and how to transform them before evaluation. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.1-T: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-T as a definition study unit: indeterminate forms and how to transform them before evaluation. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3768,7 +3815,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-T"
         }
       ],
-      tags: ["C2", "C2.1", "definition", "C2.1-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "definition",
+        "C2.1-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -3779,21 +3833,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000179",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-H: basic limit rules; pinching theorem; indeterminate-form handling. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.1-H: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3802,7 +3855,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-H"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3813,21 +3866,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000179",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.1-H: basic limit rules; pinching theorem; indeterminate-form handling. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.1-H: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3836,7 +3887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-H"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3847,40 +3898,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000179",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-H: basic limit rules; pinching theorem; indeterminate-form handling. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.1-H: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001783-3",
+          id: "00000007-0000-4000-8000-000000001783-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001783-4",
+          id: "00000007-0000-4000-8000-000000001783-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001783-5",
+          id: "00000007-0000-4000-8000-000000001783-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001783-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001783-a"]
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3889,7 +3936,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-H"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3901,32 +3948,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.1-H: basic limit rules; pinching theorem; indeterminate-form handling. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-H: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000017991",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000017992",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3935,7 +3982,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-H"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3944,35 +3991,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000179",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.1-H: basic limit rules; pinching theorem; indeterminate-form handling. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.1-H: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-H as a theorem study unit: basic limit rules; pinching theorem; indeterminate-form handling. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3981,7 +4016,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-H"
         }
       ],
-      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style"],
+      tags: ["C2", "C2.1", "theorem", "C2.1-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -3992,21 +4027,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000180",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.1-C: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.1-C: Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2+1}{x^2-3}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4015,7 +4049,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-C"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4026,21 +4067,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000180",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.1-C: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.1-C: Evaluate $\\lim_{x\\to\\infty}\\frac5x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{5}{x}",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4049,7 +4088,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-C"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4060,40 +4106,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000180",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.1-C: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.1-C: Choose the correct rational-limit rule at infinity.",
+      promptLatex: "\\frac{a_nx^n+\\cdots}{b_nx^n+\\cdots}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001793-3",
+          id: "00000007-0000-4000-8000-000000001793-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For a rational function with equal top and bottom degree, the limit is the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000001793-4",
+          id: "00000007-0000-4000-8000-000000001793-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal degrees, the limit is always $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000001793-5",
+          id: "00000007-0000-4000-8000-000000001793-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "For equal degrees, add the leading coefficients."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001793-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001793-a"]
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
+      solutionLatex: "\\frac{a_n}{b_n}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4102,7 +4144,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-C"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4111,23 +4160,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000180",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-C: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+        "C2.1-C: Fill the rationalisation steps for $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+      promptLatex: "\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000018091",
+            promptMarkdown: "Expression after rationalising.",
+            acceptedLatex: ["\\frac{x}{\\sqrt{x^2+x}+x}", "x/(\\sqrt{x^2+x}+x)"],
+            hintMarkdown: "Multiply by the conjugate and simplify the numerator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000018092",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac{1}{2}", "1/2"],
+            hintMarkdown: "Divide numerator and denominator by $x$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4136,7 +4197,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-C"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4148,20 +4216,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.1-C: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+        "C2.1-C: If $-\\frac1x\\le f(x)\\le\\frac1x$ for sufficiently large $x$, find $\\lim_{x\\to\\infty}f(x)$.",
+      promptLatex: "-\\frac1x\\le f(x)\\le\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.1 Limits at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.1-C as a computation study unit: limits of rational functions; limits involving roots/differences; use pinching; identify indeterminate forms. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4170,7 +4238,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.1-C"
         }
       ],
-      tags: ["C2", "C2.1", "computation", "C2.1-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.1",
+        "computation",
+        "C2.1-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4182,20 +4257,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.2-D: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.2-D: In the epsilon-M definition, type the output condition that must hold after $x>M$.",
+      promptLatex: "\\lim_{x\\to\\infty}f(x)=L",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|f(x)-L|<\\epsilon"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The graph must lie inside the vertical $\\epsilon$-band around $L$.",
+      solutionLatex: "|f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4204,7 +4279,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-D"
         }
       ],
-      tags: ["C2", "C2.2", "definition", "C2.2-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "definition",
+        "C2.2-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4213,23 +4295,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000181",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C2.2-D: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+        "C2.2-D: Type the threshold condition on $x$ in the epsilon-M definition.",
+      promptLatex: "\\forall\\epsilon>0\\ \\exists M",
       validation: {
-        kind: "numeric",
-        expected: 11,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["x>M"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+        "The definition controls the tail of the graph to the right of $M$.",
+      solutionLatex: "x>M",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4238,7 +4320,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-D"
         }
       ],
-      tags: ["C2", "C2.2", "definition", "C2.2-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "definition",
+        "C2.2-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4249,40 +4338,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000181",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.2-D: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.2-D: Choose the correct meaning of the formal definition.",
+      promptLatex: "\\epsilon\\text{-}M",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001803-3",
+          id: "00000007-0000-4000-8000-000000001803-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For every epsilon greater than zero, there is an M such that $x>M$ forces $f(x)$ inside the epsilon band."
         },
         {
-          id: "00000007-0000-4000-8000-000000001803-4",
+          id: "00000007-0000-4000-8000-000000001803-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "There is one fixed epsilon that works for every limit."
         },
         {
-          id: "00000007-0000-4000-8000-000000001803-5",
+          id: "00000007-0000-4000-8000-000000001803-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The value $M$ must be the same for all choices of epsilon."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001803-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001803-a"]
       },
       hints: [
-        "Use the definition role and the section C2.2 Definition of limit at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The tolerance is chosen first; the threshold may depend on that tolerance.",
+      solutionLatex:
+        "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4291,7 +4378,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-D"
         }
       ],
-      tags: ["C2", "C2.2", "definition", "C2.2-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "definition",
+        "C2.2-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4303,32 +4397,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.2-D: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.2-D: Fill the quantifier structure for the epsilon-M definition.",
+      promptLatex: "\\lim_{x\\to\\infty}f(x)=L",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000018191",
+            promptMarkdown: "First chosen quantity.",
+            acceptedLatex: ["\\epsilon>0"],
+            hintMarkdown: "The tolerance is chosen before the threshold."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000018192",
+            promptMarkdown: "Threshold quantity.",
+            acceptedLatex: ["M"],
+            hintMarkdown: "The threshold may depend on $\\epsilon$."
           }
         ]
       },
       hints: [
-        "Use the definition role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+        "The order is tolerance first, threshold second, then every sufficiently large $x$.",
+      solutionLatex:
+        "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4337,7 +4432,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-D"
         }
       ],
-      tags: ["C2", "C2.2", "definition", "C2.2-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "definition",
+        "C2.2-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4346,35 +4448,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000181",
-      kind: "step-derivation",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.2-D: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.2-D: For $f(x)=1/x$ and $\\epsilon=0.1$, enter a suitable threshold $M$.",
+      promptLatex: "\\frac1x<0.1",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "numeric",
+        expected: 10,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.2-D as a definition study unit: definition of lim f(x) as x tends to infinity using epsilon-M quantifiers. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "x\\in\\mathbb{R}",
+      solutionMarkdown: "The condition $1/x<0.1$ is guaranteed when $x>10$.",
+      solutionLatex: "10",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4383,7 +4472,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-D"
         }
       ],
-      tags: ["C2", "C2.2", "definition", "C2.2-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "definition",
+        "C2.2-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4395,20 +4491,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.2-C: interpret epsilon/M bands geometrically. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+        "C2.2-C: In the epsilon-M definition, type the output condition that must hold after $x>M$.",
+      promptLatex: "\\lim_{x\\to\\infty}f(x)=L",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|f(x)-L|<\\epsilon"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The graph must lie inside the vertical $\\epsilon$-band around $L$.",
+      solutionLatex: "|f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4417,7 +4513,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-C"
         }
       ],
-      tags: ["C2", "C2.2", "computation", "C2.2-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "computation",
+        "C2.2-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4426,23 +4529,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000182",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C2.2-C: interpret epsilon/M bands geometrically. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+        "C2.2-C: Type the threshold condition on $x$ in the epsilon-M definition.",
+      promptLatex: "\\forall\\epsilon>0\\ \\exists M",
       validation: {
-        kind: "numeric",
-        expected: 11,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["x>M"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+        "The definition controls the tail of the graph to the right of $M$.",
+      solutionLatex: "x>M",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4451,7 +4554,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-C"
         }
       ],
-      tags: ["C2", "C2.2", "computation", "C2.2-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "computation",
+        "C2.2-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4462,40 +4572,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000182",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.2-C: interpret epsilon/M bands geometrically. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.2-C: Choose the correct meaning of the formal definition.",
+      promptLatex: "\\epsilon\\text{-}M",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001813-3",
+          id: "00000007-0000-4000-8000-000000001813-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "For every epsilon greater than zero, there is an M such that $x>M$ forces $f(x)$ inside the epsilon band."
         },
         {
-          id: "00000007-0000-4000-8000-000000001813-4",
+          id: "00000007-0000-4000-8000-000000001813-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "There is one fixed epsilon that works for every limit."
         },
         {
-          id: "00000007-0000-4000-8000-000000001813-5",
+          id: "00000007-0000-4000-8000-000000001813-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The value $M$ must be the same for all choices of epsilon."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001813-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001813-a"]
       },
       hints: [
-        "Use the computation role and the section C2.2 Definition of limit at infinity.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The tolerance is chosen first; the threshold may depend on that tolerance.",
+      solutionLatex:
+        "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4504,7 +4612,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-C"
         }
       ],
-      tags: ["C2", "C2.2", "computation", "C2.2-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "computation",
+        "C2.2-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4516,32 +4631,33 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.2-C: interpret epsilon/M bands geometrically. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.2-C: Fill the quantifier structure for the epsilon-M definition.",
+      promptLatex: "\\lim_{x\\to\\infty}f(x)=L",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000018291",
+            promptMarkdown: "First chosen quantity.",
+            acceptedLatex: ["\\epsilon>0"],
+            hintMarkdown: "The tolerance is chosen before the threshold."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000018292",
+            promptMarkdown: "Threshold quantity.",
+            acceptedLatex: ["M"],
+            hintMarkdown: "The threshold may depend on $\\epsilon$."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The order is tolerance first, threshold second, then every sufficiently large $x$.",
+      solutionLatex:
+        "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4550,7 +4666,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-C"
         }
       ],
-      tags: ["C2", "C2.2", "computation", "C2.2-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "computation",
+        "C2.2-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4559,35 +4682,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000182",
-      kind: "step-derivation",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.2-C: interpret epsilon/M bands geometrically. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.2-C: For $f(x)=1/x$ and $\\epsilon=0.1$, enter a suitable threshold $M$.",
+      promptLatex: "\\frac1x<0.1",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "numeric",
+        expected: 10,
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C2.2 Definition of limit at infinity.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.2-C as a computation study unit: interpret epsilon/M bands geometrically. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The condition $1/x<0.1$ is guaranteed when $x>10$.",
+      solutionLatex: "10",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4596,7 +4706,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.2-C"
         }
       ],
-      tags: ["C2", "C2.2", "computation", "C2.2-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.2",
+        "computation",
+        "C2.2-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4608,20 +4725,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. C2.3-P: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "\\therefore Q",
+        "C2.3-P: For the proof of $\\lim_{x\\to\\infty}\\frac1x=0$, type a suitable condition on $M$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac1x=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["M>\\frac{1}{\\epsilon}", "M=\\frac{1}{\\epsilon}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the proof role and the section C2.3 Proving limits from the definition.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "If $x>M>1/\\epsilon$, then $1/x<\\epsilon$.",
+      solutionLatex: "M>\\frac1\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4630,7 +4746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-P"
         }
       ],
-      tags: ["C2", "C2.3", "proof", "C2.3-P", "exam-style"],
+      tags: ["C2", "C2.3", "proof", "C2.3-P", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -4642,20 +4758,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C2.3-P: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "12",
+        "C2.3-P: For $f(x)=1/x$ and $\\epsilon=0.01$, enter the standard threshold $M$.",
+      promptLatex: "\\epsilon=0.01,\\quad f(x)=\\frac1x",
       validation: {
         kind: "numeric",
-        expected: 12,
+        expected: 100,
         tolerance: 0.001
       },
       hints: [
-        "Use the proof role and the section C2.3 Proving limits from the definition.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "12",
+      solutionMarkdown: "Choose $M=1/\\epsilon=100$.",
+      solutionLatex: "100",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4664,7 +4779,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-P"
         }
       ],
-      tags: ["C2", "C2.3", "proof", "C2.3-P", "exam-style"],
+      tags: ["C2", "C2.3", "proof", "C2.3-P", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -4675,40 +4790,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000183",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C2.3-P: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "\\therefore Q",
+      promptMarkdown: "C2.3-P: Choose the reliable epsilon-M proof habit.",
+      promptLatex: "|f(x)-L|<\\epsilon",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001823-3",
+          id: "00000007-0000-4000-8000-000000001823-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "Work backwards from $|f(x)-L|<\\epsilon$, then present the proof forwards from 'let $\\epsilon>0$'."
         },
         {
-          id: "00000007-0000-4000-8000-000000001823-4",
+          id: "00000007-0000-4000-8000-000000001823-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Start by choosing a numerical value for epsilon."
         },
         {
-          id: "00000007-0000-4000-8000-000000001823-5",
+          id: "00000007-0000-4000-8000-000000001823-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Assume the limit is true and quote a graph."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001823-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001823-a"]
       },
       hints: [
-        "Use the proof role and the section C2.3 Proving limits from the definition.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.3-P as a proof study unit: proving that lim f(x)=L using the limit definition; choosing M in response to epsilon. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The scratch work finds a threshold; the final proof verifies it.",
+      solutionLatex: "\\text{work backwards, write forwards}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4717,7 +4829,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-P"
         }
       ],
-      tags: ["C2", "C2.3", "proof", "C2.3-P", "exam-style"],
+      tags: ["C2", "C2.3", "proof", "C2.3-P", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -4729,20 +4841,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.3-C: construct epsilon/M proofs for rational and reciprocal functions. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+        "C2.3-C: For the proof of $\\lim_{x\\to\\infty}\\frac1x=0$, type a suitable condition on $M$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac1x=0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["M>\\frac{1}{\\epsilon}", "M=\\frac{1}{\\epsilon}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.3 Proving limits from the definition.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+      solutionMarkdown: "If $x>M>1/\\epsilon$, then $1/x<\\epsilon$.",
+      solutionLatex: "M>\\frac1\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4751,7 +4862,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-C"
         }
       ],
-      tags: ["C2", "C2.3", "computation", "C2.3-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.3",
+        "computation",
+        "C2.3-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4763,20 +4881,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C2.3-C: construct epsilon/M proofs for rational and reciprocal functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+        "C2.3-C: For $f(x)=1/x$ and $\\epsilon=0.01$, enter the standard threshold $M$.",
+      promptLatex: "\\epsilon=0.01,\\quad f(x)=\\frac1x",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 100,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C2.3 Proving limits from the definition.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "Choose $M=1/\\epsilon=100$.",
+      solutionLatex: "100",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4785,7 +4902,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-C"
         }
       ],
-      tags: ["C2", "C2.3", "computation", "C2.3-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.3",
+        "computation",
+        "C2.3-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4796,40 +4920,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000184",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.3-C: construct epsilon/M proofs for rational and reciprocal functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.3-C: Choose the reliable epsilon-M proof habit.",
+      promptLatex: "|f(x)-L|<\\epsilon",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001833-3",
+          id: "00000007-0000-4000-8000-000000001833-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "Work backwards from $|f(x)-L|<\\epsilon$, then present the proof forwards from 'let $\\epsilon>0$'."
         },
         {
-          id: "00000007-0000-4000-8000-000000001833-4",
+          id: "00000007-0000-4000-8000-000000001833-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Start by choosing a numerical value for epsilon."
         },
         {
-          id: "00000007-0000-4000-8000-000000001833-5",
+          id: "00000007-0000-4000-8000-000000001833-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Assume the limit is true and quote a graph."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001833-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001833-a"]
       },
       hints: [
-        "Use the computation role and the section C2.3 Proving limits from the definition.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The scratch work finds a threshold; the final proof verifies it.",
+      solutionLatex: "\\text{work backwards, write forwards}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4838,7 +4959,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-C"
         }
       ],
-      tags: ["C2", "C2.3", "computation", "C2.3-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.3",
+        "computation",
+        "C2.3-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4849,33 +4977,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000184",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C2.3-C: construct epsilon/M proofs for rational and reciprocal functions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.3-C: Fill the key inequalities in the proof that $1/x\\to0$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac1x=0",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000018491",
+            promptMarkdown: "Target inequality.",
+            acceptedLatex: ["\\frac{1}{x}<\\epsilon", "1/x<\\epsilon"],
+            hintMarkdown: "For $x>0$, the absolute value is just $1/x$."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000018492",
+            promptMarkdown: "Sufficient condition on $x$.",
+            acceptedLatex: ["x>\\frac{1}{\\epsilon}", "x>1/\\epsilon"],
+            hintMarkdown: "Solve the target inequality for $x$."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C2.3 Proving limits from the definition.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Let $\\epsilon>0$ and choose $M=1/\\epsilon$. Then $x>M$ implies $1/x<\\epsilon$.",
+      solutionLatex: "M=\\frac1\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4884,7 +5011,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-C"
         }
       ],
-      tags: ["C2", "C2.3", "computation", "C2.3-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.3",
+        "computation",
+        "C2.3-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4893,35 +5027,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000184",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C2.3-C: construct epsilon/M proofs for rational and reciprocal functions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.3-C: Evaluate $\\lim_{x\\to\\infty}\\frac1{x^2}$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac1{x^2}",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.3 Proving limits from the definition.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.3-C as a computation study unit: construct epsilon/M proofs for rational and reciprocal functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The reciprocal square tends to zero; an epsilon-M proof can use $M>1/\\sqrt{\\epsilon}$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4930,7 +5051,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.3-C"
         }
       ],
-      tags: ["C2", "C2.3", "computation", "C2.3-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.3",
+        "computation",
+        "C2.3-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -4942,20 +5070,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 3,
       promptMarkdown:
-        "Typed LaTeX answer. C2.4-P: MATH1141-only proofs of limit laws. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "\\therefore Q",
+        "C2.4-P: Type the sum law conclusion when $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$.",
+      promptLatex: "f(x)\\to L,\\quad g(x)\\to M",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)+g(x))=L+M"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the proof role and the section C2.4 Proofs of basic limit results.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.4-P as a proof study unit: MATH1141-only proofs of limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The sum law follows by splitting the error into two small pieces.",
+      solutionLatex: "\\lim_{x\\to\\infty}(f(x)+g(x))=L+M",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4964,7 +5092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.4-P"
         }
       ],
-      tags: ["C2", "C2.4", "proof", "C2.4-P", "exam-style"],
+      tags: ["C2", "C2.4", "proof", "C2.4-P", "exam-style", "authored-c2-practice"],
       isExtension: true
     },
     {
@@ -4976,20 +5104,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 3,
       promptMarkdown:
-        "Exam-style computation. C2.4-P: MATH1141-only proofs of limit laws. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "13",
+        "C2.4-P: If $\\lim f(x)=2$ and $\\lim g(x)=3$, enter $\\lim(f(x)+g(x))$.",
+      promptLatex: "\\lim f(x)=2,\\quad \\lim g(x)=3",
       validation: {
         kind: "numeric",
-        expected: 13,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the proof role and the section C2.4 Proofs of basic limit results.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.4-P as a proof study unit: MATH1141-only proofs of limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "13",
+      solutionMarkdown: "The sum limit is $2+3=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4998,7 +5125,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.4-P"
         }
       ],
-      tags: ["C2", "C2.4", "proof", "C2.4-P", "exam-style"],
+      tags: ["C2", "C2.4", "proof", "C2.4-P", "exam-style", "authored-c2-practice"],
       isExtension: true
     },
     {
@@ -5010,20 +5137,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. C2.4-H: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.4-H: Type the sum law conclusion when $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$.",
+      promptLatex: "f(x)\\to L,\\quad g(x)\\to M",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim_{x\\to\\infty}(f(x)+g(x))=L+M"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.4 Proofs of basic limit results.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The sum law follows by splitting the error into two small pieces.",
+      solutionLatex: "\\lim_{x\\to\\infty}(f(x)+g(x))=L+M",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5032,7 +5159,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.4-H"
         }
       ],
-      tags: ["C2", "C2.4", "theorem", "C2.4-H", "exam-style"],
+      tags: ["C2", "C2.4", "theorem", "C2.4-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5044,20 +5171,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C2.4-H: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "12",
+        "C2.4-H: If $\\lim f(x)=2$ and $\\lim g(x)=3$, enter $\\lim(f(x)+g(x))$.",
+      promptLatex: "\\lim f(x)=2,\\quad \\lim g(x)=3",
       validation: {
         kind: "numeric",
-        expected: 12,
+        expected: 5,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C2.4 Proofs of basic limit results.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "12",
+      solutionMarkdown: "The sum limit is $2+3=5$.",
+      solutionLatex: "5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5066,7 +5192,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.4-H"
         }
       ],
-      tags: ["C2", "C2.4", "theorem", "C2.4-H", "exam-style"],
+      tags: ["C2", "C2.4", "theorem", "C2.4-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5077,40 +5203,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000186",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C2.4-H: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.4-H: Choose the standard proof move for the sum law.",
+      promptLatex: "|f+g-(L+M)|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001853-3",
+          id: "00000007-0000-4000-8000-000000001853-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "Use $\\epsilon/2$ for each term, then take the larger threshold."
         },
         {
-          id: "00000007-0000-4000-8000-000000001853-4",
+          id: "00000007-0000-4000-8000-000000001853-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Use the same $M$ without checking both functions."
         },
         {
-          id: "00000007-0000-4000-8000-000000001853-5",
+          id: "00000007-0000-4000-8000-000000001853-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Use $2\\epsilon$ for each term and hope the total is smaller than $\\epsilon$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001853-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001853-a"]
       },
       hints: [
-        "Use the theorem role and the section C2.4 Proofs of basic limit results.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.4-H as a theorem study unit: sum, difference, scalar multiple, product, quotient, and order-preserving limit laws. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The triangle inequality reduces the proof to two separate limit estimates.",
+      solutionLatex: "\\frac\\epsilon2+\\frac\\epsilon2=\\epsilon",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5119,7 +5243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.4-H"
         }
       ],
-      tags: ["C2", "C2.4", "theorem", "C2.4-H", "exam-style"],
+      tags: ["C2", "C2.4", "theorem", "C2.4-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5131,20 +5255,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-D: left-hand limit; right-hand limit; two-sided limit; continuity via limits. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.5-D: Type the one-sided equality condition required for a two-sided limit to exist.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+          "\\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The two-sided limit exists only when left and right limiting values agree.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5153,7 +5280,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-D"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5164,21 +5298,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000187",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.5-D: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.5-D: Evaluate $\\lim_{x\\to1}(x^2+1)$.",
+      promptLatex: "\\lim_{x\\to1}(x^2+1)",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5187,7 +5319,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-D"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5198,40 +5337,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000187",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.5-D: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.5-D: Choose the correct two-sided limit condition.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001863-3",
+          id: "00000007-0000-4000-8000-000000001863-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "A two-sided limit exists only when left and right limits exist and are equal."
         },
         {
-          id: "00000007-0000-4000-8000-000000001863-4",
+          id: "00000007-0000-4000-8000-000000001863-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A two-sided limit exists whenever the function value exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000001863-5",
+          id: "00000007-0000-4000-8000-000000001863-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A two-sided limit only needs the right-hand limit."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001863-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001863-a"]
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5240,7 +5376,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-D"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5249,23 +5392,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000187",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-D: left-hand limit; right-hand limit; two-sided limit; continuity via limits. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.5-D: Fill the removable-discontinuity calculation for $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{x^2-1}{x-1}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000018791",
+            promptMarkdown: "Simplified nearby expression.",
+            acceptedLatex: ["x+1"],
+            hintMarkdown: "Factor $x^2-1$ and cancel for $x\\ne1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000018792",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Now take the limit of $x+1$ at $x=1$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5274,7 +5429,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-D"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5285,21 +5447,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000187",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.5-D: left-hand limit; right-hand limit; two-sided limit; continuity via limits. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.5-D: Use pinching to evaluate $\\lim_{x\\to0}x\\sin(1/x)$.",
+      promptLatex: "\\lim_{x\\to0}x\\sin\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-D as a definition study unit: left-hand limit; right-hand limit; two-sided limit; continuity via limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5308,7 +5469,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-D"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-D", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-D",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5320,20 +5488,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-T: left-hand, right-hand and two-sided limits. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.5-T: Type the one-sided equality condition required for a two-sided limit to exist.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+          "\\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The two-sided limit exists only when left and right limiting values agree.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5342,7 +5513,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5353,21 +5531,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000188",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.5-T: left-hand, right-hand and two-sided limits. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.5-T: Evaluate $\\lim_{x\\to1}(x^2+1)$.",
+      promptLatex: "\\lim_{x\\to1}(x^2+1)",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5376,7 +5552,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5387,40 +5570,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000188",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.5-T: left-hand, right-hand and two-sided limits. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.5-T: Choose the correct two-sided limit condition.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001873-3",
+          id: "00000007-0000-4000-8000-000000001873-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "A two-sided limit exists only when left and right limits exist and are equal."
         },
         {
-          id: "00000007-0000-4000-8000-000000001873-4",
+          id: "00000007-0000-4000-8000-000000001873-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A two-sided limit exists whenever the function value exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000001873-5",
+          id: "00000007-0000-4000-8000-000000001873-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A two-sided limit only needs the right-hand limit."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001873-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001873-a"]
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5429,7 +5609,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5438,23 +5625,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000188",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-T: left-hand, right-hand and two-sided limits. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+        "C2.5-T: Fill the removable-discontinuity calculation for $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{x^2-1}{x-1}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000018891",
+            promptMarkdown: "Simplified nearby expression.",
+            acceptedLatex: ["x+1"],
+            hintMarkdown: "Factor $x^2-1$ and cancel for $x\\ne1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000018892",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Now take the limit of $x+1$ at $x=1$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5463,7 +5662,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5474,21 +5680,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000188",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.5-T: left-hand, right-hand and two-sided limits. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C2.5-T: Use pinching to evaluate $\\lim_{x\\to0}x\\sin(1/x)$.",
+      promptLatex: "\\lim_{x\\to0}x\\sin\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a definition study unit: left-hand, right-hand and two-sided limits. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5497,7 +5702,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "definition", "C2.5-T", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "definition",
+        "C2.5-T",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -5509,20 +5721,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-T: limits and continuous functions. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.5-T: Type the one-sided equality condition required for a two-sided limit to exist.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+          "\\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The two-sided limit exists only when left and right limiting values agree.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5531,7 +5746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5542,21 +5757,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000189",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.5-T: limits and continuous functions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.5-T: Evaluate $\\lim_{x\\to1}(x^2+1)$.",
+      promptLatex: "\\lim_{x\\to1}(x^2+1)",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5565,7 +5778,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5576,40 +5789,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000189",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.5-T: limits and continuous functions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.5-T: Choose the correct two-sided limit condition.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001883-3",
+          id: "00000007-0000-4000-8000-000000001883-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "A two-sided limit exists only when left and right limits exist and are equal."
         },
         {
-          id: "00000007-0000-4000-8000-000000001883-4",
+          id: "00000007-0000-4000-8000-000000001883-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A two-sided limit exists whenever the function value exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000001883-5",
+          id: "00000007-0000-4000-8000-000000001883-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A two-sided limit only needs the right-hand limit."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001883-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001883-a"]
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5618,7 +5828,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5627,23 +5837,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000189",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-T: limits and continuous functions. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.5-T: Fill the removable-discontinuity calculation for $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{x^2-1}{x-1}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000018991",
+            promptMarkdown: "Simplified nearby expression.",
+            acceptedLatex: ["x+1"],
+            hintMarkdown: "Factor $x^2-1$ and cancel for $x\\ne1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000018992",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Now take the limit of $x+1$ at $x=1$."
+          }
+        ]
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5652,7 +5874,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5663,21 +5885,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000189",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.5-T: limits and continuous functions. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.5-T: Use pinching to evaluate $\\lim_{x\\to0}x\\sin(1/x)$.",
+      promptLatex: "\\lim_{x\\to0}x\\sin\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: limits and continuous functions. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5686,7 +5907,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5698,20 +5919,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-T: rules for limits at a point. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.5-T: Type the one-sided equality condition required for a two-sided limit to exist.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+          "\\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The two-sided limit exists only when left and right limiting values agree.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5720,7 +5944,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5731,21 +5955,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000190",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.5-T: rules for limits at a point. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.5-T: Evaluate $\\lim_{x\\to1}(x^2+1)$.",
+      promptLatex: "\\lim_{x\\to1}(x^2+1)",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5754,7 +5976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5765,40 +5987,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000190",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.5-T: rules for limits at a point. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.5-T: Choose the correct two-sided limit condition.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001893-3",
+          id: "00000007-0000-4000-8000-000000001893-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "A two-sided limit exists only when left and right limits exist and are equal."
         },
         {
-          id: "00000007-0000-4000-8000-000000001893-4",
+          id: "00000007-0000-4000-8000-000000001893-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A two-sided limit exists whenever the function value exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000001893-5",
+          id: "00000007-0000-4000-8000-000000001893-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A two-sided limit only needs the right-hand limit."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001893-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001893-a"]
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5807,7 +6026,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5819,32 +6038,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.5-T: rules for limits at a point. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.5-T: Fill the removable-discontinuity calculation for $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{x^2-1}{x-1}",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000019091",
+            promptMarkdown: "Simplified nearby expression.",
+            acceptedLatex: ["x+1"],
+            hintMarkdown: "Factor $x^2-1$ and cancel for $x\\ne1$."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000019092",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Now take the limit of $x+1$ at $x=1$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5853,7 +6072,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5862,35 +6081,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000190",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C2.5-T: rules for limits at a point. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.5-T: Use pinching to evaluate $\\lim_{x\\to0}x\\sin(1/x)$.",
+      promptLatex: "\\lim_{x\\to0}x\\sin\\frac1x",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-T as a theorem study unit: rules for limits at a point. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5899,7 +6105,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-T"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-T", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5911,20 +6117,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-H: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.5-H: Type the one-sided equality condition required for a two-sided limit to exist.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+          "\\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The two-sided limit exists only when left and right limiting values agree.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5933,7 +6142,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-H"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5944,21 +6153,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000191",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.5-H: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.5-H: Evaluate $\\lim_{x\\to1}(x^2+1)$.",
+      promptLatex: "\\lim_{x\\to1}(x^2+1)",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5967,7 +6174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-H"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -5978,40 +6185,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000191",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.5-H: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.5-H: Choose the correct two-sided limit condition.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001903-3",
+          id: "00000007-0000-4000-8000-000000001903-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "A two-sided limit exists only when left and right limits exist and are equal."
         },
         {
-          id: "00000007-0000-4000-8000-000000001903-4",
+          id: "00000007-0000-4000-8000-000000001903-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A two-sided limit exists whenever the function value exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000001903-5",
+          id: "00000007-0000-4000-8000-000000001903-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A two-sided limit only needs the right-hand limit."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001903-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001903-a"]
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6020,7 +6224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-H"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -6032,32 +6236,32 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C2.5-H: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C2.5-H: Fill the removable-discontinuity calculation for $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{x^2-1}{x-1}",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000009031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000019191",
+            promptMarkdown: "Simplified nearby expression.",
+            acceptedLatex: ["x+1"],
+            hintMarkdown: "Factor $x^2-1$ and cancel for $x\\ne1$."
           },
           {
-            id: "00000012-0000-4000-8000-000000009032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000019192",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Now take the limit of $x+1$ at $x=1$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6066,7 +6270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-H"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -6075,35 +6279,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000191",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C2.5-H: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C2.5-H: Use pinching to evaluate $\\lim_{x\\to0}x\\sin(1/x)$.",
+      promptLatex: "\\lim_{x\\to0}x\\sin\\frac1x",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000009041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000009042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-H as a theorem study unit: pointwise limit rules; continuous-composition limit rule; pinching theorem at a point; continuous-function substitution. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6112,7 +6303,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-H"
         }
       ],
-      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style"],
+      tags: ["C2", "C2.5", "theorem", "C2.5-H", "exam-style", "authored-c2-practice"],
       isExtension: false
     },
     {
@@ -6124,20 +6315,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-C: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+        "C2.5-C: Type the one-sided equality condition required for a two-sided limit to exist.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
+          "\\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The two-sided limit exists only when left and right limiting values agree.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6146,7 +6340,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-C"
         }
       ],
-      tags: ["C2", "C2.5", "computation", "C2.5-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "computation",
+        "C2.5-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6157,21 +6358,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000192",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C2.5-C: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "11",
+      promptMarkdown: "C2.5-C: Evaluate $\\lim_{x\\to1}(x^2+1)$.",
+      promptLatex: "\\lim_{x\\to1}(x^2+1)",
       validation: {
         kind: "numeric",
-        expected: 11,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "11",
+      solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6180,7 +6379,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-C"
         }
       ],
-      tags: ["C2", "C2.5", "computation", "C2.5-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "computation",
+        "C2.5-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6191,40 +6397,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000192",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C2.5-C: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.5-C: Choose the correct two-sided limit condition.",
+      promptLatex: "\\lim_{x\\to a}f(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001913-3",
+          id: "00000007-0000-4000-8000-000000001913-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "A two-sided limit exists only when left and right limits exist and are equal."
         },
         {
-          id: "00000007-0000-4000-8000-000000001913-4",
+          id: "00000007-0000-4000-8000-000000001913-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A two-sided limit exists whenever the function value exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000001913-5",
+          id: "00000007-0000-4000-8000-000000001913-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "A two-sided limit only needs the right-hand limit."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001913-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001913-a"]
       },
       hints: [
-        "Use the computation role and the section C2.5 Limits at a point.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
+      solutionLatex: "\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6233,7 +6436,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-C"
         }
       ],
-      tags: ["C2", "C2.5", "computation", "C2.5-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "computation",
+        "C2.5-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6242,23 +6452,35 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000192",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C2.5-C: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+        "C2.5-C: Fill the removable-discontinuity calculation for $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{x^2-1}{x-1}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000019291",
+            promptMarkdown: "Simplified nearby expression.",
+            acceptedLatex: ["x+1"],
+            hintMarkdown: "Factor $x^2-1$ and cancel for $x\\ne1$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000019292",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Now take the limit of $x+1$ at $x=1$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6267,7 +6489,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-C"
         }
       ],
-      tags: ["C2", "C2.5", "computation", "C2.5-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "computation",
+        "C2.5-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6278,21 +6507,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000192",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.5-C: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.5-C: Use pinching to evaluate $\\lim_{x\\to0}x\\sin(1/x)$.",
+      promptLatex: "\\lim_{x\\to0}x\\sin\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.5 Limits at a point.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.5-C as a computation study unit: evaluate point limits; compare one-sided limits; use algebraic simplification and continuity. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6301,7 +6529,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.5-C"
         }
       ],
-      tags: ["C2", "C2.5", "computation", "C2.5-C", "exam-style"],
+      tags: [
+        "C2",
+        "C2.5",
+        "computation",
+        "C2.5-C",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6313,20 +6548,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. C2.6-A: Maple limit syntax and graph-supported limit exploration. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "model\\to result",
+        "C2.6-A: Type a Maple-style command for $\\lim_{x\\to\\infty}\\frac1x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac1x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\texttt{limit}(1/x,x=\\texttt{infinity})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C2.6 Maple notes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.6 Maple notes: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Use `infinity` for the direction $x\\to\\infty$ in this local Maple-style syntax.",
+      solutionLatex: "\\texttt{limit}(1/x,x=\\texttt{infinity})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6335,7 +6570,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.6-A"
         }
       ],
-      tags: ["C2", "C2.6", "application", "C2.6-A", "exam-style"],
+      tags: [
+        "C2",
+        "C2.6",
+        "application",
+        "C2.6-A",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6344,23 +6586,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000009",
       subTopicId: "00000003-0000-4000-8000-000000000193",
-      kind: "numeric",
+      kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C2.6-A: Maple limit syntax and graph-supported limit exploration. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "12",
+        "C2.6-A: Type a Maple-style command for a left-hand limit at $a$.",
+      promptLatex: "\\lim_{x\\to a^-}f(x)",
       validation: {
-        kind: "numeric",
-        expected: 12,
-        tolerance: 0.001
+        kind: "latex",
+        acceptedLatex: ["\\texttt{limit}(f(x),x=a,\\texttt{left})"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C2.6 Maple notes.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.6 Maple notes: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "12",
+        "One-sided commands must state the side of approach explicitly.",
+      solutionLatex: "\\texttt{limit}(f(x),x=a,\\texttt{left})",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6369,7 +6611,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.6-A"
         }
       ],
-      tags: ["C2", "C2.6", "application", "C2.6-A", "exam-style"],
+      tags: [
+        "C2",
+        "C2.6",
+        "application",
+        "C2.6-A",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6380,40 +6629,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000193",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C2.6-A: Maple limit syntax and graph-supported limit exploration. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C2.6-A: Choose the correct software-checking habit for C2.",
+      promptLatex: "\\texttt{limit}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001923-3",
+          id: "00000007-0000-4000-8000-000000001923-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+            "Maple output must still be interpreted with one-sided, domain, and graph checks."
         },
         {
-          id: "00000007-0000-4000-8000-000000001923-4",
+          id: "00000007-0000-4000-8000-000000001923-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A Maple limit output automatically proves continuity."
         },
         {
-          id: "00000007-0000-4000-8000-000000001923-5",
+          id: "00000007-0000-4000-8000-000000001923-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Graphing replaces the need to simplify an indeterminate form."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001923-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001923-a"]
       },
       hints: [
-        "Use the application role and the section C2.6 Maple notes.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.6 Maple notes: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.6-A as a application study unit: Maple limit syntax and graph-supported limit exploration. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Software is a check; the exam answer needs the mathematical reason.",
+      solutionLatex: "\\text{check one-sided behaviour and domains}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6422,7 +6668,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.6-A"
         }
       ],
-      tags: ["C2", "C2.6", "application", "C2.6-A", "exam-style"],
+      tags: [
+        "C2",
+        "C2.6",
+        "application",
+        "C2.6-A",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6433,21 +6686,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000194",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C2.P-Q: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. State whether the limit is two-sided, one-sided, infinite, or does not exist.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.P-Q: Type the C2 practice checklist.",
+      promptLatex: "C2\\text{ checklist}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["L", "\\lim_{x\\to a}f(x)"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C2.P Problems for Chapter 2.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.P Problems for Chapter 2: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Classifying the limit form first prevents invalid theorem use.",
+      solutionLatex:
+        "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6456,7 +6711,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.P-Q"
         }
       ],
-      tags: ["C2", "C2.P", "computation", "C2.P-Q", "exam-style"],
+      tags: [
+        "C2",
+        "C2.P",
+        "computation",
+        "C2.P-Q",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6467,21 +6729,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000194",
       kind: "numeric",
       difficulty: 2,
-      promptMarkdown:
-        "Exam-style computation. C2.P-Q: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "12",
+      promptMarkdown: "C2.P-Q: Evaluate $\\lim_{x\\to\\infty}\\frac1x$.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac1x",
       validation: {
         kind: "numeric",
-        expected: 12,
+        expected: 0,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C2.P Problems for Chapter 2.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C2 method from C2.P Problems for Chapter 2: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
-      solutionMarkdown:
-        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "12",
+      solutionMarkdown: "The reciprocal tends to $0$.",
+      solutionLatex: "0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6490,7 +6750,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.P-Q"
         }
       ],
-      tags: ["C2", "C2.P", "computation", "C2.P-Q", "exam-style"],
+      tags: [
+        "C2",
+        "C2.P",
+        "computation",
+        "C2.P-Q",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     },
     {
@@ -6501,40 +6768,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000194",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C2.P-Q: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C2.P-Q: Choose the safest C2 exam habit.",
+      promptLatex: "\\infty-\\infty",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000001933-3",
+          id: "00000007-0000-4000-8000-000000001933-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required."
+          bodyMarkdown: "Identify the indeterminate form before applying limit laws."
         },
         {
-          id: "00000007-0000-4000-8000-000000001933-4",
+          id: "00000007-0000-4000-8000-000000001933-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Apply quotient laws even when the denominator limit is zero."
         },
         {
-          id: "00000007-0000-4000-8000-000000001933-5",
+          id: "00000007-0000-4000-8000-000000001933-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Treat $\\infty-\\infty$ as exactly $0$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000001933-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000001933-a"]
       },
       hints: [
-        "Use the computation role and the section C2.P Problems for Chapter 2.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C2 method from C2.P Problems for Chapter 2: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
+        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
-        "Use C2.P-Q as a computation study unit: limits at infinity, epsilon/M proofs, one-sided limits, continuity limits, limit laws, Maple. Start from $\\lim_{x\\to a}f(x)=L$, apply the chapter method (Simplify the expression, compare one-sided behaviour, and use epsilon-delta structure where required.), and avoid the common trap: Substituting into a discontinuous expression without simplification.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "L",
+        "Indeterminate forms are prompts to simplify, rationalise, factor, or pinch.",
+      solutionLatex: "\\text{transform before evaluating}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6543,7 +6806,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C2.P-Q"
         }
       ],
-      tags: ["C2", "C2.P", "computation", "C2.P-Q", "exam-style"],
+      tags: [
+        "C2",
+        "C2.P",
+        "computation",
+        "C2.P-Q",
+        "exam-style",
+        "authored-c2-practice"
+      ],
       isExtension: false
     }
   ],
@@ -6650,7 +6920,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001721",
-      title: "C2.1-D answer help",
+      title: "C2.1-D C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6671,7 +6941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001722",
-      title: "C2.1-D answer help",
+      title: "C2.1-D C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6691,7 +6961,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001723",
-      title: "C2.1-D answer help",
+      title: "C2.1-D C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6711,12 +6981,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001724",
-      title: "C2.1-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.1-D C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6732,7 +7001,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001725",
-      title: "C2.1-D answer help",
+      title: "C2.1-D C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6753,7 +7022,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001731",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6774,7 +7043,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001732",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6794,7 +7063,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001733",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6814,7 +7083,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001734",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6834,11 +7103,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001735",
-      title: "C2.1-T answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.1-T C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -6854,7 +7124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001741",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6875,7 +7145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001742",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6895,7 +7165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001743",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6915,12 +7185,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001744",
-      title: "C2.1-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.1-T C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -6936,7 +7205,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001745",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6957,7 +7226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001751",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -6979,8 +7248,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001752",
-      title: "C2.1-T answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      title: "C2.1-T C2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -7000,7 +7269,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001753",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7021,8 +7290,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001754",
-      title: "C2.1-T answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      title: "C2.1-T C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -7042,11 +7311,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001755",
-      title: "C2.1-T answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      title: "C2.1-T C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required.",
         "Entering columns where rows were requested."
       ],
       sourceRefs: [
@@ -7063,7 +7333,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001761",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7084,7 +7354,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001762",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7104,7 +7374,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001763",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7124,7 +7394,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001764",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7144,11 +7414,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001765",
-      title: "C2.1-T answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.1-T C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7164,7 +7435,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001771",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7185,7 +7456,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001772",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7205,7 +7476,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001773",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7225,12 +7496,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001774",
-      title: "C2.1-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.1-T C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -7246,7 +7516,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001775",
-      title: "C2.1-T answer help",
+      title: "C2.1-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7267,7 +7537,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001781",
-      title: "C2.1-H answer help",
+      title: "C2.1-H C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7288,7 +7558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001782",
-      title: "C2.1-H answer help",
+      title: "C2.1-H C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7308,7 +7578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001783",
-      title: "C2.1-H answer help",
+      title: "C2.1-H C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7328,7 +7598,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001784",
-      title: "C2.1-H answer help",
+      title: "C2.1-H C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7348,11 +7618,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001785",
-      title: "C2.1-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.1-H C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7368,7 +7639,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001791",
-      title: "C2.1-C answer help",
+      title: "C2.1-C C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7389,7 +7660,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001792",
-      title: "C2.1-C answer help",
+      title: "C2.1-C C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7409,7 +7680,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001793",
-      title: "C2.1-C answer help",
+      title: "C2.1-C C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7429,12 +7700,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001794",
-      title: "C2.1-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.1-C C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -7450,7 +7720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001795",
-      title: "C2.1-C answer help",
+      title: "C2.1-C C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7471,7 +7741,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001801",
-      title: "C2.2-D answer help",
+      title: "C2.2-D C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7492,11 +7762,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001802",
-      title: "C2.2-D answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "C2.2-D C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7512,7 +7783,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001803",
-      title: "C2.2-D answer help",
+      title: "C2.2-D C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7532,7 +7803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001804",
-      title: "C2.2-D answer help",
+      title: "C2.2-D C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7552,8 +7823,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001805",
-      title: "C2.2-D answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.2-D C2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7572,7 +7843,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001811",
-      title: "C2.2-C answer help",
+      title: "C2.2-C C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7593,11 +7864,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001812",
-      title: "C2.2-C answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "C2.2-C C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7613,7 +7885,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001813",
-      title: "C2.2-C answer help",
+      title: "C2.2-C C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7633,7 +7905,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001814",
-      title: "C2.2-C answer help",
+      title: "C2.2-C C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7653,8 +7925,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001815",
-      title: "C2.2-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.2-C C2 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7673,7 +7945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001821",
-      title: "C2.3-P answer help",
+      title: "C2.3-P C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7694,7 +7966,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001822",
-      title: "C2.3-P answer help",
+      title: "C2.3-P C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7714,7 +7986,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001823",
-      title: "C2.3-P answer help",
+      title: "C2.3-P C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7734,7 +8006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001831",
-      title: "C2.3-C answer help",
+      title: "C2.3-C C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7755,7 +8027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001832",
-      title: "C2.3-C answer help",
+      title: "C2.3-C C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7775,7 +8047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001833",
-      title: "C2.3-C answer help",
+      title: "C2.3-C C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7795,7 +8067,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001834",
-      title: "C2.3-C answer help",
+      title: "C2.3-C C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7815,11 +8087,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001835",
-      title: "C2.3-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.3-C C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7835,7 +8108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001841",
-      title: "C2.4-P answer help",
+      title: "C2.4-P C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7856,7 +8129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001842",
-      title: "C2.4-P answer help",
+      title: "C2.4-P C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7876,7 +8149,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001851",
-      title: "C2.4-H answer help",
+      title: "C2.4-H C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7897,7 +8170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001852",
-      title: "C2.4-H answer help",
+      title: "C2.4-H C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7917,7 +8190,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001853",
-      title: "C2.4-H answer help",
+      title: "C2.4-H C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7937,7 +8210,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001861",
-      title: "C2.5-D answer help",
+      title: "C2.5-D C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7958,7 +8231,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001862",
-      title: "C2.5-D answer help",
+      title: "C2.5-D C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7978,7 +8251,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001863",
-      title: "C2.5-D answer help",
+      title: "C2.5-D C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7998,12 +8271,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001864",
-      title: "C2.5-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.5-D C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8019,7 +8291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001865",
-      title: "C2.5-D answer help",
+      title: "C2.5-D C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8040,7 +8312,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001871",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8061,7 +8333,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001872",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8081,7 +8353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001873",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8101,12 +8373,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001874",
-      title: "C2.5-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.5-T C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8122,7 +8393,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001875",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8143,7 +8414,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001881",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8164,7 +8435,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001882",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8184,7 +8455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001883",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8204,12 +8475,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001884",
-      title: "C2.5-T answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.5-T C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8225,7 +8495,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001885",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8246,7 +8516,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001891",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8267,7 +8537,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001892",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8287,7 +8557,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001893",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8307,7 +8577,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001894",
-      title: "C2.5-T answer help",
+      title: "C2.5-T C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8327,11 +8597,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001895",
-      title: "C2.5-T answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.5-T C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -8347,7 +8618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001901",
-      title: "C2.5-H answer help",
+      title: "C2.5-H C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8368,7 +8639,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001902",
-      title: "C2.5-H answer help",
+      title: "C2.5-H C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8388,7 +8659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001903",
-      title: "C2.5-H answer help",
+      title: "C2.5-H C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8408,7 +8679,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001904",
-      title: "C2.5-H answer help",
+      title: "C2.5-H C2 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8428,11 +8699,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001905",
-      title: "C2.5-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C2.5-H C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -8448,7 +8720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001911",
-      title: "C2.5-C answer help",
+      title: "C2.5-C C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8469,7 +8741,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001912",
-      title: "C2.5-C answer help",
+      title: "C2.5-C C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8489,7 +8761,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001913",
-      title: "C2.5-C answer help",
+      title: "C2.5-C C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8509,12 +8781,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001914",
-      title: "C2.5-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C2.5-C C2 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8530,7 +8801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001915",
-      title: "C2.5-C answer help",
+      title: "C2.5-C C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8551,7 +8822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001921",
-      title: "C2.6-A answer help",
+      title: "C2.6-A C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8572,11 +8843,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001922",
-      title: "C2.6-A answer help",
-      examples: ["3", "-1.25", "0.001"],
+      title: "C2.6-A C2 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -8592,7 +8864,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001923",
-      title: "C2.6-A answer help",
+      title: "C2.6-A C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8612,7 +8884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001931",
-      title: "C2.P-Q answer help",
+      title: "C2.P-Q C2 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8633,7 +8905,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001932",
-      title: "C2.P-Q answer help",
+      title: "C2.P-Q C2 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8653,7 +8925,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001933",
-      title: "C2.P-Q answer help",
+      title: "C2.P-Q C2 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8773,11 +9045,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       "00000007-0000-4000-8000-000000001721",
       "00000007-0000-4000-8000-000000001722",
       "00000007-0000-4000-8000-000000001723",
-      "00000007-0000-4000-8000-000000001724",
       "00000007-0000-4000-8000-000000001725",
       "00000007-0000-4000-8000-000000001731",
       "00000007-0000-4000-8000-000000001732",
       "00000007-0000-4000-8000-000000001733",
+      "00000007-0000-4000-8000-000000001735",
       "00000007-0000-4000-8000-000000001741",
       "00000007-0000-4000-8000-000000001742"
     ],
@@ -8811,20 +9083,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001721",
         "00000007-0000-4000-8000-000000001722",
         "00000007-0000-4000-8000-000000001723",
-        "00000007-0000-4000-8000-000000001724",
         "00000007-0000-4000-8000-000000001725"
       ]
     },
@@ -8846,18 +9118,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001731",
         "00000007-0000-4000-8000-000000001732",
-        "00000007-0000-4000-8000-000000001733"
+        "00000007-0000-4000-8000-000000001733",
+        "00000007-0000-4000-8000-000000001735"
       ]
     },
     {
@@ -8877,20 +9151,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001741",
         "00000007-0000-4000-8000-000000001742",
         "00000007-0000-4000-8000-000000001743",
-        "00000007-0000-4000-8000-000000001744",
         "00000007-0000-4000-8000-000000001745"
       ]
     },
@@ -8907,18 +9181,24 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001754",
         "00000007-0000-4000-8000-000000001755"
       ],
-      questionKinds: ["free-form-latex", "matrix", "mcq", "matrix", "matrix"],
+      questionKinds: [
+        "free-form-latex",
+        "numeric",
+        "mcq",
+        "step-derivation",
+        "free-form-latex"
+      ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001751",
         "00000007-0000-4000-8000-000000001752",
         "00000007-0000-4000-8000-000000001753",
-        "00000007-0000-4000-8000-000000001754",
         "00000007-0000-4000-8000-000000001755"
       ]
     },
@@ -8940,18 +9220,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001761",
         "00000007-0000-4000-8000-000000001762",
-        "00000007-0000-4000-8000-000000001763"
+        "00000007-0000-4000-8000-000000001763",
+        "00000007-0000-4000-8000-000000001765"
       ]
     },
     {
@@ -8971,20 +9253,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001771",
         "00000007-0000-4000-8000-000000001772",
         "00000007-0000-4000-8000-000000001773",
-        "00000007-0000-4000-8000-000000001774",
         "00000007-0000-4000-8000-000000001775"
       ]
     },
@@ -9006,18 +9288,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001781",
         "00000007-0000-4000-8000-000000001782",
-        "00000007-0000-4000-8000-000000001783"
+        "00000007-0000-4000-8000-000000001783",
+        "00000007-0000-4000-8000-000000001785"
       ]
     },
     {
@@ -9037,20 +9321,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001791",
         "00000007-0000-4000-8000-000000001792",
         "00000007-0000-4000-8000-000000001793",
-        "00000007-0000-4000-8000-000000001794",
         "00000007-0000-4000-8000-000000001795"
       ]
     },
@@ -9069,21 +9353,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
+        "free-form-latex",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001801",
         "00000007-0000-4000-8000-000000001802",
-        "00000007-0000-4000-8000-000000001803"
+        "00000007-0000-4000-8000-000000001803",
+        "00000007-0000-4000-8000-000000001805"
       ]
     },
     {
@@ -9101,21 +9387,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       ],
       questionKinds: [
         "free-form-latex",
-        "numeric",
+        "free-form-latex",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001811",
         "00000007-0000-4000-8000-000000001812",
-        "00000007-0000-4000-8000-000000001813"
+        "00000007-0000-4000-8000-000000001813",
+        "00000007-0000-4000-8000-000000001815"
       ]
     },
     {
@@ -9132,8 +9420,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9160,18 +9449,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001831",
         "00000007-0000-4000-8000-000000001832",
-        "00000007-0000-4000-8000-000000001833"
+        "00000007-0000-4000-8000-000000001833",
+        "00000007-0000-4000-8000-000000001835"
       ]
     },
     {
@@ -9187,8 +9478,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric"],
       questionCount: 2,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 2,
       nonMcqCount: 2,
       requiredNonMcqCount: 1,
       bossEligibleQuestionIds: [
@@ -9210,8 +9502,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9237,20 +9530,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001861",
         "00000007-0000-4000-8000-000000001862",
         "00000007-0000-4000-8000-000000001863",
-        "00000007-0000-4000-8000-000000001864",
         "00000007-0000-4000-8000-000000001865"
       ]
     },
@@ -9271,20 +9564,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001871",
         "00000007-0000-4000-8000-000000001872",
         "00000007-0000-4000-8000-000000001873",
-        "00000007-0000-4000-8000-000000001874",
         "00000007-0000-4000-8000-000000001875"
       ]
     },
@@ -9305,20 +9598,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001881",
         "00000007-0000-4000-8000-000000001882",
         "00000007-0000-4000-8000-000000001883",
-        "00000007-0000-4000-8000-000000001884",
         "00000007-0000-4000-8000-000000001885"
       ]
     },
@@ -9340,18 +9633,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001891",
         "00000007-0000-4000-8000-000000001892",
-        "00000007-0000-4000-8000-000000001893"
+        "00000007-0000-4000-8000-000000001893",
+        "00000007-0000-4000-8000-000000001895"
       ]
     },
     {
@@ -9372,18 +9667,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001901",
         "00000007-0000-4000-8000-000000001902",
-        "00000007-0000-4000-8000-000000001903"
+        "00000007-0000-4000-8000-000000001903",
+        "00000007-0000-4000-8000-000000001905"
       ]
     },
     {
@@ -9403,20 +9700,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000001911",
         "00000007-0000-4000-8000-000000001912",
         "00000007-0000-4000-8000-000000001913",
-        "00000007-0000-4000-8000-000000001914",
         "00000007-0000-4000-8000-000000001915"
       ]
     },
@@ -9431,11 +9728,12 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000001922",
         "00000007-0000-4000-8000-000000001923"
       ],
-      questionKinds: ["free-form-latex", "numeric", "mcq"],
+      questionKinds: ["free-form-latex", "free-form-latex", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9458,8 +9756,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "maple-sandbox",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C2 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [

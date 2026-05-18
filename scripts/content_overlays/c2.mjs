@@ -1,0 +1,383 @@
+function overlay({
+  conclusionMarkdown,
+  lessonBodyLatex,
+  lessonBodyMarkdown,
+  lessonTitle,
+  promptMarkdown,
+  stepsMarkdown,
+  workedExampleTitle
+}) {
+  return {
+    lessonBodyLatex,
+    lessonBodyMarkdown,
+    lessonTitle,
+    reviewStatus: "C2 manual authored exam-quality pass",
+    workedExample: {
+      conclusionMarkdown,
+      promptMarkdown,
+      stepsMarkdown,
+      title: workedExampleTitle
+    }
+  };
+}
+
+export const C2_AUTHORED_OVERLAYS = {
+  "C2.1-D#173": overlay({
+    lessonTitle: "C2.1 Limits at Infinity and Large-x Behaviour",
+    lessonBodyLatex: "\\lim_{x\\to\\infty}f(x)=L",
+    lessonBodyMarkdown:
+      "A limit at infinity describes the value approached by $f(x)$ when $x$ becomes arbitrarily large. It does not ask what happens at a particular input. It asks whether the graph eventually settles near one horizontal level.\n\n$$\\lim_{x\\to\\infty}f(x)=L$$\n\nmeans that the values of $f(x)$ can be forced as close as desired to $L$ by taking $x$ sufficiently large. Graphically, $y=L$ is a right-hand horizontal asymptote when the limit exists.",
+    workedExampleTitle: "Read a horizontal asymptote from a formula",
+    promptMarkdown: "Find $\\lim_{x\\to\\infty}\\frac{3x+1}{x+5}$.",
+    stepsMarkdown: [
+      "For large $x$, the highest powers dominate the numerator and denominator.",
+      "Divide top and bottom by $x$ to get $\\frac{3+1/x}{1+5/x}$.",
+      "As $x\\to\\infty$, the terms $1/x$ and $5/x$ approach $0$."
+    ],
+    conclusionMarkdown:
+      "The limit is $3$, so $y=3$ is the right-hand horizontal asymptote."
+  }),
+
+  "C2.1-T#174": overlay({
+    lessonTitle: "C2.1 Basic Rules for Limits at Infinity",
+    lessonBodyLatex:
+      "\\lim_{x\\to\\infty}(f(x)+g(x))=\\lim_{x\\to\\infty}f(x)+\\lim_{x\\to\\infty}g(x)",
+    lessonBodyMarkdown:
+      "Limit laws at infinity let you combine already-known finite limits. If\n\n$$\\lim_{x\\to\\infty}f(x)=L\\qquad\\text{and}\\qquad\\lim_{x\\to\\infty}g(x)=M,$$\n\nthen sums, differences, scalar multiples, and products behave as expected. Quotients also work when the denominator limit is non-zero:\n\n$$\\lim_{x\\to\\infty}\\frac{f(x)}{g(x)}=\\frac{L}{M}\\quad(M\\ne0).$$\n\nThe trap is applying these rules before removing an indeterminate form.",
+    workedExampleTitle: "Use finite limit laws",
+    promptMarkdown:
+      "Suppose $\\lim_{x\\to\\infty}f(x)=2$ and $\\lim_{x\\to\\infty}g(x)=-1$. Find $\\lim_{x\\to\\infty}(3f(x)-g(x))$.",
+    stepsMarkdown: [
+      "Use the scalar multiple rule on $3f(x)$.",
+      "Use the difference rule for $3f(x)-g(x)$.",
+      "Substitute the known limits: $3(2)-(-1)$."
+    ],
+    conclusionMarkdown: "The limit is $7$."
+  }),
+
+  "C2.1-T#175": overlay({
+    lessonTitle: "C2.1 Pinching Theorem at Infinity",
+    lessonBodyLatex:
+      "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L",
+    lessonBodyMarkdown:
+      "The pinching theorem is used when a function is hard to evaluate directly but can be trapped between two simpler functions. If eventually\n\n$$g(x)\\le f(x)\\le h(x)$$\n\nand\n\n$$\\lim_{x\\to\\infty}g(x)=\\lim_{x\\to\\infty}h(x)=L,$$\n\nthen $\\lim_{x\\to\\infty}f(x)=L$. The word eventually matters: the inequalities only need to hold for all sufficiently large $x$.",
+    workedExampleTitle: "Pinch an oscillating expression",
+    promptMarkdown: "Find $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}$.",
+    stepsMarkdown: [
+      "Use $-1\\le\\sin x\\le1$.",
+      "For $x>0$, divide by $x$ to get $-1/x\\le\\sin x/x\\le1/x$.",
+      "Both bounding functions tend to $0$ as $x\\to\\infty$."
+    ],
+    conclusionMarkdown:
+      "By the pinching theorem, $\\lim_{x\\to\\infty}\\frac{\\sin x}{x}=0$."
+  }),
+
+  "C2.1-T#176": overlay({
+    lessonTitle: "C2.1 Rational Growth Comparisons",
+    lessonBodyLatex: "\\lim_{x\\to\\infty}\\frac{a_nx^n+\\cdots}{b_mx^m+\\cdots}",
+    lessonBodyMarkdown:
+      "For rational functions at infinity, compare the highest powers of $x$. Divide numerator and denominator by the highest power in the denominator. If the numerator has lower degree, the limit is $0$. If the degrees are equal, the limit is the ratio of leading coefficients. If the numerator has higher degree, the function usually diverges instead of approaching a finite number.",
+    workedExampleTitle: "Compare leading degrees",
+    promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac{2x^2-x+1}{5x^2+3}$.",
+    stepsMarkdown: [
+      "The top and bottom both have degree $2$.",
+      "Divide by $x^2$ to get $\\frac{2-1/x+1/x^2}{5+3/x^2}$.",
+      "The lower-power terms vanish as $x\\to\\infty$."
+    ],
+    conclusionMarkdown: "The limit is $\\frac25$."
+  }),
+
+  "C2.1-T#177": overlay({
+    lessonTitle: "C2.1 Difference Forms and Rationalisation",
+    lessonBodyLatex: "\\sqrt{x^2+x}-x",
+    lessonBodyMarkdown:
+      "Differences such as $\\infty-\\infty$ are indeterminate. The usual C2 move is to transform the expression before taking the limit. For square-root differences, multiply by the conjugate:\n\n$$\\sqrt{x^2+x}-x=\\frac{(x^2+x)-x^2}{\\sqrt{x^2+x}+x}=\\frac{x}{\\sqrt{x^2+x}+x}.$$\n\nAfter the transformation, divide by the dominant power of $x$.",
+    workedExampleTitle: "Rationalise a root difference",
+    promptMarkdown: "Find $\\lim_{x\\to\\infty}(\\sqrt{x^2+x}-x)$.",
+    stepsMarkdown: [
+      "Multiply by the conjugate $\\sqrt{x^2+x}+x$.",
+      "Simplify the numerator to $x$.",
+      "Divide numerator and denominator by $x$."
+    ],
+    conclusionMarkdown:
+      "The expression becomes $\\frac{1}{\\sqrt{1+1/x}+1}$, so the limit is $\\frac12$."
+  }),
+
+  "C2.1-T#178": overlay({
+    lessonTitle: "C2.1 Indeterminate Forms",
+    lessonBodyLatex:
+      "\\frac{\\infty}{\\infty},\\quad \\infty-\\infty,\\quad \\frac{0}{0}",
+    lessonBodyMarkdown:
+      "An indeterminate form is a warning that the limit laws do not yet decide the answer. Common forms in C2 include\n\n$$\\frac{\\infty}{\\infty},\\qquad \\infty-\\infty,\qquad \\frac00.$$\n\nThey do not all mean the same answer. They mean the expression must be simplified, compared, rationalised, factored, or squeezed before evaluation.",
+    workedExampleTitle: "Recognise before evaluating",
+    promptMarkdown:
+      "Explain why $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+1}-x\\right)$ should not be evaluated by saying $\\infty-\\infty=0$.",
+    stepsMarkdown: [
+      "Both terms grow without bound.",
+      "The displayed form is $\\infty-\\infty$, which is indeterminate.",
+      "Rationalise before taking the limit."
+    ],
+    conclusionMarkdown:
+      "The expression equals $\\frac{1}{\\sqrt{x^2+1}+x}$ and tends to $0$."
+  }),
+
+  "C2.1-H#179": overlay({
+    lessonTitle: "C2.1 Theorem Family for Infinity Limits",
+    lessonBodyLatex: "\\lim_{x\\to\\infty}f(x)=L,\\quad \\lim_{x\\to\\infty}g(x)=M",
+    lessonBodyMarkdown:
+      "The C2 theorem toolkit at infinity has two roles. Limit laws combine functions whose limits are already known. The pinching theorem proves a limit by trapping a function between two functions with the same limit. Indeterminate-form work sits before these theorems: transform the expression until the theorem hypotheses are actually available.",
+    workedExampleTitle: "Choose the theorem before computing",
+    promptMarkdown:
+      "For $-1/x\\le f(x)\\le1/x$, identify the theorem and find $\\lim_{x\\to\\infty}f(x)$.",
+    stepsMarkdown: [
+      "The function is trapped between two bounding functions.",
+      "Both $-1/x$ and $1/x$ tend to $0$.",
+      "The relevant theorem is the pinching theorem."
+    ],
+    conclusionMarkdown: "The limit is $0$ by the pinching theorem."
+  }),
+
+  "C2.1-C#180": overlay({
+    lessonTitle: "C2.1 Worked Limit Patterns at Infinity",
+    lessonBodyLatex:
+      "\\text{dominant terms}\\quad\\text{rationalisation}\\quad\\text{pinching}",
+    lessonBodyMarkdown:
+      "Most C2 infinity-limit computations fall into one of three exam patterns: compare dominant powers, rationalise a difference, or apply the pinching theorem. A clean solution names the pattern first, then performs the algebra that makes the limit law valid.",
+    workedExampleTitle: "Pick the right infinity-limit method",
+    promptMarkdown: "Evaluate $\\lim_{x\\to\\infty}\\frac{x\\cos x}{x^2+1}$.",
+    stepsMarkdown: [
+      "Since $-1\\le\\cos x\\le1$, multiply by $x/(x^2+1)$ for large positive $x$.",
+      "This gives $-\\frac{x}{x^2+1}\\le\\frac{x\\cos x}{x^2+1}\\le\\frac{x}{x^2+1}$.",
+      "Both bounds tend to $0$."
+    ],
+    conclusionMarkdown: "The limit is $0$ by pinching."
+  }),
+
+  "C2.2-D#181": overlay({
+    lessonTitle: "C2.2 Epsilon-M Definition of a Limit at Infinity",
+    lessonBodyLatex:
+      "\\forall\\epsilon>0\\ \\exists M\\ \\forall x>M:\\ |f(x)-L|<\\epsilon",
+    lessonBodyMarkdown:
+      "The formal definition says that $f(x)$ tends to $L$ as $x\\to\\infty$ when every requested vertical tolerance can be met by going far enough to the right:\n\n$$\\forall\\epsilon>0\\ \\exists M\\ \\text{such that}\\ x>M\\Rightarrow |f(x)-L|<\\epsilon.$$\n\nThe number $M$ may depend on $\\epsilon$. Smaller $\\epsilon$ usually requires larger $M$.",
+    workedExampleTitle: "Decode the quantifiers",
+    promptMarkdown:
+      "In the definition of $\\lim_{x\\to\\infty}f(x)=L$, what must be true after $x>M$?",
+    stepsMarkdown: [
+      "Start with an arbitrary tolerance $\\epsilon>0$.",
+      "Choose a threshold $M$.",
+      "For every $x>M$, the output must stay in the band around $L$."
+    ],
+    conclusionMarkdown: "The required inequality is $|f(x)-L|<\\epsilon$."
+  }),
+
+  "C2.2-C#182": overlay({
+    lessonTitle: "C2.2 Geometric Meaning of Epsilon Bands",
+    lessonBodyLatex: "L-\\epsilon<f(x)<L+\\epsilon",
+    lessonBodyMarkdown:
+      "The inequality\n\n$$|f(x)-L|<\\epsilon$$\n\nmeans the graph lies inside the horizontal strip\n\n$$L-\\epsilon<f(x)<L+\\epsilon.$$\n\nThe definition asks for a vertical strip target first, then a horizontal threshold $M$ that makes the right-hand tail of the graph stay inside that target.",
+    workedExampleTitle: "Find a threshold for a strip",
+    promptMarkdown:
+      "For $f(x)=1/x$ and $L=0$, find a suitable $M$ when $\\epsilon=0.01$.",
+    stepsMarkdown: [
+      "The condition is $|1/x-0|<0.01$.",
+      "For $x>0$, this is $1/x<0.01$.",
+      "Solving gives $x>100$."
+    ],
+    conclusionMarkdown: "A valid threshold is $M=100$."
+  }),
+
+  "C2.3-P#183": overlay({
+    lessonTitle: "C2.3 Proving Limits from the Definition",
+    lessonBodyLatex: "|f(x)-L|<\\epsilon",
+    lessonBodyMarkdown:
+      "An epsilon-M proof works backwards first and then presents the argument forwards. Begin with $|f(x)-L|<\\epsilon$, manipulate it until it is guaranteed by a condition of the form $x>M$, then choose such an $M$. The final proof starts: let $\\epsilon>0$ be given.",
+    workedExampleTitle: "Prove a reciprocal limit",
+    promptMarkdown: "Prove $\\lim_{x\\to\\infty}\\frac1x=0$.",
+    stepsMarkdown: [
+      "We need $|1/x-0|<\\epsilon$.",
+      "For $x>0$, this is $1/x<\\epsilon$.",
+      "It is enough to require $x>1/\\epsilon$."
+    ],
+    conclusionMarkdown: "Choose $M=1/\\epsilon$. If $x>M$, then $|1/x-0|<\\epsilon$."
+  }),
+
+  "C2.3-C#184": overlay({
+    lessonTitle: "C2.3 Constructing Epsilon-M Proofs",
+    lessonBodyLatex: "M=\\max\\{1,1/\\epsilon\\}",
+    lessonBodyMarkdown:
+      "For rational or reciprocal functions, choose $M$ large enough to make every denominator estimate legal. It is common to use a maximum such as\n\n$$M=\\max\\{1,1/\\epsilon\\}$$\n\nso the proof can say both $x>1$ and $x>1/\\epsilon$ when needed.",
+    workedExampleTitle: "Handle a denominator estimate",
+    promptMarkdown: "Prove $\\lim_{x\\to\\infty}\\frac{2}{x+1}=0$.",
+    stepsMarkdown: [
+      "For $x>0$, $x+1>x$, so $0<\\frac{2}{x+1}<\\frac2x$.",
+      "It is enough to force $2/x<\\epsilon$.",
+      "Choose $M=2/\\epsilon$."
+    ],
+    conclusionMarkdown: "If $x>M$, then $\\left|\\frac{2}{x+1}-0\\right|<\\epsilon$."
+  }),
+
+  "C2.4-P#185": overlay({
+    lessonTitle: "C2.4 Proofs of Basic Limit Laws",
+    lessonBodyLatex: "\\frac{\\epsilon}{2}+\\frac{\\epsilon}{2}=\\epsilon",
+    lessonBodyMarkdown:
+      "The MATH1141 proof version of the limit laws is mostly about splitting the requested error. For a sum, make each part smaller than $\\epsilon/2$:\n\n$$|f(x)+g(x)-(L+M)|\\le |f(x)-L|+|g(x)-M|.$$\n\nThen choose a threshold large enough for both estimates to hold.",
+    workedExampleTitle: "Prove the sum law structure",
+    promptMarkdown:
+      "If $f(x)\\to L$ and $g(x)\\to M$ as $x\\to\\infty$, outline why $f(x)+g(x)\\to L+M$.",
+    stepsMarkdown: [
+      "Use the triangle inequality to split the error.",
+      "Make $|f(x)-L|<\\epsilon/2$ and $|g(x)-M|<\\epsilon/2$.",
+      "Take the larger of the two required thresholds."
+    ],
+    conclusionMarkdown:
+      "The total error is less than $\\epsilon/2+\\epsilon/2=\\epsilon$."
+  }),
+
+  "C2.4-H#186": overlay({
+    lessonTitle: "C2.4 Algebraic Limit Laws and Order Law",
+    lessonBodyLatex:
+      "\\lim(f\\pm g)=L\\pm M,\\quad \\lim(fg)=LM,\\quad \\lim\\frac fg=\\frac LM",
+    lessonBodyMarkdown:
+      "The theorem family includes sum, difference, scalar multiple, product, quotient, and order-preserving laws. The quotient law requires the denominator limit to be non-zero. The order law says that if $f(x)\\le g(x)$ eventually and both limits exist, then the limiting values keep the same order.",
+    workedExampleTitle: "Check a quotient-law hypothesis",
+    promptMarkdown:
+      "If $f(x)\\to3$ and $g(x)\\to0$, can the quotient law alone find $\\lim f(x)/g(x)$?",
+    stepsMarkdown: [
+      "The quotient law requires the denominator limit to be non-zero.",
+      "Here the denominator limit is $0$.",
+      "The theorem does not apply."
+    ],
+    conclusionMarkdown: "More information is needed; the quotient law alone is invalid."
+  }),
+
+  "C2.5-D#187": overlay({
+    lessonTitle: "C2.5 One-Sided, Two-Sided, and Continuity Limits",
+    lessonBodyLatex:
+      "\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x)",
+    lessonBodyMarkdown:
+      "A right-hand limit approaches $a$ through values $x>a$, and a left-hand limit approaches through values $x<a$. A two-sided limit exists exactly when both one-sided limits exist and are equal:\n\n$$\\lim_{x\\to a}f(x)=L\\iff \\lim_{x\\to a^-}f(x)=L=\\lim_{x\\to a^+}f(x).$$\n\nContinuity adds the actual function value: the limit must equal $f(a)$.",
+    workedExampleTitle: "Compare one-sided limits",
+    promptMarkdown:
+      "For $f(x)=\\begin{cases}1,&x<0\\\\2,&x\\ge0\\end{cases}$, decide whether $\\lim_{x\\to0}f(x)$ exists.",
+    stepsMarkdown: [
+      "The left-hand limit is $1$.",
+      "The right-hand limit is $2$.",
+      "The one-sided limits are not equal."
+    ],
+    conclusionMarkdown: "The two-sided limit does not exist."
+  }),
+
+  "C2.5-T#188": overlay({
+    lessonTitle: "C2.5 Left-Hand, Right-Hand, and Two-Sided Limits",
+    lessonBodyLatex: "\\lim_{x\\to a^-}f(x),\\quad \\lim_{x\\to a^+}f(x)",
+    lessonBodyMarkdown:
+      "One-sided notation records the direction of approach. The symbol $x\\to a^-$ means values less than $a$ approach $a$; $x\\to a^+$ means values greater than $a$ approach $a$. A two-sided limit can only be claimed after both sides have been checked.",
+    workedExampleTitle: "Use direction of approach",
+    promptMarkdown: "Find the one-sided limits of $f(x)=|x|/x$ at $0$.",
+    stepsMarkdown: [
+      "For $x>0$, $|x|/x=1$.",
+      "For $x<0$, $|x|/x=-1$.",
+      "The two one-sided limits differ."
+    ],
+    conclusionMarkdown:
+      "$\\lim_{x\\to0^+}|x|/x=1$, $\\lim_{x\\to0^-}|x|/x=-1$, so the two-sided limit does not exist."
+  }),
+
+  "C2.5-T#189": overlay({
+    lessonTitle: "C2.5 Limits and Continuous Functions",
+    lessonBodyLatex: "\\lim_{x\\to a}f(x)=f(a)",
+    lessonBodyMarkdown:
+      "For a continuous function, limits can be evaluated by substitution:\n\n$$\\lim_{x\\to a}f(x)=f(a).$$\n\nPolynomials are continuous everywhere, and rational functions are continuous where their denominators are non-zero. This rule is powerful only after the function is known to be continuous at the point.",
+    workedExampleTitle: "Use continuity by substitution",
+    promptMarkdown: "Find $\\lim_{x\\to2}(x^2+3x)$.",
+    stepsMarkdown: [
+      "The function is a polynomial, so it is continuous everywhere.",
+      "Substitute $x=2$.",
+      "Compute $2^2+3(2)$."
+    ],
+    conclusionMarkdown: "The limit is $10$."
+  }),
+
+  "C2.5-T#190": overlay({
+    lessonTitle: "C2.5 Rules for Limits at a Point",
+    lessonBodyLatex:
+      "\\lim_{x\\to a}(f(x)g(x))=\\left(\\lim_{x\\to a}f(x)\\right)\\left(\\lim_{x\\to a}g(x)\\right)",
+    lessonBodyMarkdown:
+      "Pointwise limit laws mirror the rules at infinity. Once $f(x)\\to L$ and $g(x)\\to M$ as $x\\to a$, you can combine them using sums, differences, scalar multiples, products, and quotients when $M\\ne0$. The main exam trap is using the quotient rule when the denominator limit is zero.",
+    workedExampleTitle: "Apply pointwise laws",
+    promptMarkdown:
+      "If $\\lim_{x\\to a}f(x)=4$ and $\\lim_{x\\to a}g(x)=2$, find $\\lim_{x\\to a}\\frac{f(x)-g(x)}{g(x)}$.",
+    stepsMarkdown: [
+      "Use the difference law in the numerator.",
+      "Check the denominator limit is $2\\ne0$.",
+      "Apply the quotient law."
+    ],
+    conclusionMarkdown: "The limit is $\\frac{4-2}{2}=1$."
+  }),
+
+  "C2.5-H#191": overlay({
+    lessonTitle: "C2.5 Composition, Substitution, and Pinching at a Point",
+    lessonBodyLatex:
+      "g(x)\\le f(x)\\le h(x),\\quad \\lim_{x\\to a}g(x)=\\lim_{x\\to a}h(x)=L",
+    lessonBodyMarkdown:
+      "The pointwise theorem family includes algebraic limit laws, continuous-function substitution, continuous composition, and the pinching theorem. Composition needs the outside function to be continuous at the limiting value. Pinching works near $a$ when the inequalities hold for $x$ sufficiently close to $a$.",
+    workedExampleTitle: "Pinch near a point",
+    promptMarkdown: "Use pinching to find $\\lim_{x\\to0}x\\sin(1/x)$.",
+    stepsMarkdown: [
+      "Use $-1\\le\\sin(1/x)\\le1$.",
+      "Multiply by $|x|$ in the equivalent bound $-|x|\\le x\\sin(1/x)\\le |x|$.",
+      "Both $-|x|$ and $|x|$ tend to $0$ as $x\\to0$."
+    ],
+    conclusionMarkdown: "The limit is $0$ by the pinching theorem."
+  }),
+
+  "C2.5-C#192": overlay({
+    lessonTitle: "C2.5 Worked Point-Limit Examples",
+    lessonBodyLatex: "\\frac{x^2-1}{x-1}=x+1\\quad(x\\ne1)",
+    lessonBodyMarkdown:
+      "Point-limit examples often involve substitution, one-sided comparison, cancellation of a removable factor, or pinching. When a formula is undefined at the target point, simplify only for nearby $x$, keep the excluded point in mind, and then take the limit.",
+    workedExampleTitle: "Remove a factor before the limit",
+    promptMarkdown: "Find $\\lim_{x\\to1}\\frac{x^2-1}{x-1}$.",
+    stepsMarkdown: [
+      "Factor $x^2-1=(x-1)(x+1)$.",
+      "For $x\\ne1$, cancel the common factor.",
+      "The nearby expression is $x+1$."
+    ],
+    conclusionMarkdown:
+      "The limit is $2$, even though the original expression is undefined at $x=1$."
+  }),
+
+  "C2.6-A#193": overlay({
+    lessonTitle: "C2.6 Maple Syntax for Limit Exploration",
+    lessonBodyLatex: "\\texttt{limit}(f(x),x=a)",
+    lessonBodyMarkdown:
+      "Maple-style limit work supports the hand method. Use commands such as\n\n$$\\texttt{limit}(1/x,x=\\texttt{infinity})$$\n\nand one-sided commands such as\n\n$$\\texttt{limit}(f(x),x=a,\\texttt{left}).$$\n\nA graph can suggest the answer, but the exam solution still needs the correct limit law, one-sided check, simplification, or theorem.",
+    workedExampleTitle: "Pair software output with reasoning",
+    promptMarkdown:
+      "What should you check after software reports a two-sided limit for a piecewise expression?",
+    stepsMarkdown: [
+      "Check the left-hand and right-hand rules near the joining point.",
+      "Confirm the function is defined where continuity is being claimed.",
+      "Use the software output as a check, not as the proof."
+    ],
+    conclusionMarkdown:
+      "For C2, software is useful only when paired with one-sided and domain reasoning."
+  }),
+
+  "C2.P-Q#194": overlay({
+    lessonTitle: "C2.P Chapter 2 Exam Practice Checklist",
+    lessonBodyLatex:
+      "\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}",
+    lessonBodyMarkdown:
+      "A reliable C2 practice workflow is\n\n$$\\text{form}\\to\\text{method}\\to\\text{hypotheses}\\to\\text{answer}.$$\n\nFirst identify the form: infinity limit, point limit, one-sided limit, indeterminate form, or proof. Then choose the method: dominant terms, rationalisation, cancellation, pinching, limit law, continuity, or epsilon-M proof. Finally check theorem hypotheses before writing the final value.",
+    workedExampleTitle: "Classify a mixed limit problem",
+    promptMarkdown:
+      "Describe the method for $\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+x}-x\\right)$.",
+    stepsMarkdown: [
+      "The expression has the form $\\infty-\\infty$.",
+      "Choose rationalisation using the conjugate.",
+      "After rationalising, divide by the dominant power of $x$."
+    ],
+    conclusionMarkdown: "The limit is $\\frac12$, and the method is rationalisation."
+  })
+};
