@@ -5,6 +5,7 @@ import { A1_AUTHORED_OVERLAYS } from "./content_overlays/a1.mjs";
 import { A2_AUTHORED_OVERLAYS } from "./content_overlays/a2.mjs";
 import { A3_AUTHORED_OVERLAYS } from "./content_overlays/a3.mjs";
 import { A4_AUTHORED_OVERLAYS } from "./content_overlays/a4.mjs";
+import { A5_AUTHORED_OVERLAYS } from "./content_overlays/a5.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -2291,6 +2292,369 @@ const A4_QUESTION_SCENARIOS = {
   ]
 };
 
+const A5_QUESTION_SCENARIOS = {
+  "A5.1": [
+    (entry) =>
+      a5Matrix({
+        entry,
+        expected: [
+          [4, 4],
+          [4, 4]
+        ],
+        promptLatex:
+          "\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}+\\begin{pmatrix}3&2\\\\1&0\\end{pmatrix}",
+        promptMarkdown: "Compute the matrix sum.",
+        solutionLatex: "\\begin{pmatrix}4&4\\\\4&4\\end{pmatrix}",
+        solutionMarkdown: "Add corresponding entries."
+      }),
+    (entry) =>
+      a5Matrix({
+        entry,
+        expected: [
+          [2, 1],
+          [4, 3]
+        ],
+        promptLatex:
+          "\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}",
+        promptMarkdown: "Compute the matrix product.",
+        solutionLatex: "\\begin{pmatrix}2&1\\\\4&3\\end{pmatrix}",
+        solutionMarkdown:
+          "Use row-column products: the columns of the second matrix are swapped standard basis vectors."
+      }),
+    (entry, id) =>
+      a5Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "If $A$ is $m\\times n$ and $B$ is $n\\times p$, then $AB$ is $m\\times p$.",
+        distractors: [
+          "If $A$ is $m\\times n$ and $B$ is $p\\times n$, then $AB$ is always defined.",
+          "Matrix multiplication is entrywise multiplication of equal-sized matrices."
+        ],
+        promptLatex: "A\\in M_{m\\times n},\\quad B\\in M_{n\\times p}",
+        promptMarkdown: "Choose the correct matrix multiplication dimension rule.",
+        solutionLatex: "AB\\in M_{m\\times p}",
+        solutionMarkdown:
+          "The inner dimensions must match; the outer dimensions give the product size."
+      }),
+    (entry) =>
+      a5Step({
+        entry,
+        promptLatex: "AB\\neq BA",
+        promptMarkdown:
+          "Fill a quick non-commutativity check for $A=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$ and $B=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}$.",
+        steps: [
+          {
+            acceptedLatex: ["\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}"],
+            hintMarkdown: "Compute $AB$ by row-column multiplication.",
+            promptMarkdown: "Value of $AB$."
+          },
+          {
+            acceptedLatex: ["\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}"],
+            hintMarkdown: "Now multiply in the opposite order.",
+            promptMarkdown: "Value of $BA$."
+          }
+        ],
+        solutionLatex:
+          "AB=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}\\neq\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}=BA",
+        solutionMarkdown:
+          "The products differ, so matrix multiplication is not commutative in general."
+      }),
+    (entry) =>
+      a5Numeric({
+        entry,
+        expected: 4,
+        promptLatex: "A\\in M_{2\\times3},\\quad B\\in M_{3\\times4}",
+        promptMarkdown: "If $AB$ exists, how many columns does $AB$ have?",
+        solutionLatex: "4",
+        solutionMarkdown: "The product has the outer dimensions $2\\times4$."
+      })
+  ],
+  "A5.2": [
+    (entry) =>
+      a5Matrix({
+        entry,
+        expected: [
+          [1, 4],
+          [2, 5],
+          [3, 6]
+        ],
+        promptLatex: "\\left(\\begin{pmatrix}1&2&3\\\\4&5&6\\end{pmatrix}\\right)^T",
+        promptMarkdown: "Enter the transpose.",
+        solutionLatex: "\\begin{pmatrix}1&4\\\\2&5\\\\3&6\\end{pmatrix}",
+        solutionMarkdown: "Rows become columns."
+      }),
+    (entry) =>
+      a5Numeric({
+        entry,
+        expected: 1,
+        promptLatex:
+          "\\begin{pmatrix}1&2&3\\end{pmatrix}\\begin{pmatrix}4\\\\0\\\\-1\\end{pmatrix}",
+        promptMarkdown: "Compute $a^Tb$ for $a=(1,2,3)$ and $b=(4,0,-1)$.",
+        solutionLatex: "1",
+        solutionMarkdown: "$1\\cdot4+2\\cdot0+3\\cdot(-1)=1$."
+      }),
+    (entry, id) =>
+      a5Mcq({
+        entry,
+        id,
+        correctMarkdown: "The transpose of a product reverses order: $(AB)^T=B^TA^T$.",
+        distractors: [
+          "The transpose of a product keeps order: $(AB)^T=A^TB^T$.",
+          "The transpose is defined only for square matrices."
+        ],
+        promptLatex: "(AB)^T",
+        promptMarkdown: "Choose the correct transpose product law.",
+        solutionLatex: "(AB)^T=B^TA^T",
+        solutionMarkdown: "The dimensions work only when the order is reversed."
+      }),
+    (entry) =>
+      a5Step({
+        entry,
+        promptLatex: "A^T=A",
+        promptMarkdown:
+          "Fill the symmetry check for $A=\\begin{pmatrix}2&-1\\\\-1&3\\end{pmatrix}$.",
+        steps: [
+          {
+            acceptedLatex: ["\\begin{pmatrix}2&-1\\\\-1&3\\end{pmatrix}"],
+            hintMarkdown: "Swap rows and columns.",
+            promptMarkdown: "Value of $A^T$."
+          },
+          {
+            acceptedLatex: ["A^T=A", "\\text{symmetric}"],
+            hintMarkdown: "Compare the transpose with the original matrix.",
+            promptMarkdown: "Classification."
+          }
+        ],
+        solutionLatex: "A^T=A",
+        solutionMarkdown: "The matrix equals its transpose, so it is symmetric."
+      }),
+    (entry) =>
+      a5Latex({
+        entry,
+        acceptedLatex: ["C^TB^TA^T"],
+        promptLatex: "(ABC)^T",
+        promptMarkdown: "Simplify $(ABC)^T$.",
+        solutionLatex: "C^TB^TA^T",
+        solutionMarkdown: "Transpose reverses the product order."
+      })
+  ],
+  "A5.3": [
+    (entry) =>
+      a5Matrix({
+        entry,
+        expected: [
+          [-2, 1],
+          [1.5, -0.5]
+        ],
+        promptLatex: "\\left(\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\right)^{-1}",
+        promptMarkdown: "Use the $2\\times2$ formula to find the inverse.",
+        solutionLatex:
+          "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
+        solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$."
+      }),
+    (entry) =>
+      a5Latex({
+        entry,
+        acceptedLatex: ["H^{-1}G^{-1}F^{-1}"],
+        promptLatex: "(FGH)^{-1}",
+        promptMarkdown: "Assuming all inverses exist, simplify $(FGH)^{-1}$.",
+        solutionLatex: "H^{-1}G^{-1}F^{-1}",
+        solutionMarkdown: "The inverse of a product reverses the order."
+      }),
+    (entry, id) =>
+      a5Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A square matrix is invertible iff $Ax=0$ has only the zero solution.",
+        distractors: [
+          "A square matrix is invertible iff $Ax=0$ has a non-zero solution.",
+          "Every square matrix has an inverse."
+        ],
+        promptLatex: "Ax=0",
+        promptMarkdown: "Choose the correct invertibility criterion.",
+        solutionLatex: "Ax=0\\Rightarrow x=0",
+        solutionMarkdown: "A non-trivial homogeneous solution proves singularity."
+      }),
+    (entry) =>
+      a5Step({
+        entry,
+        promptLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
+        promptMarkdown: "Fill the row-reduction inverse algorithm.",
+        steps: [
+          {
+            acceptedLatex: ["(A\\mid I)"],
+            hintMarkdown: "Start by augmenting the matrix with the identity.",
+            promptMarkdown: "Starting augmented matrix."
+          },
+          {
+            acceptedLatex: ["(I\\mid A^{-1})"],
+            hintMarkdown:
+              "If the left block becomes the identity, the right block is the inverse.",
+            promptMarkdown: "Successful final form."
+          }
+        ],
+        solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
+        solutionMarkdown: "If the left block cannot become $I$, the matrix is singular."
+      }),
+    (entry) =>
+      a5Matrix({
+        entry,
+        expected: [[-2, 5]],
+        promptLatex:
+          "\\begin{pmatrix}1&-1\\\\0&1\\end{pmatrix}\\begin{pmatrix}3\\\\5\\end{pmatrix}",
+        promptMarkdown:
+          "Solve $Ax=b$ by computing $A^{-1}b$ for the displayed $A^{-1}$ and $b$. Enter the solution as one row.",
+        solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
+        solutionMarkdown: "The product gives $x=(-2,5)$."
+      })
+  ],
+  "A5.4": [
+    (entry) =>
+      a5Numeric({
+        entry,
+        expected: -4,
+        promptLatex: "\\det\\begin{pmatrix}2&-4\\\\-3&4\\end{pmatrix}",
+        promptMarkdown: "Evaluate the determinant.",
+        solutionLatex: "-4",
+        solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$."
+      }),
+    (entry) =>
+      a5Numeric({
+        entry,
+        expected: -9,
+        promptLatex: "\\det\\begin{pmatrix}1&0&2\\\\0&3&0\\\\4&0&5\\end{pmatrix}",
+        promptMarkdown: "Evaluate the determinant by expanding along the second row.",
+        solutionLatex: "-9",
+        solutionMarkdown:
+          "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$."
+      }),
+    (entry, id) =>
+      a5Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Adding a multiple of one row to another does not change the determinant.",
+        distractors: [
+          "Adding a multiple of one row to another multiplies the determinant by that multiple.",
+          "Swapping two rows leaves the determinant unchanged."
+        ],
+        promptLatex: "\\det(A)",
+        promptMarkdown: "Choose the correct determinant row-operation rule.",
+        solutionLatex:
+          "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
+        solutionMarkdown: "Row replacement preserves determinant value."
+      }),
+    (entry) =>
+      a5Step({
+        entry,
+        promptLatex: "\\det(A^{-1})=\\frac{1}{\\det(A)}",
+        promptMarkdown: "Fill the determinant-of-inverse derivation.",
+        steps: [
+          {
+            acceptedLatex: ["AA^{-1}=I"],
+            hintMarkdown: "Start from the inverse identity.",
+            promptMarkdown: "Matrix identity."
+          },
+          {
+            acceptedLatex: ["\\det(A)\\det(A^{-1})=1"],
+            hintMarkdown: "Use $\\det(AB)=\\det(A)\\det(B)$ and $\\det(I)=1$.",
+            promptMarkdown: "Determinant equation."
+          }
+        ],
+        solutionLatex: "\\det(A^{-1})=\\frac{1}{\\det(A)}",
+        solutionMarkdown:
+          "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant."
+      }),
+    (entry) =>
+      a5Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "\\det\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}",
+        promptMarkdown:
+          "Compute the determinant of $\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}$.",
+        solutionLatex: "0",
+        solutionMarkdown:
+          "The second row is twice the first, so the determinant is zero."
+      })
+  ],
+  "A5.5": [
+    (entry) =>
+      a5Latex({
+        entry,
+        acceptedLatex: ["\\texttt{Determinant}(A)"],
+        promptLatex: "\\det(A)",
+        promptMarkdown: "Type the Maple-style command for the determinant of $A$.",
+        solutionLatex: "\\texttt{Determinant}(A)",
+        solutionMarkdown: "The LinearAlgebra command is `Determinant(A)`."
+      }),
+    (entry) =>
+      a5Latex({
+        entry,
+        acceptedLatex: ["\\texttt{MatrixInverse}(A)"],
+        promptLatex: "A^{-1}",
+        promptMarkdown: "Type the Maple-style command for the inverse of $A$.",
+        solutionLatex: "\\texttt{MatrixInverse}(A)",
+        solutionMarkdown:
+          "Use this only after checking that the matrix is square and invertible."
+      }),
+    (entry, id) =>
+      a5Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use Maple to check arithmetic, then still interpret dimensions, invertibility, and determinant criteria.",
+        distractors: [
+          "Maple output removes the need to check whether a product or inverse is defined.",
+          "Maple determinant commands apply to non-square matrices."
+        ],
+        promptLatex: "\\texttt{with(LinearAlgebra):}",
+        promptMarkdown: "Choose the correct Maple workflow habit.",
+        solutionLatex: "\\text{check and interpret}",
+        solutionMarkdown:
+          "Software checks computation; the student still supplies the mathematical conditions."
+      })
+  ],
+  "A5.P": [
+    (entry) =>
+      a5Latex({
+        entry,
+        acceptedLatex: ["\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}"],
+        promptLatex: "A5\\text{ checklist}",
+        promptMarkdown: "Type the first three stages of the A5 checklist.",
+        solutionLatex: "\\text{dimensions}\\to\\text{operation}\\to\\text{criterion}",
+        solutionMarkdown:
+          "Check whether the operation is defined before applying inverse or determinant criteria."
+      }),
+    (entry) =>
+      a5Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "\\det(A)=0",
+        promptMarkdown:
+          "If $\\det(A)=0$, enter 1 if $A$ is invertible and 0 if it is singular.",
+        solutionLatex: "0",
+        solutionMarkdown: "A square matrix with zero determinant is singular."
+      }),
+    (entry, id) =>
+      a5Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Use determinants or row reduction to test invertibility before using inverse formulas.",
+        distractors: [
+          "Use $A^{-1}$ first, then check whether it existed.",
+          "For matrix products, dimensions can be checked after multiplying."
+        ],
+        promptLatex: "A^{-1}",
+        promptMarkdown: "Choose the safest A5 exam habit.",
+        solutionLatex: "\\det(A)\\neq0\\text{ or }A\\sim I",
+        solutionMarkdown: "Inverse methods require an invertibility check."
+      })
+  ]
+};
+
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
 const records = buildRecords(entries, chapters);
@@ -2699,6 +3063,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildA4Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "A5") {
+    return buildA5Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -2837,6 +3205,19 @@ function buildA4Question(entry, id, entryIndex, questionIndex) {
   });
 }
 
+function buildA5Question(entry, id, entryIndex, questionIndex) {
+  const scenario = a5QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-a5-practice",
+    titleSuffix: "A5 answer help"
+  });
+}
+
 function buildAuthoredChapterQuestion({
   entry,
   entryIndex,
@@ -2909,6 +3290,12 @@ function a3QuestionScenario(entry, id, questionIndex) {
 function a4QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     A4_QUESTION_SCENARIOS[entry.sectionCode] ?? A4_QUESTION_SCENARIOS["A4.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function a5QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    A5_QUESTION_SCENARIOS[entry.sectionCode] ?? A5_QUESTION_SCENARIOS["A5.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -3457,6 +3844,148 @@ function a4Step({
   };
 }
 
+function a5Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: a5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a5Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a5Matrix({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "matrix",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "matrix",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a5Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: a5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a5Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: a5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -3486,6 +4015,13 @@ function a4Hints(entry) {
   return [
     `Use the A4 method from ${entry.section}: form the system or augmented matrix, row-reduce carefully, then classify before solving.`,
     "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+  ];
+}
+
+function a5Hints(entry) {
+  return [
+    `Use the A5 method from ${entry.section}: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.`,
+    "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
   ];
 }
 
@@ -3985,6 +4521,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "A4" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    a5AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "A5" && entry.authoredOverlay
+    ).length,
+    a5AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "A5" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -4157,7 +4701,8 @@ function authoredOverlayFor(entry) {
     A1_AUTHORED_OVERLAYS[entry.leafKey] ??
     A2_AUTHORED_OVERLAYS[entry.leafKey] ??
     A3_AUTHORED_OVERLAYS[entry.leafKey] ??
-    A4_AUTHORED_OVERLAYS[entry.leafKey]
+    A4_AUTHORED_OVERLAYS[entry.leafKey] ??
+    A5_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 
