@@ -1,4 +1,10 @@
-import type { ISODateString, QuestionAttempt, SRSCard, SRSReviewGrade, UUID } from "@/lib/content";
+import type {
+  ISODateString,
+  QuestionAttempt,
+  SRSCard,
+  SRSReviewGrade,
+  UUID
+} from "@/lib/content";
 
 export const DEFAULT_EASINESS_FACTOR = 2.5;
 export const MIN_EASINESS_FACTOR = 1.3;
@@ -57,7 +63,7 @@ export function createSRSCardFromAttempt(
     questionId: attempt.questionId,
     topicId: attempt.topicId,
     subTopicId: attempt.subTopicId,
-    state: "new",
+    state: "learning",
     dueAt,
     easinessFactor: DEFAULT_EASINESS_FACTOR,
     intervalDays: FIRST_REVIEW_INTERVAL_DAYS,

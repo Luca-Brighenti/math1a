@@ -1,33 +1,33 @@
 import { create } from "zustand";
-import type { CourseStrand, ISODateString } from "@/lib/content";
-import { nowIso } from "./defaults";
+import type { ISODateString, SettingsSnapshot } from "@/lib/content";
+import { getMath1ADatabase } from "@/lib/storage";
+import { LOCAL_SETTINGS_ID, nowIso, STABLE_INITIAL_TIMESTAMP } from "./defaults";
 
-export type VisualStyle = "clean-academic-retro" | "clean-academic" | "minimal";
-export type MathInputMode = "latex-with-guidance" | "structured-only" | "hybrid";
-export type MotionPreference = "system" | "reduced" | "full";
-
-export interface SettingsSnapshot {
-  id: "local-settings";
-  updatedAt: ISODateString;
-  visualStyle: VisualStyle;
-  mathInputMode: MathInputMode;
-  motionPreference: MotionPreference;
-  showMath1141Extensions: boolean;
-  preferredStrand?: CourseStrand;
-  dailyWarmupTargetMinutes: number;
-  soundEnabled: boolean;
-}
+export type {
+  MathInputMode,
+  MotionPreference,
+  SettingsSnapshot,
+  VisualStyle
+} from "@/lib/content";
 
 export interface SettingsStoreState {
   settings: SettingsSnapshot;
-  updateSettings: (patch: Partial<Omit<SettingsSnapshot, "id" | "updatedAt">>) => void;
-  resetSettings: () => void;
+  isHydrated: boolean;
+  hydrateSettings: () => Promise<void>;
+  applySettings: (settings: SettingsSnapshot) => void;
+  updateSettings: (
+    patch: Partial<Omit<SettingsSnapshot, "id" | "createdAt" | "updatedAt">>
+  ) => Promise<void>;
+  resetSettings: () => Promise<void>;
 }
 
-export function createDefaultSettings(updatedAt: ISODateString = nowIso()): SettingsSnapshot {
+export function createDefaultSettings(
+  createdAt: ISODateString = STABLE_INITIAL_TIMESTAMP
+): SettingsSnapshot {
   return {
-    id: "local-settings",
-    updatedAt,
+    id: LOCAL_SETTINGS_ID,
+    createdAt,
+    updatedAt: createdAt,
     visualStyle: "clean-academic-retro",
     mathInputMode: "latex-with-guidance",
     motionPreference: "system",
@@ -37,15 +37,55 @@ export function createDefaultSettings(updatedAt: ISODateString = nowIso()): Sett
   };
 }
 
+async function persistSettings(settings: SettingsSnapshot) {
+  const db = getMath1ADatabase();
+  if (!db) {
+    return;
+  }
+
+  await db.settings.put(settings);
+}
+
 export const useSettingsStore = create<SettingsStoreState>()((set) => ({
   settings: createDefaultSettings(),
-  updateSettings: (patch) =>
-    set((state) => ({
-      settings: {
+  isHydrated: false,
+  hydrateSettings: async () => {
+    const db = getMath1ADatabase();
+    if (!db) {
+      return;
+    }
+
+    const saved = await db.settings.get(LOCAL_SETTINGS_ID);
+    if (saved) {
+      set({ settings: saved, isHydrated: true });
+      return;
+    }
+
+    const settings = createDefaultSettings(nowIso());
+    await persistSettings(settings);
+    set({ settings, isHydrated: true });
+  },
+  applySettings: (settings) => set({ settings, isHydrated: true }),
+  updateSettings: async (patch) => {
+    const now = nowIso();
+    let nextSettings: SettingsSnapshot | undefined;
+
+    set((state) => {
+      nextSettings = {
         ...state.settings,
         ...patch,
-        updatedAt: nowIso()
-      }
-    })),
-  resetSettings: () => set({ settings: createDefaultSettings() })
+        updatedAt: now
+      };
+      return { settings: nextSettings };
+    });
+
+    if (nextSettings) {
+      await persistSettings(nextSettings);
+    }
+  },
+  resetSettings: async () => {
+    const settings = createDefaultSettings(nowIso());
+    set({ settings, isHydrated: true });
+    await persistSettings(settings);
+  }
 }));

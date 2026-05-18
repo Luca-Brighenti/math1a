@@ -1,10 +1,13 @@
 import { create } from "zustand";
 import type {
+  ISODateString,
+  LocalDateString,
   QuestionAttempt,
   TopicProgressSnapshot,
   UserProgress,
   UUID
 } from "@/lib/content";
+import { calculateLevelFromTotalXp } from "@/lib/game";
 import { createDefaultUserProgress, nowIso } from "./defaults";
 
 export interface ProgressStoreState {
@@ -13,6 +16,12 @@ export interface ProgressStoreState {
   isHydrated: boolean;
   setHydrated: (isHydrated: boolean) => void;
   applyProgress: (progress: UserProgress) => void;
+  addXp: (amount: number, updatedAt?: ISODateString) => void;
+  setStreakDays: (
+    currentStreakDays: number,
+    lastStudyDate?: LocalDateString,
+    updatedAt?: ISODateString
+  ) => void;
   upsertAttempt: (attempt: QuestionAttempt) => void;
   setTopicMastery: (topicId: UUID, masteryPercent: number) => void;
   unlockTopic: (topicId: UUID) => void;
@@ -34,6 +43,28 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
   isHydrated: false,
   setHydrated: (isHydrated) => set({ isHydrated }),
   applyProgress: (progress) => set({ progress }),
+  addXp: (amount, updatedAt = nowIso()) =>
+    set((state) => {
+      const totalXp = Math.max(0, state.progress.totalXp + amount);
+
+      return {
+        progress: {
+          ...state.progress,
+          totalXp,
+          level: calculateLevelFromTotalXp(totalXp),
+          updatedAt
+        }
+      };
+    }),
+  setStreakDays: (currentStreakDays, lastStudyDate, updatedAt = nowIso()) =>
+    set((state) => ({
+      progress: {
+        ...state.progress,
+        currentStreakDays: Math.max(0, currentStreakDays),
+        lastStudyDate,
+        updatedAt
+      }
+    })),
   upsertAttempt: (attempt) =>
     set((state) => ({
       attemptsById: {
@@ -79,12 +110,15 @@ export const useProgressStore = create<ProgressStoreState>()((set) => ({
       progress: {
         ...state.progress,
         updatedAt: nowIso(),
-        completedQuestionIds: upsertUnique(state.progress.completedQuestionIds, questionId)
+        completedQuestionIds: upsertUnique(
+          state.progress.completedQuestionIds,
+          questionId
+        )
       }
     })),
   resetProgress: () =>
     set({
-      progress: createDefaultUserProgress(),
+      progress: createDefaultUserProgress(nowIso()),
       attemptsById: {},
       isHydrated: false
     })

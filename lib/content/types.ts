@@ -11,6 +11,9 @@ export interface JsonObject {
 export type CourseStrand = "algebra" | "calculus" | "revision";
 export type CourseCode = "MATH1131" | "MATH1141" | "shared";
 export type Difficulty = 1 | 2 | 3;
+export type VisualStyle = "clean-academic-retro" | "clean-academic" | "minimal";
+export type MathInputMode = "latex-with-guidance" | "structured-only" | "hybrid";
+export type MotionPreference = "system" | "reduced" | "full";
 
 export type ContentType =
   | "definition"
@@ -53,6 +56,16 @@ export interface SourceRef {
   pageEnd?: number;
   sectionCode?: string;
   note?: string;
+}
+
+export interface SettingsSnapshot extends SyncedRecord {
+  visualStyle: VisualStyle;
+  mathInputMode: MathInputMode;
+  motionPreference: MotionPreference;
+  showMath1141Extensions: boolean;
+  preferredStrand?: CourseStrand;
+  dailyWarmupTargetMinutes: number;
+  soundEnabled: boolean;
 }
 
 export interface Topic extends SyncedRecord {

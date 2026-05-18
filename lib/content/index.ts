@@ -15,8 +15,10 @@ export type {
   LatexValidationRule,
   LocalDateString,
   MatrixValidationRule,
+  MathInputMode,
   MultipleChoiceOption,
   MultipleChoiceValidationRule,
+  MotionPreference,
   NumericValidationRule,
   Question,
   QuestionAttempt,
@@ -25,6 +27,7 @@ export type {
   SRSCard,
   SRSCardState,
   SRSReviewGrade,
+  SettingsSnapshot,
   SourceRef,
   StepValidationRule,
   SubTopic,
@@ -34,6 +37,7 @@ export type {
   UserProgress,
   UUID,
   VectorValidationRule,
+  VisualStyle,
   XPEvent,
   XPEventReason
 } from "./types";

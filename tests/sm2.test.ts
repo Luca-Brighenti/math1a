@@ -57,7 +57,7 @@ describe("SM-2 card creation", () => {
       questionId: correctAttempt.questionId,
       topicId: correctAttempt.topicId,
       subTopicId: correctAttempt.subTopicId,
-      state: "new",
+      state: "learning",
       easinessFactor: 2.5,
       intervalDays: 1,
       repetitions: 0

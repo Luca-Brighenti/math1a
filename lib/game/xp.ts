@@ -60,19 +60,26 @@ export function getQuestionXpReason(input: QuestionXpInput): XPEventReason {
 }
 
 export function calculateStreakMultiplier(streakDays: number) {
-  const eligibleDays = Math.min(Math.max(0, Math.floor(streakDays)), MAX_STREAK_BONUS_DAYS);
+  const eligibleDays = Math.min(
+    Math.max(0, Math.floor(streakDays)),
+    MAX_STREAK_BONUS_DAYS
+  );
   return 1 + eligibleDays * STREAK_BONUS_PER_DAY;
 }
 
 export function calculateQuestionXpAward(input: QuestionXpInput): QuestionXpAward {
   const baseAmount = calculateQuestionBaseXp(input);
-  const multiplier = calculateStreakMultiplier(input.streakDays);
+  const reason = getQuestionXpReason(input);
+  const multiplier =
+    reason === "question-after-solution"
+      ? 1
+      : calculateStreakMultiplier(input.streakDays);
 
   return {
     amount: Math.round(baseAmount * multiplier),
     baseAmount,
     multiplier,
-    reason: getQuestionXpReason(input)
+    reason
   };
 }
 
@@ -111,6 +118,10 @@ export function toLocalDateString(date: Date): LocalDateString {
 
 function localDateToUtcDay(dateString: LocalDateString) {
   const [year, month, day] = dateString.split("-").map(Number);
+  if (year === undefined || month === undefined || day === undefined) {
+    throw new Error(`Invalid local date string: ${dateString}`);
+  }
+
   return Date.UTC(year, month - 1, day) / 86_400_000;
 }
 

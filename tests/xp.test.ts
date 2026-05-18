@@ -71,6 +71,24 @@ describe("XP rules", () => {
       reason: "question-first-try"
     });
   });
+
+  it("keeps solution-shown attempts at one XP even during a streak", () => {
+    expect(
+      calculateQuestionXpAward({
+        difficulty: 3,
+        correct: true,
+        firstTry: false,
+        hintCount: 2,
+        solutionShown: true,
+        streakDays: 5
+      })
+    ).toMatchObject({
+      amount: 1,
+      baseAmount: 1,
+      multiplier: 1,
+      reason: "question-after-solution"
+    });
+  });
 });
 
 describe("level thresholds", () => {

@@ -204,7 +204,7 @@ def build_markdown() -> str:
         "",
         "This markdown is the Stage 0 local-first source corpus for the app. It keeps source document and PDF page markers so later teaching content, questions, and coverage audits can point back to the supplied notes.",
         "",
-        "Extraction note: the supplied files are PDFs generated from LaTeX, not the original TeX sources. Poppler preserves the text stream and most mathematical symbols, but some displayed formula layout, matrices, and diagrams require manual reconstruction during lesson/question authoring. Common Unicode mathematical symbols have been normalized to LaTeX-like tokens where recoverable.",
+        "Extraction note: the supplied files are PDFs generated from LaTeX, not the original TeX sources. Poppler preserves the text stream and many mathematical symbols, but displayed formula layout, matrices, diagrams, and some radicals/integrals require manual reconstruction during lesson/question authoring. Common Unicode mathematical symbols have been normalized to LaTeX-like tokens where recoverable; the Stage 0 audit reports warning counts for likely damaged constructs.",
         "",
     ]
 
