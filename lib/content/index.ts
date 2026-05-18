@@ -1,4 +1,12 @@
 export type {
+  ContentInventoryEntry,
+  ContentInventorySummary
+} from "./inventoryParser";
+export {
+  parseContentInventory,
+  summarizeContentInventory
+} from "./inventoryParser";
+export type {
   Achievement,
   AchievementCriterion,
   AchievementState,

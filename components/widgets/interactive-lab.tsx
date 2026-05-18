@@ -106,7 +106,7 @@ export function InteractiveLab() {
           </h2>
         </div>
         <p className="text-sm text-muted-foreground">
-          {activeWidget.strand} · immediate visual feedback · keyboard friendly controls
+          {activeWidget.strand} - immediate visual feedback - keyboard friendly controls
         </p>
       </div>
 
