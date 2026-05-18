@@ -4,6 +4,7 @@ import { format, resolveConfig } from "prettier";
 import { A1_AUTHORED_OVERLAYS } from "./content_overlays/a1.mjs";
 import { A2_AUTHORED_OVERLAYS } from "./content_overlays/a2.mjs";
 import { A3_AUTHORED_OVERLAYS } from "./content_overlays/a3.mjs";
+import { A4_AUTHORED_OVERLAYS } from "./content_overlays/a4.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -1646,6 +1647,650 @@ const A3_QUESTION_SCENARIOS = {
   ]
 };
 
+const A4_QUESTION_SCENARIOS = {
+  "A4.1": [
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: [
+          "\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\end{pmatrix}"
+        ],
+        promptLatex: "x-2y=1",
+        promptMarkdown:
+          "Type a parametric vector form for the solution set of $x-2y=1$.",
+        solutionLatex:
+          "\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}1\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\end{pmatrix}",
+        solutionMarkdown: "Let $y=\\lambda$, then $x=2\\lambda+1$."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "x+y=3,\\quad x+y=5",
+        promptMarkdown:
+          "How many solutions does the inconsistent system $x+y=3$, $x+y=5$ have?",
+        solutionLatex: "0",
+        solutionMarkdown:
+          "The two equations are parallel lines with different right-hand sides."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Two non-parallel lines in $\\mathbb{R}^2$ give a unique solution.",
+        distractors: [
+          "Two non-parallel lines in $\\mathbb{R}^2$ give infinitely many solutions.",
+          "Two identical equations in $\\mathbb{R}^2$ give no solutions."
+        ],
+        promptLatex: "\\text{line intersections}",
+        promptMarkdown: "Choose the correct geometric classification.",
+        solutionLatex: "\\text{unique solution}",
+        solutionMarkdown: "A unique solution corresponds to one intersection point."
+      }),
+    (entry) =>
+      a4Step({
+        entry,
+        promptLatex: "2x_1-3x_2+x_3=20,\\quad 4x_1-6x_2+2x_3=34",
+        promptMarkdown:
+          "Fill the conclusion after subtracting twice the first equation from the second.",
+        steps: [
+          {
+            acceptedLatex: ["0=-6", "0x_1+0x_2+0x_3=-6"],
+            hintMarkdown: "Subtract $2$ times the first equation from the second.",
+            promptMarkdown: "New second equation."
+          },
+          {
+            acceptedLatex: ["\\text{no solution}", "\\text{inconsistent}"],
+            hintMarkdown: "A false equation means no vector satisfies both equations.",
+            promptMarkdown: "System classification."
+          }
+        ],
+        solutionLatex: "0=-6\\Rightarrow\\text{no solution}",
+        solutionMarkdown: "A contradiction in the reduced system proves inconsistency."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["(2,1)", "\\begin{pmatrix}2\\\\1\\end{pmatrix}"],
+        promptLatex: "x+y=3,\\quad x-y=1",
+        promptMarkdown: "Solve $x+y=3$, $x-y=1$.",
+        solutionLatex: "\\begin{pmatrix}2\\\\1\\end{pmatrix}",
+        solutionMarkdown: "Adding equations gives $2x=4$, so $x=2$ and then $y=1$."
+      })
+  ],
+  "A4.2": [
+    (entry) =>
+      a4Matrix({
+        entry,
+        expected: [
+          [1, 2, -1, 3],
+          [2, -1, 4, 5]
+        ],
+        promptLatex: "x+2y-z=3,\\quad 2x-y+4z=5",
+        promptMarkdown: "Enter the augmented matrix for $x+2y-z=3$, $2x-y+4z=5$.",
+        solutionLatex: "\\begin{pmatrix}1&2&-1&3\\\\2&-1&4&5\\end{pmatrix}",
+        solutionMarkdown:
+          "Use columns $x,y,z$ and put the right-hand side in the last column."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["Ax=b"],
+        promptLatex: "A,\\ x,\\ b",
+        promptMarkdown:
+          "Type the matrix equation form of a linear system with coefficient matrix $A$.",
+        solutionLatex: "Ax=b",
+        solutionMarkdown:
+          "$A$ stores coefficients, $x$ stores unknowns, and $b$ stores right-hand sides."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown: "Zero coefficients must still be represented in the matrix.",
+        distractors: [
+          "Zero coefficients can be omitted from a matrix row.",
+          "The augmented column is another unknown variable."
+        ],
+        promptLatex: "(A\\mid b)",
+        promptMarkdown: "Choose the correct matrix-notation rule.",
+        solutionLatex: "0\\text{ coefficients stay in place}",
+        solutionMarkdown: "Keeping zero entries preserves the variable-column order."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 4,
+        promptLatex: "A\\in\\mathbb{R}^{3\\times4}",
+        promptMarkdown:
+          "If a coefficient matrix has 4 columns, how many unknowns are in the system?",
+        solutionLatex: "4",
+        solutionMarkdown: "Each coefficient column corresponds to one unknown."
+      }),
+    (entry) =>
+      a4Matrix({
+        entry,
+        expected: [
+          [1, 0, 2],
+          [3, -1, 0]
+        ],
+        promptLatex: "\\begin{pmatrix}1&0&2&4\\\\3&-1&0&5\\end{pmatrix}",
+        promptMarkdown:
+          "Enter only the coefficient matrix from the shown augmented matrix.",
+        solutionLatex: "\\begin{pmatrix}1&0&2\\\\3&-1&0\\end{pmatrix}",
+        solutionMarkdown: "The last column is the right-hand side, not part of $A$."
+      })
+  ],
+  "A4.3": [
+    (entry) =>
+      a4Matrix({
+        entry,
+        expected: [
+          [1, 2, 3],
+          [0, 1, 2]
+        ],
+        promptLatex:
+          "\\begin{pmatrix}1&2&3\\\\2&5&8\\end{pmatrix},\\quad R_2\\mapsto R_2-2R_1",
+        promptMarkdown: "Apply $R_2\\mapsto R_2-2R_1$ and enter the resulting matrix.",
+        solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}",
+        solutionMarkdown: "Row 2 becomes $(2,5,8)-2(1,2,3)=(0,1,2)$."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["R_2\\mapsto R_2-2R_1", "R_2=R_2-2R_1"],
+        promptLatex: "R_2\\mapsto R_2-2R_1",
+        promptMarkdown: "Type the row operation that subtracts twice row 1 from row 2.",
+        solutionLatex: "R_2\\mapsto R_2-2R_1",
+        solutionMarkdown: "The target row is written first, then the replacement rule."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Adding a multiple of one row to another is reversible by adding the opposite multiple.",
+        distractors: [
+          "Adding a multiple of one row to another changes the solution set.",
+          "Row operations may be applied only to the coefficient columns."
+        ],
+        promptLatex: "R_i\\mapsto R_i+\\lambda R_j",
+        promptMarkdown: "Choose why this row operation is valid.",
+        solutionLatex: "R_i\\mapsto R_i-\\lambda R_j",
+        solutionMarkdown: "Reversibility is the reason the solution set is preserved."
+      }),
+    (entry) =>
+      a4Step({
+        entry,
+        promptLatex: "E_2\\mapsto E_2+\\lambda E_1",
+        promptMarkdown:
+          "Fill the reversible-equivalence argument for replacing $E_2$ by $E_2+\\lambda E_1$.",
+        steps: [
+          {
+            acceptedLatex: ["E_2+\\lambda E_1"],
+            hintMarkdown: "Write the new second equation.",
+            promptMarkdown: "Forward replacement."
+          },
+          {
+            acceptedLatex: ["E_2", "E_2+\\lambda E_1-\\lambda E_1"],
+            hintMarkdown: "Subtract $\\lambda E_1$ to recover the old equation.",
+            promptMarkdown: "Recovered old equation."
+          }
+        ],
+        solutionLatex: "E_2=(E_2+\\lambda E_1)-\\lambda E_1",
+        solutionMarkdown:
+          "The old and new systems imply each other, so they have the same solution set."
+      }),
+    (entry) =>
+      a4Matrix({
+        entry,
+        expected: [
+          [1, 2, 3],
+          [0, 1, 1]
+        ],
+        promptLatex:
+          "\\begin{pmatrix}1&2&3\\\\0&5&5\\end{pmatrix},\\quad R_2\\mapsto \\frac{1}{5}R_2",
+        promptMarkdown:
+          "Apply $R_2\\mapsto \\frac15R_2$ and enter the resulting matrix.",
+        solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&1&1\\end{pmatrix}",
+        solutionMarkdown:
+          "Multiplying a row by a non-zero scalar preserves the solution set."
+      })
+  ],
+  "A4.4": [
+    (entry) =>
+      a4Matrix({
+        entry,
+        expected: [
+          [1, 2, 3],
+          [0, -1, -3],
+          [0, 0, -4]
+        ],
+        promptLatex: "\\begin{pmatrix}1&2&3\\\\2&3&3\\\\1&3&2\\end{pmatrix}",
+        promptMarkdown:
+          "Enter the echelon form obtained by $R_2\\mapsto R_2-2R_1$, $R_3\\mapsto R_3-R_1$, then $R_3\\mapsto R_3+R_2$.",
+        solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&0&-4\\end{pmatrix}",
+        solutionMarkdown: "The pivots move to the right as the rows go downward."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["(-7,7,-4)", "\\begin{pmatrix}-7\\\\7\\\\-4\\end{pmatrix}"],
+        promptLatex: "\\begin{pmatrix}1&2&1&3\\\\0&-1&-1&-3\\\\0&0&1&-4\\end{pmatrix}",
+        promptMarkdown: "Solve the displayed echelon system by back-substitution.",
+        solutionLatex: "\\begin{pmatrix}-7\\\\7\\\\-4\\end{pmatrix}",
+        solutionMarkdown: "Read $x_3=-4$, then $x_2=7$, then $x_1=-7$."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "In RREF every leading entry is 1 and is the only non-zero entry in its column.",
+        distractors: [
+          "In RREF leading entries may be any non-zero number.",
+          "In row-echelon form all entries above every pivot must be zero."
+        ],
+        promptLatex: "\\operatorname{RREF}",
+        promptMarkdown: "Choose the correct RREF condition.",
+        solutionLatex: "\\text{pivots are isolated 1s}",
+        solutionMarkdown: "RREF adds the isolated-pivot conditions to row-echelon form."
+      }),
+    (entry) =>
+      a4Step({
+        entry,
+        promptLatex: "\\text{Gaussian elimination}",
+        promptMarkdown: "Fill the first two Gaussian elimination decisions.",
+        steps: [
+          {
+            acceptedLatex: ["\\text{pivot column}", "C_1"],
+            hintMarkdown:
+              "Start from the left and choose the first column that is not all zero.",
+            promptMarkdown: "First object chosen by the algorithm."
+          },
+          {
+            acceptedLatex: [
+              "\\text{clear below the pivot}",
+              "R_i\\mapsto R_i+\\lambda R_p"
+            ],
+            hintMarkdown: "Use row replacements to make entries below the pivot zero.",
+            promptMarkdown: "Main operation after choosing a pivot."
+          }
+        ],
+        solutionLatex: "\\text{choose pivot}\\to\\text{clear below}",
+        solutionMarkdown:
+          "Repeat the pivot-and-clear process on the lower-right submatrix."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "\\begin{pmatrix}1&0&2&4\\\\0&1&-3&5\\end{pmatrix}",
+        promptMarkdown:
+          "How many free variables are in the displayed augmented matrix with three variables?",
+        solutionLatex: "1",
+        solutionMarkdown: "Columns 1 and 2 are leading; column 3 is non-leading."
+      })
+  ],
+  "A4.5": [
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["0=1", "\\text{no solution}", "\\text{inconsistent}"],
+        promptLatex: "\\begin{pmatrix}1&2&3\\\\0&0&1\\end{pmatrix}",
+        promptMarkdown:
+          "Type the contradiction or classification shown by the second row.",
+        solutionLatex: "0=1",
+        solutionMarkdown:
+          "The augmented column is leading, so the system has no solution."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 1,
+        promptLatex: "\\begin{pmatrix}1&0&2&4\\\\0&1&-3&5\\end{pmatrix}",
+        promptMarkdown:
+          "A consistent system has three variable columns and two pivot columns. How many parameters are needed?",
+        solutionLatex: "1",
+        solutionMarkdown:
+          "The number of parameters equals the number of non-leading variable columns."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "If the right-hand column is a leading column, the system has no solution.",
+        distractors: [
+          "If the right-hand column is a leading column, the system has a unique solution.",
+          "A free variable always means no solution."
+        ],
+        promptLatex: "(U\\mid y)",
+        promptMarkdown: "Choose the correct solubility rule.",
+        solutionLatex: "y\\text{ leading}\\Rightarrow\\text{no solution}",
+        solutionMarkdown:
+          "A leading augmented column creates a false equation $0=\\alpha$."
+      }),
+    (entry) =>
+      a4Step({
+        entry,
+        promptLatex: "\\text{consistent echelon form}",
+        promptMarkdown: "Fill the classification rule for a consistent echelon form.",
+        steps: [
+          {
+            acceptedLatex: ["\\text{every variable column leading}"],
+            hintMarkdown: "No free variables remain.",
+            promptMarkdown: "Condition for a unique solution."
+          },
+          {
+            acceptedLatex: [
+              "\\text{a non-leading variable column}",
+              "\\text{free variable}"
+            ],
+            hintMarkdown: "At least one variable is free.",
+            promptMarkdown: "Condition for infinitely many solutions."
+          }
+        ],
+        solutionLatex:
+          "\\text{all variables leading}\\Rightarrow\\text{unique};\\quad\\text{free variable}\\Rightarrow\\infty",
+        solutionMarkdown:
+          "First rule out inconsistency, then distinguish unique from infinite."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["\\text{unique solution}"],
+        promptLatex: "\\begin{pmatrix}1&0&2\\\\0&1&3\\end{pmatrix}",
+        promptMarkdown:
+          "Type the classification of this consistent two-variable echelon system.",
+        solutionLatex: "\\text{unique solution}",
+        solutionMarkdown:
+          "Both variable columns are leading and the augmented column is not leading."
+      })
+  ],
+  "A4.6": [
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["b_2=2b_1", "b_2-2b_1=0"],
+        promptLatex: "2x+3y=b_1,\\quad4x+6y=b_2",
+        promptMarkdown:
+          "Find the condition on $b_1,b_2$ for the system to be consistent.",
+        solutionLatex: "b_2=2b_1",
+        solutionMarkdown:
+          "The second row becomes $0=b_2-2b_1$, so consistency requires $b_2=2b_1$."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: [
+          "\\begin{pmatrix}b_1/2\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}-3/2\\\\1\\end{pmatrix}"
+        ],
+        promptLatex: "2x+3y=b_1,\\quad b_2=2b_1",
+        promptMarkdown:
+          "Assuming the consistency condition holds, type the solution set.",
+        solutionLatex:
+          "\\begin{pmatrix}b_1/2\\\\0\\end{pmatrix}+\\lambda\\begin{pmatrix}-3/2\\\\1\\end{pmatrix}",
+        solutionMarkdown: "Let $y=\\lambda$ and solve $2x+3\\lambda=b_1$."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "A zero coefficient row with symbolic right-hand side gives a condition on $b$.",
+        distractors: [
+          "A zero coefficient row with symbolic right-hand side is always ignored.",
+          "Symbolic right-hand sides prevent row reduction."
+        ],
+        promptLatex: "0=b_2-2b_1",
+        promptMarkdown: "Choose the correct interpretation of this symbolic row.",
+        solutionLatex: "b_2-2b_1=0",
+        solutionMarkdown:
+          "The system is consistent only when the symbolic right-hand side is zero."
+      }),
+    (entry) =>
+      a4Step({
+        entry,
+        promptLatex: "(A\\mid b)",
+        promptMarkdown:
+          "Fill the two outcomes after row reducing a parameter right-hand-side system.",
+        steps: [
+          {
+            acceptedLatex: ["0=b_2-2b_1"],
+            hintMarkdown: "A zero coefficient row becomes a condition.",
+            promptMarkdown: "Consistency row."
+          },
+          {
+            acceptedLatex: ["y=\\lambda", "x_2=\\lambda"],
+            hintMarkdown: "The non-leading variable becomes a parameter.",
+            promptMarkdown: "Free-variable assignment."
+          }
+        ],
+        solutionLatex: "b_2-2b_1=0,\\quad y=\\lambda",
+        solutionMarkdown: "Conditions come before the parametric solution."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 8,
+        promptLatex: "b_2=2b_1,\\quad b_1=4",
+        promptMarkdown: "If $b_1=4$ in the condition $b_2=2b_1$, what is $b_2$?",
+        solutionLatex: "8",
+        solutionMarkdown: "Substitute $b_1=4$ into $b_2=2b_1$."
+      })
+  ],
+  "A4.7": [
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["x_p+\\lambda_1v_1+\\lambda_2v_2"],
+        promptLatex: "x=x_p+x_h",
+        promptMarkdown:
+          "Type the general solution form when the homogeneous solution has directions $v_1,v_2$.",
+        solutionLatex: "x=x_p+\\lambda_1v_1+\\lambda_2v_2",
+        solutionMarkdown:
+          "A particular solution plus all homogeneous directions gives all solutions."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["A(v-w)=0"],
+        promptLatex: "Av=b,\\quad Aw=b",
+        promptMarkdown:
+          "If $Av=b$ and $Aw=b$, type the homogeneous equation satisfied by $v-w$.",
+        solutionLatex: "A(v-w)=0",
+        solutionMarkdown: "$A(v-w)=Av-Aw=b-b=0$."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "All solutions of a consistent system are one particular solution plus homogeneous solutions.",
+        distractors: [
+          "Homogeneous solutions are added only when the original system is inconsistent.",
+          "The difference of two solutions of $Ax=b$ is another solution of $Ax=b$."
+        ],
+        promptLatex: "x=x_p+x_h",
+        promptMarkdown: "Choose the correct general-solution principle.",
+        solutionLatex: "x_p+\\ker A",
+        solutionMarkdown:
+          "The homogeneous part describes the directions through the particular solution."
+      }),
+    (entry) =>
+      a4Step({
+        entry,
+        promptLatex: "Av=0,\\quad Aw=0",
+        promptMarkdown: "Fill the closure proof for homogeneous solutions.",
+        steps: [
+          {
+            acceptedLatex: ["A(v+w)=0"],
+            hintMarkdown: "Use linearity of matrix multiplication.",
+            promptMarkdown: "Equation satisfied by $v+w$."
+          },
+          {
+            acceptedLatex: ["A(\\lambda v)=0"],
+            hintMarkdown: "Pull the scalar through $A$.",
+            promptMarkdown: "Equation satisfied by $\\lambda v$."
+          }
+        ],
+        solutionLatex: "A(v+w)=0,\\quad A(\\lambda v)=0",
+        solutionMarkdown:
+          "Homogeneous solution sets are closed under addition and scalar multiplication."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 2,
+        promptLatex: "x=x_p+s v_1+t v_2",
+        promptMarkdown:
+          "How many homogeneous direction vectors appear in $x=x_p+s v_1+t v_2$?",
+        solutionLatex: "2",
+        solutionMarkdown: "There is one direction vector for each free parameter shown."
+      })
+  ],
+  "A4.8": [
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["x+y=7,2x+5y=19"],
+        promptLatex: "x+y=7,\\quad2x+5y=19",
+        promptMarkdown:
+          "Type the linear system for 7 total products using 19 units of material when A uses 2 units and B uses 5 units.",
+        solutionLatex: "x+y=7,\\quad2x+5y=19",
+        solutionMarkdown:
+          "$x,y$ count the two products; one equation counts products and one counts material."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 1.666666667,
+        promptLatex: "x+y=7,\\quad2x+5y=19",
+        promptMarkdown: "Solve the model and enter the value of $y$ as a decimal.",
+        solutionLatex: "\\frac{5}{3}",
+        solutionMarkdown: "Substitute $x=7-y$ into $2x+5y=19$ to get $y=5/3$."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "After solving, interpret signs, units, and feasibility in the original context.",
+        distractors: [
+          "Any algebraic solution is automatically physically feasible.",
+          "Application problems do not require defining unknowns."
+        ],
+        promptLatex: "Ax=b",
+        promptMarkdown: "Choose the correct application-problem habit.",
+        solutionLatex: "\\text{interpret the solution}",
+        solutionMarkdown:
+          "The final answer must make sense in the model, not only in algebra."
+      }),
+    (entry) =>
+      a4Matrix({
+        entry,
+        expected: [
+          [1, 1, 7],
+          [2, 5, 19]
+        ],
+        promptLatex: "x+y=7,\\quad2x+5y=19",
+        promptMarkdown: "Enter the augmented matrix for the product model.",
+        solutionLatex: "\\begin{pmatrix}1&1&7\\\\2&5&19\\end{pmatrix}",
+        solutionMarkdown: "The two rows correspond to total products and material use."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["v=\\lambda_1u_1+\\lambda_2u_2"],
+        promptLatex: "v\\in\\operatorname{span}(u_1,u_2)",
+        promptMarkdown:
+          "Type the equation used to test whether $v$ lies in the span of $u_1,u_2$.",
+        solutionLatex: "v=\\lambda_1u_1+\\lambda_2u_2",
+        solutionMarkdown:
+          "Equating components turns the geometry question into a linear system."
+      })
+  ],
+  "A4.9": [
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["\\texttt{ReducedRowEchelonForm}(\\%)"],
+        promptLatex: "\\operatorname{RREF}",
+        promptMarkdown:
+          "Type the Maple-style command to reduce the previous output to RREF.",
+        solutionLatex: "\\texttt{ReducedRowEchelonForm}(\\%)",
+        solutionMarkdown: "The percent symbol refers to the previous Maple output."
+      }),
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["\\texttt{GaussianElimination}(A)"],
+        promptLatex: "A\\to U",
+        promptMarkdown:
+          "Type the Maple-style command that computes an echelon form of $A$.",
+        solutionLatex: "\\texttt{GaussianElimination}(A)",
+        solutionMarkdown: "Use Gaussian elimination before backward substitution."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "Maple can augment matrices, but it does not remember the visual partition as mathematical meaning.",
+        distractors: [
+          "Maple treats the augmented bar as an extra equation.",
+          "Maple cannot row-reduce matrices with symbolic entries."
+        ],
+        promptLatex: "<A\\mid b>",
+        promptMarkdown: "Choose the correct Maple warning.",
+        solutionLatex: "\\text{Maple is blind to the partition}",
+        solutionMarkdown:
+          "Students still need to interpret which columns are coefficients and which are right-hand sides."
+      })
+  ],
+  "A4.P": [
+    (entry) =>
+      a4Latex({
+        entry,
+        acceptedLatex: ["\\operatorname{REF}\\to\\operatorname{RREF}"],
+        promptLatex: "(A\\mid b)",
+        promptMarkdown:
+          "Type the usual Chapter 4 reduction pathway after forming $(A\\mid b)$.",
+        solutionLatex: "\\operatorname{REF}\\to\\operatorname{RREF}",
+        solutionMarkdown:
+          "Reduce to echelon form to classify, then use RREF or back-substitution to solve."
+      }),
+    (entry) =>
+      a4Numeric({
+        entry,
+        expected: 0,
+        promptLatex: "0=5",
+        promptMarkdown:
+          "If row reduction produces $0=5$, how many solutions does the system have?",
+        solutionLatex: "0",
+        solutionMarkdown: "A false row proves inconsistency."
+      }),
+    (entry, id) =>
+      a4Mcq({
+        entry,
+        id,
+        correctMarkdown:
+          "After echelon form, check consistency before assigning free variables or back-substituting.",
+        distractors: [
+          "Always assign a parameter before checking for a contradiction.",
+          "A zero row in the coefficient part always means infinitely many solutions."
+        ],
+        promptLatex: "(U\\mid y)",
+        promptMarkdown: "Choose the safest Chapter 4 problem checklist.",
+        solutionLatex: "\\text{classify before solving}",
+        solutionMarkdown:
+          "Consistency is the first decision once echelon form is available."
+      })
+  ]
+};
+
 const entries = parseInventory(readFileSync(inventoryPath, "utf8"));
 const chapters = buildChapters(entries);
 const records = buildRecords(entries, chapters);
@@ -2050,6 +2695,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildA3Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "A4") {
+    return buildA4Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -2175,6 +2824,19 @@ function buildA3Question(entry, id, entryIndex, questionIndex) {
   });
 }
 
+function buildA4Question(entry, id, entryIndex, questionIndex) {
+  const scenario = a4QuestionScenario(entry, id, questionIndex);
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-a4-practice",
+    titleSuffix: "A4 answer help"
+  });
+}
+
 function buildAuthoredChapterQuestion({
   entry,
   entryIndex,
@@ -2241,6 +2903,12 @@ function a2QuestionScenario(entry, id, questionIndex) {
 function a3QuestionScenario(entry, id, questionIndex) {
   const sectionScenarios =
     A3_QUESTION_SCENARIOS[entry.sectionCode] ?? A3_QUESTION_SCENARIOS["A3.P"];
+  return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
+}
+
+function a4QuestionScenario(entry, id, questionIndex) {
+  const sectionScenarios =
+    A4_QUESTION_SCENARIOS[entry.sectionCode] ?? A4_QUESTION_SCENARIOS["A4.P"];
   return sectionScenarios[questionIndex % sectionScenarios.length](entry, id);
 }
 
@@ -2647,6 +3315,148 @@ function a3Step({
   };
 }
 
+function a4Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: a4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a4Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a4Matrix({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "matrix",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "matrix",
+      expected,
+      tolerance: 0.001
+    },
+    hints: a4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a4Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: a4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function a4Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: a4Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -2669,6 +3479,13 @@ function a3Hints(entry) {
   return [
     `Use the A3 method from ${entry.section}: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.`,
     "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+  ];
+}
+
+function a4Hints(entry) {
+  return [
+    `Use the A4 method from ${entry.section}: form the system or augmented matrix, row-reduce carefully, then classify before solving.`,
+    "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
   ];
 }
 
@@ -3160,6 +3977,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "A3" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    a4AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "A4" && entry.authoredOverlay
+    ).length,
+    a4AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "A4" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -3331,7 +4156,8 @@ function authoredOverlayFor(entry) {
   return (
     A1_AUTHORED_OVERLAYS[entry.leafKey] ??
     A2_AUTHORED_OVERLAYS[entry.leafKey] ??
-    A3_AUTHORED_OVERLAYS[entry.leafKey]
+    A3_AUTHORED_OVERLAYS[entry.leafKey] ??
+    A4_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 
