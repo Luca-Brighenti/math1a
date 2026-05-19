@@ -169,6 +169,8 @@ describe("full course content catalog", () => {
       c7AuthoredQuestionLeaves: 18,
       c8AuthoredLeaves: 32,
       c8AuthoredQuestionLeaves: 32,
+      c9AuthoredLeaves: 15,
+      c9AuthoredQuestionLeaves: 15,
       insufficientNonMcqLeaves: 0
     });
     expect(
@@ -327,6 +329,18 @@ describe("full course content catalog", () => {
           entry.authoredQuestionCount === entry.questionCount
       )
     ).toHaveLength(32);
+    expect(
+      qualityManifest.entries.filter(
+        (entry) => entry.chapterCode === "C9" && entry.authoredOverlay
+      )
+    ).toHaveLength(15);
+    expect(
+      qualityManifest.entries.filter(
+        (entry) =>
+          entry.chapterCode === "C9" &&
+          entry.authoredQuestionCount === entry.questionCount
+      )
+    ).toHaveLength(15);
     expect(
       qualityManifest.entries.filter(
         (entry) =>

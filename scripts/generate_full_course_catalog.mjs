@@ -14,6 +14,7 @@ import { C5_AUTHORED_OVERLAYS, c5QuestionScenario } from "./content_overlays/c5.
 import { C6_AUTHORED_OVERLAYS, c6QuestionScenario } from "./content_overlays/c6.mjs";
 import { C7_AUTHORED_OVERLAYS, c7QuestionScenario } from "./content_overlays/c7.mjs";
 import { C8_AUTHORED_OVERLAYS, c8QuestionScenario } from "./content_overlays/c8.mjs";
+import { C9_AUTHORED_OVERLAYS, c9QuestionScenario } from "./content_overlays/c9.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -5142,6 +5143,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC8Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "C9") {
+    return buildC9Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -5414,6 +5419,24 @@ function buildC8Question(entry, id, entryIndex, questionIndex) {
     scenario,
     tag: "authored-c8-practice",
     titleSuffix: "C8 answer help"
+  });
+}
+
+function buildC9Question(entry, id, entryIndex, questionIndex) {
+  const scenario = c9QuestionScenario(entry, id, questionIndex, {
+    latex: c9Latex,
+    mcq: c9Mcq,
+    numeric: c9Numeric,
+    step: c9Step
+  });
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-c9-practice",
+    titleSuffix: "C9 answer help"
   });
 }
 
@@ -7161,6 +7184,125 @@ function c8Step({
   };
 }
 
+function c9Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: c9Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c9Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: c9Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c9Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: c9Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c9Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: c9Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -7253,6 +7395,13 @@ function c8Hints(entry) {
   return [
     `Use the C8 method from ${entry.section}: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.`,
     "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+  ];
+}
+
+function c9Hints(entry) {
+  return [
+    `Use the C9 method from ${entry.section}: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.`,
+    "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
   ];
 }
 
@@ -7824,6 +7973,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "C8" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    c9AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "C9" && entry.authoredOverlay
+    ).length,
+    c9AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "C9" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -8018,7 +8175,8 @@ function authoredOverlayFor(entry) {
     C5_AUTHORED_OVERLAYS[entry.leafKey] ??
     C6_AUTHORED_OVERLAYS[entry.leafKey] ??
     C7_AUTHORED_OVERLAYS[entry.leafKey] ??
-    C8_AUTHORED_OVERLAYS[entry.leafKey]
+    C8_AUTHORED_OVERLAYS[entry.leafKey] ??
+    C9_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 
