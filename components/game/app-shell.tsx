@@ -206,8 +206,8 @@ export function AppShell() {
                   {activeTopic.code === "A0" ? "Start Here" : activeTopic.title}
                 </h2>
                 <p className="max-w-2xl text-sm leading-6 text-muted-foreground">
-                  Local-first chapter workspace with rendered equations, LaTeX input,
-                  offline progress, and exam-style practice.
+                  Local-first chapter workspace with rendered equations, Maple-style
+                  input, offline progress, and exam-style practice.
                 </p>
               </div>
               <span className="w-fit rounded-md border border-border bg-background px-2 py-1 font-mono text-xs">
@@ -226,8 +226,9 @@ export function AppShell() {
               <div className="rounded-md border border-border bg-background p-3">
                 <p className="text-sm font-medium">Answer workflow</p>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                  Student answers are typed as LaTeX, then checked against rendered
-                  feedback and worked solutions.
+                  Student answers use calculator-style syntax such as sqrt(x), exp(x),
+                  &lt;1,2&gt;, and &lt;&lt;1,3&gt;|&lt;1,2&gt;&gt;, then get checked
+                  against rendered feedback and worked solutions.
                 </p>
               </div>
             </div>

@@ -1852,7 +1852,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.1 Powers and logarithms: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Products become sums under a logarithm.",
       solutionLatex: "\\log_b(xy)=\\log_bx+\\log_by",
@@ -1891,7 +1891,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.1 Powers and logarithms: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The exponent needed to obtain $b$ from base $b$ is $1$.",
       solutionLatex: "1",
@@ -1948,7 +1948,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.1 Powers and logarithms: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This limitation is fixed later using $\\ln$ and exponentials.",
       solutionLatex: "a=b^c,\\ c\\in\\mathbb Q",
@@ -1999,7 +1999,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.1 Powers and logarithms: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Use product and power laws in that order.",
       solutionLatex: "3\\log_bx+\\log_by",
@@ -2038,7 +2038,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.1 Powers and logarithms: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The root is the unique positive $q$th root.",
       solutionLatex: "b^{p/q}=\\sqrt[q]{b^p}",
@@ -2077,7 +2077,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This is the rigorous C9 definition.",
       solutionLatex: "\\ln x=\\int_1^x\\frac1t\\,dt",
@@ -2116,7 +2116,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The number $e$ is defined by $\\ln e=1$.",
       solutionLatex: "1",
@@ -2171,7 +2171,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The logarithm input must be positive, and the range is all real numbers.",
@@ -2229,7 +2229,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "FTC I gives the derivative directly.",
       solutionLatex: "\\frac{d}{dx}\\ln x=\\frac1x",
@@ -2268,7 +2268,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This is Proposition 9.2.2(iv).",
       solutionLatex: "\\ln(xy)=\\ln x+\\ln y",
@@ -2307,7 +2307,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This is the rigorous C9 definition.",
       solutionLatex: "\\ln x=\\int_1^x\\frac1t\\,dt",
@@ -2339,7 +2339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The number $e$ is defined by $\\ln e=1$.",
       solutionLatex: "1",
@@ -2387,7 +2387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The logarithm input must be positive, and the range is all real numbers.",
@@ -2438,7 +2438,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "FTC I gives the derivative directly.",
       solutionLatex: "\\frac{d}{dx}\\ln x=\\frac1x",
@@ -2470,7 +2470,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This is Proposition 9.2.2(iv).",
       solutionLatex: "\\ln(xy)=\\ln x+\\ln y",
@@ -2502,7 +2502,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This is the rigorous C9 definition.",
       solutionLatex: "\\ln x=\\int_1^x\\frac1t\\,dt",
@@ -2541,7 +2541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The number $e$ is defined by $\\ln e=1$.",
       solutionLatex: "1",
@@ -2596,7 +2596,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The logarithm input must be positive, and the range is all real numbers.",
@@ -2654,7 +2654,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "FTC I gives the derivative directly.",
       solutionLatex: "\\frac{d}{dx}\\ln x=\\frac1x",
@@ -2693,7 +2693,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.2 Natural logarithm: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This is Proposition 9.2.2(iv).",
       solutionLatex: "\\ln(xy)=\\ln x+\\ln y",
@@ -2732,7 +2732,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Use the correct domain for each identity.",
       solutionLatex: "\\exp(\\ln x)=x,\\ \\ln(\\exp x)=x",
@@ -2771,7 +2771,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$\\ln1=0$, so $\\exp0=1$.",
       solutionLatex: "1",
@@ -2826,7 +2826,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The exponential function is its own derivative.",
       solutionLatex: "\\exp x",
@@ -2881,7 +2881,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This proof uses the inverse relation with $\\ln$.",
       solutionLatex: "\\frac{d}{dx}\\exp x=\\exp x",
@@ -2920,7 +2920,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The notes extend $e^x$ to all real $x$ using $\\exp x$.",
       solutionLatex: "e^x=\\exp x",
@@ -2959,7 +2959,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Use the correct domain for each identity.",
       solutionLatex: "\\exp(\\ln x)=x,\\ \\ln(\\exp x)=x",
@@ -2991,7 +2991,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$\\ln1=0$, so $\\exp0=1$.",
       solutionLatex: "1",
@@ -3039,7 +3039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The exponential function is its own derivative.",
       solutionLatex: "\\exp x",
@@ -3087,7 +3087,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This proof uses the inverse relation with $\\ln$.",
       solutionLatex: "\\frac{d}{dx}\\exp x=\\exp x",
@@ -3119,7 +3119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The notes extend $e^x$ to all real $x$ using $\\exp x$.",
       solutionLatex: "e^x=\\exp x",
@@ -3151,7 +3151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Use the correct domain for each identity.",
       solutionLatex: "\\exp(\\ln x)=x,\\ \\ln(\\exp x)=x",
@@ -3190,7 +3190,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$\\ln1=0$, so $\\exp0=1$.",
       solutionLatex: "1",
@@ -3245,7 +3245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The exponential function is its own derivative.",
       solutionLatex: "\\exp x",
@@ -3300,7 +3300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This proof uses the inverse relation with $\\ln$.",
       solutionLatex: "\\frac{d}{dx}\\exp x=\\exp x",
@@ -3339,7 +3339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.3 Exponential function: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The notes extend $e^x$ to all real $x$ using $\\exp x$.",
       solutionLatex: "e^x=\\exp x",
@@ -3378,7 +3378,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This handles irrational exponents.",
       solutionLatex: "b^x=e^{x\\ln b}",
@@ -3418,7 +3418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$d(2^x)/dx=(\\ln2)2^x$, so the value at $0$ is $\\ln2$.",
       solutionLatex: "\\ln2",
@@ -3473,7 +3473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The denominator is the logarithm of the base.",
       solutionLatex: "\\frac{\\ln x}{\\ln b}",
@@ -3530,7 +3530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The base must satisfy $b>0$.",
       solutionLatex: "\\frac{d}{dx}b^x=(\\ln b)b^x",
@@ -3569,7 +3569,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This replaces the restrictive early log definition.",
       solutionLatex: "\\log_bx=\\frac{\\ln x}{\\ln b}",
@@ -3608,7 +3608,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This handles irrational exponents.",
       solutionLatex: "b^x=e^{x\\ln b}",
@@ -3641,7 +3641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$d(2^x)/dx=(\\ln2)2^x$, so the value at $0$ is $\\ln2$.",
       solutionLatex: "\\ln2",
@@ -3689,7 +3689,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The denominator is the logarithm of the base.",
       solutionLatex: "\\frac{\\ln x}{\\ln b}",
@@ -3739,7 +3739,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The base must satisfy $b>0$.",
       solutionLatex: "\\frac{d}{dx}b^x=(\\ln b)b^x",
@@ -3771,7 +3771,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This replaces the restrictive early log definition.",
       solutionLatex: "\\log_bx=\\frac{\\ln x}{\\ln b}",
@@ -3803,7 +3803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This handles irrational exponents.",
       solutionLatex: "b^x=e^{x\\ln b}",
@@ -3843,7 +3843,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$d(2^x)/dx=(\\ln2)2^x$, so the value at $0$ is $\\ln2$.",
       solutionLatex: "\\ln2",
@@ -3898,7 +3898,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The denominator is the logarithm of the base.",
       solutionLatex: "\\frac{\\ln x}{\\ln b}",
@@ -3955,7 +3955,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The base must satisfy $b>0$.",
       solutionLatex: "\\frac{d}{dx}b^x=(\\ln b)b^x",
@@ -3994,7 +3994,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.4 Other bases: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This replaces the restrictive early log definition.",
       solutionLatex: "\\log_bx=\\frac{\\ln x}{\\ln b}",
@@ -4033,7 +4033,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.5 Integration and ln: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The absolute value is required on intervals where $f$ may be negative.",
@@ -4073,7 +4073,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.5 Integration and ln: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The antiderivative is $\\ln x$, so the value is $\\ln e-\\ln1=1$.",
@@ -4129,7 +4129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.5 Integration and ln: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The formula is valid on intervals where $f$ is never zero.",
       solutionLatex: "\\ln|f(x)|+C",
@@ -4186,7 +4186,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.5 Integration and ln: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Equivalently, this is $\\ln|\\sec x|+C$.",
       solutionLatex: "-\\ln|\\cos x|+C",
@@ -4225,7 +4225,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.5 Integration and ln: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Multiply by $(\\sec x+\\tan x)/(\\sec x+\\tan x)$.",
       solutionLatex: "\\ln|\\sec x+\\tan x|+C",
@@ -4265,7 +4265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.6 Logarithmic differentiation: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Taking logs turns the power into a product.",
       solutionLatex: "\\ln y=x\\ln10",
@@ -4305,7 +4305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.6 Logarithmic differentiation: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The derivative is $(\\ln10)10^x$.",
       solutionLatex: "\\ln10",
@@ -4362,7 +4362,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.6 Logarithmic differentiation: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The natural logarithm only accepts positive inputs.",
       solutionLatex: "y>0",
@@ -4419,7 +4419,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.6 Logarithmic differentiation: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This agrees with differentiating $e^{x\\ln10}$.",
       solutionLatex: "\\frac{dy}{dx}=(\\ln10)10^x",
@@ -4458,7 +4458,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.6 Logarithmic differentiation: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The multiplier is the logarithm of the base.",
       solutionLatex: "(\\ln10)10^x",
@@ -4497,7 +4497,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Evaluate the exponent limit, then exponentiate.",
       solutionLatex: "\\lim a(x)^{b(x)}=\\exp\\left(\\lim b(x)\\ln a(x)\\right)",
@@ -4536,7 +4536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The exponent limit $\\lim 2x\\ln x$ is $0$, so the answer is $e^0$.",
@@ -4593,7 +4593,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "Different examples of the same form can have different limits.",
@@ -4651,7 +4651,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The original $0^0$ form is indeterminate, but this example tends to $1$.",
@@ -4691,7 +4691,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$(e^{-1/x})^x=e^{-1}$ for $x>0$.",
       solutionLatex: "\\frac1e",
@@ -4730,7 +4730,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "Evaluate the exponent limit, then exponentiate.",
       solutionLatex: "\\lim a(x)^{b(x)}=\\exp\\left(\\lim b(x)\\ln a(x)\\right)",
@@ -4769,7 +4769,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The exponent limit $\\lim 2x\\ln x$ is $0$, so the answer is $e^0$.",
@@ -4826,7 +4826,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "Different examples of the same form can have different limits.",
@@ -4884,7 +4884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The original $0^0$ form is indeterminate, but this example tends to $1$.",
@@ -4924,7 +4924,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.7 Indeterminate powers: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "$(e^{-1/x})^x=e^{-1}$ for $x>0$.",
       solutionLatex: "\\frac1e",
@@ -4965,7 +4965,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.P Problems for Chapter 9: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The standard rewrite controls other bases, log differentiation, and power limits.",
@@ -5006,7 +5006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.P Problems for Chapter 9: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The log is $\\ln x/x\\to0$, so the limit is $e^0=1$.",
       solutionLatex: "1",
@@ -5062,7 +5062,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.P Problems for Chapter 9: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown:
         "The natural log and exponential definitions power the whole chapter.",
@@ -5120,7 +5120,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.P Problems for Chapter 9: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "This is the core other-base derivative rule.",
       solutionLatex: "\\frac{d}{dx}2^x=(\\ln2)2^x",
@@ -5159,7 +5159,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C9 method from C9.P Problems for Chapter 9: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.",
-        "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+        "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
       ],
       solutionMarkdown: "The formula holds on intervals not containing zero.",
       solutionLatex: "\\int\\frac1x\\,dx=\\ln|x|+C",
@@ -5352,11 +5352,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003101",
       title: "C9.1-T C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5373,7 +5373,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003102",
       title: "C9.1-T C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5433,11 +5433,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003105",
       title: "C9.1-T C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5454,11 +5454,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003111",
       title: "C9.2-D C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5475,7 +5475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003112",
       title: "C9.2-D C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5535,11 +5535,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003115",
       title: "C9.2-D C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5556,11 +5556,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003121",
       title: "C9.2-H C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5577,7 +5577,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003122",
       title: "C9.2-H C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5637,11 +5637,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003125",
       title: "C9.2-H C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5658,11 +5658,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003131",
       title: "C9.2-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5679,7 +5679,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003132",
       title: "C9.2-C C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5739,11 +5739,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003135",
       title: "C9.2-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5760,11 +5760,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003141",
       title: "C9.3-D C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5781,7 +5781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003142",
       title: "C9.3-D C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5841,11 +5841,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003145",
       title: "C9.3-D C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5862,11 +5862,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003151",
       title: "C9.3-H C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5883,7 +5883,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003152",
       title: "C9.3-H C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5943,11 +5943,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003155",
       title: "C9.3-H C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5964,11 +5964,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003161",
       title: "C9.3-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5985,7 +5985,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003162",
       title: "C9.3-C C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6045,11 +6045,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003165",
       title: "C9.3-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6066,11 +6066,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003171",
       title: "C9.4-D C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6087,7 +6087,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003172",
       title: "C9.4-D C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6147,11 +6147,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003175",
       title: "C9.4-D C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6168,11 +6168,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003181",
       title: "C9.4-H C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6189,7 +6189,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003182",
       title: "C9.4-H C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6249,11 +6249,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003185",
       title: "C9.4-H C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6270,11 +6270,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003191",
       title: "C9.4-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6291,7 +6291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003192",
       title: "C9.4-C C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6351,11 +6351,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003195",
       title: "C9.4-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6372,11 +6372,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003201",
       title: "C9.5-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6393,7 +6393,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003202",
       title: "C9.5-C C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6453,11 +6453,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003205",
       title: "C9.5-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6474,11 +6474,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003211",
       title: "C9.6-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6495,7 +6495,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003212",
       title: "C9.6-C C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6555,11 +6555,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003215",
       title: "C9.6-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6576,11 +6576,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003221",
       title: "C9.7-A C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6597,7 +6597,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003222",
       title: "C9.7-A C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6657,11 +6657,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003225",
       title: "C9.7-A C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6678,11 +6678,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003231",
       title: "C9.7-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6699,7 +6699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003232",
       title: "C9.7-C C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6759,11 +6759,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003235",
       title: "C9.7-C C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6780,11 +6780,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003241",
       title: "C9.P-Q C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6801,7 +6801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003242",
       title: "C9.P-Q C9 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6861,11 +6861,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003245",
       title: "C9.P-Q C9 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6884,8 +6884,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -6893,8 +6893,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -6911,8 +6911,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -6920,8 +6920,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -6929,8 +6929,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -6938,8 +6938,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -6947,8 +6947,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -6956,8 +6956,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -6965,7 +6965,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

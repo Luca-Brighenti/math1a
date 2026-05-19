@@ -3939,7 +3939,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "$2+3i$ has non-zero imaginary part, so it is a complex non-real number.",
@@ -3980,7 +3980,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The roots are $i$ and $-i$, so there are 2 complex roots.",
       solutionLatex: "2",
@@ -4038,7 +4038,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The imaginary unit gives solutions to equations that have no real solution.",
@@ -4079,7 +4079,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "By definition $i^2=-1$, and $(-i)^2=-1$ as well.",
       solutionLatex: "i,-i",
@@ -4119,7 +4119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Every real number is complex with imaginary coefficient 0.",
       solutionLatex: "a+0i",
@@ -4160,7 +4160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "$2+3i$ has non-zero imaginary part, so it is a complex non-real number.",
@@ -4201,7 +4201,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The roots are $i$ and $-i$, so there are 2 complex roots.",
       solutionLatex: "2",
@@ -4259,7 +4259,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The imaginary unit gives solutions to equations that have no real solution.",
@@ -4300,7 +4300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "By definition $i^2=-1$, and $(-i)^2=-1$ as well.",
       solutionLatex: "i,-i",
@@ -4340,7 +4340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.1 Number systems: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Every real number is complex with imaginary coefficient 0.",
       solutionLatex: "a+0i",
@@ -4379,7 +4379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Use $i^2=-1$ and $i^3=-i$: $3(-1)-2(-i)+5=2+2i$.",
       solutionLatex: "2+2i",
@@ -4418,7 +4418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The imaginary part is the coefficient of $i$, so it is 7.",
       solutionLatex: "7",
@@ -4473,7 +4473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The imaginary part is a real coefficient, not the whole imaginary term.",
@@ -4514,7 +4514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Since $37=4\\cdot9+1$, $i^{37}=i^1=i$.",
       solutionLatex: "1",
@@ -4553,7 +4553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Since $27\\equiv3\\pmod4$, $i^{27}=i^3=-i$.",
       solutionLatex: "-i",
@@ -4592,7 +4592,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Use $i^2=-1$ and $i^3=-i$: $3(-1)-2(-i)+5=2+2i$.",
       solutionLatex: "2+2i",
@@ -4631,7 +4631,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The imaginary part is the coefficient of $i$, so it is 7.",
       solutionLatex: "7",
@@ -4686,7 +4686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The imaginary part is a real coefficient, not the whole imaginary term.",
@@ -4727,7 +4727,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Since $37=4\\cdot9+1$, $i^{37}=i^1=i$.",
       solutionLatex: "1",
@@ -4766,7 +4766,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Since $27\\equiv3\\pmod4$, $i^{27}=i^3=-i$.",
       solutionLatex: "-i",
@@ -4805,7 +4805,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Use $i^2=-1$ and $i^3=-i$: $3(-1)-2(-i)+5=2+2i$.",
       solutionLatex: "2+2i",
@@ -4844,7 +4844,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The imaginary part is the coefficient of $i$, so it is 7.",
       solutionLatex: "7",
@@ -4899,7 +4899,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The imaginary part is a real coefficient, not the whole imaginary term.",
@@ -4940,7 +4940,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Since $37=4\\cdot9+1$, $i^{37}=i^1=i$.",
       solutionLatex: "1",
@@ -4979,7 +4979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.2 Introduction to complex numbers: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Since $27\\equiv3\\pmod4$, $i^{27}=i^3=-i$.",
       solutionLatex: "-i",
@@ -5018,7 +5018,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Expand and use $i^2=-1$: $2-8i+3i-12i^2=14-5i$.",
       solutionLatex: "14-5i",
@@ -5057,7 +5057,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Multiply by $1+i$ over $1+i$ to get $\\frac{1+5i}{2}=\\frac12+\\frac52 i$.",
@@ -5116,7 +5116,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The conjugate makes the denominator real.",
       solutionLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
@@ -5167,7 +5167,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Expand, replace $i^2$ by $-1$, then collect real and imaginary terms.",
@@ -5207,7 +5207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Add real parts and imaginary coefficients separately.",
       solutionLatex: "4+2i",
@@ -5246,7 +5246,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Expand and use $i^2=-1$: $2-8i+3i-12i^2=14-5i$.",
       solutionLatex: "14-5i",
@@ -5278,7 +5278,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Multiply by $1+i$ over $1+i$ to get $\\frac{1+5i}{2}=\\frac12+\\frac52 i$.",
@@ -5311,7 +5311,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Expand and use $i^2=-1$: $2-8i+3i-12i^2=14-5i$.",
       solutionLatex: "14-5i",
@@ -5350,7 +5350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Multiply by $1+i$ over $1+i$ to get $\\frac{1+5i}{2}=\\frac12+\\frac52 i$.",
@@ -5409,7 +5409,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The conjugate makes the denominator real.",
       solutionLatex: "\\frac{1}{a+bi}=\\frac{a-bi}{a^2+b^2}",
@@ -5460,7 +5460,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Expand, replace $i^2$ by $-1$, then collect real and imaginary terms.",
@@ -5500,7 +5500,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.3 Arithmetic rules: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Add real parts and imaginary coefficients separately.",
       solutionLatex: "4+2i",
@@ -5539,7 +5539,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Conjugation changes the sign of the imaginary part.",
       solutionLatex: "3+4i",
@@ -5578,7 +5578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "This is $3^2+4^2=25$.",
       solutionLatex: "25",
@@ -5635,7 +5635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Equality in standard form is component equality.",
       solutionLatex: "a=c\\text{ and }b=d",
@@ -5686,7 +5686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The imaginary parts cancel, leaving twice the real part.",
       solutionLatex: "z+\\overline{z}=2a=2\\operatorname{Re}(z)",
@@ -5725,7 +5725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Since $z+\\overline{z}=2\\operatorname{Re}(z)$, the real part is 3.",
@@ -5765,7 +5765,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Conjugation changes the sign of the imaginary part.",
       solutionLatex: "3+4i",
@@ -5797,7 +5797,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "This is $3^2+4^2=25$.",
       solutionLatex: "25",
@@ -5847,7 +5847,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Equality in standard form is component equality.",
       solutionLatex: "a=c\\text{ and }b=d",
@@ -5891,7 +5891,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The imaginary parts cancel, leaving twice the real part.",
       solutionLatex: "z+\\overline{z}=2a=2\\operatorname{Re}(z)",
@@ -5923,7 +5923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Since $z+\\overline{z}=2\\operatorname{Re}(z)$, the real part is 3.",
@@ -5956,7 +5956,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Conjugation changes the sign of the imaginary part.",
       solutionLatex: "3+4i",
@@ -5995,7 +5995,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "This is $3^2+4^2=25$.",
       solutionLatex: "25",
@@ -6052,7 +6052,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Equality in standard form is component equality.",
       solutionLatex: "a=c\\text{ and }b=d",
@@ -6103,7 +6103,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The imaginary parts cancel, leaving twice the real part.",
       solutionLatex: "z+\\overline{z}=2a=2\\operatorname{Re}(z)",
@@ -6142,7 +6142,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.4 Real parts, imaginary parts, conjugates: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Since $z+\\overline{z}=2\\operatorname{Re}(z)$, the real part is 3.",
@@ -6182,7 +6182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The Argand point is $(\\operatorname{Re}z,\\operatorname{Im}z)=(-2,3)$.",
@@ -6222,7 +6222,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$i(2+i)=2i+i^2=-1+2i$, a $90^\\circ$ rotation of $(2,1)$.",
       solutionLatex: "-1+2i",
@@ -6278,7 +6278,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The real coordinate stays fixed and the imaginary coordinate changes sign.",
@@ -6318,7 +6318,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The Argand distance from the origin is $\\sqrt{3^2+4^2}=5$.",
       solutionLatex: "5",
@@ -6357,7 +6357,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The sum is $4+2i$, which corresponds to $(4,2)$.",
       solutionLatex: "(4,2)",
@@ -6396,7 +6396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The Argand point is $(\\operatorname{Re}z,\\operatorname{Im}z)=(-2,3)$.",
@@ -6436,7 +6436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$i(2+i)=2i+i^2=-1+2i$, a $90^\\circ$ rotation of $(2,1)$.",
       solutionLatex: "-1+2i",
@@ -6492,7 +6492,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The real coordinate stays fixed and the imaginary coordinate changes sign.",
@@ -6532,7 +6532,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The Argand distance from the origin is $\\sqrt{3^2+4^2}=5$.",
       solutionLatex: "5",
@@ -6571,7 +6571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The sum is $4+2i$, which corresponds to $(4,2)$.",
       solutionLatex: "(4,2)",
@@ -6610,7 +6610,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The Argand point is $(\\operatorname{Re}z,\\operatorname{Im}z)=(-2,3)$.",
@@ -6650,7 +6650,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$i(2+i)=2i+i^2=-1+2i$, a $90^\\circ$ rotation of $(2,1)$.",
       solutionLatex: "-1+2i",
@@ -6706,7 +6706,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The real coordinate stays fixed and the imaginary coordinate changes sign.",
@@ -6746,7 +6746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The Argand distance from the origin is $\\sqrt{3^2+4^2}=5$.",
       solutionLatex: "5",
@@ -6785,7 +6785,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.5 Argand diagram: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The sum is $4+2i$, which corresponds to $(4,2)$.",
       solutionLatex: "(4,2)",
@@ -6824,7 +6824,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The modulus is $\\sqrt2$ and the argument is $\\frac{\\pi}{4}$.",
@@ -6864,7 +6864,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$|1+i|=\\sqrt{1^2+1^2}=\\sqrt2$.",
       solutionLatex: "\\sqrt{2}",
@@ -6922,7 +6922,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The tangent ratio gives a reference angle; the point decides the quadrant.",
@@ -6962,7 +6962,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The point is in quadrant II, so the argument is $\\frac{3\\pi}{4}$.",
@@ -7002,7 +7002,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The modulus of $0-2i$ is $\\sqrt{0^2+(-2)^2}=2$.",
       solutionLatex: "2",
@@ -7041,7 +7041,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The modulus is $\\sqrt2$ and the argument is $\\frac{\\pi}{4}$.",
@@ -7081,7 +7081,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$|1+i|=\\sqrt{1^2+1^2}=\\sqrt2$.",
       solutionLatex: "\\sqrt{2}",
@@ -7139,7 +7139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The tangent ratio gives a reference angle; the point decides the quadrant.",
@@ -7179,7 +7179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The point is in quadrant II, so the argument is $\\frac{3\\pi}{4}$.",
@@ -7219,7 +7219,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.6 Polar form, modulus and argument: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The modulus of $0-2i$ is $\\sqrt{0^2+(-2)^2}=2$.",
       solutionLatex: "2",
@@ -7259,7 +7259,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "De Moivre multiplies the argument by 3.",
       solutionLatex: "\\cos3\\theta+i\\sin3\\theta",
@@ -7291,7 +7291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "A non-zero complex number has 3 distinct cube roots.",
       solutionLatex: "3",
@@ -7340,7 +7340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "This is why polar form is preferred for powers and roots.",
       solutionLatex: "r_1r_2e^{i(\\theta_1+\\theta_2)}",
@@ -7385,7 +7385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Use $k=0,\\ldots,n-1$ to get all distinct roots.",
       solutionLatex:
@@ -7418,7 +7418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The base is 1, so the fifth power is 1.",
       solutionLatex: "1",
@@ -7451,7 +7451,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "De Moivre multiplies the argument by 3.",
       solutionLatex: "\\cos3\\theta+i\\sin3\\theta",
@@ -7490,7 +7490,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "A non-zero complex number has 3 distinct cube roots.",
       solutionLatex: "3",
@@ -7546,7 +7546,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "This is why polar form is preferred for powers and roots.",
       solutionLatex: "r_1r_2e^{i(\\theta_1+\\theta_2)}",
@@ -7598,7 +7598,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Use $k=0,\\ldots,n-1$ to get all distinct roots.",
       solutionLatex:
@@ -7638,7 +7638,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.7 Properties and applications of polar form: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The base is 1, so the fifth power is 1.",
       solutionLatex: "1",
@@ -7678,7 +7678,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Compare real parts in $(\\cos\\theta+i\\sin\\theta)^2$.",
       solutionLatex: "\\cos^2\\theta-\\sin^2\\theta",
@@ -7718,7 +7718,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Compare imaginary parts in the cube and replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$.",
@@ -7775,7 +7775,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Euler/polar form stores cosine in the real part and sine in the imaginary part.",
@@ -7817,7 +7817,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Compare real parts in $(\\cos\\theta+i\\sin\\theta)^2$.",
       solutionLatex: "\\cos^2\\theta-\\sin^2\\theta",
@@ -7857,7 +7857,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Compare imaginary parts in the cube and replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$.",
@@ -7914,7 +7914,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Euler/polar form stores cosine in the real part and sine in the imaginary part.",
@@ -7956,7 +7956,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Compare real parts in $(\\cos\\theta+i\\sin\\theta)^2$.",
       solutionLatex: "\\cos^2\\theta-\\sin^2\\theta",
@@ -7996,7 +7996,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.8 Trigonometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Compare imaginary parts in the cube and replace $\\cos^2\\theta$ by $1-\\sin^2\\theta$.",
@@ -8037,7 +8037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "A fixed modulus from a centre is a circle.",
       solutionLatex: "|z-(1+i)|=2",
@@ -8076,7 +8076,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The number on the right side of the distance equation is the radius.",
@@ -8133,7 +8133,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Argument fixes direction from the reference point.",
       solutionLatex: "\\arg(z-a)=\\theta",
@@ -8172,7 +8172,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The argument condition fixes a ray at angle $\\frac{\\pi}{4}$ from the point 1.",
@@ -8213,7 +8213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The modulus of the multiplier is 2.",
       solutionLatex: "2",
@@ -8253,7 +8253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "A fixed modulus from a centre is a circle.",
       solutionLatex: "|z-(1+i)|=2",
@@ -8292,7 +8292,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The number on the right side of the distance equation is the radius.",
@@ -8349,7 +8349,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Argument fixes direction from the reference point.",
       solutionLatex: "\\arg(z-a)=\\theta",
@@ -8388,7 +8388,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The argument condition fixes a ray at angle $\\frac{\\pi}{4}$ from the point 1.",
@@ -8429,7 +8429,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.9 Geometric applications: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The modulus of the multiplier is 2.",
       solutionLatex: "2",
@@ -8468,7 +8468,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
@@ -8509,7 +8509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
       solutionLatex: "z^2-4z+13",
@@ -8566,7 +8566,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Real coefficients make conjugation preserve the equation $p(z)=0$.",
@@ -8618,7 +8618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The factor theorem turns roots into linear factors and back again.",
@@ -8659,7 +8659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
       solutionLatex: "4",
@@ -8698,7 +8698,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
@@ -8739,7 +8739,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
       solutionLatex: "z^2-4z+13",
@@ -8796,7 +8796,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Real coefficients make conjugation preserve the equation $p(z)=0$.",
@@ -8848,7 +8848,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The factor theorem turns roots into linear factors and back again.",
@@ -8889,7 +8889,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
       solutionLatex: "4",
@@ -8928,7 +8928,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
@@ -8962,7 +8962,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
       solutionLatex: "z^2-4z+13",
@@ -9012,7 +9012,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Real coefficients make conjugation preserve the equation $p(z)=0$.",
@@ -9045,7 +9045,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
@@ -9079,7 +9079,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
       solutionLatex: "z^2-4z+13",
@@ -9129,7 +9129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Real coefficients make conjugation preserve the equation $p(z)=0$.",
@@ -9174,7 +9174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The factor theorem turns roots into linear factors and back again.",
@@ -9208,7 +9208,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
       solutionLatex: "4",
@@ -9240,7 +9240,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The roots are $i$ and $-i$, so the complex factorisation is $(z-i)(z+i)$.",
@@ -9281,7 +9281,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$(z-2)^2+9=z^2-4z+13$.",
       solutionLatex: "z^2-4z+13",
@@ -9338,7 +9338,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Real coefficients make conjugation preserve the equation $p(z)=0$.",
@@ -9390,7 +9390,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The factor theorem turns roots into linear factors and back again.",
@@ -9431,7 +9431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.10 Complex polynomials: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "$2\\operatorname{Re}(2+3i)=4$, and the factor is $z^2-4z+13$.",
       solutionLatex: "4",
@@ -9483,7 +9483,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Base case, hypothesis, and induction step form the proof.",
       solutionLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
@@ -9516,7 +9516,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Factor $k+1$ to get $(k+1)(k+2)/2$.",
       solutionLatex: "\\frac{(k+1)(k+2)}{2}",
@@ -9561,7 +9561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Base case, hypothesis, and induction step form the proof.",
       solutionLatex: "P(1)\\text{ and }P(k)\\Rightarrow P(k+1)",
@@ -9601,7 +9601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.11 Proof by induction: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "Factor $k+1$ to get $(k+1)(k+2)/2$.",
       solutionLatex: "\\frac{(k+1)(k+2)}{2}",
@@ -9641,7 +9641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The binomial theorem expands by choosing $r$ copies of the second term.",
@@ -9674,7 +9674,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The coefficient is $\\binom{5}{3}=10$.",
       solutionLatex: "10",
@@ -9707,7 +9707,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The binomial theorem expands by choosing $r$ copies of the second term.",
@@ -9747,7 +9747,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.12 Binomial theorem: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The coefficient is $\\binom{5}{3}=10$.",
       solutionLatex: "10",
@@ -9787,7 +9787,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.13 Complex numbers and Maple: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The mathematical product is $14-5i$; software should confirm this value.",
@@ -9828,7 +9828,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.13 Complex numbers and Maple: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "The modulus is the radial scale in polar form.",
       solutionLatex: "2",
@@ -9886,7 +9886,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.13 Complex numbers and Maple: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "The exam skill is choosing and explaining the form; software checks arithmetic.",
@@ -9927,7 +9927,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.P Problems for Chapter 3: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown:
         "Polar form turns powers and roots into modulus and argument operations.",
@@ -9968,7 +9968,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.P Problems for Chapter 3: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "A non-zero complex number has exactly 4 fourth roots.",
       solutionLatex: "4",
@@ -10024,7 +10024,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A3 method from A3.P Problems for Chapter 3: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.",
-        "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+        "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
       ],
       solutionMarkdown: "A3 exam performance depends on switching forms deliberately.",
       solutionLatex: "\\text{choose the form to match the task}",
@@ -10195,11 +10195,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000671",
       title: "A3.1-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10216,7 +10216,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000672",
       title: "A3.1-T A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10256,11 +10256,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000674",
       title: "A3.1-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10277,11 +10277,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000675",
       title: "A3.1-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10298,11 +10298,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000681",
       title: "A3.1-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10319,7 +10319,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000682",
       title: "A3.1-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10359,11 +10359,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000684",
       title: "A3.1-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10380,11 +10380,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000685",
       title: "A3.1-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10401,11 +10401,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000691",
       title: "A3.2-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10422,7 +10422,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000692",
       title: "A3.2-T A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10462,7 +10462,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000694",
       title: "A3.2-T A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10482,11 +10482,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000695",
       title: "A3.2-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10503,11 +10503,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000701",
       title: "A3.2-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10524,7 +10524,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000702",
       title: "A3.2-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10564,7 +10564,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000704",
       title: "A3.2-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10584,11 +10584,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000705",
       title: "A3.2-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10605,11 +10605,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000711",
       title: "A3.2-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10626,7 +10626,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000712",
       title: "A3.2-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10666,7 +10666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000714",
       title: "A3.2-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10686,11 +10686,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000715",
       title: "A3.2-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10707,11 +10707,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000721",
       title: "A3.3-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10728,11 +10728,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000722",
       title: "A3.3-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10789,11 +10789,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000725",
       title: "A3.3-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10810,11 +10810,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000731",
       title: "A3.3-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10831,11 +10831,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000732",
       title: "A3.3-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10852,11 +10852,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000741",
       title: "A3.3-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10873,11 +10873,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000742",
       title: "A3.3-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10934,11 +10934,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000745",
       title: "A3.3-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10955,11 +10955,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000751",
       title: "A3.4-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10976,7 +10976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000752",
       title: "A3.4-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11036,7 +11036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000755",
       title: "A3.4-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11056,11 +11056,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000761",
       title: "A3.4-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11077,7 +11077,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000762",
       title: "A3.4-H A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11137,7 +11137,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000765",
       title: "A3.4-H A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11157,11 +11157,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000771",
       title: "A3.4-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11178,7 +11178,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000772",
       title: "A3.4-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11238,7 +11238,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000775",
       title: "A3.4-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11258,11 +11258,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000781",
       title: "A3.5-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11280,11 +11280,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000782",
       title: "A3.5-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11323,7 +11323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000784",
       title: "A3.5-T A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11344,11 +11344,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000785",
       title: "A3.5-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11366,11 +11366,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000791",
       title: "A3.5-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11387,11 +11387,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000792",
       title: "A3.5-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11428,7 +11428,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000794",
       title: "A3.5-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11448,11 +11448,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000795",
       title: "A3.5-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11469,11 +11469,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000801",
       title: "A3.5-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11491,11 +11491,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000802",
       title: "A3.5-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11534,7 +11534,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000804",
       title: "A3.5-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11555,11 +11555,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000805",
       title: "A3.5-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11577,11 +11577,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000811",
       title: "A3.6-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11598,7 +11598,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000812",
       title: "A3.6-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11638,11 +11638,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000814",
       title: "A3.6-D A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11659,7 +11659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000815",
       title: "A3.6-D A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11679,11 +11679,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000821",
       title: "A3.6-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11700,7 +11700,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000822",
       title: "A3.6-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11740,11 +11740,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000824",
       title: "A3.6-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11761,7 +11761,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000825",
       title: "A3.6-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11781,11 +11781,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000831",
       title: "A3.7-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11802,7 +11802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000832",
       title: "A3.7-H A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11862,11 +11862,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000835",
       title: "A3.7-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11883,11 +11883,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000841",
       title: "A3.7-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11904,7 +11904,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000842",
       title: "A3.7-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11964,11 +11964,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000845",
       title: "A3.7-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11985,11 +11985,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000851",
       title: "A3.8-A A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12006,11 +12006,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000852",
       title: "A3.8-A A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12047,11 +12047,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000861",
       title: "A3.8-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12068,11 +12068,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000862",
       title: "A3.8-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12109,11 +12109,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000864",
       title: "A3.8-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12130,11 +12130,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000865",
       title: "A3.8-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12151,11 +12151,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000871",
       title: "A3.9-A A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12173,7 +12173,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000872",
       title: "A3.9-A A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12215,11 +12215,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000874",
       title: "A3.9-A A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12237,7 +12237,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000875",
       title: "A3.9-A A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12258,11 +12258,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000881",
       title: "A3.9-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12279,7 +12279,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000882",
       title: "A3.9-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12319,11 +12319,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000884",
       title: "A3.9-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12340,7 +12340,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000885",
       title: "A3.9-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12360,11 +12360,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000891",
       title: "A3.10-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12381,11 +12381,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000892",
       title: "A3.10-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12442,7 +12442,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000895",
       title: "A3.10-T A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12462,11 +12462,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000901",
       title: "A3.10-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12483,11 +12483,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000902",
       title: "A3.10-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12544,7 +12544,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000905",
       title: "A3.10-T A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12564,11 +12564,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000911",
       title: "A3.10-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12585,11 +12585,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000912",
       title: "A3.10-T A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12626,11 +12626,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000921",
       title: "A3.10-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12648,11 +12648,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000922",
       title: "A3.10-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12712,7 +12712,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000925",
       title: "A3.10-H A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12733,11 +12733,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000931",
       title: "A3.10-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12754,11 +12754,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000932",
       title: "A3.10-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12815,7 +12815,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000935",
       title: "A3.10-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12855,11 +12855,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000942",
       title: "A3.11-P A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12896,11 +12896,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000952",
       title: "A3.11-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12917,11 +12917,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000961",
       title: "A3.12-H A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12938,7 +12938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000962",
       title: "A3.12-H A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12958,11 +12958,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000971",
       title: "A3.12-C A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12979,7 +12979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000972",
       title: "A3.12-C A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12999,11 +12999,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000981",
       title: "A3.13-A A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13020,7 +13020,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000982",
       title: "A3.13-A A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13060,11 +13060,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000991",
       title: "A3.P-Q A3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13081,7 +13081,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000992",
       title: "A3.P-Q A3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13123,8 +13123,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -13132,8 +13132,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -13150,8 +13150,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -13159,8 +13159,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -13168,8 +13168,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -13177,8 +13177,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -13186,8 +13186,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -13195,8 +13195,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -13204,7 +13204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

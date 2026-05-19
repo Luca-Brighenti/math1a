@@ -14,6 +14,7 @@ import type {
   XPEvent
 } from "@/lib/content";
 import { scoreBossFight } from "@/lib/game/bossFights";
+import { mathInputToLatexPreview } from "@/lib/math/plainInput";
 import { validateQuestionAnswer } from "@/lib/math/validation";
 import { useGameStore, useProgressStore } from "@/lib/state";
 import { nowIso } from "@/lib/state/defaults";
@@ -482,15 +483,15 @@ function answerToLatex(answer: JsonValue, question: Question) {
   }
 
   if (question.kind === "numeric" || question.kind === "free-form-latex") {
-    return answer;
+    return mathInputToLatexPreview(answer);
   }
 
   if (question.kind === "vector") {
-    return `\\begin{pmatrix}${answer.replace(/[()[\]<>]/g, "").replace(/,/g, "\\\\")}\\end{pmatrix}`;
+    return mathInputToLatexPreview(answer);
   }
 
   if (question.kind === "matrix") {
-    return `\\begin{pmatrix}${answer.replace(/;/g, "\\\\").replace(/,/g, "&")}\\end{pmatrix}`;
+    return mathInputToLatexPreview(answer);
   }
 
   return "";

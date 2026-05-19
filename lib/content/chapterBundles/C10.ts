@@ -2194,7 +2194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Hyperbolic sine is the odd exponential combination.",
       solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2",
@@ -2233,7 +2233,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "$\\cosh0=(1+1)/2=1$.",
       solutionLatex: "1",
@@ -2288,7 +2288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This follows directly from the exponential definitions.",
       solutionLatex: "\\sinh(-x)=-\\sinh x,\\quad \\cosh(-x)=\\cosh x",
@@ -2341,7 +2341,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "This identity is the hyperbola analogue of $\\cos^2x+\\sin^2x=1$.",
@@ -2382,7 +2382,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $\\cosh^2t-\\sinh^2t=1$.",
       solutionLatex: "x^2-y^2=1",
@@ -2421,7 +2421,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Hyperbolic sine is the odd exponential combination.",
       solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2",
@@ -2460,7 +2460,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "$\\cosh0=(1+1)/2=1$.",
       solutionLatex: "1",
@@ -2515,7 +2515,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This follows directly from the exponential definitions.",
       solutionLatex: "\\sinh(-x)=-\\sinh x,\\quad \\cosh(-x)=\\cosh x",
@@ -2568,7 +2568,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "This identity is the hyperbola analogue of $\\cos^2x+\\sin^2x=1$.",
@@ -2609,7 +2609,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $\\cosh^2t-\\sinh^2t=1$.",
       solutionLatex: "x^2-y^2=1",
@@ -2648,7 +2648,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Hyperbolic sine is the odd exponential combination.",
       solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2",
@@ -2687,7 +2687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "$\\cosh0=(1+1)/2=1$.",
       solutionLatex: "1",
@@ -2742,7 +2742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This follows directly from the exponential definitions.",
       solutionLatex: "\\sinh(-x)=-\\sinh x,\\quad \\cosh(-x)=\\cosh x",
@@ -2795,7 +2795,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "This identity is the hyperbola analogue of $\\cos^2x+\\sin^2x=1$.",
@@ -2836,7 +2836,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.1 Hyperbolic sine and cosine: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $\\cosh^2t-\\sinh^2t=1$.",
       solutionLatex: "x^2-y^2=1",
@@ -2875,7 +2875,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is the hyperbolic analogue of tangent.",
       solutionLatex: "\\tanh x=\\frac{\\sinh x}{\\cosh x}",
@@ -2914,7 +2914,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "$\\tanh0=\\sinh0/\\cosh0=0/1=0$.",
       solutionLatex: "0",
@@ -2969,7 +2969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The graph has horizontal asymptote $y=1$.",
       solutionLatex: "\\lim_{x\\to\\infty}\\tanh x=1",
@@ -3020,7 +3020,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The derivative is always positive.",
       solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
@@ -3059,7 +3059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is the reciprocal hyperbolic cosine.",
       solutionLatex: "\\operatorname{sech}x=\\frac1{\\cosh x}",
@@ -3098,7 +3098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is the hyperbolic analogue of tangent.",
       solutionLatex: "\\tanh x=\\frac{\\sinh x}{\\cosh x}",
@@ -3137,7 +3137,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "$\\tanh0=\\sinh0/\\cosh0=0/1=0$.",
       solutionLatex: "0",
@@ -3192,7 +3192,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The graph has horizontal asymptote $y=1$.",
       solutionLatex: "\\lim_{x\\to\\infty}\\tanh x=1",
@@ -3243,7 +3243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The derivative is always positive.",
       solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
@@ -3282,7 +3282,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.2 Other hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is the reciprocal hyperbolic cosine.",
       solutionLatex: "\\operatorname{sech}x=\\frac1{\\cosh x}",
@@ -3322,7 +3322,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Divide $\\cosh^2x-\\sinh^2x=1$ by $\\cosh^2x$.",
       solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
@@ -3361,7 +3361,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $\\cosh(2t)=1+2\\sinh^2t$.",
       solutionLatex: "19",
@@ -3416,7 +3416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The plus sign differs from the cosine addition formula.",
       solutionLatex: "\\cosh x\\cosh y+\\sinh x\\sinh y",
@@ -3473,7 +3473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This identity is used constantly in C10.",
       solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
@@ -3512,7 +3512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Set $y=x$ in the addition formula.",
       solutionLatex: "\\sinh(2x)=2\\sinh x\\cosh x",
@@ -3552,7 +3552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Divide $\\cosh^2x-\\sinh^2x=1$ by $\\cosh^2x$.",
       solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
@@ -3591,7 +3591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $\\cosh(2t)=1+2\\sinh^2t$.",
       solutionLatex: "19",
@@ -3646,7 +3646,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The plus sign differs from the cosine addition formula.",
       solutionLatex: "\\cosh x\\cosh y+\\sinh x\\sinh y",
@@ -3703,7 +3703,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This identity is used constantly in C10.",
       solutionLatex: "1-\\tanh^2x=\\operatorname{sech}^2x",
@@ -3742,7 +3742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.3 Hyperbolic identities: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Set $y=x$ in the addition formula.",
       solutionLatex: "\\sinh(2x)=2\\sinh x\\cosh x",
@@ -3781,7 +3781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is one of the core derivatives to remember.",
       solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
@@ -3820,7 +3820,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $(1/5)\\cosh(5x)$ and $\\cosh(\\ln3)=5/3$.",
       solutionLatex: "\\frac{2}{5}",
@@ -3876,7 +3876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Differentiate $1/\\cosh x$.",
       solutionLatex: "-\\operatorname{sech}x\\tanh x",
@@ -3935,7 +3935,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This matches Example 10.4.1.",
       solutionLatex: "f'(x)=-2\\tanh(2x)",
@@ -3974,7 +3974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Reverse $d(\\cosh u)/du=\\sinh u$ and divide by $5$.",
       solutionLatex: "\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C",
@@ -4013,7 +4013,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is one of the core derivatives to remember.",
       solutionLatex: "\\frac{d}{dx}\\tanh x=\\operatorname{sech}^2x",
@@ -4052,7 +4052,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $(1/5)\\cosh(5x)$ and $\\cosh(\\ln3)=5/3$.",
       solutionLatex: "\\frac{2}{5}",
@@ -4108,7 +4108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Differentiate $1/\\cosh x$.",
       solutionLatex: "-\\operatorname{sech}x\\tanh x",
@@ -4167,7 +4167,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This matches Example 10.4.1.",
       solutionLatex: "f'(x)=-2\\tanh(2x)",
@@ -4206,7 +4206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.4 Hyperbolic derivatives and integrals: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Reverse $d(\\cosh u)/du=\\sinh u$ and divide by $5$.",
       solutionLatex: "\\int\\sinh(5x)\\,dx=\\frac15\\cosh(5x)+C",
@@ -4245,7 +4245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This comes from solving $\\sinh y=x$ for $y$.",
       solutionLatex: "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})",
@@ -4284,7 +4284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "$\\cosh^{-1}$ returns the non-negative restricted-domain value.",
@@ -4341,7 +4341,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Without this restriction, $\\cosh$ is not one-to-one.",
       solutionLatex: "\\cosh:[0,\\infty)\\to[1,\\infty)",
@@ -4398,7 +4398,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The positive square root is used because $\\cosh y>0$.",
       solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
@@ -4437,7 +4437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The domain is $-1<x<1$.",
       solutionLatex: "\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}",
@@ -4476,7 +4476,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This comes from solving $\\sinh y=x$ for $y$.",
       solutionLatex: "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})",
@@ -4515,7 +4515,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "$\\cosh^{-1}$ returns the non-negative restricted-domain value.",
@@ -4572,7 +4572,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Without this restriction, $\\cosh$ is not one-to-one.",
       solutionLatex: "\\cosh:[0,\\infty)\\to[1,\\infty)",
@@ -4629,7 +4629,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The positive square root is used because $\\cosh y>0$.",
       solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
@@ -4668,7 +4668,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The domain is $-1<x<1$.",
       solutionLatex: "\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}",
@@ -4707,7 +4707,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This comes from solving $\\sinh y=x$ for $y$.",
       solutionLatex: "\\sinh^{-1}x=\\ln(x+\\sqrt{x^2+1})",
@@ -4746,7 +4746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "$\\cosh^{-1}$ returns the non-negative restricted-domain value.",
@@ -4803,7 +4803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Without this restriction, $\\cosh$ is not one-to-one.",
       solutionLatex: "\\cosh:[0,\\infty)\\to[1,\\infty)",
@@ -4860,7 +4860,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The positive square root is used because $\\cosh y>0$.",
       solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
@@ -4899,7 +4899,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.5 Inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The domain is $-1<x<1$.",
       solutionLatex: "\\frac{d}{dx}\\tanh^{-1}x=\\frac1{1-x^2}",
@@ -4941,7 +4941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is the general form of the $\\sinh^{-1}$ antiderivative.",
       solutionLatex:
@@ -4981,7 +4981,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "$x^2-2x+10=(x-1)^2+9$, so $a=3$.",
       solutionLatex: "3",
@@ -5036,7 +5036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The plus sign inside the square root matches $\\sinh^{-1}$.",
       solutionLatex: "\\sinh^{-1}\\left(\\frac xa\\right)+C",
@@ -5093,7 +5093,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This is Example 10.6.1(b).",
       solutionLatex: "\\sinh^{-1}\\left(\\frac{x-1}{3}\\right)+C",
@@ -5132,7 +5132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.6 Integration leading to inverse hyperbolic functions: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Factor the square root to match the standard form.",
       solutionLatex: "\\frac13\\sinh^{-1}(3x)+C",
@@ -5171,7 +5171,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This identity drives simplification and inverse calculations.",
       solutionLatex: "\\cosh^2x-\\sinh^2x=1",
@@ -5210,7 +5210,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "$\\tanh'0=\\operatorname{sech}^20=1$.",
       solutionLatex: "1",
@@ -5266,7 +5266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The remaining formulas can often be reconstructed.",
       solutionLatex: "\\sinh,\\cosh,\\tanh,\\cosh^2-\\sinh^2=1",
@@ -5323,7 +5323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "These two definitions are the safest starting point.",
       solutionLatex: "\\sinh x=\\frac{e^x-e^{-x}}2,\\quad \\cosh x=\\frac{e^x+e^{-x}}2",
@@ -5363,7 +5363,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.7 Hyperbolic formula summary: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "This formula also underlies a standard integral.",
       solutionLatex: "\\frac{d}{dx}\\sinh^{-1}x=\\frac1{\\sqrt{1+x^2}}",
@@ -5402,7 +5402,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "A coordinate choice sets the vertex height to match this form.",
@@ -5443,7 +5443,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "At $x=0$, the catenary has height $H/w$ in the chosen coordinates.",
@@ -5501,7 +5501,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The differential equation solves to a hyperbolic cosine.",
       solutionLatex: "\\text{force balance and arc length}",
@@ -5540,7 +5540,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "A coordinate choice sets the vertex height to match this form.",
@@ -5581,7 +5581,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.8 Catenary appendix: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "At $x=0$, the catenary has height $H/w$ in the chosen coordinates.",
@@ -5621,7 +5621,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.9 Maple notes: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Maple uses the `arc` prefix for inverse hyperbolic functions.",
       solutionLatex: "\\texttt{arcsinh}(x)",
@@ -5662,7 +5662,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.9 Maple notes: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The notes list six direct hyperbolic function names.",
       solutionLatex: "6",
@@ -5721,7 +5721,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.9 Maple notes: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Not every hyperbolic result follows the naive trig analogy.",
       solutionLatex: "\\arctan(\\sinh x)",
@@ -5762,7 +5762,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.P Problems for Chapter 10: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown:
         "This order handles graphs, proofs, derivatives, integrals, and inverse functions.",
@@ -5803,7 +5803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.P Problems for Chapter 10: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "Use $\\cosh(2t)=1+2\\sinh^2t$.",
       solutionLatex: "19",
@@ -5859,7 +5859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C10 method from C10.P Problems for Chapter 10: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.",
-        "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+        "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
       ],
       solutionMarkdown: "The definitions remove ambiguity.",
       solutionLatex: "\\frac{e^x-e^{-x}}2,\\ \\frac{e^x+e^{-x}}2",
@@ -6008,11 +6008,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003251",
       title: "C10.1-D C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6029,7 +6029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003252",
       title: "C10.1-D C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6089,11 +6089,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003255",
       title: "C10.1-D C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6110,11 +6110,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003261",
       title: "C10.1-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6131,7 +6131,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003262",
       title: "C10.1-H C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6191,11 +6191,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003265",
       title: "C10.1-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6212,11 +6212,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003271",
       title: "C10.1-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6233,7 +6233,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003272",
       title: "C10.1-C C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6293,11 +6293,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003275",
       title: "C10.1-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6314,11 +6314,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003281",
       title: "C10.2-D C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6335,7 +6335,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003282",
       title: "C10.2-D C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6395,11 +6395,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003285",
       title: "C10.2-D C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6416,11 +6416,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003291",
       title: "C10.2-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6437,7 +6437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003292",
       title: "C10.2-C C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6497,11 +6497,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003295",
       title: "C10.2-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6518,11 +6518,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003301",
       title: "C10.3-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6539,7 +6539,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003302",
       title: "C10.3-H C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6599,11 +6599,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003305",
       title: "C10.3-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6620,11 +6620,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003311",
       title: "C10.3-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6641,7 +6641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003312",
       title: "C10.3-C C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6701,11 +6701,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003315",
       title: "C10.3-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6722,11 +6722,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003321",
       title: "C10.4-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6743,7 +6743,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003322",
       title: "C10.4-H C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6803,11 +6803,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003325",
       title: "C10.4-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6824,11 +6824,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003331",
       title: "C10.4-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6845,7 +6845,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003332",
       title: "C10.4-C C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6905,11 +6905,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003335",
       title: "C10.4-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6926,11 +6926,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003341",
       title: "C10.5-D C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6947,7 +6947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003342",
       title: "C10.5-D C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7007,11 +7007,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003345",
       title: "C10.5-D C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7028,11 +7028,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003351",
       title: "C10.5-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7049,7 +7049,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003352",
       title: "C10.5-H C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7109,11 +7109,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003355",
       title: "C10.5-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7130,11 +7130,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003361",
       title: "C10.5-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7151,7 +7151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003362",
       title: "C10.5-C C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7211,11 +7211,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003365",
       title: "C10.5-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7232,11 +7232,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003371",
       title: "C10.6-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7253,7 +7253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003372",
       title: "C10.6-C C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7313,11 +7313,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003375",
       title: "C10.6-C C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7334,11 +7334,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003381",
       title: "C10.7-T C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7355,7 +7355,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003382",
       title: "C10.7-T C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7415,11 +7415,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003385",
       title: "C10.7-T C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7436,11 +7436,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003391",
       title: "C10.8-A C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7457,7 +7457,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003392",
       title: "C10.8-A C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7497,11 +7497,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003401",
       title: "C10.8-H C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7518,7 +7518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003402",
       title: "C10.8-H C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7538,11 +7538,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003411",
       title: "C10.9-A C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7559,7 +7559,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003412",
       title: "C10.9-A C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7599,11 +7599,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003421",
       title: "C10.P-Q C10 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7620,7 +7620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003422",
       title: "C10.P-Q C10 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7662,8 +7662,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -7671,8 +7671,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -7689,8 +7689,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -7698,8 +7698,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -7707,8 +7707,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -7716,8 +7716,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -7725,8 +7725,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -7734,8 +7734,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -7743,7 +7743,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

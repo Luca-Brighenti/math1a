@@ -1145,7 +1145,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The quotient rule for continuity requires the denominator value to be non-zero.",
@@ -1179,7 +1179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The numerator and denominator are continuous, and the denominator is $-1$ at $x=1$.",
@@ -1231,7 +1231,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The output $f(a)$ becomes the input where the outside function must be continuous.",
@@ -1283,7 +1283,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Continuity requires $1=e^b$, so $b=0$; $a$ is unrestricted.",
       solutionLatex: "b=0",
@@ -1316,7 +1316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Since $\\tan x=\\sin x/\\cos x$, the denominator must be non-zero.",
@@ -1350,7 +1350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The quotient rule for continuity requires the denominator value to be non-zero.",
@@ -1391,7 +1391,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The numerator and denominator are continuous, and the denominator is $-1$ at $x=1$.",
@@ -1450,7 +1450,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The output $f(a)$ becomes the input where the outside function must be continuous.",
@@ -1509,7 +1509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Continuity requires $1=e^b$, so $b=0$; $a$ is unrestricted.",
       solutionLatex: "b=0",
@@ -1549,7 +1549,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.1 Combining continuous functions: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Since $\\tan x=\\sin x/\\cos x$, the denominator must be non-zero.",
@@ -1590,7 +1590,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "At the left endpoint of a closed interval, approach from inside the interval.",
@@ -1631,7 +1631,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$|x|$ tends to $0$ from both sides and $f(0)=0$.",
       solutionLatex: "1",
@@ -1688,7 +1688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Endpoint limits are one-sided because the interval contains points only on one side.",
@@ -1747,7 +1747,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The removable discontinuity is filled by choosing $k$ equal to the limiting value $8$.",
@@ -1788,7 +1788,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "A rational function is continuous wherever its denominator is non-zero.",
@@ -1829,7 +1829,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "At the left endpoint of a closed interval, approach from inside the interval.",
@@ -1870,7 +1870,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$|x|$ tends to $0$ from both sides and $f(0)=0$.",
       solutionLatex: "1",
@@ -1927,7 +1927,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Endpoint limits are one-sided because the interval contains points only on one side.",
@@ -1986,7 +1986,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The removable discontinuity is filled by choosing $k$ equal to the limiting value $8$.",
@@ -2027,7 +2027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.2 Continuity on intervals: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "A rational function is continuous wherever its denominator is non-zero.",
@@ -2071,7 +2071,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "IVT guarantees at least one input in the closed interval where the function takes the intermediate value.",
@@ -2105,7 +2105,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The polynomial is continuous, $f(0)=3$, and $f(1)=-1$.",
       solutionLatex: "1",
@@ -2154,7 +2154,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Continuity on the whole closed interval is the non-negotiable hypothesis.",
@@ -2207,7 +2207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The sign change on $[0,\\pi/2]$ gives a root by IVT.",
       solutionLatex: "g(0)=-1,\\quad g(\\pi/2)=e^{\\pi/2}>0",
@@ -2240,7 +2240,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "A zero of $g$ means $f(c)-c=0$, so $f(c)=c$.",
       solutionLatex: "f(c)=c",
@@ -2276,7 +2276,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "IVT guarantees at least one input in the closed interval where the function takes the intermediate value.",
@@ -2317,7 +2317,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The polynomial is continuous, $f(0)=3$, and $f(1)=-1$.",
       solutionLatex: "1",
@@ -2373,7 +2373,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Continuity on the whole closed interval is the non-negotiable hypothesis.",
@@ -2433,7 +2433,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The sign change on $[0,\\pi/2]$ gives a root by IVT.",
       solutionLatex: "g(0)=-1,\\quad g(\\pi/2)=e^{\\pi/2}>0",
@@ -2473,7 +2473,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.3 Intermediate value theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "A zero of $g$ means $f(c)-c=0$, so $f(c)=c$.",
       solutionLatex: "f(c)=c",
@@ -2512,7 +2512,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "For all $x\\in[a,b]$, the attained minimum value is no larger than $f(x)$ and the attained maximum value is no smaller.",
@@ -2546,7 +2546,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The vertex is at $x=5$ and $f(5)=-9$.",
       solutionLatex: "-9",
@@ -2597,7 +2597,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Both continuity and closed-interval hypotheses are required.",
       solutionLatex: "\\text{continuous on a closed interval}",
@@ -2642,7 +2642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The interval is open, so the maximum-minimum theorem does not apply.",
@@ -2676,7 +2676,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The endpoint values are $f(1)=7$ and $f(10)=16$, so the maximum value is $16$.",
@@ -2709,7 +2709,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "For all $x\\in[a,b]$, the attained minimum value is no larger than $f(x)$ and the attained maximum value is no smaller.",
@@ -2750,7 +2750,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The vertex is at $x=5$ and $f(5)=-9$.",
       solutionLatex: "-9",
@@ -2808,7 +2808,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Both continuity and closed-interval hypotheses are required.",
       solutionLatex: "\\text{continuous on a closed interval}",
@@ -2860,7 +2860,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The interval is open, so the maximum-minimum theorem does not apply.",
@@ -2901,7 +2901,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.4 Maximum-minimum theorem: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The endpoint values are $f(1)=7$ and $f(10)=16$, so the maximum value is $16$.",
@@ -2941,7 +2941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "C3 questions are won by checking the theorem hypotheses before quoting the result.",
@@ -2982,7 +2982,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "By IVT, $0$ lies between the endpoint values, so a zero exists.",
@@ -3039,7 +3039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Intermediate values and extrema are different conclusion types.",
@@ -3097,7 +3097,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Once the hypotheses are checked, IVT supplies the root.",
       solutionLatex: "\\exists c\\in[a,b]:f(c)=0",
@@ -3137,7 +3137,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C3 method from C3.P Problems for Chapter 3: check continuity and interval hypotheses before naming the theorem.",
-        "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The boundedness corollary follows from applying maximum-minimum to $|f|$.",
@@ -3243,11 +3243,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001941",
       title: "C3.1-H C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3264,7 +3264,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001942",
       title: "C3.1-H C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3324,11 +3324,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001945",
       title: "C3.1-H C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3345,11 +3345,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001951",
       title: "C3.1-C C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3366,7 +3366,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001952",
       title: "C3.1-C C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3426,11 +3426,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001955",
       title: "C3.1-C C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3447,11 +3447,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001961",
       title: "C3.2-D C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3468,7 +3468,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001962",
       title: "C3.2-D C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3528,11 +3528,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001965",
       title: "C3.2-D C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3549,11 +3549,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001971",
       title: "C3.2-C C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3570,7 +3570,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001972",
       title: "C3.2-C C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3630,11 +3630,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001975",
       title: "C3.2-C C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3651,11 +3651,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001981",
       title: "C3.3-H C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3672,7 +3672,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001982",
       title: "C3.3-H C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3732,11 +3732,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001985",
       title: "C3.3-H C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3753,11 +3753,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001991",
       title: "C3.3-C C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3774,7 +3774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001992",
       title: "C3.3-C C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3834,11 +3834,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001995",
       title: "C3.3-C C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3855,11 +3855,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002001",
       title: "C3.4-H C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3876,7 +3876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002002",
       title: "C3.4-H C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3936,7 +3936,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002005",
       title: "C3.4-H C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -3956,11 +3956,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002011",
       title: "C3.4-C C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -3977,7 +3977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002012",
       title: "C3.4-C C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -4037,7 +4037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002015",
       title: "C3.4-C C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -4057,11 +4057,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002021",
       title: "C3.P-Q C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4078,7 +4078,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002022",
       title: "C3.P-Q C3 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -4138,11 +4138,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002025",
       title: "C3.P-Q C3 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4161,8 +4161,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -4170,8 +4170,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -4188,8 +4188,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -4197,8 +4197,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -4206,8 +4206,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -4215,8 +4215,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -4224,8 +4224,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -4233,8 +4233,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -4242,7 +4242,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

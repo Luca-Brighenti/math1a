@@ -4007,7 +4007,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression using Maple-style input.",
       promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
@@ -4249,7 +4249,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression using Maple-style input.",
       promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
@@ -4491,7 +4491,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+        "A1.1-T: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression using Maple-style input.",
       promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
@@ -4733,7 +4733,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.1-D: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+        "A1.1-D: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression using Maple-style input.",
       promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
@@ -4975,7 +4975,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.1-C: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression in LaTeX.",
+        "A1.1-C: Simplify $2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}$. Type the simplified vector expression using Maple-style input.",
       promptLatex: "2(\\mathbf{a}-\\mathbf{b})+3\\mathbf{b}-\\mathbf{a}",
       validation: {
         kind: "latex",
@@ -5217,7 +5217,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ using angle-bracket vector input.",
       promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
@@ -5454,7 +5454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ using angle-bracket vector input.",
       promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
@@ -5691,7 +5691,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+        "A1.2-T: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ using angle-bracket vector input.",
       promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
@@ -5928,7 +5928,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.2-D: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+        "A1.2-D: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ using angle-bracket vector input.",
       promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
@@ -6165,7 +6165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "A1.2-H: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+        "A1.2-H: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ using angle-bracket vector input.",
       promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
@@ -6284,7 +6284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "A1.2-C: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+        "A1.2-C: For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ using angle-bracket vector input.",
       promptLatex: "3(1,-2,3)-2(4,0,-1)",
       validation: {
         kind: "latex",
@@ -11170,11 +11170,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000031",
       title: "A1.1-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11192,7 +11192,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000032",
       title: "A1.1-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11255,7 +11255,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000035",
       title: "A1.1-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11276,11 +11276,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000041",
       title: "A1.1-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11298,7 +11298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000042",
       title: "A1.1-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11361,7 +11361,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000045",
       title: "A1.1-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11382,11 +11382,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000051",
       title: "A1.1-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11404,7 +11404,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000052",
       title: "A1.1-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11467,7 +11467,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000055",
       title: "A1.1-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11488,11 +11488,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000061",
       title: "A1.1-D A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11510,7 +11510,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000062",
       title: "A1.1-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11573,7 +11573,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000065",
       title: "A1.1-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11594,11 +11594,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000071",
       title: "A1.1-C A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11616,7 +11616,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000072",
       title: "A1.1-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11679,7 +11679,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000075",
       title: "A1.1-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11700,11 +11700,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000081",
       title: "A1.2-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11722,7 +11722,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000082",
       title: "A1.2-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11785,7 +11785,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000085",
       title: "A1.2-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11806,11 +11806,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000091",
       title: "A1.2-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11828,7 +11828,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000092",
       title: "A1.2-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11891,7 +11891,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000095",
       title: "A1.2-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11912,11 +11912,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000101",
       title: "A1.2-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11934,7 +11934,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000102",
       title: "A1.2-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11997,7 +11997,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000105",
       title: "A1.2-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12018,11 +12018,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000111",
       title: "A1.2-D A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12040,7 +12040,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000112",
       title: "A1.2-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12103,7 +12103,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000115",
       title: "A1.2-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12124,11 +12124,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000121",
       title: "A1.2-H A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12146,7 +12146,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000122",
       title: "A1.2-H A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12188,11 +12188,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000131",
       title: "A1.2-C A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12210,7 +12210,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000132",
       title: "A1.2-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12273,7 +12273,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000135",
       title: "A1.2-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12294,11 +12294,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000141",
       title: "A1.3-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12316,7 +12316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000142",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12358,7 +12358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000144",
       title: "A1.3-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12379,7 +12379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000145",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12400,11 +12400,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000151",
       title: "A1.3-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12422,7 +12422,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000152",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12464,7 +12464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000154",
       title: "A1.3-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12485,7 +12485,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000155",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12506,11 +12506,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000161",
       title: "A1.3-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12528,7 +12528,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000162",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12570,7 +12570,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000164",
       title: "A1.3-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12591,7 +12591,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000165",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12612,11 +12612,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000171",
       title: "A1.3-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12634,7 +12634,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000172",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12676,7 +12676,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000174",
       title: "A1.3-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12697,7 +12697,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000175",
       title: "A1.3-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12718,11 +12718,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000181",
       title: "A1.3-D A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12740,7 +12740,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000182",
       title: "A1.3-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12782,7 +12782,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000184",
       title: "A1.3-D A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12803,7 +12803,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000185",
       title: "A1.3-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12824,11 +12824,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000191",
       title: "A1.3-C A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12846,7 +12846,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000192",
       title: "A1.3-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12888,7 +12888,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000194",
       title: "A1.3-C A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12909,7 +12909,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000195",
       title: "A1.3-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12930,11 +12930,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000201",
       title: "A1.4-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12952,7 +12952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000202",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12994,7 +12994,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000204",
       title: "A1.4-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13015,7 +13015,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000205",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13036,11 +13036,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000211",
       title: "A1.4-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13058,7 +13058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000212",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13100,7 +13100,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000214",
       title: "A1.4-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13121,7 +13121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000215",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13142,11 +13142,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000221",
       title: "A1.4-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13164,7 +13164,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000222",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13206,7 +13206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000224",
       title: "A1.4-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13227,7 +13227,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000225",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13248,11 +13248,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000231",
       title: "A1.4-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13270,7 +13270,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000232",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13312,7 +13312,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000234",
       title: "A1.4-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13333,7 +13333,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000235",
       title: "A1.4-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13354,11 +13354,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000241",
       title: "A1.4-D A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13376,7 +13376,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000242",
       title: "A1.4-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13418,7 +13418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000244",
       title: "A1.4-D A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13439,7 +13439,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000245",
       title: "A1.4-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13460,11 +13460,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000251",
       title: "A1.4-C A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13482,7 +13482,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000252",
       title: "A1.4-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13524,7 +13524,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000254",
       title: "A1.4-C A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13545,7 +13545,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000255",
       title: "A1.4-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13566,11 +13566,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000261",
       title: "A1.5-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13588,7 +13588,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000262",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13630,7 +13630,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000264",
       title: "A1.5-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13651,7 +13651,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000265",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13672,11 +13672,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000271",
       title: "A1.5-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13694,7 +13694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000272",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13736,7 +13736,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000274",
       title: "A1.5-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13757,7 +13757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000275",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13778,11 +13778,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000281",
       title: "A1.5-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13800,7 +13800,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000282",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13842,7 +13842,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000284",
       title: "A1.5-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13863,7 +13863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000285",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13884,11 +13884,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000291",
       title: "A1.5-T A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -13906,7 +13906,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000292",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13948,7 +13948,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000294",
       title: "A1.5-T A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13969,7 +13969,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000295",
       title: "A1.5-T A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -13990,11 +13990,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000301",
       title: "A1.5-D A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -14012,7 +14012,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000302",
       title: "A1.5-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14054,7 +14054,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000304",
       title: "A1.5-D A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14075,7 +14075,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000305",
       title: "A1.5-D A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14096,11 +14096,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000311",
       title: "A1.5-H A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -14118,7 +14118,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000312",
       title: "A1.5-H A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14160,11 +14160,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000321",
       title: "A1.5-C A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -14182,7 +14182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000322",
       title: "A1.5-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14224,7 +14224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000324",
       title: "A1.5-C A1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14245,7 +14245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000325",
       title: "A1.5-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14266,11 +14266,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000331",
       title: "A1.6-A A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -14288,7 +14288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000332",
       title: "A1.6-A A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14330,11 +14330,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000341",
       title: "A1.6-C A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -14352,7 +14352,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000342",
       title: "A1.6-C A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14394,11 +14394,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000351",
       title: "A1.P-Q A1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -14416,7 +14416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000000352",
       title: "A1.P-Q A1 answer help",
-      examples: ["1, -2, 3", "(1,0,4)"],
+      examples: ["<1,-2,3>", "<1,0,4>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -14460,8 +14460,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -14469,8 +14469,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -14487,8 +14487,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -14496,8 +14496,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -14505,8 +14505,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -14514,8 +14514,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -14523,8 +14523,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -14532,8 +14532,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -14541,7 +14541,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

@@ -29,6 +29,10 @@ import type { BossFightIndexEntry } from "@/lib/content/courseShellIndex";
 import type { CourseSearchIndexEntry } from "@/lib/content/courseSearchIndex";
 import { buildDailyWarmupPlan } from "@/lib/game/dailyWarmup";
 import {
+  MAPLE_STYLE_INPUT_DESCRIPTION,
+  mathInputToLatexPreview
+} from "@/lib/math/plainInput";
+import {
   createProgressBackup,
   makeProfileStorageKey,
   nowIso,
@@ -466,8 +470,9 @@ function OnboardingPanel({
   onDismiss: () => void;
 }) {
   const examples = latexInputExamples.slice(0, 6);
-  const [sampleLatex, setSampleLatex] = React.useState("\\frac{x^2+1}{2}");
-  const tutorialComplete = sampleLatex.includes("\\frac") && sampleLatex.includes("{");
+  const [sampleInput, setSampleInput] = React.useState("(x^2+1)/(2)");
+  const tutorialComplete =
+    sampleInput.includes("^") && sampleInput.includes("/") && sampleInput.includes("(");
 
   return (
     <section className="mt-4 rounded-md border border-primary/30 bg-primary/5 p-3">
@@ -479,7 +484,7 @@ function OnboardingPanel({
           </p>
           <p className="mt-1 text-sm leading-6 text-muted-foreground">
             Create a local profile in the right rail, export progress for backups, and
-            type answers with ordinary LaTeX syntax. Progress stays on this device.
+            type answers with Maple-style input. Progress stays on this device.
           </p>
         </div>
         <button
@@ -493,21 +498,20 @@ function OnboardingPanel({
       </div>
       <div className="mt-3 grid gap-3 rounded-md border border-border bg-white p-3 md:grid-cols-[minmax(0,1fr)_220px]">
         <label className="grid gap-2 text-sm">
-          Try a LaTeX answer
+          Try a Maple-style answer
           <input
-            aria-label="Onboarding LaTeX practice"
+            aria-label="Onboarding math input practice"
             className="min-h-11 rounded-md border border-border bg-background px-3 py-2 font-mono"
-            onChange={(event) => setSampleLatex(event.target.value)}
-            value={sampleLatex}
+            onChange={(event) => setSampleInput(event.target.value)}
+            value={sampleInput}
           />
           <span className="text-xs text-muted-foreground">
-            Use braces for grouped expressions, for example \frac{"{x+1}"}
-            {"{2}"}.
+            {MAPLE_STYLE_INPUT_DESCRIPTION}
           </span>
         </label>
         <div>
           <p className="text-sm font-medium">Rendered preview</p>
-          <MathBlock className="mt-2" latex={sampleLatex} />
+          <MathBlock className="mt-2" latex={mathInputToLatexPreview(sampleInput)} />
         </div>
       </div>
       <div className="mt-3 grid gap-2 md:grid-cols-2 xl:grid-cols-3">
@@ -621,7 +625,7 @@ function LearnPanel({
         <p className="mt-1 text-muted-foreground">
           Read each lesson in order: meaning, purpose, method, small example, trap, then
           the ready check. Every formula below is rendered for reading; only answers you
-          type in Practice use LaTeX input.
+          type in Practice use Maple-style input.
         </p>
       </div>
       {lessons.map((lesson) => {
@@ -812,7 +816,7 @@ function PracticePanel({
               className="rounded border border-border bg-white px-2 py-1 font-mono text-xs"
               key={kind}
             >
-              {kind}: {count}
+              {questionKindLabel(kind)}: {count}
             </span>
           ))}
         </div>
@@ -836,6 +840,10 @@ function PracticePanel({
       </div>
     </div>
   );
+}
+
+function questionKindLabel(kind: string) {
+  return kind === "free-form-latex" ? "maple-style" : kind;
 }
 
 function WidgetPanel({ widgetChallenges }: { widgetChallenges: WidgetChallenge[] }) {
@@ -1013,7 +1021,7 @@ function ReviewPanel({
         </p>
       </div>
       <div className="rounded-md border border-border bg-background p-3">
-        <p className="text-sm font-semibold">LaTeX answer patterns</p>
+        <p className="text-sm font-semibold">Maple-style answer patterns</p>
         <div className="mt-3 grid gap-2 md:grid-cols-2">
           {latexInputExamples.map((example) => (
             <div
@@ -1023,7 +1031,7 @@ function ReviewPanel({
               <span className="font-medium">{example.label}</span>
               <code className="mt-1 block font-mono text-xs">{example.latex}</code>
               <span className="mt-2 block">
-                Preview: <InlineMath latex={example.latex} />
+                Preview: <InlineMath latex={mathInputToLatexPreview(example.latex)} />
               </span>
               <span className="mt-1 block text-xs text-muted-foreground">
                 {example.renderedHint}

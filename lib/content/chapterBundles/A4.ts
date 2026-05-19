@@ -2676,7 +2676,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Let $y=\\lambda$, then $x=2\\lambda+1$.",
       solutionLatex:
@@ -2717,7 +2717,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The two equations are parallel lines with different right-hand sides.",
@@ -2775,7 +2775,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "A unique solution corresponds to one intersection point.",
       solutionLatex: "\\text{unique solution}",
@@ -2827,7 +2827,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "A contradiction in the reduced system proves inconsistency.",
       solutionLatex: "0=-6\\Rightarrow\\text{no solution}",
@@ -2866,7 +2866,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Adding equations gives $2x=4$, so $x=2$ and then $y=1$.",
       solutionLatex: "\\begin{pmatrix}2\\\\1\\end{pmatrix}",
@@ -2908,7 +2908,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Let $y=\\lambda$, then $x=2\\lambda+1$.",
       solutionLatex:
@@ -2949,7 +2949,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The two equations are parallel lines with different right-hand sides.",
@@ -3007,7 +3007,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "A unique solution corresponds to one intersection point.",
       solutionLatex: "\\text{unique solution}",
@@ -3059,7 +3059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "A contradiction in the reduced system proves inconsistency.",
       solutionLatex: "0=-6\\Rightarrow\\text{no solution}",
@@ -3098,7 +3098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Adding equations gives $2x=4$, so $x=2$ and then $y=1$.",
       solutionLatex: "\\begin{pmatrix}2\\\\1\\end{pmatrix}",
@@ -3140,7 +3140,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Let $y=\\lambda$, then $x=2\\lambda+1$.",
       solutionLatex:
@@ -3181,7 +3181,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The two equations are parallel lines with different right-hand sides.",
@@ -3239,7 +3239,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "A unique solution corresponds to one intersection point.",
       solutionLatex: "\\text{unique solution}",
@@ -3291,7 +3291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "A contradiction in the reduced system proves inconsistency.",
       solutionLatex: "0=-6\\Rightarrow\\text{no solution}",
@@ -3330,7 +3330,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.1 Introduction to linear equations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Adding equations gives $2x=4$, so $x=2$ and then $y=1$.",
       solutionLatex: "\\begin{pmatrix}2\\\\1\\end{pmatrix}",
@@ -3372,7 +3372,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Use columns $x,y,z$ and put the right-hand side in the last column.",
@@ -3413,7 +3413,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "$A$ stores coefficients, $x$ stores unknowns, and $b$ stores right-hand sides.",
@@ -3469,7 +3469,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Keeping zero entries preserves the variable-column order.",
       solutionLatex: "0\\text{ coefficients stay in place}",
@@ -3509,7 +3509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Each coefficient column corresponds to one unknown.",
       solutionLatex: "4",
@@ -3552,7 +3552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The last column is the right-hand side, not part of $A$.",
       solutionLatex: "\\begin{pmatrix}1&0&2\\\\3&-1&0\\end{pmatrix}",
@@ -3594,7 +3594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Use columns $x,y,z$ and put the right-hand side in the last column.",
@@ -3635,7 +3635,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "$A$ stores coefficients, $x$ stores unknowns, and $b$ stores right-hand sides.",
@@ -3691,7 +3691,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Keeping zero entries preserves the variable-column order.",
       solutionLatex: "0\\text{ coefficients stay in place}",
@@ -3731,7 +3731,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Each coefficient column corresponds to one unknown.",
       solutionLatex: "4",
@@ -3774,7 +3774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.2 Systems and matrix notation: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The last column is the right-hand side, not part of $A$.",
       solutionLatex: "\\begin{pmatrix}1&0&2\\\\3&-1&0\\end{pmatrix}",
@@ -3818,7 +3818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Row 2 becomes $(2,5,8)-2(1,2,3)=(0,1,2)$.",
       solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}",
@@ -3858,7 +3858,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The target row is written first, then the replacement rule.",
       solutionLatex: "R_2\\mapsto R_2-2R_1",
@@ -3915,7 +3915,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Reversibility is the reason the solution set is preserved.",
       solutionLatex: "R_i\\mapsto R_i-\\lambda R_j",
@@ -3967,7 +3967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The old and new systems imply each other, so they have the same solution set.",
@@ -4012,7 +4012,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Multiplying a row by a non-zero scalar preserves the solution set.",
@@ -4057,7 +4057,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Row 2 becomes $(2,5,8)-2(1,2,3)=(0,1,2)$.",
       solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}",
@@ -4090,7 +4090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The target row is written first, then the replacement rule.",
       solutionLatex: "R_2\\mapsto R_2-2R_1",
@@ -4140,7 +4140,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Reversibility is the reason the solution set is preserved.",
       solutionLatex: "R_i\\mapsto R_i-\\lambda R_j",
@@ -4185,7 +4185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The old and new systems imply each other, so they have the same solution set.",
@@ -4223,7 +4223,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Multiplying a row by a non-zero scalar preserves the solution set.",
@@ -4261,7 +4261,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Row 2 becomes $(2,5,8)-2(1,2,3)=(0,1,2)$.",
       solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&1&2\\end{pmatrix}",
@@ -4301,7 +4301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The target row is written first, then the replacement rule.",
       solutionLatex: "R_2\\mapsto R_2-2R_1",
@@ -4358,7 +4358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Reversibility is the reason the solution set is preserved.",
       solutionLatex: "R_i\\mapsto R_i-\\lambda R_j",
@@ -4410,7 +4410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The old and new systems imply each other, so they have the same solution set.",
@@ -4455,7 +4455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.3 Elementary row operations: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Multiplying a row by a non-zero scalar preserves the solution set.",
@@ -4500,7 +4500,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The pivots move to the right as the rows go downward.",
       solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&0&-4\\end{pmatrix}",
@@ -4540,7 +4540,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Read $x_3=-4$, then $x_2=7$, then $x_1=-7$.",
       solutionLatex: "\\begin{pmatrix}-7\\\\7\\\\-4\\end{pmatrix}",
@@ -4597,7 +4597,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "RREF adds the isolated-pivot conditions to row-echelon form.",
       solutionLatex: "\\text{pivots are isolated 1s}",
@@ -4652,7 +4652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Repeat the pivot-and-clear process on the lower-right submatrix.",
@@ -4693,7 +4693,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Columns 1 and 2 are leading; column 3 is non-leading.",
       solutionLatex: "1",
@@ -4737,7 +4737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The pivots move to the right as the rows go downward.",
       solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&0&-4\\end{pmatrix}",
@@ -4777,7 +4777,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Read $x_3=-4$, then $x_2=7$, then $x_1=-7$.",
       solutionLatex: "\\begin{pmatrix}-7\\\\7\\\\-4\\end{pmatrix}",
@@ -4834,7 +4834,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "RREF adds the isolated-pivot conditions to row-echelon form.",
       solutionLatex: "\\text{pivots are isolated 1s}",
@@ -4889,7 +4889,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Repeat the pivot-and-clear process on the lower-right submatrix.",
@@ -4930,7 +4930,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Columns 1 and 2 are leading; column 3 is non-leading.",
       solutionLatex: "1",
@@ -4974,7 +4974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The pivots move to the right as the rows go downward.",
       solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&0&-4\\end{pmatrix}",
@@ -5014,7 +5014,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Read $x_3=-4$, then $x_2=7$, then $x_1=-7$.",
       solutionLatex: "\\begin{pmatrix}-7\\\\7\\\\-4\\end{pmatrix}",
@@ -5071,7 +5071,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "RREF adds the isolated-pivot conditions to row-echelon form.",
       solutionLatex: "\\text{pivots are isolated 1s}",
@@ -5126,7 +5126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Repeat the pivot-and-clear process on the lower-right submatrix.",
@@ -5167,7 +5167,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Columns 1 and 2 are leading; column 3 is non-leading.",
       solutionLatex: "1",
@@ -5211,7 +5211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The pivots move to the right as the rows go downward.",
       solutionLatex: "\\begin{pmatrix}1&2&3\\\\0&-1&-3\\\\0&0&-4\\end{pmatrix}",
@@ -5251,7 +5251,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Read $x_3=-4$, then $x_2=7$, then $x_1=-7$.",
       solutionLatex: "\\begin{pmatrix}-7\\\\7\\\\-4\\end{pmatrix}",
@@ -5308,7 +5308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "RREF adds the isolated-pivot conditions to row-echelon form.",
       solutionLatex: "\\text{pivots are isolated 1s}",
@@ -5363,7 +5363,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Repeat the pivot-and-clear process on the lower-right submatrix.",
@@ -5404,7 +5404,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.4 Solving systems: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Columns 1 and 2 are leading; column 3 is non-leading.",
       solutionLatex: "1",
@@ -5444,7 +5444,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The augmented column is leading, so the system has no solution.",
@@ -5478,7 +5478,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The number of parameters equals the number of non-leading variable columns.",
@@ -5529,7 +5529,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "A leading augmented column creates a false equation $0=\\alpha$.",
@@ -5578,7 +5578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "First rule out inconsistency, then distinguish unique from infinite.",
@@ -5613,7 +5613,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Both variable columns are leading and the augmented column is not leading.",
@@ -5647,7 +5647,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The augmented column is leading, so the system has no solution.",
@@ -5688,7 +5688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The number of parameters equals the number of non-leading variable columns.",
@@ -5746,7 +5746,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "A leading augmented column creates a false equation $0=\\alpha$.",
@@ -5802,7 +5802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "First rule out inconsistency, then distinguish unique from infinite.",
@@ -5844,7 +5844,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.5 Solubility from row-echelon form: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Both variable columns are leading and the augmented column is not leading.",
@@ -5885,7 +5885,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The second row becomes $0=b_2-2b_1$, so consistency requires $b_2=2b_1$.",
@@ -5928,7 +5928,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Let $y=\\lambda$ and solve $2x+3\\lambda=b_1$.",
       solutionLatex:
@@ -5986,7 +5986,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The system is consistent only when the symbolic right-hand side is zero.",
@@ -6039,7 +6039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Conditions come before the parametric solution.",
       solutionLatex: "b_2-2b_1=0,\\quad y=\\lambda",
@@ -6078,7 +6078,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Substitute $b_1=4$ into $b_2=2b_1$.",
       solutionLatex: "8",
@@ -6118,7 +6118,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The second row becomes $0=b_2-2b_1$, so consistency requires $b_2=2b_1$.",
@@ -6161,7 +6161,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Let $y=\\lambda$ and solve $2x+3\\lambda=b_1$.",
       solutionLatex:
@@ -6219,7 +6219,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The system is consistent only when the symbolic right-hand side is zero.",
@@ -6272,7 +6272,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Conditions come before the parametric solution.",
       solutionLatex: "b_2-2b_1=0,\\quad y=\\lambda",
@@ -6311,7 +6311,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.6 Solving Ax = b for indeterminate b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Substitute $b_1=4$ into $b_2=2b_1$.",
       solutionLatex: "8",
@@ -6351,7 +6351,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "A particular solution plus all homogeneous directions gives all solutions.",
@@ -6385,7 +6385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "$A(v-w)=Av-Aw=b-b=0$.",
       solutionLatex: "A(v-w)=0",
@@ -6436,7 +6436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The homogeneous part describes the directions through the particular solution.",
@@ -6481,7 +6481,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Homogeneous solution sets are closed under addition and scalar multiplication.",
@@ -6515,7 +6515,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "There is one direction vector for each free parameter shown.",
       solutionLatex: "2",
@@ -6548,7 +6548,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "A particular solution plus all homogeneous directions gives all solutions.",
@@ -6589,7 +6589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "$A(v-w)=Av-Aw=b-b=0$.",
       solutionLatex: "A(v-w)=0",
@@ -6647,7 +6647,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The homogeneous part describes the directions through the particular solution.",
@@ -6699,7 +6699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Homogeneous solution sets are closed under addition and scalar multiplication.",
@@ -6740,7 +6740,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.7 General properties of Ax = b: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "There is one direction vector for each free parameter shown.",
       solutionLatex: "2",
@@ -6780,7 +6780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "$x,y$ count the two products; one equation counts products and one counts material.",
@@ -6821,7 +6821,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Substitute $x=7-y$ into $2x+5y=19$ to get $y=5/3$.",
       solutionLatex: "\\frac{5}{3}",
@@ -6877,7 +6877,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The final answer must make sense in the model, not only in algebra.",
@@ -6918,7 +6918,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "$x,y$ count the two products; one equation counts products and one counts material.",
@@ -6959,7 +6959,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Substitute $x=7-y$ into $2x+5y=19$ to get $y=5/3$.",
       solutionLatex: "\\frac{5}{3}",
@@ -7015,7 +7015,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "The final answer must make sense in the model, not only in algebra.",
@@ -7058,7 +7058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The two rows correspond to total products and material use.",
       solutionLatex: "\\begin{pmatrix}1&1&7\\\\2&5&19\\end{pmatrix}",
@@ -7098,7 +7098,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.8 Applications: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Equating components turns the geometry question into a linear system.",
@@ -7139,7 +7139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.9 Matrix reduction and Maple: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "The percent symbol refers to the previous Maple output.",
       solutionLatex: "\\texttt{ReducedRowEchelonForm}(\\%)",
@@ -7179,7 +7179,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.9 Matrix reduction and Maple: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "Use Gaussian elimination before backward substitution.",
       solutionLatex: "\\texttt{GaussianElimination}(A)",
@@ -7235,7 +7235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.9 Matrix reduction and Maple: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Students still need to interpret which columns are coefficients and which are right-hand sides.",
@@ -7276,7 +7276,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.P Problems for Chapter 4: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Reduce to echelon form to classify, then use RREF or back-substitution to solve.",
@@ -7317,7 +7317,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.P Problems for Chapter 4: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown: "A false row proves inconsistency.",
       solutionLatex: "0",
@@ -7374,7 +7374,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A4 method from A4.P Problems for Chapter 4: form the system or augmented matrix, row-reduce carefully, then classify before solving.",
-        "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
       ],
       solutionMarkdown:
         "Consistency is the first decision once echelon form is available.",
@@ -7546,13 +7546,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001001",
       title: "A4.1-T A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7569,12 +7569,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001002",
       title: "A4.1-T A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7596,7 +7596,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7618,7 +7618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7635,13 +7635,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001005",
       title: "A4.1-T A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7658,13 +7658,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001011",
       title: "A4.1-D A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7681,12 +7681,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001012",
       title: "A4.1-D A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7708,7 +7708,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7730,7 +7730,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7747,13 +7747,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001015",
       title: "A4.1-D A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7770,13 +7770,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001021",
       title: "A4.1-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7793,12 +7793,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001022",
       title: "A4.1-C A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7820,7 +7820,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7842,7 +7842,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7859,13 +7859,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001025",
       title: "A4.1-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7882,12 +7882,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001031",
       title: "A4.2-D A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7904,13 +7904,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001032",
       title: "A4.2-D A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7932,7 +7932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7949,12 +7949,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001034",
       title: "A4.2-D A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7971,12 +7971,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001035",
       title: "A4.2-D A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7993,11 +7993,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001041",
       title: "A4.2-C A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8014,12 +8014,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001042",
       title: "A4.2-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8040,7 +8040,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8057,11 +8057,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001044",
       title: "A4.2-C A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8078,11 +8078,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001045",
       title: "A4.2-C A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8099,11 +8099,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001051",
       title: "A4.3-D A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8120,12 +8120,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001052",
       title: "A4.3-D A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8146,7 +8146,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8167,7 +8167,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8184,11 +8184,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001055",
       title: "A4.3-D A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8205,12 +8205,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001061",
       title: "A4.3-H A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8227,13 +8227,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001062",
       title: "A4.3-H A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8255,7 +8255,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8277,7 +8277,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8294,12 +8294,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001065",
       title: "A4.3-H A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8316,11 +8316,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001071",
       title: "A4.3-C A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8337,12 +8337,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001072",
       title: "A4.3-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8363,7 +8363,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8384,7 +8384,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8401,11 +8401,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001075",
       title: "A4.3-C A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8422,11 +8422,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001081",
       title: "A4.4-D A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8443,12 +8443,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001082",
       title: "A4.4-D A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8469,7 +8469,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8490,7 +8490,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8507,11 +8507,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001085",
       title: "A4.4-D A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8528,11 +8528,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001091",
       title: "A4.4-T A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8549,12 +8549,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001092",
       title: "A4.4-T A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8575,7 +8575,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8596,7 +8596,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8613,11 +8613,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001095",
       title: "A4.4-T A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8634,11 +8634,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001101",
       title: "A4.4-T A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8655,12 +8655,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001102",
       title: "A4.4-T A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8681,7 +8681,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8702,7 +8702,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8719,11 +8719,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001105",
       title: "A4.4-T A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8740,11 +8740,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001111",
       title: "A4.4-C A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8761,12 +8761,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001112",
       title: "A4.4-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8787,7 +8787,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8808,7 +8808,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8825,11 +8825,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001115",
       title: "A4.4-C A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8846,12 +8846,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001121",
       title: "A4.5-H A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8868,11 +8868,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001122",
       title: "A4.5-H A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8893,7 +8893,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8914,7 +8914,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8931,12 +8931,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001125",
       title: "A4.5-H A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8953,12 +8953,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001131",
       title: "A4.5-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8975,11 +8975,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001132",
       title: "A4.5-C A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9000,7 +9000,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9021,7 +9021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9038,12 +9038,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001135",
       title: "A4.5-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9060,12 +9060,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001141",
       title: "A4.6-T A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9082,12 +9082,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001142",
       title: "A4.6-T A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9108,7 +9108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9129,7 +9129,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9146,11 +9146,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001145",
       title: "A4.6-T A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9167,12 +9167,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001151",
       title: "A4.6-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9189,12 +9189,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001152",
       title: "A4.6-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9215,7 +9215,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9236,7 +9236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9253,11 +9253,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001155",
       title: "A4.6-C A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9274,13 +9274,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001161",
       title: "A4.7-H A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9297,13 +9297,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001162",
       title: "A4.7-H A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9325,7 +9325,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9347,7 +9347,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9364,12 +9364,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001165",
       title: "A4.7-H A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9386,12 +9386,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001171",
       title: "A4.7-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9408,12 +9408,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001172",
       title: "A4.7-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9434,7 +9434,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9455,7 +9455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9472,11 +9472,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001175",
       title: "A4.7-C A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9493,12 +9493,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001181",
       title: "A4.8-A A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9515,11 +9515,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001182",
       title: "A4.8-A A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9540,7 +9540,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9557,13 +9557,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001191",
       title: "A4.8-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9580,12 +9580,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001192",
       title: "A4.8-C A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9607,7 +9607,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9624,12 +9624,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001194",
       title: "A4.8-C A4 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9646,13 +9646,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001195",
       title: "A4.8-C A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9669,12 +9669,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001201",
       title: "A4.9-A A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9691,12 +9691,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001202",
       title: "A4.9-A A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9717,7 +9717,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9734,12 +9734,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001211",
       title: "A4.P-Q A4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9756,11 +9756,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001212",
       title: "A4.P-Q A4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9781,7 +9781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9800,8 +9800,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -9809,8 +9809,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -9827,8 +9827,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -9836,8 +9836,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -9845,8 +9845,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -9854,8 +9854,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -9863,8 +9863,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -9872,8 +9872,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -9881,7 +9881,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

@@ -2894,7 +2894,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "After checking continuity on $[a,b]$ and differentiability on $(a,b)$, the tangent slope equals the secant slope at some $c\\in(a,b)$.",
@@ -2927,7 +2927,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The secant slope is $4$, and $f'(c)=2c$, so $c=2$.",
       solutionLatex: "2",
@@ -2976,7 +2976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The endpoint condition is continuity; differentiability is only required inside.",
@@ -3027,7 +3027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The required point is inside $(1,3)$.",
       solutionLatex: "c=2",
@@ -3059,7 +3059,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The tangent point is strictly inside the interval.",
       solutionLatex: "c\\in(a,b)",
@@ -3092,7 +3092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "After checking continuity on $[a,b]$ and differentiability on $(a,b)$, the tangent slope equals the secant slope at some $c\\in(a,b)$.",
@@ -3132,7 +3132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The secant slope is $4$, and $f'(c)=2c$, so $c=2$.",
       solutionLatex: "2",
@@ -3188,7 +3188,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The endpoint condition is continuity; differentiability is only required inside.",
@@ -3246,7 +3246,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The required point is inside $(1,3)$.",
       solutionLatex: "c=2",
@@ -3285,7 +3285,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The tangent point is strictly inside the interval.",
       solutionLatex: "c\\in(a,b)",
@@ -3324,7 +3324,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Equal endpoint values force a horizontal tangent somewhere inside.",
@@ -3358,7 +3358,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "$g'(x)=2(x-2)$, so $g'(c)=0$ gives $c=2$.",
       solutionLatex: "2",
@@ -3408,7 +3408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The chord-subtracted function satisfies the hypotheses of Rolle's theorem.",
@@ -3441,7 +3441,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Equal endpoint values force a horizontal tangent somewhere inside.",
@@ -3475,7 +3475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "$g'(x)=2(x-2)$, so $g'(c)=0$ gives $c=2$.",
       solutionLatex: "2",
@@ -3525,7 +3525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The chord-subtracted function satisfies the hypotheses of Rolle's theorem.",
@@ -3559,7 +3559,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Apply the MVT, take absolute values, then use the derivative bound.",
@@ -3600,7 +3600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The increase is less than $1\\cdot3=3$.",
       solutionLatex: "3",
@@ -3655,7 +3655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The derivative $1/t$ is less than $1$ after the left endpoint.",
@@ -3696,7 +3696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Apply the MVT, take absolute values, then use the derivative bound.",
@@ -3737,7 +3737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The increase is less than $1\\cdot3=3$.",
       solutionLatex: "3",
@@ -3792,7 +3792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The derivative $1/t$ is less than $1$ after the left endpoint.",
@@ -3850,7 +3850,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Multiplying by $x>0$ preserves the inequality.",
       solutionLatex: "\\ln(1+x)<x",
@@ -3890,7 +3890,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Apply the MVT to $e^t$ on $[0,x]$; the derivative value is greater than $1$.",
@@ -3930,7 +3930,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The derivative bound multiplied by the input error bounds the output error.",
@@ -3971,7 +3971,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "On $[16,17]$, $|f'(x)|=1/(2\\sqrt{x})\\le1/8$, so the bound is $1/8=0.125$.",
@@ -4029,7 +4029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The MVT point is unknown, so use a bound over the interval.",
       solutionLatex: "\\max |f'|\\cdot |x-a|",
@@ -4068,7 +4068,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The derivative bound multiplied by the input error bounds the output error.",
@@ -4109,7 +4109,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "On $[16,17]$, $|f'(x)|=1/(2\\sqrt{x})\\le1/8$, so the bound is $1/8=0.125$.",
@@ -4167,7 +4167,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The MVT point is unknown, so use a bound over the interval.",
       solutionLatex: "\\max |f'|\\cdot |x-a|",
@@ -4225,7 +4225,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The approximation is within $0.125$.",
       solutionLatex: "|\\sqrt{17}-4|\\le\\frac18",
@@ -4265,7 +4265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Multiply $0.02$ by $5$.",
       solutionLatex: "0.1",
@@ -4305,7 +4305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "A positive derivative on an interval makes every secant slope positive.",
@@ -4339,7 +4339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "A negative derivative means the function is decreasing.",
       solutionLatex: "-1",
@@ -4389,7 +4389,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The condition must hold throughout the interval, not just at one point.",
@@ -4440,7 +4440,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The function increases on $(-\\infty,-2)$, decreases on $(-2,1)$, and increases on $(1,\\infty)$.",
@@ -4474,7 +4474,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "This is the definition of increasing applied after the MVT.",
       solutionLatex: "f(x_1)<f(x_2)",
@@ -4507,7 +4507,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "A positive derivative on an interval makes every secant slope positive.",
@@ -4548,7 +4548,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "A negative derivative means the function is decreasing.",
       solutionLatex: "-1",
@@ -4605,7 +4605,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The condition must hold throughout the interval, not just at one point.",
@@ -4663,7 +4663,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The function increases on $(-\\infty,-2)$, decreases on $(-2,1)$, and increases on $(1,\\infty)$.",
@@ -4704,7 +4704,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "This is the definition of increasing applied after the MVT.",
       solutionLatex: "f(x_1)<f(x_2)",
@@ -4743,7 +4743,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Positive second derivative means the slope is increasing through zero.",
@@ -4784,7 +4784,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "$f''(x)=6x$, so $f''(1)>0$.",
       solutionLatex: "1",
@@ -4840,7 +4840,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Use a first-derivative sign chart or other analysis when $f''(c)=0$.",
@@ -4898,7 +4898,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The second derivative is negative at $-1$ and positive at $1$.",
@@ -4938,7 +4938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Positive second derivative means increasing slopes.",
       solutionLatex: "f''(x)>0",
@@ -4977,7 +4977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Positive second derivative means the slope is increasing through zero.",
@@ -5011,7 +5011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "$f''(x)=6x$, so $f''(1)>0$.",
       solutionLatex: "1",
@@ -5060,7 +5060,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Use a first-derivative sign chart or other analysis when $f''(c)=0$.",
@@ -5111,7 +5111,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The second derivative is negative at $-1$ and positive at $1$.",
@@ -5144,7 +5144,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Positive second derivative means increasing slopes.",
       solutionLatex: "f''(x)>0",
@@ -5176,7 +5176,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Positive second derivative means the slope is increasing through zero.",
@@ -5217,7 +5217,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "$f''(x)=6x$, so $f''(1)>0$.",
       solutionLatex: "1",
@@ -5273,7 +5273,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Use a first-derivative sign chart or other analysis when $f''(c)=0$.",
@@ -5331,7 +5331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The second derivative is negative at $-1$ and positive at $1$.",
@@ -5371,7 +5371,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Positive second derivative means increasing slopes.",
       solutionLatex: "f''(x)>0",
@@ -5414,7 +5414,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Closed-interval candidates include endpoints, stationary points, and nondifferentiable points.",
@@ -5455,7 +5455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The candidates $0,2,5$ give values $1,-3,6$.",
       solutionLatex: "-3",
@@ -5511,7 +5511,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The theorem says global extrema on a closed interval occur at critical points.",
@@ -5569,7 +5569,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The minimum occurs at $x=2$ and the maximum occurs at $x=5$.",
       solutionLatex: "\\min=-3,\\quad \\max=6",
@@ -5609,7 +5609,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The largest candidate value is $f(5)=6$.",
       solutionLatex: "6",
@@ -5652,7 +5652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Closed-interval candidates include endpoints, stationary points, and nondifferentiable points.",
@@ -5686,7 +5686,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The candidates $0,2,5$ give values $1,-3,6$.",
       solutionLatex: "-3",
@@ -5735,7 +5735,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The theorem says global extrema on a closed interval occur at critical points.",
@@ -5786,7 +5786,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The minimum occurs at $x=2$ and the maximum occurs at $x=5$.",
       solutionLatex: "\\min=-3,\\quad \\max=6",
@@ -5819,7 +5819,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The largest candidate value is $f(5)=6$.",
       solutionLatex: "6",
@@ -5855,7 +5855,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Closed-interval candidates include endpoints, stationary points, and nondifferentiable points.",
@@ -5896,7 +5896,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The candidates $0,2,5$ give values $1,-3,6$.",
       solutionLatex: "-3",
@@ -5952,7 +5952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The theorem says global extrema on a closed interval occur at critical points.",
@@ -6010,7 +6010,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The minimum occurs at $x=2$ and the maximum occurs at $x=5$.",
       solutionLatex: "\\min=-3,\\quad \\max=6",
@@ -6050,7 +6050,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The largest candidate value is $f(5)=6$.",
       solutionLatex: "6",
@@ -6090,7 +6090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "A strictly monotone function cannot cross the axis twice on the same interval.",
@@ -6131,7 +6131,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Strict monotonicity allows at most one crossing.",
       solutionLatex: "1",
@@ -6187,7 +6187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "IVT gives at least one root; monotonicity gives at most one root.",
@@ -6228,7 +6228,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "A strictly monotone function cannot cross the axis twice on the same interval.",
@@ -6269,7 +6269,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Strict monotonicity allows at most one crossing.",
       solutionLatex: "1",
@@ -6325,7 +6325,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "IVT gives at least one root; monotonicity gives at most one root.",
@@ -6384,7 +6384,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Existence and uniqueness together prove exactly one zero.",
       solutionLatex: "\\text{exactly one zero}",
@@ -6423,7 +6423,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "This is the standard C5.8 proof pattern.",
       solutionLatex: "\\text{IVT plus monotonicity}",
@@ -6462,7 +6462,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "An antiderivative is a function whose derivative is the original function.",
@@ -6503,7 +6503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Differentiating $x^3$ gives $3x^2$.",
       solutionLatex: "1",
@@ -6560,7 +6560,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The derivative of $G-F$ is zero, so $G-F$ is constant on the interval.",
@@ -6618,7 +6618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Differentiate the final expression to check it.",
       solutionLatex: "x^3+2\\sin x+C",
@@ -6657,7 +6657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The derivative of $x^3+2\\sin x+C$ is $3x^2+2\\cos x$.",
       solutionLatex: "x^3+2\\sin x+C",
@@ -6696,7 +6696,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "An antiderivative is a function whose derivative is the original function.",
@@ -6730,7 +6730,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Differentiating $x^3$ gives $3x^2$.",
       solutionLatex: "1",
@@ -6780,7 +6780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The derivative of $G-F$ is zero, so $G-F$ is constant on the interval.",
@@ -6831,7 +6831,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Differentiate the final expression to check it.",
       solutionLatex: "x^3+2\\sin x+C",
@@ -6863,7 +6863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The derivative of $x^3+2\\sin x+C$ is $3x^2+2\\cos x$.",
       solutionLatex: "x^3+2\\sin x+C",
@@ -6895,7 +6895,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "An antiderivative is a function whose derivative is the original function.",
@@ -6936,7 +6936,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Differentiating $x^3$ gives $3x^2$.",
       solutionLatex: "1",
@@ -6993,7 +6993,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The derivative of $G-F$ is zero, so $G-F$ is constant on the interval.",
@@ -7051,7 +7051,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "Differentiate the final expression to check it.",
       solutionLatex: "x^3+2\\sin x+C",
@@ -7090,7 +7090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The derivative of $x^3+2\\sin x+C$ is $3x^2+2\\cos x$.",
       solutionLatex: "x^3+2\\sin x+C",
@@ -7130,7 +7130,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The original quotient limit equals the derivative quotient limit only under the valid indeterminate-form hypotheses.",
@@ -7164,7 +7164,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "L'Hopital gives $\\lim_{x\\to0}\\frac{e^x}{5+2x}=1/5$.",
       solutionLatex: "\\frac15",
@@ -7215,7 +7215,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Misusing L'Hopital on a non-indeterminate quotient can change the answer.",
@@ -7266,7 +7266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The derivative quotient is continuous at $0$.",
       solutionLatex: "\\frac15",
@@ -7298,7 +7298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The form is $0/0$ and L'Hopital gives $\\lim_{x\\to1}\\frac{1/x}{-1}=-1$.",
@@ -7332,7 +7332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The original quotient limit equals the derivative quotient limit only under the valid indeterminate-form hypotheses.",
@@ -7373,7 +7373,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "L'Hopital gives $\\lim_{x\\to0}\\frac{e^x}{5+2x}=1/5$.",
       solutionLatex: "\\frac15",
@@ -7431,7 +7431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Misusing L'Hopital on a non-indeterminate quotient can change the answer.",
@@ -7489,7 +7489,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The derivative quotient is continuous at $0$.",
       solutionLatex: "\\frac15",
@@ -7528,7 +7528,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "The form is $0/0$ and L'Hopital gives $\\lim_{x\\to1}\\frac{1/x}{-1}=-1$.",
@@ -7570,7 +7570,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Most C5 mistakes come from using a correct theorem before checking its hypotheses.",
@@ -7611,7 +7611,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "The secant slope is $4$ and $2c=4$.",
       solutionLatex: "2",
@@ -7668,7 +7668,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown: "C5 blends theorem hypotheses with derivative computations.",
       solutionLatex: "\\text{check conditions first}",
@@ -7726,7 +7726,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "This pattern covers MVT, monotonicity, extrema, zero counts, antiderivatives, and L'Hopital.",
@@ -7768,7 +7768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
-        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+        "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
         "Correct derivative work is not enough if the theorem conditions fail.",
@@ -7940,11 +7940,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002221",
       title: "C5.1-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7961,7 +7961,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002222",
       title: "C5.1-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8021,11 +8021,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002225",
       title: "C5.1-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8042,11 +8042,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002231",
       title: "C5.1-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8063,7 +8063,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002232",
       title: "C5.1-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8123,11 +8123,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002235",
       title: "C5.1-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8144,11 +8144,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002241",
       title: "C5.2-P C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8165,7 +8165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002242",
       title: "C5.2-P C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8205,11 +8205,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002251",
       title: "C5.2-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8226,7 +8226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002252",
       title: "C5.2-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8266,11 +8266,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002261",
       title: "C5.3-A C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8287,7 +8287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002262",
       title: "C5.3-A C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8327,11 +8327,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002271",
       title: "C5.3-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8348,7 +8348,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002272",
       title: "C5.3-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8408,11 +8408,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002275",
       title: "C5.3-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8429,11 +8429,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002281",
       title: "C5.4-A C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8450,7 +8450,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002282",
       title: "C5.4-A C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8490,11 +8490,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002291",
       title: "C5.4-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8511,7 +8511,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002292",
       title: "C5.4-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8571,11 +8571,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002295",
       title: "C5.4-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8592,11 +8592,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002301",
       title: "C5.5-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8613,7 +8613,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002302",
       title: "C5.5-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8673,11 +8673,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002305",
       title: "C5.5-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8694,11 +8694,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002311",
       title: "C5.5-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8715,7 +8715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002312",
       title: "C5.5-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8775,11 +8775,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002315",
       title: "C5.5-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8796,11 +8796,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002321",
       title: "C5.6-D C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8817,7 +8817,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002322",
       title: "C5.6-D C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8877,11 +8877,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002325",
       title: "C5.6-D C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8898,11 +8898,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002331",
       title: "C5.6-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8919,7 +8919,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002332",
       title: "C5.6-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8979,11 +8979,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002335",
       title: "C5.6-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9000,11 +9000,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002341",
       title: "C5.6-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9021,7 +9021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002342",
       title: "C5.6-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9081,11 +9081,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002345",
       title: "C5.6-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9102,11 +9102,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002351",
       title: "C5.7-D C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9123,7 +9123,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002352",
       title: "C5.7-D C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9183,7 +9183,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002355",
       title: "C5.7-D C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9203,11 +9203,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002361",
       title: "C5.7-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9224,7 +9224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002362",
       title: "C5.7-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9284,7 +9284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002365",
       title: "C5.7-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9304,11 +9304,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002371",
       title: "C5.7-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9325,7 +9325,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002372",
       title: "C5.7-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9385,7 +9385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002375",
       title: "C5.7-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9405,11 +9405,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002381",
       title: "C5.8-A C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9426,7 +9426,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002382",
       title: "C5.8-A C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9466,11 +9466,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002391",
       title: "C5.8-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9487,7 +9487,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002392",
       title: "C5.8-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9547,11 +9547,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002395",
       title: "C5.8-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9568,11 +9568,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002401",
       title: "C5.9-D C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9589,7 +9589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002402",
       title: "C5.9-D C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9649,11 +9649,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002405",
       title: "C5.9-D C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9670,11 +9670,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002411",
       title: "C5.9-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9691,7 +9691,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002412",
       title: "C5.9-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9751,11 +9751,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002415",
       title: "C5.9-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9772,11 +9772,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002421",
       title: "C5.9-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9793,7 +9793,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002422",
       title: "C5.9-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9853,11 +9853,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002425",
       title: "C5.9-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9874,11 +9874,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002431",
       title: "C5.10-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9895,7 +9895,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002432",
       title: "C5.10-H C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9955,11 +9955,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002435",
       title: "C5.10-H C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9976,11 +9976,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002441",
       title: "C5.10-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9997,7 +9997,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002442",
       title: "C5.10-C C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10057,11 +10057,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002445",
       title: "C5.10-C C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10078,11 +10078,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002451",
       title: "C5.P-Q C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10099,7 +10099,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002452",
       title: "C5.P-Q C5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10159,11 +10159,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002455",
       title: "C5.P-Q C5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10182,8 +10182,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -10191,8 +10191,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -10209,8 +10209,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -10218,8 +10218,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -10227,8 +10227,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -10236,8 +10236,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -10245,8 +10245,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -10254,8 +10254,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -10263,7 +10263,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

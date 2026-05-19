@@ -2184,7 +2184,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "The graph approaches the line when the vertical difference tends to zero.",
@@ -2224,7 +2224,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The denominator is zero at $x=-1$.",
       solutionLatex: "-1",
@@ -2280,7 +2280,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Domain restrictions control holes, endpoints, and vertical asymptotes.",
@@ -2320,7 +2320,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "The graph approaches the line when the vertical difference tends to zero.",
@@ -2360,7 +2360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The denominator is zero at $x=-1$.",
       solutionLatex: "-1",
@@ -2416,7 +2416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Domain restrictions control holes, endpoints, and vertical asymptotes.",
@@ -2474,7 +2474,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
       solutionLatex: "y=x-1",
@@ -2513,7 +2513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Odd graphs have origin symmetry.",
       solutionLatex: "f(-x)=-f(x)",
@@ -2552,7 +2552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "The graph approaches the line when the vertical difference tends to zero.",
@@ -2592,7 +2592,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The denominator is zero at $x=-1$.",
       solutionLatex: "-1",
@@ -2648,7 +2648,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Domain restrictions control holes, endpoints, and vertical asymptotes.",
@@ -2706,7 +2706,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
       solutionLatex: "y=x-1",
@@ -2745,7 +2745,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Odd graphs have origin symmetry.",
       solutionLatex: "f(-x)=-f(x)",
@@ -2784,7 +2784,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "The graph approaches the line when the vertical difference tends to zero.",
@@ -2824,7 +2824,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The denominator is zero at $x=-1$.",
       solutionLatex: "-1",
@@ -2880,7 +2880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Domain restrictions control holes, endpoints, and vertical asymptotes.",
@@ -2938,7 +2938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
       solutionLatex: "y=x-1",
@@ -2977,7 +2977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Odd graphs have origin symmetry.",
       solutionLatex: "f(-x)=-f(x)",
@@ -3016,7 +3016,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "The graph approaches the line when the vertical difference tends to zero.",
@@ -3056,7 +3056,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The denominator is zero at $x=-1$.",
       solutionLatex: "-1",
@@ -3112,7 +3112,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Domain restrictions control holes, endpoints, and vertical asymptotes.",
@@ -3170,7 +3170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The remainder tends to zero, so the line is asymptotic.",
       solutionLatex: "y=x-1",
@@ -3209,7 +3209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.1 Cartesian curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Odd graphs have origin symmetry.",
       solutionLatex: "f(-x)=-f(x)",
@@ -3248,7 +3248,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Use this when $dx/dt\\ne0$.",
       solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
@@ -3288,7 +3288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
       solutionLatex: "5",
@@ -3344,7 +3344,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The parameter often describes how the curve is traced.",
       solutionLatex: "\\text{path plus parameter information}",
@@ -3401,7 +3401,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
       solutionLatex: "y=\\frac52x+3",
@@ -3440,7 +3440,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This is the path of a point on a rolling circle of radius $r$.",
@@ -3480,7 +3480,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Use this when $dx/dt\\ne0$.",
       solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
@@ -3520,7 +3520,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
       solutionLatex: "5",
@@ -3576,7 +3576,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The parameter often describes how the curve is traced.",
       solutionLatex: "\\text{path plus parameter information}",
@@ -3615,7 +3615,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Use this when $dx/dt\\ne0$.",
       solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
@@ -3655,7 +3655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
       solutionLatex: "5",
@@ -3711,7 +3711,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The parameter often describes how the curve is traced.",
       solutionLatex: "\\text{path plus parameter information}",
@@ -3768,7 +3768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
       solutionLatex: "y=\\frac52x+3",
@@ -3807,7 +3807,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This is the path of a point on a rolling circle of radius $r$.",
@@ -3847,7 +3847,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Use this when $dx/dt\\ne0$.",
       solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
@@ -3880,7 +3880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
       solutionLatex: "5",
@@ -3929,7 +3929,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The parameter often describes how the curve is traced.",
       solutionLatex: "\\text{path plus parameter information}",
@@ -3979,7 +3979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
       solutionLatex: "y=\\frac52x+3",
@@ -4011,7 +4011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This is the path of a point on a rolling circle of radius $r$.",
@@ -4044,7 +4044,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Use this when $dx/dt\\ne0$.",
       solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
@@ -4084,7 +4084,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
       solutionLatex: "5",
@@ -4140,7 +4140,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The parameter often describes how the curve is traced.",
       solutionLatex: "\\text{path plus parameter information}",
@@ -4197,7 +4197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
       solutionLatex: "y=\\frac52x+3",
@@ -4236,7 +4236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This is the path of a point on a rolling circle of radius $r$.",
@@ -4276,7 +4276,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Use this when $dx/dt\\ne0$.",
       solutionLatex: "\\frac{dy}{dx}=\\frac{dy/dt}{dx/dt}",
@@ -4316,7 +4316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "$y=5\\sin(\\pi/2)=5$.",
       solutionLatex: "5",
@@ -4372,7 +4372,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The parameter often describes how the curve is traced.",
       solutionLatex: "\\text{path plus parameter information}",
@@ -4429,7 +4429,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The tangent through $(0,3)$ has slope $5/2$.",
       solutionLatex: "y=\\frac52x+3",
@@ -4468,7 +4468,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.2 Parametric curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This is the path of a point on a rolling circle of radius $r$.",
@@ -4508,7 +4508,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Use a diagram to choose the correct quadrant when converting back.",
@@ -4549,7 +4549,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "All points are distance $3$ from the origin.",
       solutionLatex: "3",
@@ -4604,7 +4604,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -4662,7 +4662,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -4703,7 +4703,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This follows by treating the polar curve as a parametric curve.",
@@ -4744,7 +4744,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Use a diagram to choose the correct quadrant when converting back.",
@@ -4785,7 +4785,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "All points are distance $3$ from the origin.",
       solutionLatex: "3",
@@ -4840,7 +4840,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -4898,7 +4898,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -4939,7 +4939,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This follows by treating the polar curve as a parametric curve.",
@@ -4980,7 +4980,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Use a diagram to choose the correct quadrant when converting back.",
@@ -5021,7 +5021,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "All points are distance $3$ from the origin.",
       solutionLatex: "3",
@@ -5076,7 +5076,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -5134,7 +5134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -5175,7 +5175,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This follows by treating the polar curve as a parametric curve.",
@@ -5216,7 +5216,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Use a diagram to choose the correct quadrant when converting back.",
@@ -5250,7 +5250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "All points are distance $3$ from the origin.",
       solutionLatex: "3",
@@ -5298,7 +5298,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -5349,7 +5349,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -5383,7 +5383,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This follows by treating the polar curve as a parametric curve.",
@@ -5417,7 +5417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Use a diagram to choose the correct quadrant when converting back.",
@@ -5458,7 +5458,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "All points are distance $3$ from the origin.",
       solutionLatex: "3",
@@ -5513,7 +5513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "Multiply by $r$ and use $r^2=x^2+y^2$, $r\\sin\\theta=y$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -5571,7 +5571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The curve is a circle centred at $(0,1)$ with radius $1$.",
       solutionLatex: "x^2+(y-1)^2=1",
@@ -5612,7 +5612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.3 Polar curves: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "This follows by treating the polar curve as a parametric curve.",
@@ -5653,7 +5653,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.4 Maple notes: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The notes use this option for polar plotting.",
       solutionLatex: "\\texttt{coords=polar}",
@@ -5693,7 +5693,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.4 Maple notes: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "The notes explicitly warn that Maple allows $r<0$.",
       solutionLatex: "1",
@@ -5749,7 +5749,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.4 Maple notes: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Parametric plots need both coordinate functions and a parameter range.",
@@ -5791,7 +5791,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.P Problems for Chapter 7: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "Start from the representation, compute anchors, then refine with calculus.",
@@ -5833,7 +5833,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.P Problems for Chapter 7: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown: "$dy/dx=(3t^2+2)/(2t)$, so the value at $t=1$ is $5/2$.",
       solutionLatex: "\\frac52",
@@ -5890,7 +5890,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C7 method from C7.P Problems for Chapter 7: identify the coordinate representation before choosing asymptote, parameter, or polar tools.",
-        "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+        "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
       ],
       solutionMarkdown:
         "The representation determines whether asymptotes, parameter derivatives, or polar anchors come first.",
@@ -6062,11 +6062,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002601",
       title: "C7.1-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6083,7 +6083,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002602",
       title: "C7.1-T C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6123,11 +6123,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002611",
       title: "C7.1-D C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6144,7 +6144,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002612",
       title: "C7.1-D C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6204,11 +6204,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002615",
       title: "C7.1-D C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6225,11 +6225,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002621",
       title: "C7.1-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6246,7 +6246,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002622",
       title: "C7.1-T C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6306,11 +6306,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002625",
       title: "C7.1-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6327,11 +6327,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002631",
       title: "C7.1-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -6349,7 +6349,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002632",
       title: "C7.1-T C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -6412,11 +6412,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002635",
       title: "C7.1-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -6434,11 +6434,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002641",
       title: "C7.1-C C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6455,7 +6455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002642",
       title: "C7.1-C C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6515,11 +6515,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002645",
       title: "C7.1-C C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6536,11 +6536,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002651",
       title: "C7.2-D C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6557,7 +6557,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002652",
       title: "C7.2-D C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6617,11 +6617,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002655",
       title: "C7.2-D C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6638,11 +6638,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002661",
       title: "C7.2-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6659,7 +6659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002662",
       title: "C7.2-T C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6699,11 +6699,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002671",
       title: "C7.2-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6720,7 +6720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002672",
       title: "C7.2-T C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6780,11 +6780,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002675",
       title: "C7.2-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6801,11 +6801,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002681",
       title: "C7.2-H C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6822,7 +6822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002682",
       title: "C7.2-H C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6882,11 +6882,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002685",
       title: "C7.2-H C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6903,11 +6903,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002691",
       title: "C7.2-A C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6924,7 +6924,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002692",
       title: "C7.2-A C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6984,11 +6984,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002695",
       title: "C7.2-A C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7005,11 +7005,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002701",
       title: "C7.2-C C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7026,7 +7026,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002702",
       title: "C7.2-C C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7086,11 +7086,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002705",
       title: "C7.2-C C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7107,11 +7107,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002711",
       title: "C7.3-D C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7128,7 +7128,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002712",
       title: "C7.3-D C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7188,11 +7188,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002715",
       title: "C7.3-D C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7209,11 +7209,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002721",
       title: "C7.3-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7230,7 +7230,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002722",
       title: "C7.3-T C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7290,11 +7290,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002725",
       title: "C7.3-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7311,11 +7311,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002731",
       title: "C7.3-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7332,7 +7332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002732",
       title: "C7.3-T C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7392,11 +7392,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002735",
       title: "C7.3-T C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7413,11 +7413,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002741",
       title: "C7.3-H C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7434,7 +7434,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002742",
       title: "C7.3-H C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7494,11 +7494,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002745",
       title: "C7.3-H C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7515,11 +7515,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002751",
       title: "C7.3-C C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7536,7 +7536,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002752",
       title: "C7.3-C C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7596,11 +7596,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002755",
       title: "C7.3-C C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7617,11 +7617,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002761",
       title: "C7.4-A C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7638,7 +7638,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002762",
       title: "C7.4-A C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7678,11 +7678,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002771",
       title: "C7.P-Q C7 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7699,7 +7699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002772",
       title: "C7.P-Q C7 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7741,8 +7741,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -7750,8 +7750,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -7768,8 +7768,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -7777,8 +7777,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -7786,8 +7786,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -7795,8 +7795,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -7804,8 +7804,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -7813,8 +7813,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -7822,7 +7822,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

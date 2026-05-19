@@ -121,7 +121,7 @@ const A1_QUESTION_SCENARIOS = {
         acceptedLatex: ["(-5,-6,11)", "\\left(-5,-6,11\\right)"],
         promptLatex: "3(1,-2,3)-2(4,0,-1)",
         promptMarkdown:
-          "For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ in LaTeX tuple form.",
+          "For $\\mathbf{u}=(1,-2,3)$ and $\\mathbf{v}=(4,0,-1)$, type $3\\mathbf{u}-2\\mathbf{v}$ using angle-bracket vector input.",
         solutionLatex: "(-5,-6,11)",
         solutionMarkdown:
           "$3\\mathbf{u}=(3,-6,9)$ and $2\\mathbf{v}=(8,0,-2)$, so $3\\mathbf{u}-2\\mathbf{v}=(-5,-6,11)$."
@@ -5221,7 +5221,7 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     subTopicId: uuid(3, entryIndex + 1),
     kind,
     difficulty: entry.priority,
-    promptMarkdown: prompt.markdown,
+    promptMarkdown: inputWording(prompt.markdown),
     promptLatex: prompt.latex,
     options:
       kind === "mcq"
@@ -5252,8 +5252,8 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
             correctOptionIds: [correctOptionId]
           }
         : validation,
-    hints: hintsFor(entry, kind),
-    solutionMarkdown: solution(entry, kind),
+    hints: hintsFor(entry, kind).map(inputWording),
+    solutionMarkdown: inputWording(solution(entry, kind)),
     solutionLatex,
     sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
     tags: [
@@ -5541,12 +5541,12 @@ function buildAuthoredChapterQuestion({
     subTopicId: uuid(3, entryIndex + 1),
     kind: scenario.kind,
     difficulty: entry.priority,
-    promptMarkdown: scenario.promptMarkdown,
+    promptMarkdown: inputWording(scenario.promptMarkdown),
     promptLatex: scenario.promptLatex,
     options: scenario.options,
     validation: scenario.validation,
-    hints: scenario.hints,
-    solutionMarkdown: scenario.solutionMarkdown,
+    hints: scenario.hints.map(inputWording),
+    solutionMarkdown: inputWording(scenario.solutionMarkdown),
     solutionLatex: scenario.solutionLatex,
     sourceRefs: [sourceRef(entry.sectionCode, entry.code)],
     tags: [
@@ -7646,98 +7646,98 @@ function a2Hints(entry) {
 function a3Hints(entry) {
   return [
     `Use the A3 method from ${entry.section}: choose standard form, polar form, an Argand interpretation, or a polynomial factorisation before simplifying.`,
-    "For typed answers, enter LaTeX, then use the rendered preview to check signs, arguments, and powers of i."
+    "For typed answers, use Maple-style input such as sqrt(2), exp(i*pi), or r*(cos(theta)+i*sin(theta)), then check the rendered preview."
   ];
 }
 
 function a4Hints(entry) {
   return [
     `Use the A4 method from ${entry.section}: form the system or augmented matrix, row-reduce carefully, then classify before solving.`,
-    "For matrix answers, enter rows separated by semicolons; for symbolic answers, type LaTeX and check the rendered preview."
+    "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, type calculator-style expressions and check the rendered preview."
   ];
 }
 
 function a5Hints(entry) {
   return [
     `Use the A5 method from ${entry.section}: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.`,
-    "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+    "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
   ];
 }
 
 function c1Hints(entry) {
   return [
     `Use the C1 method from ${entry.section}: check the domain first, then apply the algebra, graph, trig, or continuity rule.`,
-    "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+    "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
   ];
 }
 
 function c2Hints(entry) {
   return [
     `Use the C2 method from ${entry.section}: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.`,
-    "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+    "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
   ];
 }
 
 function c3Hints(entry) {
   return [
     `Use the C3 method from ${entry.section}: check continuity and interval hypotheses before naming the theorem.`,
-    "Typed answers should be LaTeX for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
+    "Typed answers should use Maple-style input for theorem conclusions, inequalities, and interval statements; use the rendered preview before submitting."
   ];
 }
 
 function c4Hints(entry) {
   return [
     `Use the C4 method from ${entry.section}: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.`,
-    "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+    "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
   ];
 }
 
 function c5Hints(entry) {
   return [
     `Use the C5 method from ${entry.section}: check the theorem hypotheses before using derivative information.`,
-    "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
+    "Typed answers should use Maple-style input for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
   ];
 }
 
 function c6Hints(entry) {
   return [
     `Use the C6 method from ${entry.section}: check one-to-one behaviour, domain, and range before writing an inverse.`,
-    "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+    "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
   ];
 }
 
 function c7Hints(entry) {
   return [
     `Use the C7 method from ${entry.section}: identify the coordinate representation before choosing asymptote, parameter, or polar tools.`,
-    "Typed answers should be LaTeX for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
+    "Typed answers should use Maple-style input for asymptotes, derivative formulae, parametrisations, polar conversions, and labelled sketch features; use the rendered preview to check trigonometric notation."
   ];
 }
 
 function c8Hints(entry) {
   return [
     `Use the C8 method from ${entry.section}: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.`,
-    "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+    "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
   ];
 }
 
 function c9Hints(entry) {
   return [
     `Use the C9 method from ${entry.section}: rewrite expressions in terms of natural logarithms and exponentials before differentiating, integrating, or taking limits.`,
-    "Typed answers should be LaTeX for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
+    "Typed answers should use Maple-style input for log laws, ln/exp identities, other-base rules, logarithmic differentiation lines, and indeterminate-power transforms; use the rendered preview to check bases, absolute values, and limit directions."
   ];
 }
 
 function c10Hints(entry) {
   return [
     `Use the C10 method from ${entry.section}: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.`,
-    "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+    "Typed answers should use Maple-style input for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and function names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
   ];
 }
 
 function r1Hints(entry) {
   return [
     `Use the R1 revision method for ${entry.code}: identify the underlying algebra or calculus skill before trying to match an answer.`,
-    "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+    "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
   ];
 }
 
@@ -7846,7 +7846,7 @@ function promptFor(entry, kind, questionIndex) {
 
   if (kind === "matrix") {
     return {
-      markdown: `Matrix answer. ${base} Enter rows separated by semicolons.`,
+      markdown: `Matrix answer. ${base} Enter a Maple-style matrix such as <<1,3>|<1,2>>.`,
       latex: "A^{-1}A=I"
     };
   }
@@ -7866,7 +7866,7 @@ function promptFor(entry, kind, questionIndex) {
   }
 
   return {
-    markdown: `Typed LaTeX answer. ${base} ${profile.examMove}`,
+    markdown: `Typed Maple-style answer. ${base} ${profile.examMove}`,
     latex: latexPromptFor(entry)
   };
 }
@@ -7933,12 +7933,12 @@ function latexPromptFor(entry) {
 }
 
 function answerExamplesFor(kind) {
-  if (kind === "numeric") return ["3", "-1.25", "0.001"];
-  if (kind === "vector") return ["1, -2, 3", "(1,0,4)"];
-  if (kind === "matrix") return ["1,0;0,1", "2,1;3,4"];
+  if (kind === "numeric") return ["3", "-1.25", "sqrt(9)", "exp(0)"];
+  if (kind === "vector") return ["<1,-2,3>", "<1,0,4>"];
+  if (kind === "matrix") return ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"];
   if (kind === "step-derivation") return ["condition then result", "P then Q"];
   if (kind === "mcq") return ["Choose one option only."];
-  return ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"];
+  return ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"];
 }
 
 function commonMistakesFor(entry, kind) {
@@ -7947,15 +7947,44 @@ function commonMistakesFor(entry, kind) {
     "Giving only a final answer without the method implied by the question."
   ];
   if (kind === "free-form-latex") {
-    mistakes.push("Using plain text where LaTeX grouping is required.");
+    mistakes.push("Using backslash commands instead of Maple-style input.");
   }
   if (isVectorTopic(entry)) {
     mistakes.push("Mixing vector components with scalar magnitudes.");
   }
   if (isMatrixTopic(entry)) {
-    mistakes.push("Entering columns where rows were requested.");
+    mistakes.push("Forgetting that <<1,3>|<1,2>> lists columns, not rows.");
   }
   return mistakes;
+}
+
+function inputWording(text) {
+  return text
+    .replace(/ordinary LaTeX syntax/g, "Maple-style input")
+    .replace(/Typed LaTeX answer/g, "Typed Maple-style answer")
+    .replace(/typed as LaTeX/g, "typed with Maple-style input")
+    .replace(
+      /type answers with ordinary LaTeX syntax/g,
+      "type answers with Maple-style input"
+    )
+    .replace(/in LaTeX tuple form/g, "using angle-bracket vector input")
+    .replace(
+      /Type the ([^.]+?) in LaTeX tuple form\./g,
+      "Type the $1 using angle brackets, for example <1,2,3>."
+    )
+    .replace(/Type the ([^.]+?) in LaTeX\./g, "Type the $1 using Maple-style input.")
+    .replace(/type ([^.]+?) in LaTeX\./g, "type $1 using Maple-style input.")
+    .replace(/type the ([^.]+?) in LaTeX\./g, "type the $1 using Maple-style input.")
+    .replace(
+      /type the exact distance in LaTeX/g,
+      "type the exact distance using Maple-style input"
+    )
+    .replace(
+      /For typed answers, enter LaTeX, then use the rendered preview/g,
+      "For typed answers, use Maple-style input such as sqrt(x), exp(x), <1,2>, or <<1,3>|<1,2>>, then use the rendered preview"
+    )
+    .replace(/LaTeX grouping/g, "Maple-style grouping")
+    .replace(/LaTeX/g, "Maple-style input");
 }
 
 function isVectorTopic(entry) {
@@ -8099,36 +8128,41 @@ function buildLatexInputExamples() {
     [
       "fraction",
       "Fraction",
-      "\\frac{a}{b}",
-      "Use braces around numerator and denominator."
+      "(a)/(b)",
+      "Use parentheses around grouped numerators and denominators."
     ],
-    ["root", "Square root", "\\sqrt{x}", "Use \\sqrt{...} for radicals."],
+    ["root", "Square root", "sqrt(x)", "Use sqrt(...) for radicals."],
     ["power", "Power", "x^2", "Use ^ for exponents."],
-    ["vector", "Vector", "(1,-2,3)", "Separate vector components with commas."],
-    ["matrix", "Matrix", "1,0;0,1", "Separate rows with semicolons in answer fields."],
-    ["trig", "Trigonometry", "\\sin x", "Use backslash commands for trig functions."],
+    ["vector", "Vector", "<1,-2,3>", "Use angle brackets for vectors."],
+    [
+      "matrix",
+      "Matrix",
+      "<<1,3>|<1,2>>",
+      "Use Maple column notation: each <...> is one column."
+    ],
+    ["trig", "Trigonometry", "sin(x)", "Use function notation for trig functions."],
     [
       "limit",
       "Limit",
-      "\\lim_{x\\to a}f(x)",
-      "Use subscript braces for the approach statement."
+      "limit(f(x), x=a)",
+      "Use function-style notation when a typed limit is requested."
     ],
     [
       "derivative",
       "Derivative",
-      "\\frac{d}{dx}x^2",
-      "Use a fraction for Leibniz notation."
+      "diff(x^2,x)",
+      "Use diff(expression, variable) for derivative notation."
     ],
     [
       "integral",
       "Integral",
-      "\\int x\\,dx",
-      "Include dx and constants where required."
+      "int(x,x)",
+      "Use int(expression, variable) when typing an integral formula."
     ],
     [
       "complex",
       "Complex",
-      "r(\\cos\\theta+i\\sin\\theta)",
+      "r*(cos(theta)+i*sin(theta))",
       "Use i for the imaginary unit."
     ]
   ].map(([category, label, latex, renderedHint], index) => ({
@@ -8732,9 +8766,10 @@ function beginnerExampleConclusion(entry) {
   return `The exam move is to ${profile.examMove.charAt(0).toLowerCase()}${profile.examMove.slice(1)} You should now be able to explain why the method applies, not just copy the final answer.`;
 }
 
-function solution(entry, kind = "free-form-latex") {
+function solution(entry, kind = "typed") {
   const profile = chapterProfile(entry.chapterCode);
-  return `Use ${entry.code} as a ${entry.contentType} study unit: ${entry.description} Start from ${renderableAnchor(profile.formalAnchor)}, apply the course technique (${profile.method}), and avoid the common trap: ${profile.trap}. This ${kind} response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.`;
+  const answerMode = kind === "free-form-latex" ? "typed Maple-style" : kind;
+  return `Use ${entry.code} as a ${entry.contentType} study unit: ${entry.description} Start from ${renderableAnchor(profile.formalAnchor)}, apply the course technique (${profile.method}), and avoid the common trap: ${profile.trap}. This ${answerMode} response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.`;
 }
 
 function renderableAnchor(anchor) {

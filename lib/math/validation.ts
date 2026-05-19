@@ -8,6 +8,7 @@ import type {
   StepValidationRule,
   VectorValidationRule
 } from "@/lib/content";
+import { parseMapleMatrixInput } from "./plainInput";
 
 export interface ValidationOutcome {
   correct: boolean;
@@ -22,6 +23,10 @@ export type ValidationFeedbackCode =
   | "incorrect"
   | "invalid-format"
   | "invalid-number"
+  | "input-grouping"
+  | "input-fraction"
+  | "input-root"
+  | "input-exponent"
   | "latex-braces"
   | "latex-fraction"
   | "latex-sqrt"
@@ -86,7 +91,7 @@ export async function validateLatexAnswer(
     : (ruleOrAcceptedLatex.answerFormat ?? "expression");
 
   if (typeof submittedAnswer !== "string") {
-    return fail(submittedAnswer, "Enter a LaTeX expression.", "invalid-format");
+    return fail(submittedAnswer, "Enter an answer expression.", "invalid-format");
   }
 
   const normalized = normalizeLatexForComparison(submittedAnswer);
@@ -120,16 +125,21 @@ export async function validateLatexAnswer(
   }
 
   if (requiresEquivalence) {
-    const equivalent = await isEquivalentLatexExpression(
-      submittedAnswer,
-      acceptedLatex
-    );
+    const equivalent = await isEquivalentMathExpression(submittedAnswer, acceptedLatex);
     if (equivalent) {
       return pass(submittedAnswer, "Correct.");
     }
   }
 
-  const targetedFeedback = latexMistakeFeedback(submittedAnswer);
+  const equivalentPlain = await isEquivalentMathExpression(
+    submittedAnswer,
+    acceptedLatex
+  );
+  if (equivalentPlain && expectedFormat === "expression") {
+    return pass(submittedAnswer, "Correct.");
+  }
+
+  const targetedFeedback = mathInputMistakeFeedback(submittedAnswer);
   if (targetedFeedback) {
     return fail(submittedAnswer, targetedFeedback.message, targetedFeedback.code);
   }
@@ -137,7 +147,7 @@ export async function validateLatexAnswer(
   if (expectedFormat === "interval") {
     return fail(
       submittedAnswer,
-      "Use interval notation such as (-\\infty,2] or [1,3)\\cup(4,\\infty).",
+      "Use interval notation such as (-infinity,2] or [1,3) U (4,infinity).",
       "interval-format"
     );
   }
@@ -162,11 +172,15 @@ export async function validateLatexAnswer(
 }
 
 export function normalizeLatexForComparison(latex: string) {
-  return latex
+  return replaceLatexWrappers(latex)
     .trim()
     .replace(/\\displaystyle/g, "")
     .replace(/\\left|\\right/g, "")
     .replace(/\\dfrac|\\tfrac/g, "\\frac")
+    .replace(/\\mathbf\{([^{}]+)\}/g, "$1")
+    .replace(/\\mathbb\{([^{}]+)\}/g, "$1")
+    .replace(/\\text\{([^{}]+)\}/g, "$1")
+    .replace(/\\overrightarrow\{([^{}]+)\}/g, "$1")
     .replace(/\\leq?/g, "<=")
     .replace(/\u2264/g, "<=")
     .replace(/≤/g, "<=")
@@ -180,7 +194,15 @@ export function normalizeLatexForComparison(latex: string) {
     .replace(/\\,/g, "")
     .replace(/\\mathrm\{([^{}]+)\}/g, "$1")
     .replace(/\\operatorname\{([^{}]+)\}/g, "$1")
-    .replace(/\\exp/g, "e^")
+    .replace(/\\sin/g, "sin")
+    .replace(/\\cos/g, "cos")
+    .replace(/\\tan/g, "tan")
+    .replace(/\\ln/g, "ln")
+    .replace(/\\log/g, "log")
+    .replace(/\\exp/g, "exp")
+    .replace(/\\sqrt\s*([A-Za-z0-9])/g, "sqrt($1)")
+    .replace(/\binfinity\b/g, "infty")
+    .replace(/\binf\b/g, "infty")
     .replace(/\s+/g, "")
     .replace(/[{}]/g, "");
 }
@@ -253,7 +275,7 @@ function parseCartesianComplex(answer: string) {
   const normalized = normalizeComplexAnswer(answer)
     .replace(/\*/g, "")
     .replace(/\u2212/g, "-");
-  const match = normalized.match(/^([+-]?\d+(?:\.\d+)?)?([+-]\d+(?:\.\d+)?)i$/);
+  const match = normalized.match(/^([+-]?\d+(?:\.\d+)?)?([+-]\d+(?:\.\d+)?)\*?i$/);
   if (match) {
     return {
       re: Number(match[1] ?? 0),
@@ -261,7 +283,7 @@ function parseCartesianComplex(answer: string) {
     };
   }
 
-  const pureImaginary = normalized.match(/^([+-]?\d+(?:\.\d+)?)i$/);
+  const pureImaginary = normalized.match(/^([+-]?\d+(?:\.\d+)?)\*?i$/);
   if (pureImaginary) {
     return { re: 0, im: Number(pureImaginary[1]) };
   }
@@ -313,7 +335,7 @@ function validateMultipleChoice(
     : fail(selected, "Choose the strongest option.", "incorrect");
 }
 
-function validateNumeric(
+async function validateNumeric(
   expected: number,
   tolerance: number,
   submittedAnswer: JsonValue
@@ -322,7 +344,7 @@ function validateNumeric(
     typeof submittedAnswer === "number"
       ? submittedAnswer
       : typeof submittedAnswer === "string"
-        ? Number(submittedAnswer)
+        ? await evaluateNumericInput(submittedAnswer)
         : Number.NaN;
 
   if (!Number.isFinite(numeric)) {
@@ -337,11 +359,7 @@ function validateNumeric(
 function validateVector(rule: VectorValidationRule, submittedAnswer: JsonValue) {
   const vector = parseVectorInput(submittedAnswer);
   if (!vector) {
-    return fail(
-      submittedAnswer,
-      "Enter vector components separated by commas.",
-      "vector-format"
-    );
+    return fail(submittedAnswer, "Enter a vector like <1,2>.", "vector-format");
   }
 
   const correct =
@@ -358,11 +376,7 @@ function validateVector(rule: VectorValidationRule, submittedAnswer: JsonValue) 
 function validateMatrix(rule: MatrixValidationRule, submittedAnswer: JsonValue) {
   const matrix = parseMatrixInput(submittedAnswer);
   if (!matrix) {
-    return fail(
-      submittedAnswer,
-      "Enter rows separated by semicolons.",
-      "matrix-format"
-    );
+    return fail(submittedAnswer, "Enter a matrix like <<1,3>|<1,2>>.", "matrix-format");
   }
 
   const correct =
@@ -387,27 +401,34 @@ function validateMatrix(rule: MatrixValidationRule, submittedAnswer: JsonValue) 
     : fail(matrix, "One or more matrix entries are off.", "incorrect");
 }
 
-function validateStepDerivation(rule: StepValidationRule, submittedAnswer: JsonValue) {
+async function validateStepDerivation(
+  rule: StepValidationRule,
+  submittedAnswer: JsonValue
+) {
   if (!isJsonObject(submittedAnswer)) {
     return fail(submittedAnswer, "Fill each derivation step.", "step-field-error");
   }
 
   const fieldFeedback: Record<string, string> = {};
-  const allCorrect = rule.steps.every((step) => {
-    const value = submittedAnswer[step.id];
-    const correct =
-      typeof value === "string" &&
-      step.acceptedLatex.some(
-        (accepted) =>
-          normalizeLatexForComparison(value) === normalizeLatexForComparison(accepted)
-      );
+  const stepOutcomes = await Promise.all(
+    rule.steps.map(async (step) => {
+      const value = submittedAnswer[step.id];
+      const correct =
+        typeof value === "string" &&
+        (step.acceptedLatex.some(
+          (accepted) =>
+            normalizeLatexForComparison(value) === normalizeLatexForComparison(accepted)
+        ) ||
+          (await isEquivalentMathExpression(value, step.acceptedLatex)));
 
-    if (!correct) {
-      fieldFeedback[step.id] = step.hintMarkdown ?? "Check this derivation step.";
-    }
+      if (!correct) {
+        fieldFeedback[step.id] = step.hintMarkdown ?? "Check this derivation step.";
+      }
 
-    return correct;
-  });
+      return correct;
+    })
+  );
+  const allCorrect = stepOutcomes.every(Boolean);
 
   return allCorrect
     ? pass(submittedAnswer, "Correct.")
@@ -419,11 +440,11 @@ function validateStepDerivation(rule: StepValidationRule, submittedAnswer: JsonV
       );
 }
 
-async function isEquivalentLatexExpression(
-  candidateLatex: string,
+async function isEquivalentMathExpression(
+  candidateInput: string,
   acceptedLatex: string[]
 ) {
-  const candidate = latexToMathExpression(candidateLatex);
+  const candidate = mathInputToMathExpression(candidateInput);
   const { evaluate, simplify } = await import("mathjs");
 
   for (const accepted of acceptedLatex) {
@@ -451,11 +472,41 @@ async function isEquivalentLatexExpression(
   return false;
 }
 
+async function evaluateNumericInput(input: string) {
+  const trimmed = input.trim();
+  if (trimmed.length === 0) {
+    return Number.NaN;
+  }
+
+  const direct = Number(trimmed);
+  if (Number.isFinite(direct)) {
+    return direct;
+  }
+
+  try {
+    const { evaluate } = await import("mathjs");
+    const result = evaluate(mathInputToMathExpression(trimmed));
+    return typeof result === "number" && Number.isFinite(result) ? result : Number.NaN;
+  } catch {
+    return Number.NaN;
+  }
+}
+
+function mathInputToMathExpression(input: string) {
+  return latexToMathExpression(input)
+    .replace(/\bln\(/g, "log(")
+    .replace(/\binfinity\b|\binfty\b|\binf\b/g, "Infinity");
+}
+
 function latexToMathExpression(latex: string) {
   return replaceLatexWrappers(latex)
     .replace(/\\left|\\right/g, "")
     .replace(/\\cdot|\\times/g, "*")
     .replace(/\\pi/g, "pi")
+    .replace(/\\mathbf\{([^{}]+)\}/g, "$1")
+    .replace(/\\mathbb\{([^{}]+)\}/g, "$1")
+    .replace(/\\text\{([^{}]+)\}/g, "$1")
+    .replace(/\\overrightarrow\{([^{}]+)\}/g, "$1")
     .replace(/\\sin/g, "sin")
     .replace(/\\cos/g, "cos")
     .replace(/\\tan/g, "tan")
@@ -464,6 +515,8 @@ function latexToMathExpression(latex: string) {
     .replace(/\\exp/g, "exp")
     .replace(/\\mathrm\{([^{}]+)\}/g, "$1")
     .replace(/\\operatorname\{([^{}]+)\}/g, "$1")
+    .replace(/([0-9)])(sqrt|sin|cos|tan|log|exp)\(/g, "$1*$2(")
+    .replace(/([0-9)])([A-Za-z])/g, "$1*$2")
     .replace(/[{}]/g, "")
     .replace(/\s+/g, "");
 }
@@ -476,7 +529,8 @@ function replaceLatexWrappers(latex: string) {
     previous = next;
     next = next
       .replace(/\\(?:dfrac|tfrac|frac)\{([^{}]+)\}\{([^{}]+)\}/g, "(($1)/($2))")
-      .replace(/\\sqrt\{([^{}]+)\}/g, "sqrt($1)");
+      .replace(/\\sqrt\{([^{}]+)\}/g, "sqrt($1)")
+      .replace(/\\sqrt\s*([A-Za-z0-9])/g, "sqrt($1)");
   }
 
   return next;
@@ -494,6 +548,14 @@ function parseMatrixInput(value: JsonValue): number[][] | null {
 
   if (typeof value !== "string") {
     return null;
+  }
+
+  const mapleMatrix = parseMapleMatrixInput(value);
+  if (mapleMatrix) {
+    const numericMatrix = mapleMatrix.map((row) => row.map(Number));
+    return numericMatrix.every((row) => row.every(Number.isFinite))
+      ? numericMatrix
+      : null;
   }
 
   const normalized = normalizeStructuredInput(value)
@@ -517,7 +579,7 @@ function normalizeStructuredInput(value: string) {
     .replace(/&/g, ",");
 }
 
-function latexMistakeFeedback(
+function mathInputMistakeFeedback(
   answer: string
 ): { code: ValidationFeedbackCode; message: string } | null {
   const openBraces = [...answer].filter((character) => character === "{").length;
@@ -525,36 +587,37 @@ function latexMistakeFeedback(
 
   if (openBraces !== closeBraces) {
     return {
-      code: "latex-braces",
-      message: "Check your braces: every { needs a matching }."
+      code: "input-grouping",
+      message:
+        "Check grouping symbols. Use parentheses for grouped input, such as (x+1)/(2)."
     };
   }
 
   if (/(^|[^\\])frac\{/.test(answer)) {
     return {
-      code: "latex-fraction",
-      message: "Start fractions with \\frac{numerator}{denominator}."
+      code: "input-fraction",
+      message: "Use calculator-style division, for example (x+1)/(2)."
     };
   }
 
-  if (/\\frac(?!\{)/.test(answer)) {
+  if (/\\frac/.test(answer)) {
     return {
-      code: "latex-fraction",
-      message: "Use braces after \\frac, for example \\frac{x+1}{2}."
+      code: "input-fraction",
+      message: "You do not need backslash fraction commands here. Type (x+1)/(2)."
     };
   }
 
-  if (/\\sqrt(?!\{)/.test(answer)) {
+  if (/\\sqrt/.test(answer)) {
     return {
-      code: "latex-sqrt",
-      message: "Use braces after \\sqrt, for example \\sqrt{x+1}."
+      code: "input-root",
+      message: "Use sqrt(...), for example sqrt(x+1)."
     };
   }
 
   if (/\^[A-Za-z0-9]{2,}/.test(answer)) {
     return {
-      code: "latex-exponent",
-      message: "Wrap multi-character exponents in braces, for example x^{10}."
+      code: "input-exponent",
+      message: "Use parentheses for multi-character exponents, for example x^(10)."
     };
   }
 

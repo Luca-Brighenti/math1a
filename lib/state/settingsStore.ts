@@ -29,7 +29,7 @@ export function createDefaultSettings(
     createdAt,
     updatedAt: createdAt,
     visualStyle: "clean-academic-retro",
-    mathInputMode: "latex-with-guidance",
+    mathInputMode: "maple-style",
     motionPreference: "system",
     showMath1141Extensions: true,
     dailyWarmupTargetMinutes: 5,

@@ -64,7 +64,7 @@ describe("Stage 1 state stores", () => {
       createdAt: STABLE_INITIAL_TIMESTAMP,
       updatedAt: STABLE_INITIAL_TIMESTAMP,
       visualStyle: "clean-academic-retro",
-      mathInputMode: "latex-with-guidance"
+      mathInputMode: "maple-style"
     });
   });
 

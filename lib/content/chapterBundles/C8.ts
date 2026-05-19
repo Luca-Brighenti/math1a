@@ -3836,7 +3836,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The integral is the unique number trapped by all lower and upper sums.",
@@ -3876,7 +3876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The lower and upper sums both tend to $1/3$.",
       solutionLatex: "\\frac13",
@@ -3933,7 +3933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Partitions cut the interval into subintervals for lower and upper sums.",
@@ -3996,7 +3996,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Letting $n\\to\\infty$ gives area $1/3$.",
       solutionLatex: "S_{P_n}(f)=\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}",
@@ -4036,7 +4036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This must hold for every partition $P$.",
       solutionLatex: "s_P(f)\\le I\\le S_P(f)",
@@ -4075,7 +4075,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The integral is the unique number trapped by all lower and upper sums.",
@@ -4115,7 +4115,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The lower and upper sums both tend to $1/3$.",
       solutionLatex: "\\frac13",
@@ -4172,7 +4172,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Partitions cut the interval into subintervals for lower and upper sums.",
@@ -4235,7 +4235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Letting $n\\to\\infty$ gives area $1/3$.",
       solutionLatex: "S_{P_n}(f)=\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}",
@@ -4275,7 +4275,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This must hold for every partition $P$.",
       solutionLatex: "s_P(f)\\le I\\le S_P(f)",
@@ -4314,7 +4314,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The integral is the unique number trapped by all lower and upper sums.",
@@ -4354,7 +4354,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The lower and upper sums both tend to $1/3$.",
       solutionLatex: "\\frac13",
@@ -4411,7 +4411,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Partitions cut the interval into subintervals for lower and upper sums.",
@@ -4474,7 +4474,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Letting $n\\to\\infty$ gives area $1/3$.",
       solutionLatex: "S_{P_n}(f)=\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}",
@@ -4514,7 +4514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This must hold for every partition $P$.",
       solutionLatex: "s_P(f)\\le I\\le S_P(f)",
@@ -4553,7 +4553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The integral is the unique number trapped by all lower and upper sums.",
@@ -4593,7 +4593,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The lower and upper sums both tend to $1/3$.",
       solutionLatex: "\\frac13",
@@ -4650,7 +4650,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Partitions cut the interval into subintervals for lower and upper sums.",
@@ -4713,7 +4713,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Letting $n\\to\\infty$ gives area $1/3$.",
       solutionLatex: "S_{P_n}(f)=\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}",
@@ -4753,7 +4753,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This must hold for every partition $P$.",
       solutionLatex: "s_P(f)\\le I\\le S_P(f)",
@@ -4792,7 +4792,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The integral is the unique number trapped by all lower and upper sums.",
@@ -4832,7 +4832,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The lower and upper sums both tend to $1/3$.",
       solutionLatex: "\\frac13",
@@ -4889,7 +4889,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Partitions cut the interval into subintervals for lower and upper sums.",
@@ -4952,7 +4952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Letting $n\\to\\infty$ gives area $1/3$.",
       solutionLatex: "S_{P_n}(f)=\\frac13+\\frac{1}{2n}+\\frac{1}{6n^2}",
@@ -4992,7 +4992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.1 Area and Riemann integral: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This must hold for every partition $P$.",
       solutionLatex: "s_P(f)\\le I\\le S_P(f)",
@@ -5023,7 +5023,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "C8.2-H: Type the C8.2 integrability theorem in compact LaTeX form.",
+        "C8.2-H: Type the C8.2 integrability theorem in compact Maple-style input form.",
       promptLatex: "[a,b]",
       validation: {
         kind: "latex",
@@ -5034,7 +5034,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Bounded piecewise continuous functions on closed intervals are Riemann integrable.",
@@ -5069,7 +5069,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the standard Riemann sum for $\\int_0^1x^2\\,dx$.",
       solutionLatex: "\\frac13",
@@ -5119,7 +5119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Every interval contains rational and irrational numbers, so the sums cannot squeeze together.",
@@ -5144,7 +5144,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "C8.2-C: Type the C8.2 integrability theorem in compact LaTeX form.",
+        "C8.2-C: Type the C8.2 integrability theorem in compact Maple-style input form.",
       promptLatex: "[a,b]",
       validation: {
         kind: "latex",
@@ -5155,7 +5155,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Bounded piecewise continuous functions on closed intervals are Riemann integrable.",
@@ -5197,7 +5197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the standard Riemann sum for $\\int_0^1x^2\\,dx$.",
       solutionLatex: "\\frac13",
@@ -5254,7 +5254,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Every interval contains rational and irrational numbers, so the sums cannot squeeze together.",
@@ -5313,7 +5313,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The Riemann sum converges to $1/3$.",
       solutionLatex: "\\int_0^1x^2\\,dx=\\frac13",
@@ -5352,7 +5352,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.2 Integration using Riemann sums: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The graph is a rectangle of height $C$ and width $b-a$.",
       solutionLatex: "C(b-a)",
@@ -5391,7 +5391,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Positive regions above the axis and negative regions below the axis are counted with signs.",
@@ -5431,7 +5431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The integrand is odd and the interval is symmetric.",
       solutionLatex: "0",
@@ -5488,7 +5488,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Absolute value flips below-axis regions positive.",
       solutionLatex: "\\int_a^b |f(x)|\\,dx",
@@ -5539,7 +5539,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The split keeps both geometric areas positive.",
       solutionLatex: "\\text{area}=\\int_a^c f(x)\\,dx-\\int_c^b f(x)\\,dx",
@@ -5578,7 +5578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use absolute value when the graph can lie below the axis.",
       solutionLatex: "\\int_a^b |f(x)|\\,dx",
@@ -5617,7 +5617,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Positive regions above the axis and negative regions below the axis are counted with signs.",
@@ -5657,7 +5657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The integrand is odd and the interval is symmetric.",
       solutionLatex: "0",
@@ -5714,7 +5714,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Absolute value flips below-axis regions positive.",
       solutionLatex: "\\int_a^b |f(x)|\\,dx",
@@ -5765,7 +5765,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The split keeps both geometric areas positive.",
       solutionLatex: "\\text{area}=\\int_a^c f(x)\\,dx-\\int_c^b f(x)\\,dx",
@@ -5804,7 +5804,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.3 Signed area: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use absolute value when the graph can lie below the axis.",
       solutionLatex: "\\int_a^b |f(x)|\\,dx",
@@ -5845,7 +5845,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Linearity lets constants and sums be handled before evaluating.",
@@ -5879,7 +5879,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Reversing limits gives $-\\int_0^2 3\\,dx=-6$.",
       solutionLatex: "-6",
@@ -5927,7 +5927,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The integral preserves order over the same interval.",
       solutionLatex: "\\int_a^b f\\le\\int_a^b g",
@@ -5977,7 +5977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the bounding property from Proposition 8.4.1.",
       solutionLatex: "m(b-a)\\le\\int_a^b f(x)\\,dx\\le M(b-a)",
@@ -6009,7 +6009,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The rule holds with the sign conventions for reversed limits.",
       solutionLatex: "\\int_a^b f=\\int_a^c f+\\int_c^b f",
@@ -6043,7 +6043,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Linearity lets constants and sums be handled before evaluating.",
@@ -6084,7 +6084,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Reversing limits gives $-\\int_0^2 3\\,dx=-6$.",
       solutionLatex: "-6",
@@ -6139,7 +6139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The integral preserves order over the same interval.",
       solutionLatex: "\\int_a^b f\\le\\int_a^b g",
@@ -6196,7 +6196,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the bounding property from Proposition 8.4.1.",
       solutionLatex: "m(b-a)\\le\\int_a^b f(x)\\,dx\\le M(b-a)",
@@ -6235,7 +6235,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.4 Basic properties: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The rule holds with the sign conventions for reversed limits.",
       solutionLatex: "\\int_a^b f=\\int_a^c f+\\int_c^b f",
@@ -6274,7 +6274,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Continuity of $f$ gives $F'(x)=f(x)$.",
       solutionLatex: "\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)",
@@ -6306,7 +6306,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "FTC I gives $F'(x)=x^2+1$, so $F'(2)=5$.",
       solutionLatex: "5",
@@ -6355,7 +6355,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The upper limit is the active variable; $t$ is local to the integral.",
@@ -6406,7 +6406,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "No antiderivative needs to be written.",
       solutionLatex: "\\frac{d}{dx}\\int_0^x\\cos t\\,dt=\\cos x",
@@ -6438,7 +6438,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the accumulation function used in FTC I.",
       solutionLatex: "F(x)=\\int_a^x f(t)\\,dt",
@@ -6470,7 +6470,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Continuity of $f$ gives $F'(x)=f(x)$.",
       solutionLatex: "\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)",
@@ -6509,7 +6509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "FTC I gives $F'(x)=x^2+1$, so $F'(2)=5$.",
       solutionLatex: "5",
@@ -6565,7 +6565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The upper limit is the active variable; $t$ is local to the integral.",
@@ -6623,7 +6623,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "No antiderivative needs to be written.",
       solutionLatex: "\\frac{d}{dx}\\int_0^x\\cos t\\,dt=\\cos x",
@@ -6662,7 +6662,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.5 First fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the accumulation function used in FTC I.",
       solutionLatex: "F(x)=\\int_a^x f(t)\\,dt",
@@ -6701,7 +6701,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use any antiderivative $F$ of $f$.",
       solutionLatex: "\\int_a^b f(t)\\,dt=F(b)-F(a)",
@@ -6733,7 +6733,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use $F(x)=x^3/3$ and compute $F(1)-F(0)$.",
       solutionLatex: "\\frac13",
@@ -6783,7 +6783,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Split and use absolute values for total area.",
       solutionLatex: "\\text{signed area}",
@@ -6833,7 +6833,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The endpoint computation gives $2$.",
       solutionLatex: "\\int_0^2x\\,dx=2",
@@ -6865,7 +6865,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The integral records net change in $f$.",
       solutionLatex: "\\int_a^x f'(t)\\,dt=f(x)-f(a)",
@@ -6897,7 +6897,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use any antiderivative $F$ of $f$.",
       solutionLatex: "\\int_a^b f(t)\\,dt=F(b)-F(a)",
@@ -6929,7 +6929,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use $F(x)=x^3/3$ and compute $F(1)-F(0)$.",
       solutionLatex: "\\frac13",
@@ -6979,7 +6979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Split and use absolute values for total area.",
       solutionLatex: "\\text{signed area}",
@@ -7029,7 +7029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The endpoint computation gives $2$.",
       solutionLatex: "\\int_0^2x\\,dx=2",
@@ -7061,7 +7061,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The integral records net change in $f$.",
       solutionLatex: "\\int_a^x f'(t)\\,dt=f(x)-f(a)",
@@ -7093,7 +7093,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use any antiderivative $F$ of $f$.",
       solutionLatex: "\\int_a^b f(t)\\,dt=F(b)-F(a)",
@@ -7132,7 +7132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use $F(x)=x^3/3$ and compute $F(1)-F(0)$.",
       solutionLatex: "\\frac13",
@@ -7189,7 +7189,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Split and use absolute values for total area.",
       solutionLatex: "\\text{signed area}",
@@ -7246,7 +7246,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The endpoint computation gives $2$.",
       solutionLatex: "\\int_0^2x\\,dx=2",
@@ -7285,7 +7285,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.6 Second fundamental theorem: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The integral records net change in $f$.",
       solutionLatex: "\\int_a^x f'(t)\\,dt=f(x)-f(a)",
@@ -7324,7 +7324,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The $+C$ records all antiderivatives.",
       solutionLatex: "\\int f(x)\\,dx=F(x)+C",
@@ -7363,7 +7363,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "$10x^5/5=2x^5$.",
       solutionLatex: "2",
@@ -7418,7 +7418,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "All antiderivatives differ by a constant.",
       solutionLatex: "+C",
@@ -7475,7 +7475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Add $C$ after integrating all terms.",
       solutionLatex: "2x^5-8\\cos x-9e^x+C",
@@ -7514,7 +7514,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Differentiate to check all signs.",
       solutionLatex: "2x^5-8\\cos x-9e^x+C",
@@ -7553,7 +7553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The $+C$ records all antiderivatives.",
       solutionLatex: "\\int f(x)\\,dx=F(x)+C",
@@ -7585,7 +7585,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "$10x^5/5=2x^5$.",
       solutionLatex: "2",
@@ -7633,7 +7633,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "All antiderivatives differ by a constant.",
       solutionLatex: "+C",
@@ -7683,7 +7683,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Add $C$ after integrating all terms.",
       solutionLatex: "2x^5-8\\cos x-9e^x+C",
@@ -7715,7 +7715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Differentiate to check all signs.",
       solutionLatex: "2x^5-8\\cos x-9e^x+C",
@@ -7747,7 +7747,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The $+C$ records all antiderivatives.",
       solutionLatex: "\\int f(x)\\,dx=F(x)+C",
@@ -7786,7 +7786,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "$10x^5/5=2x^5$.",
       solutionLatex: "2",
@@ -7841,7 +7841,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "All antiderivatives differ by a constant.",
       solutionLatex: "+C",
@@ -7898,7 +7898,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Add $C$ after integrating all terms.",
       solutionLatex: "2x^5-8\\cos x-9e^x+C",
@@ -7937,7 +7937,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.7 Indefinite integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Differentiate to check all signs.",
       solutionLatex: "2x^5-8\\cos x-9e^x+C",
@@ -7976,7 +7976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the reverse chain rule.",
       solutionLatex: "\\int f(g(x))g'(x)\\,dx=F(g(x))+C",
@@ -8008,7 +8008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "With $u=1+x^3$, the limits are $1$ and $9$.",
       solutionLatex: "\\frac{52}{3}",
@@ -8058,7 +8058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Changing limits prevents mixing variables.",
       solutionLatex: "x=a,b\\Rightarrow u=g(a),g(b)",
@@ -8108,7 +8108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The derivative of the inside is exactly present.",
       solutionLatex: "\\sin(x^2-3x+4)+C",
@@ -8141,7 +8141,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Positive and negative signed areas cancel.",
       solutionLatex: "\\int_{-a}^a f(x)\\,dx=0",
@@ -8173,7 +8173,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the reverse chain rule.",
       solutionLatex: "\\int f(g(x))g'(x)\\,dx=F(g(x))+C",
@@ -8212,7 +8212,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "With $u=1+x^3$, the limits are $1$ and $9$.",
       solutionLatex: "\\frac{52}{3}",
@@ -8269,7 +8269,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Changing limits prevents mixing variables.",
       solutionLatex: "x=a,b\\Rightarrow u=g(a),g(b)",
@@ -8326,7 +8326,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The derivative of the inside is exactly present.",
       solutionLatex: "\\sin(x^2-3x+4)+C",
@@ -8366,7 +8366,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.8 Substitution: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Positive and negative signed areas cancel.",
       solutionLatex: "\\int_{-a}^a f(x)\\,dx=0",
@@ -8405,7 +8405,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The formula comes from the product rule.",
       solutionLatex: "\\int u\\,dv=uv-\\int v\\,du",
@@ -8438,7 +8438,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The result begins $\\frac12xe^{2x}$.",
       solutionLatex: "\\frac12",
@@ -8488,7 +8488,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Differentiating $x$ simplifies the problem.",
       solutionLatex: "u=x,\\quad dv=e^{2x}\\,dx",
@@ -8520,7 +8520,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The formula comes from the product rule.",
       solutionLatex: "\\int u\\,dv=uv-\\int v\\,du",
@@ -8560,7 +8560,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The result begins $\\frac12xe^{2x}$.",
       solutionLatex: "\\frac12",
@@ -8617,7 +8617,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Differentiating $x$ simplifies the problem.",
       solutionLatex: "u=x,\\quad dv=e^{2x}\\,dx",
@@ -8677,7 +8677,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Differentiate the answer to confirm it returns $xe^{2x}$.",
       solutionLatex: "\\frac12xe^{2x}-\\frac14e^{2x}+C",
@@ -8716,7 +8716,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.9 Integration by parts: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the notes' model example.",
       solutionLatex: "\\frac12xe^{2x}-\\frac14e^{2x}+C",
@@ -8758,7 +8758,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Convergence means this limit exists as a finite number.",
       solutionLatex:
@@ -8799,7 +8799,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The antiderivative is $\\tan^{-1}x$.",
       solutionLatex: "\\frac{\\pi}{2}",
@@ -8854,7 +8854,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The case $p=1$ is the divergent logarithmic case.",
       solutionLatex: "p>1",
@@ -8911,7 +8911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The finite limit means the improper integral converges.",
       solutionLatex: "\\int_1^\\infty\\frac1{x^2}\\,dx=1",
@@ -8950,7 +8950,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "It diverges when $p\\le1$.",
       solutionLatex: "p>1",
@@ -8992,7 +8992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Convergence means this limit exists as a finite number.",
       solutionLatex:
@@ -9026,7 +9026,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The antiderivative is $\\tan^{-1}x$.",
       solutionLatex: "\\frac{\\pi}{2}",
@@ -9074,7 +9074,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The case $p=1$ is the divergent logarithmic case.",
       solutionLatex: "p>1",
@@ -9124,7 +9124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The finite limit means the improper integral converges.",
       solutionLatex: "\\int_1^\\infty\\frac1{x^2}\\,dx=1",
@@ -9156,7 +9156,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "It diverges when $p\\le1$.",
       solutionLatex: "p>1",
@@ -9191,7 +9191,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Convergence means this limit exists as a finite number.",
       solutionLatex:
@@ -9232,7 +9232,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The antiderivative is $\\tan^{-1}x$.",
       solutionLatex: "\\frac{\\pi}{2}",
@@ -9287,7 +9287,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The case $p=1$ is the divergent logarithmic case.",
       solutionLatex: "p>1",
@@ -9344,7 +9344,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The finite limit means the improper integral converges.",
       solutionLatex: "\\int_1^\\infty\\frac1{x^2}\\,dx=1",
@@ -9383,7 +9383,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.10 Improper integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "It diverges when $p\\le1$.",
       solutionLatex: "p>1",
@@ -9424,7 +9424,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "A smaller non-negative area is finite if the larger comparison area is finite.",
@@ -9459,7 +9459,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "For $x\\ge1$, $1/(x^2+x)\\le1/x^2$, and $\\int_1^\\infty1/x^2\\,dx$ converges.",
@@ -9509,7 +9509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "A positive finite limit means the functions have the same long-run size.",
@@ -9544,7 +9544,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "A smaller non-negative area is finite if the larger comparison area is finite.",
@@ -9586,7 +9586,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "For $x\\ge1$, $1/(x^2+x)\\le1/x^2$, and $\\int_1^\\infty1/x^2\\,dx$ converges.",
@@ -9643,7 +9643,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "A positive finite limit means the functions have the same long-run size.",
@@ -9701,7 +9701,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Comparison with $1/x^3$ proves convergence.",
       solutionLatex: "\\int_1^\\infty\\frac{1}{x^3+1}\\,dx\\text{ converges}",
@@ -9741,7 +9741,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.11 Comparison tests: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "This is the hypothesis that gives matching convergence behaviour.",
@@ -9781,7 +9781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is FTC I applied to an integral-defined function.",
       solutionLatex: "F'(x)=f(x)",
@@ -9820,7 +9820,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "$G'(x)=(x^2)^3(2x)=2x^7$, so $G'(1)=2$.",
       solutionLatex: "2",
@@ -9875,7 +9875,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the chain rule after FTC I.",
       solutionLatex: "f(g(x))g'(x)",
@@ -9914,7 +9914,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is FTC I applied to an integral-defined function.",
       solutionLatex: "F'(x)=f(x)",
@@ -9953,7 +9953,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "$G'(x)=(x^2)^3(2x)=2x^7$, so $G'(1)=2$.",
       solutionLatex: "2",
@@ -10008,7 +10008,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "This is the chain rule after FTC I.",
       solutionLatex: "f(g(x))g'(x)",
@@ -10065,7 +10065,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The lower limit is constant, so it contributes no term.",
       solutionLatex: "2x\\cos(x^2)",
@@ -10104,7 +10104,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.12 Functions defined by integrals: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Use FTC I with the chain rule.",
       solutionLatex: "2x\\cos(x^2)",
@@ -10144,7 +10144,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.13 Maple notes: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "Maple uses $\\texttt{int}(f(x),x)$ for indefinite integrals.",
       solutionLatex: "\\texttt{int}(x^2,x)",
@@ -10184,7 +10184,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.13 Maple notes: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "The notes use $\\texttt{evalf}$ after Maple leaves an integral unevaluated.",
@@ -10242,7 +10242,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.13 Maple notes: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The variable range is written as $x=a..b$.",
       solutionLatex: "\\texttt{int}(f(x),x=a..b)",
@@ -10283,7 +10283,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.P Problems for Chapter 8: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "Classify the task before choosing FTC, substitution, parts, or a convergence test.",
@@ -10324,7 +10324,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.P Problems for Chapter 8: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown:
         "This appears both as a Riemann-sum result and an FTC II computation.",
@@ -10381,7 +10381,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C8 method from C8.P Problems for Chapter 8: classify the task as a Riemann sum, area interpretation, FTC calculation, integration technique, or convergence test before computing.",
-        "Typed answers should be LaTeX for integral notation, antiderivatives, substitution steps, comparison statements, and Maple-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
+        "Typed answers should use Maple-style input for integral notation, antiderivatives, substitution steps, comparison statements, and calculator-style commands; use the rendered preview to catch limits, differentials, and the constant of integration."
       ],
       solutionMarkdown: "The problem type determines the correct integration tool.",
       solutionLatex: "\\text{classify first}",
@@ -10640,11 +10640,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002781",
       title: "C8.1-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10661,7 +10661,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002782",
       title: "C8.1-D C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10721,11 +10721,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002785",
       title: "C8.1-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10742,11 +10742,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002791",
       title: "C8.1-T C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10763,7 +10763,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002792",
       title: "C8.1-T C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10823,11 +10823,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002795",
       title: "C8.1-T C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10844,11 +10844,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002801",
       title: "C8.1-T C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10865,7 +10865,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002802",
       title: "C8.1-T C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -10925,11 +10925,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002805",
       title: "C8.1-T C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10946,11 +10946,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002811",
       title: "C8.1-T C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -10967,7 +10967,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002812",
       title: "C8.1-T C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11027,11 +11027,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002815",
       title: "C8.1-T C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11048,11 +11048,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002821",
       title: "C8.1-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11069,7 +11069,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002822",
       title: "C8.1-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11129,11 +11129,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002825",
       title: "C8.1-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11150,11 +11150,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002831",
       title: "C8.2-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11171,7 +11171,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002832",
       title: "C8.2-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11211,11 +11211,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002841",
       title: "C8.2-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11232,7 +11232,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002842",
       title: "C8.2-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11292,11 +11292,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002845",
       title: "C8.2-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11313,11 +11313,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002851",
       title: "C8.3-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11334,7 +11334,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002852",
       title: "C8.3-D C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11394,11 +11394,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002855",
       title: "C8.3-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11415,11 +11415,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002861",
       title: "C8.3-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11436,7 +11436,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002862",
       title: "C8.3-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11496,11 +11496,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002865",
       title: "C8.3-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11517,11 +11517,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002871",
       title: "C8.4-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11539,7 +11539,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002872",
       title: "C8.4-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -11602,11 +11602,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002875",
       title: "C8.4-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -11624,11 +11624,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002881",
       title: "C8.4-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11645,7 +11645,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002882",
       title: "C8.4-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11705,11 +11705,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002885",
       title: "C8.4-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11726,11 +11726,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002891",
       title: "C8.5-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11747,7 +11747,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002892",
       title: "C8.5-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11807,11 +11807,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002895",
       title: "C8.5-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11828,11 +11828,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002901",
       title: "C8.5-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11849,7 +11849,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002902",
       title: "C8.5-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -11909,11 +11909,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002905",
       title: "C8.5-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11930,11 +11930,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002911",
       title: "C8.6-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -11951,7 +11951,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002912",
       title: "C8.6-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12011,11 +12011,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002915",
       title: "C8.6-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12032,11 +12032,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002921",
       title: "C8.6-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12053,7 +12053,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002922",
       title: "C8.6-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12113,11 +12113,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002925",
       title: "C8.6-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12134,11 +12134,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002931",
       title: "C8.6-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12155,7 +12155,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002932",
       title: "C8.6-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12215,11 +12215,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002935",
       title: "C8.6-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12236,11 +12236,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002941",
       title: "C8.7-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12257,7 +12257,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002942",
       title: "C8.7-D C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12317,11 +12317,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002945",
       title: "C8.7-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12338,11 +12338,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002951",
       title: "C8.7-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12360,7 +12360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002952",
       title: "C8.7-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -12423,11 +12423,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002955",
       title: "C8.7-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -12445,11 +12445,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002961",
       title: "C8.7-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12466,7 +12466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002962",
       title: "C8.7-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12526,11 +12526,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002965",
       title: "C8.7-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12547,11 +12547,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002971",
       title: "C8.8-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12568,7 +12568,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002972",
       title: "C8.8-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12628,11 +12628,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002975",
       title: "C8.8-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12649,11 +12649,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002981",
       title: "C8.8-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12670,7 +12670,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002982",
       title: "C8.8-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12730,11 +12730,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002985",
       title: "C8.8-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12751,11 +12751,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002991",
       title: "C8.9-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12772,7 +12772,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002992",
       title: "C8.9-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12812,11 +12812,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003001",
       title: "C8.9-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12833,7 +12833,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003002",
       title: "C8.9-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12893,11 +12893,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003005",
       title: "C8.9-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12914,11 +12914,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003011",
       title: "C8.10-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -12935,7 +12935,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003012",
       title: "C8.10-D C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -12995,11 +12995,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003015",
       title: "C8.10-D C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13016,11 +13016,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003021",
       title: "C8.10-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13037,7 +13037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003022",
       title: "C8.10-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13097,11 +13097,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003025",
       title: "C8.10-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13118,11 +13118,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003031",
       title: "C8.10-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13139,7 +13139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003032",
       title: "C8.10-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13199,11 +13199,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003035",
       title: "C8.10-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13220,11 +13220,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003041",
       title: "C8.11-H C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13241,7 +13241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003042",
       title: "C8.11-H C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13281,11 +13281,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003051",
       title: "C8.11-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13302,7 +13302,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003052",
       title: "C8.11-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13362,11 +13362,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003055",
       title: "C8.11-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13383,11 +13383,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003061",
       title: "C8.12-A C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13404,7 +13404,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003062",
       title: "C8.12-A C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13444,11 +13444,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003071",
       title: "C8.12-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13465,7 +13465,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003072",
       title: "C8.12-C C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13525,11 +13525,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003075",
       title: "C8.12-C C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13546,11 +13546,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003081",
       title: "C8.13-A C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13567,7 +13567,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003082",
       title: "C8.13-A C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13607,11 +13607,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003091",
       title: "C8.P-Q C8 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -13628,7 +13628,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003092",
       title: "C8.P-Q C8 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -13670,8 +13670,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -13679,8 +13679,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -13697,8 +13697,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -13706,8 +13706,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -13715,8 +13715,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -13724,8 +13724,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -13733,8 +13733,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -13742,8 +13742,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -13751,7 +13751,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

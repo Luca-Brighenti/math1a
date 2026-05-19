@@ -18,6 +18,10 @@ describe("math validation", () => {
       correct: true,
       normalizedAnswer: 5.005
     });
+    await expect(validateAgainstRule(rule, "sqrt(25)")).resolves.toMatchObject({
+      correct: true,
+      normalizedAnswer: 5
+    });
     await expect(validateAgainstRule(rule, "5.2")).resolves.toMatchObject({
       correct: false
     });
@@ -34,10 +38,10 @@ describe("math validation", () => {
       correct: true,
       normalizedAnswer: [5, -1, -5]
     });
-    expect(parseVectorInput("\\langle 5,-1,-5\\rangle")).toEqual([5, -1, -5]);
+    expect(parseVectorInput("<5,-1,-5>")).toEqual([5, -1, -5]);
   });
 
-  it("checks matrix answers in plain and LaTeX notation", async () => {
+  it("checks matrix answers in row and Maple column notation", async () => {
     const rule: QuestionValidationRule = {
       kind: "matrix",
       expected: [
@@ -54,14 +58,12 @@ describe("math validation", () => {
         [0, 1]
       ]
     });
-    await expect(
-      validateAgainstRule(rule, "\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}")
-    ).resolves.toMatchObject({
+    await expect(validateAgainstRule(rule, "<<1,0>|<0,1>>")).resolves.toMatchObject({
       correct: true
     });
   });
 
-  it("accepts exact and equivalent LaTeX forms", async () => {
+  it("accepts exact and equivalent Maple-style forms", async () => {
     await expect(validateLatexAnswer("2\\cdot x", ["2x"], true)).resolves.toMatchObject(
       {
         correct: true
@@ -69,7 +71,7 @@ describe("math validation", () => {
     );
 
     await expect(
-      validateLatexAnswer("\\frac{x^2-1}{x-1}", ["x+1"], true)
+      validateLatexAnswer("(x^2-1)/(x-1)", ["x+1"], true)
     ).resolves.toMatchObject({
       correct: true
     });
@@ -85,13 +87,13 @@ describe("math validation", () => {
     });
   });
 
-  it("returns targeted LaTeX mistake feedback", async () => {
+  it("returns targeted Maple-style mistake feedback", async () => {
     await expect(
       validateLatexAnswer("frac{x}{2}", ["\\frac{x}{2}"], false)
     ).resolves.toMatchObject({
       correct: false,
-      feedbackCode: "latex-fraction",
-      feedback: "Start fractions with \\frac{numerator}{denominator}."
+      feedbackCode: "input-fraction",
+      feedback: "Use calculator-style division, for example (x+1)/(2)."
     });
   });
 
@@ -105,6 +107,17 @@ describe("math validation", () => {
           requireEquivalentExpression: false
         },
         "(-\\infty,2]"
+      )
+    ).resolves.toMatchObject({ correct: true });
+
+    await expect(
+      validateAgainstRule(
+        {
+          kind: "latex",
+          acceptedLatex: ["\\sqrt{29}"],
+          requireEquivalentExpression: false
+        },
+        "sqrt(29)"
       )
     ).resolves.toMatchObject({ correct: true });
 

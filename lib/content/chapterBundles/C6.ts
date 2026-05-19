@@ -1719,7 +1719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "On the domain of $f$, applying $f$ then $g$ returns the original input.",
@@ -1760,7 +1760,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "On the positive domain, the inverse of squaring is the positive square root.",
@@ -1818,7 +1818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "Restricting the domain can turn a non-injective function into an invertible one.",
@@ -1877,7 +1877,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Both identities hold on the stated domains.",
       solutionLatex: "g(f(x))=x,\\quad f(g(x))=x",
@@ -1917,7 +1917,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The inverse reverses the input-output relationship.",
       solutionLatex: "x=g(y)",
@@ -1956,7 +1956,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Equal outputs must force equal inputs.",
       solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
@@ -1996,7 +1996,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
       solutionLatex: "0",
@@ -2051,7 +2051,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "Two intersections on one horizontal line would mean one output has two inputs.",
@@ -2109,7 +2109,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The definition of one-to-one is satisfied.",
       solutionLatex: "x_1=x_2",
@@ -2149,7 +2149,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "A decreasing function is also one-to-one.",
       solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
@@ -2188,7 +2188,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Equal outputs must force equal inputs.",
       solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
@@ -2221,7 +2221,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
       solutionLatex: "0",
@@ -2269,7 +2269,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "Two intersections on one horizontal line would mean one output has two inputs.",
@@ -2320,7 +2320,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The definition of one-to-one is satisfied.",
       solutionLatex: "x_1=x_2",
@@ -2353,7 +2353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "A decreasing function is also one-to-one.",
       solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
@@ -2385,7 +2385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Equal outputs must force equal inputs.",
       solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
@@ -2425,7 +2425,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
       solutionLatex: "0",
@@ -2480,7 +2480,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "Two intersections on one horizontal line would mean one output has two inputs.",
@@ -2538,7 +2538,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The definition of one-to-one is satisfied.",
       solutionLatex: "x_1=x_2",
@@ -2578,7 +2578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "A decreasing function is also one-to-one.",
       solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
@@ -2617,7 +2617,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
       solutionLatex: "f^{-1}(f(x))=x",
@@ -2656,7 +2656,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
       solutionLatex: "3",
@@ -2712,7 +2712,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
       solutionLatex: "f^{-1}\\ne 1/f",
@@ -2769,7 +2769,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
       solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
@@ -2809,7 +2809,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
       solutionLatex: "\\text{reflection in }y=x",
@@ -2848,7 +2848,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
       solutionLatex: "f^{-1}(f(x))=x",
@@ -2880,7 +2880,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
       solutionLatex: "3",
@@ -2929,7 +2929,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
       solutionLatex: "f^{-1}\\ne 1/f",
@@ -2979,7 +2979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
       solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
@@ -3012,7 +3012,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
       solutionLatex: "\\text{reflection in }y=x",
@@ -3044,7 +3044,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
       solutionLatex: "f^{-1}(f(x))=x",
@@ -3083,7 +3083,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
       solutionLatex: "3",
@@ -3139,7 +3139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
       solutionLatex: "f^{-1}\\ne 1/f",
@@ -3196,7 +3196,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
       solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
@@ -3236,7 +3236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
       solutionLatex: "\\text{reflection in }y=x",
@@ -3275,7 +3275,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The denominator is the derivative of $f$ at the preimage.",
       solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
@@ -3308,7 +3308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$g(2\\pi)=\\pi/2$ and $f'(\\pi/2)=3$, so $g'(2\\pi)=1/3$.",
       solutionLatex: "\\frac13",
@@ -3359,7 +3359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The formula $g'(x)=1/f'(g(x))$ cannot divide by zero.",
       solutionLatex: "\\text{vertical tangent risk}",
@@ -3391,7 +3391,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The denominator is the derivative of $f$ at the preimage.",
       solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
@@ -3431,7 +3431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "$g(2\\pi)=\\pi/2$ and $f'(\\pi/2)=3$, so $g'(2\\pi)=1/3$.",
       solutionLatex: "\\frac13",
@@ -3489,7 +3489,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The formula $g'(x)=1/f'(g(x))$ cannot divide by zero.",
       solutionLatex: "\\text{vertical tangent risk}",
@@ -3540,7 +3540,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The theorem hypotheses guarantee the denominator is non-zero.",
       solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
@@ -3580,7 +3580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "The original function has $f'(0)=0$, and the inverse has a vertical tangent at $0$.",
@@ -3620,7 +3620,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The restricted sine range is $[-1,1]$.",
       solutionLatex: "[-1,1]",
@@ -3660,7 +3660,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The principal angle is $-\\pi/4$.",
       solutionLatex: "-\\frac{\\pi}{4}",
@@ -3716,7 +3716,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The principal range is what makes the inverse a function.",
       solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
@@ -3773,7 +3773,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The positive square root is chosen from the arcsine range.",
       solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
@@ -3812,7 +3812,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
       solutionLatex: "\\frac{1}{1+x^2}",
@@ -3851,7 +3851,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The restricted sine range is $[-1,1]$.",
       solutionLatex: "[-1,1]",
@@ -3884,7 +3884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The principal angle is $-\\pi/4$.",
       solutionLatex: "-\\frac{\\pi}{4}",
@@ -3933,7 +3933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The principal range is what makes the inverse a function.",
       solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
@@ -3983,7 +3983,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The positive square root is chosen from the arcsine range.",
       solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
@@ -4015,7 +4015,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
       solutionLatex: "\\frac{1}{1+x^2}",
@@ -4047,7 +4047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The restricted sine range is $[-1,1]$.",
       solutionLatex: "[-1,1]",
@@ -4087,7 +4087,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The principal angle is $-\\pi/4$.",
       solutionLatex: "-\\frac{\\pi}{4}",
@@ -4143,7 +4143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The principal range is what makes the inverse a function.",
       solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
@@ -4200,7 +4200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The positive square root is chosen from the arcsine range.",
       solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
@@ -4239,7 +4239,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
       solutionLatex: "\\frac{1}{1+x^2}",
@@ -4278,7 +4278,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Maple uses the arc prefix for inverse trig functions.",
       solutionLatex: "\\texttt{arcsin}(x)",
@@ -4319,7 +4319,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "The notes list arcsin, arccos, arctan, arccsc, arcsec, and arccot.",
@@ -4379,7 +4379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "The reciprocal sine cannot produce outputs between $-1$ and $1$.",
@@ -4421,7 +4421,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "This order prevents unsupported inverse claims and lost domain restrictions.",
@@ -4463,7 +4463,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown: "Use the preimage $\\pi/2$ and $f'(\\pi/2)=3$.",
       solutionLatex: "\\frac13",
@@ -4519,7 +4519,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
-        "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
+        "Typed answers should use Maple-style input for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
       ],
       solutionMarkdown:
         "Inverse-function answers are only meaningful on the correct domains.",
@@ -4669,11 +4669,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002461",
       title: "C6.1-T C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4690,7 +4690,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002462",
       title: "C6.1-T C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -4750,11 +4750,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002465",
       title: "C6.1-T C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4771,11 +4771,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002471",
       title: "C6.2-D C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -4793,7 +4793,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002472",
       title: "C6.2-D C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -4856,11 +4856,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002475",
       title: "C6.2-D C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -4878,11 +4878,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002481",
       title: "C6.2-H C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -4900,7 +4900,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002482",
       title: "C6.2-H C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -4963,11 +4963,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002485",
       title: "C6.2-H C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -4985,11 +4985,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002491",
       title: "C6.2-C C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5006,7 +5006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002492",
       title: "C6.2-C C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5066,11 +5066,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002495",
       title: "C6.2-C C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5087,11 +5087,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002501",
       title: "C6.3-D C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5108,7 +5108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002502",
       title: "C6.3-D C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5168,11 +5168,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002505",
       title: "C6.3-D C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5189,11 +5189,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002511",
       title: "C6.3-H C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5210,7 +5210,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002512",
       title: "C6.3-H C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5270,11 +5270,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002515",
       title: "C6.3-H C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5291,11 +5291,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002521",
       title: "C6.3-C C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5312,7 +5312,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002522",
       title: "C6.3-C C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5372,11 +5372,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002525",
       title: "C6.3-C C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5393,11 +5393,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002531",
       title: "C6.4-H C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5414,7 +5414,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002532",
       title: "C6.4-H C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5454,11 +5454,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002541",
       title: "C6.4-C C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5475,7 +5475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002542",
       title: "C6.4-C C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5535,7 +5535,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002545",
       title: "C6.4-C C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5555,11 +5555,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002551",
       title: "C6.5-D C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5576,7 +5576,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002552",
       title: "C6.5-D C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5636,11 +5636,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002555",
       title: "C6.5-D C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5657,11 +5657,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002561",
       title: "C6.5-H C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5678,7 +5678,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002562",
       title: "C6.5-H C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5738,11 +5738,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002565",
       title: "C6.5-H C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5759,11 +5759,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002571",
       title: "C6.5-C C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5780,7 +5780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002572",
       title: "C6.5-C C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5840,11 +5840,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002575",
       title: "C6.5-C C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5861,11 +5861,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002581",
       title: "C6.6-A C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5882,7 +5882,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002582",
       title: "C6.6-A C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5922,11 +5922,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002591",
       title: "C6.P-Q C6 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5943,7 +5943,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002592",
       title: "C6.P-Q C6 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5985,8 +5985,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -5994,8 +5994,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -6012,8 +6012,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -6021,8 +6021,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -6030,8 +6030,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -6039,8 +6039,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -6048,8 +6048,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -6057,8 +6057,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -6066,7 +6066,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

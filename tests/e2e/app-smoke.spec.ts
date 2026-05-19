@@ -56,9 +56,11 @@ test("mobile shell has no horizontal overflow and exposes learning workflow", as
 test("widget, boss fight, and local backup flows are reachable", async ({ page }) => {
   await page.goto("/");
 
-  await page.getByLabel("Search course content").fill("Differentiable Functions");
+  await expect(page.getByRole("heading", { name: "Study Quest" })).toBeVisible();
+  await page.getByLabel("Search course content").fill("C4");
+  await expect(page.getByLabel("Search course content")).toHaveValue("C4");
   await page
-    .getByRole("button", { name: /Topic.*C4 Differentiable Functions/i })
+    .getByRole("button", { name: /topic.*C4.*Differentiable Functions/i })
     .click();
   await page.getByRole("tab", { name: "Widget" }).click();
   await expect(page.getByText("Widget challenges")).toBeVisible();

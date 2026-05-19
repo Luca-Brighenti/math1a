@@ -1,6 +1,6 @@
 # MATH1A Study Quest
 
-Gamified, local-first study app for UNSW MATH1A algebra and calculus. The app is built as a primary study surface: interactive widgets, typed LaTeX answers, spaced repetition, boss fights, XP, achievements, and a strict coverage audit against the supplied course notes.
+Gamified, local-first study app for UNSW MATH1A algebra and calculus. The app is built as a primary study surface: interactive widgets, Maple-style typed answers, spaced repetition, boss fights, XP, achievements, and a strict coverage audit against the supplied course notes.
 
 ## Current Scope
 

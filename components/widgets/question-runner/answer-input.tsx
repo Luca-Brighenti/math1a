@@ -3,6 +3,10 @@
 import * as React from "react";
 import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
 import type { JsonObject, JsonValue, Question } from "@/lib/content";
+import {
+  MAPLE_STYLE_INPUT_DESCRIPTION,
+  mathInputToLatexPreview
+} from "@/lib/math/plainInput";
 import { cn } from "@/lib/utils";
 
 export interface StepFeedbackState {
@@ -79,7 +83,7 @@ export function AnswerInput({
           className="min-h-11 w-full rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
-          placeholder="1, -2, 3"
+          placeholder="<1,-2,3>"
           type="text"
           value={typeof answer === "string" ? answer : ""}
         />
@@ -87,11 +91,11 @@ export function AnswerInput({
     case "free-form-latex":
       return (
         <textarea
-          aria-label={label("LaTeX answer")}
+          aria-label={label("Math input answer")}
           className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
-          placeholder="\\frac{x^2}{2}"
+          placeholder="(x^2)/(2)"
           value={typeof answer === "string" ? answer : ""}
         />
       );
@@ -102,7 +106,7 @@ export function AnswerInput({
           className="min-h-24 w-full resize-y rounded-md border border-border bg-white px-3 py-2 font-mono outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/20"
           disabled={disabled}
           onChange={(event) => onAnswerChange(event.target.value)}
-          placeholder="1, 0; 0, 1"
+          placeholder="<<1,0>|<0,1>>"
           value={typeof answer === "string" ? answer : ""}
         />
       );
@@ -140,49 +144,55 @@ export function AnswerInputGuide({
     <div className="mt-3 rounded-md border border-border bg-background px-3 py-3 text-sm">
       <div className="grid gap-2 sm:grid-cols-3">
         <span>
-          Fraction{" "}
-          <code className="font-mono">
-            \frac{"{a}"}
-            {"{b}"}
-          </code>
+          Fraction <code className="font-mono">(a)/(b)</code>
         </span>
         <span>
-          Vector <code className="font-mono">(1,-2,3)</code>
+          Root <code className="font-mono">sqrt(x)</code>
         </span>
         <span>
-          Matrix <code className="font-mono">1,0;0,1</code>
+          Exponential <code className="font-mono">exp(4)</code>
         </span>
         <span>
-          Trig <code className="font-mono">\sin x</code>
+          Power <code className="font-mono">x^4</code>
         </span>
         <span>
-          Limit <code className="font-mono">\lim_{"{x\\to a}"} f(x)</code>
+          Vector <code className="font-mono">&lt;1,-2,3&gt;</code>
         </span>
         <span>
-          Integral <code className="font-mono">\int x\,dx</code>
+          Matrix <code className="font-mono">&lt;&lt;1,3&gt;|&lt;1,2&gt;&gt;</code>
+        </span>
+        <span>
+          Trig <code className="font-mono">sin(x)</code>
+        </span>
+        <span>
+          Integral <code className="font-mono">int(x^2,x)</code>
         </span>
       </div>
       {question.kind === "free-form-latex" &&
       typeof answer === "string" &&
       answer.trim().length > 0 ? (
         <div className="mt-3 rounded border border-border bg-white px-3 py-2">
-          <span className="text-xs text-muted-foreground">Live preview</span>
-          <MathBlock className="mt-2" latex={answer} />
+          <span className="text-xs text-muted-foreground">Rendered preview</span>
+          <MathBlock className="mt-2" latex={mathInputToLatexPreview(answer)} />
         </div>
       ) : null}
       {showMatrixGuide ? (
         <p className="mt-3 text-xs text-muted-foreground">
-          Rows are separated by semicolons. A LaTeX matrix such as{" "}
-          <code className="font-mono">
-            \begin{"{pmatrix}"}1&amp;0\\0&amp;1\end{"{pmatrix}"}
-          </code>{" "}
-          is also accepted.
+          Use Maple-style matrix columns:{" "}
+          <code className="font-mono">&lt;&lt;1,3&gt;|&lt;1,2&gt;&gt;</code> means first
+          column <code className="font-mono">&lt;1,3&gt;</code> and second column{" "}
+          <code className="font-mono">&lt;1,2&gt;</code>.
         </p>
       ) : null}
       {showVectorGuide ? (
         <p className="mt-3 text-xs text-muted-foreground">
-          Use comma-separated components. Brackets, parentheses, and angle brackets are
-          accepted.
+          Use Maple-style angle brackets for vectors, for example{" "}
+          <code className="font-mono">&lt;1,-2,3&gt;</code>.
+        </p>
+      ) : null}
+      {showLatexGuide ? (
+        <p className="mt-3 text-xs text-muted-foreground">
+          {MAPLE_STYLE_INPUT_DESCRIPTION}
         </p>
       ) : null}
     </div>
@@ -254,7 +264,7 @@ function StepDerivationInputs({
                   [step.id]: event.target.value
                 });
               }}
-              placeholder={step.acceptedLatex[0] ?? "\\text{step}"}
+              placeholder={plainPlaceholderForStep(step.acceptedLatex[0])}
               value={value}
             />
             {value.trim().length > 0 ? (
@@ -263,7 +273,7 @@ function StepDerivationInputs({
                 id={`${step.id}-preview`}
               >
                 <span className="text-xs text-muted-foreground">Step preview</span>
-                <MathBlock className="mt-2" latex={value} />
+                <MathBlock className="mt-2" latex={mathInputToLatexPreview(value)} />
               </div>
             ) : null}
             {fieldFeedback ? (
@@ -285,4 +295,19 @@ function StepDerivationInputs({
 
 function isJsonObject(value: JsonValue): value is JsonObject {
   return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function plainPlaceholderForStep(value: string | undefined) {
+  if (!value) {
+    return "step answer";
+  }
+
+  return value
+    .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "($1)/($2)")
+    .replace(/\\sqrt\{([^{}]+)\}/g, "sqrt($1)")
+    .replace(/\\sin/g, "sin")
+    .replace(/\\cos/g, "cos")
+    .replace(/\\tan/g, "tan")
+    .replace(/\\mathbf\{([^{}]+)\}/g, "$1")
+    .replace(/[{}]/g, "");
 }

@@ -2299,7 +2299,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The derivative is the limit of the difference quotient when that limit exists.",
@@ -2339,7 +2339,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "From first principles, $f'(x)=3x^2$, so $f'(2)=12$.",
       solutionLatex: "12",
@@ -2395,7 +2395,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "As $h\\to0$, the secant point approaches the tangent point.",
       solutionLatex: "\\text{secant gradient}\\to\\text{tangent gradient}",
@@ -2452,7 +2452,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$\\frac{(x+h)^2-x^2}{h}=2x+h$, so the limit is $2x$.",
       solutionLatex: "2x",
@@ -2491,7 +2491,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Rationalising the difference quotient gives gradient $1/8$ at the point $(16,4)$.",
@@ -2531,7 +2531,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The derivative is the limit of the difference quotient when that limit exists.",
@@ -2571,7 +2571,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "From first principles, $f'(x)=3x^2$, so $f'(2)=12$.",
       solutionLatex: "12",
@@ -2627,7 +2627,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "As $h\\to0$, the secant point approaches the tangent point.",
       solutionLatex: "\\text{secant gradient}\\to\\text{tangent gradient}",
@@ -2684,7 +2684,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$\\frac{(x+h)^2-x^2}{h}=2x+h$, so the limit is $2x$.",
       solutionLatex: "2x",
@@ -2723,7 +2723,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.1 Tangents and derivatives: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Rationalising the difference quotient gives gradient $1/8$ at the point $(16,4)$.",
@@ -2763,7 +2763,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Use the chain rule with outside derivative $7u^6$ and inside derivative $\\cos x$.",
@@ -2796,7 +2796,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$f'(x)=3x^2$, so $f'(5)=75$.",
       solutionLatex: "75",
@@ -2844,7 +2844,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Differentiate one factor at a time and add the two terms.",
       solutionLatex: "f'g+fg'",
@@ -2890,7 +2890,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The product rule supplies one term from each factor, and the second term includes the chain-rule factor $2x$.",
@@ -2923,7 +2923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Differentiate $\\tan x=\\sin x/\\cos x$ with the quotient rule.",
@@ -2956,7 +2956,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Use the chain rule with outside derivative $7u^6$ and inside derivative $\\cos x$.",
@@ -2996,7 +2996,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$f'(x)=3x^2$, so $f'(5)=75$.",
       solutionLatex: "75",
@@ -3051,7 +3051,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Differentiate one factor at a time and add the two terms.",
       solutionLatex: "f'g+fg'",
@@ -3104,7 +3104,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The product rule supplies one term from each factor, and the second term includes the chain-rule factor $2x$.",
@@ -3144,7 +3144,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.2 Rules for differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Differentiate $\\tan x=\\sin x/\\cos x$ with the quotient rule.",
@@ -3185,7 +3185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The sine derivative proof combines this limit with the angle-sum formula.",
@@ -3218,7 +3218,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "The power rule gives $\\frac{d}{dx}x^n=nx^{n-1}$.",
       solutionLatex: "5",
@@ -3267,7 +3267,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The inserted middle term separates the change in $f$ from the change in $g$.",
@@ -3301,7 +3301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The sine derivative proof combines this limit with the angle-sum formula.",
@@ -3334,7 +3334,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "The power rule gives $\\frac{d}{dx}x^n=nx^{n-1}$.",
       solutionLatex: "5",
@@ -3383,7 +3383,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.3 Proofs of differentiation rules: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The inserted middle term separates the change in $f$ from the change in $g$.",
@@ -3416,7 +3416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Implicit differentiation gives $2x+2y\\frac{dy}{dx}=0$.",
       solutionLatex: "-\\frac{x}{y}",
@@ -3456,7 +3456,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "The derivative is $-x/y$, so at $(3,4)$ the slope is $-3/4$.",
       solutionLatex: "-\\frac34",
@@ -3513,7 +3513,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Implicit differentiation treats $y$ as a function of $x$.",
       solutionLatex: "g'(y)\\frac{dy}{dx}",
@@ -3565,7 +3565,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The $dy/dx$ terms have coefficient $-x+2y$, and the remaining term is $2x-y$.",
@@ -3605,7 +3605,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Implicit differentiation gives slope $0$ at $(1,2)$, so the tangent is horizontal.",
@@ -3645,7 +3645,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Implicit differentiation gives $2x+2y\\frac{dy}{dx}=0$.",
       solutionLatex: "-\\frac{x}{y}",
@@ -3685,7 +3685,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "The derivative is $-x/y$, so at $(3,4)$ the slope is $-3/4$.",
       solutionLatex: "-\\frac34",
@@ -3742,7 +3742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Implicit differentiation treats $y$ as a function of $x$.",
       solutionLatex: "g'(y)\\frac{dy}{dx}",
@@ -3794,7 +3794,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The $dy/dx$ terms have coefficient $-x+2y$, and the remaining term is $2x-y$.",
@@ -3834,7 +3834,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.4 Implicit differentiation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Implicit differentiation gives slope $0$ at $(1,2)$, so the tangent is horizontal.",
@@ -3877,7 +3877,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Differentiability is stronger than continuity.",
       solutionLatex:
@@ -3911,7 +3911,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The left and right difference-quotient limits are $-1$ and $1$.",
@@ -3962,7 +3962,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "$|x|$ is the standard continuous-but-not-differentiable example.",
@@ -4009,7 +4009,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "A differentiable split function must first be continuous, then have matching one-sided derivatives.",
@@ -4043,7 +4043,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "For differentiable pieces, matching one-sided derivatives at the join gives differentiability.",
@@ -4079,7 +4079,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Differentiability is stronger than continuity.",
       solutionLatex:
@@ -4120,7 +4120,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The left and right difference-quotient limits are $-1$ and $1$.",
@@ -4178,7 +4178,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "$|x|$ is the standard continuous-but-not-differentiable example.",
@@ -4232,7 +4232,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "A differentiable split function must first be continuous, then have matching one-sided derivatives.",
@@ -4273,7 +4273,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.5 Differentiation, continuity and split functions: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "For differentiable pieces, matching one-sided derivatives at the join gives differentiability.",
@@ -4313,7 +4313,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "This is the tangent-line approximation to the graph near $a$.",
       solutionLatex: "f(a)+f'(a)(x-a)",
@@ -4353,7 +4353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Using $f(x)=\\sqrt{x}$ at $a=9$ gives $3+(9.001-9)/6$.",
       solutionLatex: "3.0001666667",
@@ -4411,7 +4411,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The derivative adds first-order correction to the rough nearby value.",
@@ -4464,7 +4464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$f(8)=2$ and $f'(8)=1/12$, so the correction is $0.01/12$.",
       solutionLatex: "2+\\frac{0.01}{12}",
@@ -4503,7 +4503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The tangent line is the linear model used for local approximation.",
@@ -4543,7 +4543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "This is the tangent-line approximation to the graph near $a$.",
       solutionLatex: "f(a)+f'(a)(x-a)",
@@ -4583,7 +4583,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Using $f(x)=\\sqrt{x}$ at $a=9$ gives $3+(9.001-9)/6$.",
       solutionLatex: "3.0001666667",
@@ -4641,7 +4641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The derivative adds first-order correction to the rough nearby value.",
@@ -4694,7 +4694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$f(8)=2$ and $f'(8)=1/12$, so the correction is $0.01/12$.",
       solutionLatex: "2+\\frac{0.01}{12}",
@@ -4733,7 +4733,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.6 Function approximation: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The tangent line is the linear model used for local approximation.",
@@ -4774,7 +4774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Volume changes with time through the changing radius.",
       solutionLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
@@ -4814,7 +4814,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi(20)^2(6)=9600\\pi$.",
@@ -4872,7 +4872,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Substitution comes after differentiating the relation.",
       solutionLatex: "\\text{variables}\\to\\text{relation}\\to\\frac{d}{dt}",
@@ -4924,7 +4924,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$50\\frac{ds}{dt}=30(5)+40(10)$, so $ds/dt=11$.",
       solutionLatex: "\\frac{ds}{dt}=11",
@@ -4964,7 +4964,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Differentiate $A=\\frac{\\sqrt3}{4}a^2$ with respect to time.",
       solutionLatex: "\\frac{\\sqrt3}{2}ar",
@@ -5004,7 +5004,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Volume changes with time through the changing radius.",
       solutionLatex: "\\frac{dV}{dt}=\\frac{dV}{dr}\\frac{dr}{dt}",
@@ -5044,7 +5044,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "$\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}=4\\pi(20)^2(6)=9600\\pi$.",
@@ -5102,7 +5102,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Substitution comes after differentiating the relation.",
       solutionLatex: "\\text{variables}\\to\\text{relation}\\to\\frac{d}{dt}",
@@ -5154,7 +5154,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "$50\\frac{ds}{dt}=30(5)+40(10)$, so $ds/dt=11$.",
       solutionLatex: "\\frac{ds}{dt}=11",
@@ -5194,7 +5194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.7 Rates of change: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Differentiate $A=\\frac{\\sqrt3}{4}a^2$ with respect to time.",
       solutionLatex: "\\frac{\\sqrt3}{2}ar",
@@ -5234,7 +5234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The tangent is horizontal at an interior differentiable local maximum or minimum.",
@@ -5275,7 +5275,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
       solutionLatex: "3",
@@ -5331,7 +5331,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "C4 finds candidates; later chapters classify them systematically.",
@@ -5383,7 +5383,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Stationary points are where the derivative exists and equals zero.",
@@ -5423,7 +5423,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "A local minimum is no larger than nearby function values.",
       solutionLatex: "f(c)\\le f(x)",
@@ -5463,7 +5463,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The tangent is horizontal at an interior differentiable local maximum or minimum.",
@@ -5497,7 +5497,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
       solutionLatex: "3",
@@ -5546,7 +5546,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "C4 finds candidates; later chapters classify them systematically.",
@@ -5580,7 +5580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The tangent is horizontal at an interior differentiable local maximum or minimum.",
@@ -5621,7 +5621,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "The zeros are $x=-2$, $x=0$, and $x=3$.",
       solutionLatex: "3",
@@ -5677,7 +5677,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "C4 finds candidates; later chapters classify them systematically.",
@@ -5729,7 +5729,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "Stationary points are where the derivative exists and equals zero.",
@@ -5769,7 +5769,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.8 Stationary points: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "A local minimum is no larger than nearby function values.",
       solutionLatex: "f(c)\\le f(x)",
@@ -5809,7 +5809,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Use `diff(expression,x)` for a first derivative.",
       solutionLatex: "\\texttt{diff}(x^3*exp(5*x),x)",
@@ -5849,7 +5849,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "`x$2` requests the second derivative with respect to $x$.",
       solutionLatex: "2",
@@ -5905,7 +5905,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.9 Maple notes: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The app remains local-first; symbolic commands support, but do not replace, reasoning.",
@@ -5947,7 +5947,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "C4 mixes first principles, derivative rules, and interpretation.",
@@ -5989,7 +5989,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown: "Differentiability implies continuity.",
       solutionLatex: "1",
@@ -6046,7 +6046,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C4 method from C4.P Problems for Chapter 4: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.",
-        "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+        "Typed answers should use Maple-style input for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
       ],
       solutionMarkdown:
         "The required method depends on whether the question asks for proof, computation, tangent, rate, or approximation.",
@@ -6284,11 +6284,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002031",
       title: "C4.1-D C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6305,7 +6305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002032",
       title: "C4.1-D C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6365,11 +6365,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002035",
       title: "C4.1-D C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6386,11 +6386,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002041",
       title: "C4.1-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6407,7 +6407,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002042",
       title: "C4.1-C C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6467,11 +6467,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002045",
       title: "C4.1-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6488,11 +6488,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002051",
       title: "C4.2-H C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6509,7 +6509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002052",
       title: "C4.2-H C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6569,11 +6569,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002055",
       title: "C4.2-H C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6590,11 +6590,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002061",
       title: "C4.2-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6611,7 +6611,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002062",
       title: "C4.2-C C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6671,11 +6671,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002065",
       title: "C4.2-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6692,11 +6692,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002071",
       title: "C4.3-P C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6713,7 +6713,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002072",
       title: "C4.3-P C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6753,11 +6753,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002081",
       title: "C4.3-H C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6774,7 +6774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002082",
       title: "C4.3-H C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6814,11 +6814,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002091",
       title: "C4.4-T C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6835,7 +6835,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002092",
       title: "C4.4-T C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -6895,11 +6895,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002095",
       title: "C4.4-T C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -6916,11 +6916,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002101",
       title: "C4.4-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -6938,7 +6938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002102",
       title: "C4.4-C C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -7001,11 +7001,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002105",
       title: "C4.4-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -7023,11 +7023,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002111",
       title: "C4.5-H C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -7045,7 +7045,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002112",
       title: "C4.5-H C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -7108,11 +7108,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002115",
       title: "C4.5-H C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -7130,11 +7130,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002121",
       title: "C4.5-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7151,7 +7151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002122",
       title: "C4.5-C C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7211,11 +7211,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002125",
       title: "C4.5-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7232,11 +7232,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002131",
       title: "C4.6-T C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -7254,7 +7254,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002132",
       title: "C4.6-T C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
@@ -7317,11 +7317,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002135",
       title: "C4.6-T C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
+        "Using backslash commands instead of Maple-style input.",
         "Mixing vector components with scalar magnitudes."
       ],
       sourceRefs: [
@@ -7339,11 +7339,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002141",
       title: "C4.6-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7360,7 +7360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002142",
       title: "C4.6-C C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7420,11 +7420,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002145",
       title: "C4.6-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7441,11 +7441,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002151",
       title: "C4.7-A C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7462,7 +7462,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002152",
       title: "C4.7-A C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7522,11 +7522,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002155",
       title: "C4.7-A C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7543,11 +7543,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002161",
       title: "C4.7-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7564,7 +7564,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002162",
       title: "C4.7-C C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7624,11 +7624,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002165",
       title: "C4.7-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7645,11 +7645,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002171",
       title: "C4.8-D C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7666,7 +7666,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002172",
       title: "C4.8-D C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7726,11 +7726,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002175",
       title: "C4.8-D C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7747,11 +7747,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002181",
       title: "C4.8-H C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7768,7 +7768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002182",
       title: "C4.8-H C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7808,11 +7808,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002191",
       title: "C4.8-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7829,7 +7829,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002192",
       title: "C4.8-C C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7889,11 +7889,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002195",
       title: "C4.8-C C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7910,11 +7910,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002201",
       title: "C4.9-A C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7931,7 +7931,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002202",
       title: "C4.9-A C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7971,11 +7971,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002211",
       title: "C4.P-Q C4 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7992,7 +7992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002212",
       title: "C4.P-Q C4 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8034,8 +8034,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -8043,8 +8043,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -8061,8 +8061,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -8070,8 +8070,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -8079,8 +8079,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -8088,8 +8088,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -8097,8 +8097,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -8106,8 +8106,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -8115,7 +8115,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

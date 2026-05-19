@@ -2659,7 +2659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -2699,7 +2699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -2755,7 +2755,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -2807,7 +2807,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -2848,7 +2848,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -2888,7 +2888,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -2921,7 +2921,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -2970,7 +2970,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -3015,7 +3015,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -3049,7 +3049,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -3082,7 +3082,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -3115,7 +3115,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -3164,7 +3164,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -3209,7 +3209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -3243,7 +3243,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -3276,7 +3276,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -3316,7 +3316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -3372,7 +3372,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -3424,7 +3424,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -3465,7 +3465,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -3505,7 +3505,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -3545,7 +3545,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -3601,7 +3601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -3653,7 +3653,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -3694,7 +3694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -3734,7 +3734,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -3774,7 +3774,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -3830,7 +3830,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -3882,7 +3882,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -3923,7 +3923,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -3963,7 +3963,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -3996,7 +3996,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -4045,7 +4045,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -4090,7 +4090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -4124,7 +4124,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -4157,7 +4157,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The numerator and denominator have the same degree, so the limit is the ratio of leading coefficients.",
@@ -4197,7 +4197,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "A constant divided by $x$ tends to $0$ as $x$ grows.",
       solutionLatex: "0",
@@ -4253,7 +4253,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Divide top and bottom by $x^n$; lower powers vanish.",
       solutionLatex: "\\frac{a_n}{b_n}",
@@ -4305,7 +4305,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Rationalising gives $\\frac{x}{\\sqrt{x^2+x}+x}=\\frac{1}{\\sqrt{1+1/x}+1}$, whose limit is $\\frac12$.",
@@ -4346,7 +4346,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.1 Limits at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Both bounding functions tend to $0$, so the pinching theorem gives the limit.",
@@ -4387,7 +4387,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The graph must lie inside the vertical $\\epsilon$-band around $L$.",
@@ -4428,7 +4428,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The definition controls the tail of the graph to the right of $M$.",
@@ -4485,7 +4485,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The tolerance is chosen first; the threshold may depend on that tolerance.",
@@ -4539,7 +4539,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The order is tolerance first, threshold second, then every sufficiently large $x$.",
@@ -4581,7 +4581,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The condition $1/x<0.1$ is guaranteed when $x>10$.",
       solutionLatex: "10",
@@ -4621,7 +4621,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The graph must lie inside the vertical $\\epsilon$-band around $L$.",
@@ -4662,7 +4662,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The definition controls the tail of the graph to the right of $M$.",
@@ -4719,7 +4719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The tolerance is chosen first; the threshold may depend on that tolerance.",
@@ -4773,7 +4773,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The order is tolerance first, threshold second, then every sufficiently large $x$.",
@@ -4815,7 +4815,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.2 Definition of limit at infinity: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The condition $1/x<0.1$ is guaranteed when $x>10$.",
       solutionLatex: "10",
@@ -4855,7 +4855,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "If $x>M>1/\\epsilon$, then $1/x<\\epsilon$.",
       solutionLatex: "M>\\frac1\\epsilon",
@@ -4888,7 +4888,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Choose $M=1/\\epsilon=100$.",
       solutionLatex: "100",
@@ -4937,7 +4937,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The scratch work finds a threshold; the final proof verifies it.",
@@ -4971,7 +4971,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "If $x>M>1/\\epsilon$, then $1/x<\\epsilon$.",
       solutionLatex: "M>\\frac1\\epsilon",
@@ -5011,7 +5011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "Choose $M=1/\\epsilon=100$.",
       solutionLatex: "100",
@@ -5067,7 +5067,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The scratch work finds a threshold; the final proof verifies it.",
@@ -5119,7 +5119,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Let $\\epsilon>0$ and choose $M=1/\\epsilon$. Then $x>M$ implies $1/x<\\epsilon$.",
@@ -5159,7 +5159,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.3 Proving limits from the definition: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The reciprocal square tends to zero; an epsilon-M proof can use $M>1/\\sqrt{\\epsilon}$.",
@@ -5200,7 +5200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The sum law follows by splitting the error into two small pieces.",
@@ -5234,7 +5234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The sum limit is $2+3=5$.",
       solutionLatex: "5",
@@ -5267,7 +5267,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The sum law follows by splitting the error into two small pieces.",
@@ -5301,7 +5301,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The sum limit is $2+3=5$.",
       solutionLatex: "5",
@@ -5351,7 +5351,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.4 Proofs of basic limit results: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The triangle inequality reduces the proof to two separate limit estimates.",
@@ -5388,7 +5388,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The two-sided limit exists only when left and right limiting values agree.",
@@ -5428,7 +5428,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
       solutionLatex: "2",
@@ -5484,7 +5484,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
@@ -5537,7 +5537,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
@@ -5577,7 +5577,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
@@ -5621,7 +5621,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The two-sided limit exists only when left and right limiting values agree.",
@@ -5661,7 +5661,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
       solutionLatex: "2",
@@ -5717,7 +5717,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
@@ -5770,7 +5770,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
@@ -5810,7 +5810,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
@@ -5854,7 +5854,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The two-sided limit exists only when left and right limiting values agree.",
@@ -5887,7 +5887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
       solutionLatex: "2",
@@ -5936,7 +5936,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
@@ -5982,7 +5982,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
@@ -6015,7 +6015,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
@@ -6052,7 +6052,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The two-sided limit exists only when left and right limiting values agree.",
@@ -6085,7 +6085,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
       solutionLatex: "2",
@@ -6134,7 +6134,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
@@ -6180,7 +6180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
@@ -6213,7 +6213,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
@@ -6250,7 +6250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The two-sided limit exists only when left and right limiting values agree.",
@@ -6283,7 +6283,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
       solutionLatex: "2",
@@ -6332,7 +6332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
@@ -6378,7 +6378,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
@@ -6411,7 +6411,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
@@ -6448,7 +6448,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The two-sided limit exists only when left and right limiting values agree.",
@@ -6488,7 +6488,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The polynomial is continuous, so substitute $x=1$.",
       solutionLatex: "2",
@@ -6544,7 +6544,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "The function value at $a$ is relevant to continuity, not to existence of the limit by itself.",
@@ -6597,7 +6597,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Although the original expression is undefined at $1$, the limit of the simplified nearby expression is $2$.",
@@ -6637,7 +6637,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.5 Limits at a point: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Since $-|x|\\le x\\sin(1/x)\\le |x|$, both bounds tend to $0$.",
@@ -6678,7 +6678,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.6 Maple notes: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Use `infinity` for the direction $x\\to\\infty$ in this local Maple-style syntax.",
@@ -6719,7 +6719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.6 Maple notes: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "One-sided commands must state the side of approach explicitly.",
@@ -6776,7 +6776,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.6 Maple notes: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Software is a check; the exam answer needs the mathematical reason.",
@@ -6818,7 +6818,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.P Problems for Chapter 2: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Classifying the limit form first prevents invalid theorem use.",
@@ -6859,7 +6859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.P Problems for Chapter 2: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown: "The reciprocal tends to $0$.",
       solutionLatex: "0",
@@ -6914,7 +6914,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C2 method from C2.P Problems for Chapter 2: classify the limit form before choosing substitution, algebra, pinching, or an epsilon-M proof.",
-        "For typed answers, enter LaTeX and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
+        "For typed answers, use Maple-style input and check the rendered preview; one-sided and infinity-limit notation must show the approach direction."
       ],
       solutionMarkdown:
         "Indeterminate forms are prompts to simplify, rationalise, factor, or pinch.",
@@ -7042,11 +7042,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001721",
       title: "C2.1-D C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7063,7 +7063,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001722",
       title: "C2.1-D C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7123,11 +7123,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001725",
       title: "C2.1-D C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7144,11 +7144,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001731",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7165,7 +7165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001732",
       title: "C2.1-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7225,11 +7225,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001735",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7246,11 +7246,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001741",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7267,7 +7267,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001742",
       title: "C2.1-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7327,11 +7327,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001745",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7348,12 +7348,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001751",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7370,11 +7370,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001752",
       title: "C2.1-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7395,7 +7395,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7416,7 +7416,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7433,12 +7433,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001755",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -7455,11 +7455,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001761",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7476,7 +7476,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001762",
       title: "C2.1-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7536,11 +7536,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001765",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7557,11 +7557,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001771",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7578,7 +7578,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001772",
       title: "C2.1-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7638,11 +7638,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001775",
       title: "C2.1-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7659,11 +7659,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001781",
       title: "C2.1-H C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7680,7 +7680,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001782",
       title: "C2.1-H C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7740,11 +7740,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001785",
       title: "C2.1-H C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7761,11 +7761,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001791",
       title: "C2.1-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7782,7 +7782,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001792",
       title: "C2.1-C C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7842,11 +7842,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001795",
       title: "C2.1-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7863,11 +7863,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001801",
       title: "C2.2-D C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7884,11 +7884,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001802",
       title: "C2.2-D C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7945,7 +7945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001805",
       title: "C2.2-D C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7965,11 +7965,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001811",
       title: "C2.2-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7986,11 +7986,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001812",
       title: "C2.2-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8047,7 +8047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001815",
       title: "C2.2-C C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8067,11 +8067,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001821",
       title: "C2.3-P C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8088,7 +8088,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001822",
       title: "C2.3-P C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8128,11 +8128,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001831",
       title: "C2.3-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8149,7 +8149,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001832",
       title: "C2.3-C C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8209,11 +8209,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001835",
       title: "C2.3-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8230,11 +8230,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001841",
       title: "C2.4-P C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8251,7 +8251,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001842",
       title: "C2.4-P C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8271,11 +8271,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001851",
       title: "C2.4-H C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8292,7 +8292,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001852",
       title: "C2.4-H C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8332,11 +8332,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001861",
       title: "C2.5-D C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8353,7 +8353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001862",
       title: "C2.5-D C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8413,11 +8413,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001865",
       title: "C2.5-D C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8434,11 +8434,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001871",
       title: "C2.5-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8455,7 +8455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001872",
       title: "C2.5-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8515,11 +8515,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001875",
       title: "C2.5-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8536,11 +8536,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001881",
       title: "C2.5-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8557,7 +8557,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001882",
       title: "C2.5-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8617,11 +8617,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001885",
       title: "C2.5-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8638,11 +8638,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001891",
       title: "C2.5-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8659,7 +8659,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001892",
       title: "C2.5-T C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8719,11 +8719,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001895",
       title: "C2.5-T C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8740,11 +8740,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001901",
       title: "C2.5-H C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8761,7 +8761,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001902",
       title: "C2.5-H C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8821,11 +8821,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001905",
       title: "C2.5-H C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8842,11 +8842,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001911",
       title: "C2.5-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8863,7 +8863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001912",
       title: "C2.5-C C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8923,11 +8923,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001915",
       title: "C2.5-C C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8944,11 +8944,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001921",
       title: "C2.6-A C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8965,11 +8965,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001922",
       title: "C2.6-A C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9006,11 +9006,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001931",
       title: "C2.P-Q C2 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9027,7 +9027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001932",
       title: "C2.P-Q C2 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9069,8 +9069,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -9078,8 +9078,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -9096,8 +9096,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -9105,8 +9105,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -9114,8 +9114,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -9123,8 +9123,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -9132,8 +9132,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -9141,8 +9141,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -9150,7 +9150,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

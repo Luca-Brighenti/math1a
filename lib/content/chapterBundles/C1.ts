@@ -2550,7 +2550,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The lower endpoint is excluded and the upper endpoint is included.",
@@ -2590,7 +2590,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The word 'or' becomes union; $\\infty$ is never included.",
       solutionLatex: "(-\\infty,-1)\\cup[2,\\infty)",
@@ -2645,7 +2645,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Square brackets mean the endpoint is included.",
       solutionLatex: "a\\leq x\\leq b",
@@ -2684,7 +2684,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$2$ lies between $1$ and $3$, inclusive.",
       solutionLatex: "1",
@@ -2724,7 +2724,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$\\frac35$ is rational.",
       solutionLatex: "\\mathbb{Q}",
@@ -2764,7 +2764,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The lower endpoint is excluded and the upper endpoint is included.",
@@ -2804,7 +2804,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The word 'or' becomes union; $\\infty$ is never included.",
       solutionLatex: "(-\\infty,-1)\\cup[2,\\infty)",
@@ -2859,7 +2859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Square brackets mean the endpoint is included.",
       solutionLatex: "a\\leq x\\leq b",
@@ -2898,7 +2898,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$2$ lies between $1$ and $3$, inclusive.",
       solutionLatex: "1",
@@ -2938,7 +2938,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.1 Sets of numbers: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$\\frac35$ is rational.",
       solutionLatex: "\\mathbb{Q}",
@@ -2977,7 +2977,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The factors have the same sign outside the roots $-2$ and $1$.",
@@ -3017,7 +3017,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "$x=-2$ is excluded and $x=1$ is included because equality is allowed.",
@@ -3075,7 +3075,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The denominator controls where the expression is undefined.",
       solutionLatex: "q(x)\\neq0",
@@ -3126,7 +3126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "A sign chart separates the real line at the critical points.",
       solutionLatex: "(-\\infty,-2)\\cup(1,\\infty)",
@@ -3165,7 +3165,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$x^2\\leq9$ is equivalent to $-3\\leq x\\leq3$.",
       solutionLatex: "[-3,3]",
@@ -3204,7 +3204,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The factors have the same sign outside the roots $-2$ and $1$.",
@@ -3244,7 +3244,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "$x=-2$ is excluded and $x=1$ is included because equality is allowed.",
@@ -3302,7 +3302,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The denominator controls where the expression is undefined.",
       solutionLatex: "q(x)\\neq0",
@@ -3353,7 +3353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "A sign chart separates the real line at the critical points.",
       solutionLatex: "(-\\infty,-2)\\cup(1,\\infty)",
@@ -3392,7 +3392,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.2 Solving inequalities: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$x^2\\leq9$ is equivalent to $-3\\leq x\\leq3$.",
       solutionLatex: "[-3,3]",
@@ -3431,7 +3431,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The expression means $x$ is within distance $2$ of $3$.",
       solutionLatex: "(1,5)",
@@ -3470,7 +3470,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Split into $2x-1\\leq-3$ or $2x-1\\geq3$.",
       solutionLatex: "(-\\infty,-1]\\cup[2,\\infty)",
@@ -3525,7 +3525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Distance is the safest interpretation for absolute-value inequalities.",
@@ -3577,7 +3577,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Greater-than absolute-value inequalities split into two outer cases.",
@@ -3618,7 +3618,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Split into $x+2=5$ and $x+2=-5$.",
       solutionLatex: "-7,3",
@@ -3657,7 +3657,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The expression means $x$ is within distance $2$ of $3$.",
       solutionLatex: "(1,5)",
@@ -3689,7 +3689,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Split into $2x-1\\leq-3$ or $2x-1\\geq3$.",
       solutionLatex: "(-\\infty,-1]\\cup[2,\\infty)",
@@ -3737,7 +3737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Distance is the safest interpretation for absolute-value inequalities.",
@@ -3782,7 +3782,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Greater-than absolute-value inequalities split into two outer cases.",
@@ -3816,7 +3816,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Split into $x+2=5$ and $x+2=-5$.",
       solutionLatex: "-7,3",
@@ -3848,7 +3848,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The expression means $x$ is within distance $2$ of $3$.",
       solutionLatex: "(1,5)",
@@ -3887,7 +3887,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Split into $2x-1\\leq-3$ or $2x-1\\geq3$.",
       solutionLatex: "(-\\infty,-1]\\cup[2,\\infty)",
@@ -3942,7 +3942,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Distance is the safest interpretation for absolute-value inequalities.",
@@ -3994,7 +3994,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Greater-than absolute-value inequalities split into two outer cases.",
@@ -4035,7 +4035,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.3 Absolute values: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Split into $x+2=5$ and $x+2=-5$.",
       solutionLatex: "-7,3",
@@ -4074,7 +4074,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Substitute $g(x)$ into $f$.",
       solutionLatex: "(x+1)^2",
@@ -4113,7 +4113,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Require $x\\geq1$ and exclude $x=3$.",
       solutionLatex: "[1,3)\\cup(3,\\infty)",
@@ -4170,7 +4170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Single-valuedness is part of the definition.",
       solutionLatex: "x\\mapsto f(x)",
@@ -4209,7 +4209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$g(4)=5$ and $f(5)=25$.",
       solutionLatex: "25",
@@ -4249,7 +4249,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Squares are non-negative and every non-negative value is attained.",
@@ -4289,7 +4289,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Substitute $g(x)$ into $f$.",
       solutionLatex: "(x+1)^2",
@@ -4328,7 +4328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Require $x\\geq1$ and exclude $x=3$.",
       solutionLatex: "[1,3)\\cup(3,\\infty)",
@@ -4385,7 +4385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Single-valuedness is part of the definition.",
       solutionLatex: "x\\mapsto f(x)",
@@ -4424,7 +4424,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "$g(4)=5$ and $f(5)=25$.",
       solutionLatex: "25",
@@ -4464,7 +4464,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.4 Functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Squares are non-negative and every non-negative value is attained.",
@@ -4504,7 +4504,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Exclude the zeros of $x^2-4=(x-2)(x+2)$.",
       solutionLatex: "\\mathbb{R}\\setminus\\{-2,2\\}",
@@ -4543,7 +4543,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The zero comes from the numerator equation $x-1=0$.",
       solutionLatex: "1",
@@ -4600,7 +4600,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Denominator restrictions are part of the domain.",
       solutionLatex: "q(x)\\neq0",
@@ -4640,7 +4640,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The denominator is zero at $x=-2$.",
       solutionLatex: "-2",
@@ -4679,7 +4679,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The highest power of $x$ with non-zero coefficient is $3$.",
       solutionLatex: "3",
@@ -4718,7 +4718,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Exclude the zeros of $x^2-4=(x-2)(x+2)$.",
       solutionLatex: "\\mathbb{R}\\setminus\\{-2,2\\}",
@@ -4757,7 +4757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The zero comes from the numerator equation $x-1=0$.",
       solutionLatex: "1",
@@ -4814,7 +4814,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Denominator restrictions are part of the domain.",
       solutionLatex: "q(x)\\neq0",
@@ -4854,7 +4854,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The denominator is zero at $x=-2$.",
       solutionLatex: "-2",
@@ -4893,7 +4893,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.5 Polynomials and rational functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The highest power of $x$ with non-zero coefficient is $3$.",
       solutionLatex: "3",
@@ -4932,7 +4932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "This is a standard exact trig value.",
       solutionLatex: "\\frac{1}{2}",
@@ -4974,7 +4974,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Sine is positive in quadrants I and II.",
       solutionLatex: "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
@@ -5030,7 +5030,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "This period distinction matters when solving trig equations.",
       solutionLatex: "2\\pi,2\\pi,\\pi",
@@ -5082,7 +5082,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The identity reduces the expression before cancellation.",
       solutionLatex: "\\sin x",
@@ -5121,7 +5121,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The quotient identity is $\\tan x=\\sin x/\\cos x$.",
       solutionLatex: "\\frac{\\sin x}{\\cos x}",
@@ -5160,7 +5160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "This is a standard exact trig value.",
       solutionLatex: "\\frac{1}{2}",
@@ -5195,7 +5195,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Sine is positive in quadrants I and II.",
       solutionLatex: "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
@@ -5244,7 +5244,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "This period distinction matters when solving trig equations.",
       solutionLatex: "2\\pi,2\\pi,\\pi",
@@ -5289,7 +5289,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The identity reduces the expression before cancellation.",
       solutionLatex: "\\sin x",
@@ -5321,7 +5321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The quotient identity is $\\tan x=\\sin x/\\cos x$.",
       solutionLatex: "\\frac{\\sin x}{\\cos x}",
@@ -5353,7 +5353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "This is a standard exact trig value.",
       solutionLatex: "\\frac{1}{2}",
@@ -5395,7 +5395,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Sine is positive in quadrants I and II.",
       solutionLatex: "\\frac{\\pi}{6},\\frac{5\\pi}{6}",
@@ -5451,7 +5451,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "This period distinction matters when solving trig equations.",
       solutionLatex: "2\\pi,2\\pi,\\pi",
@@ -5503,7 +5503,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The identity reduces the expression before cancellation.",
       solutionLatex: "\\sin x",
@@ -5542,7 +5542,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.6 Trigonometric functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The quotient identity is $\\tan x=\\sin x/\\cos x$.",
       solutionLatex: "\\frac{\\sin x}{\\cos x}",
@@ -5582,7 +5582,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "It is built from polynomials, roots, trig functions, and addition.",
@@ -5622,7 +5622,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The square-root function is an elementary function.",
       solutionLatex: "\\sqrt{x}",
@@ -5678,7 +5678,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Rational, trig, exponential, logarithmic, root, and inverse trig functions are in the standard library.",
@@ -5719,7 +5719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Absolute value composed with a polynomial is elementary.",
       solutionLatex: "1",
@@ -5758,7 +5758,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.7 Elementary functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The exponential function is studied in detail later but belongs to the elementary family.",
@@ -5798,7 +5798,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Move $x^2$ to the right and take both square-root branches.",
       solutionLatex: "y=\\pm\\sqrt{1-x^2}",
@@ -5838,7 +5838,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "For many $x$ values there are two possible $y$ values.",
       solutionLatex: "0",
@@ -5894,7 +5894,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The circle is the standard example: upper and lower branches are separate functions.",
@@ -5934,7 +5934,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The upper branch uses the positive square root.",
       solutionLatex: "\\sqrt{1-x^2}",
@@ -5973,7 +5973,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Require $1-x^2\\geq0$.",
       solutionLatex: "[-1,1]",
@@ -6012,7 +6012,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Move $x^2$ to the right and take both square-root branches.",
       solutionLatex: "y=\\pm\\sqrt{1-x^2}",
@@ -6052,7 +6052,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "For many $x$ values there are two possible $y$ values.",
       solutionLatex: "0",
@@ -6108,7 +6108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "The circle is the standard example: upper and lower branches are separate functions.",
@@ -6148,7 +6148,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The upper branch uses the positive square root.",
       solutionLatex: "\\sqrt{1-x^2}",
@@ -6187,7 +6187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.8 Implicitly defined functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Require $1-x^2\\geq0$.",
       solutionLatex: "[-1,1]",
@@ -6226,7 +6226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The value and the limiting value must both exist and agree.",
       solutionLatex: "\\lim_{x\\to a}f(x)=f(a)",
@@ -6266,7 +6266,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The formula is undefined at $x=1$.",
       solutionLatex: "0",
@@ -6323,7 +6323,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Both one-sided behaviours and the actual value matter.",
       solutionLatex: "\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x)",
@@ -6375,7 +6375,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The two pieces meet continuously only when $k=1$.",
       solutionLatex: "k=1",
@@ -6415,7 +6415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "A rational function is continuous where its denominator is non-zero.",
@@ -6455,7 +6455,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The value and the limiting value must both exist and agree.",
       solutionLatex: "\\lim_{x\\to a}f(x)=f(a)",
@@ -6495,7 +6495,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The formula is undefined at $x=1$.",
       solutionLatex: "0",
@@ -6552,7 +6552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Both one-sided behaviours and the actual value matter.",
       solutionLatex: "\\lim_{x\\to a^-}f(x)=f(a)=\\lim_{x\\to a^+}f(x)",
@@ -6604,7 +6604,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "The two pieces meet continuously only when $k=1$.",
       solutionLatex: "k=1",
@@ -6644,7 +6644,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.9 Continuous functions: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "A rational function is continuous where its denominator is non-zero.",
@@ -6685,7 +6685,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.10 Maple notes: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "A plot command should include the expression and an $x$ range.",
@@ -6725,7 +6725,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.10 Maple notes: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Use `solve` for algebraic equations.",
       solutionLatex: "\\texttt{solve}(x^2-1=0,x)",
@@ -6781,7 +6781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.10 Maple notes: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "C1 Maple work supports, but does not replace, domain and inequality reasoning.",
@@ -6823,7 +6823,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.P Problems for Chapter 1: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "This is the order that prevents hidden domain mistakes.",
       solutionLatex:
@@ -6864,7 +6864,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.P Problems for Chapter 1: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown: "Cancelling factors does not restore excluded inputs.",
       solutionLatex: "1",
@@ -6922,7 +6922,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the C1 method from C1.P Problems for Chapter 1: check the domain first, then apply the algebra, graph, trig, or continuity rule.",
-        "Typed answers should be LaTeX for intervals, sets, functions, and identities; use the rendered preview before submitting."
+        "Typed answers should use Maple-style input for intervals, sets, functions, and identities; use the rendered preview before submitting."
       ],
       solutionMarkdown:
         "Domain awareness carries into limits, derivatives, and integrals.",
@@ -7028,11 +7028,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001511",
       title: "C1.1-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7049,11 +7049,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001512",
       title: "C1.1-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7090,7 +7090,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001514",
       title: "C1.1-D C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7110,11 +7110,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001515",
       title: "C1.1-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7131,11 +7131,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001521",
       title: "C1.1-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7152,11 +7152,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001522",
       title: "C1.1-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7193,7 +7193,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001524",
       title: "C1.1-C C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7213,11 +7213,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001525",
       title: "C1.1-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7234,11 +7234,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001531",
       title: "C1.2-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7255,11 +7255,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001532",
       title: "C1.2-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7316,11 +7316,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001535",
       title: "C1.2-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7337,11 +7337,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001541",
       title: "C1.2-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7358,11 +7358,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001542",
       title: "C1.2-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7419,11 +7419,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001545",
       title: "C1.2-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7440,11 +7440,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001551",
       title: "C1.3-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7461,11 +7461,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001552",
       title: "C1.3-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7522,11 +7522,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001555",
       title: "C1.3-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7543,11 +7543,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001561",
       title: "C1.3-H C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7564,11 +7564,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001562",
       title: "C1.3-H C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7625,11 +7625,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001565",
       title: "C1.3-H C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7646,11 +7646,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001571",
       title: "C1.3-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7667,11 +7667,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001572",
       title: "C1.3-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7728,11 +7728,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001575",
       title: "C1.3-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7749,11 +7749,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001581",
       title: "C1.4-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7770,11 +7770,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001582",
       title: "C1.4-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7811,7 +7811,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001584",
       title: "C1.4-D C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7831,11 +7831,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001585",
       title: "C1.4-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7852,11 +7852,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001591",
       title: "C1.4-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7873,11 +7873,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001592",
       title: "C1.4-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7914,7 +7914,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001594",
       title: "C1.4-C C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -7934,11 +7934,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001595",
       title: "C1.4-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7955,11 +7955,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001601",
       title: "C1.5-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -7976,7 +7976,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001602",
       title: "C1.5-D C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8016,11 +8016,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001604",
       title: "C1.5-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8037,7 +8037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001605",
       title: "C1.5-D C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8057,11 +8057,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001611",
       title: "C1.5-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8078,7 +8078,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001612",
       title: "C1.5-C C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8118,11 +8118,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001614",
       title: "C1.5-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8139,7 +8139,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001615",
       title: "C1.5-C C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8159,11 +8159,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001621",
       title: "C1.6-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8180,11 +8180,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001622",
       title: "C1.6-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8241,11 +8241,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001625",
       title: "C1.6-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8262,11 +8262,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001631",
       title: "C1.6-H C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8283,11 +8283,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001632",
       title: "C1.6-H C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8344,11 +8344,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001635",
       title: "C1.6-H C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8365,11 +8365,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001641",
       title: "C1.6-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8386,11 +8386,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001642",
       title: "C1.6-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8447,11 +8447,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001645",
       title: "C1.6-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8468,11 +8468,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001651",
       title: "C1.7-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8489,11 +8489,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001652",
       title: "C1.7-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8530,7 +8530,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001654",
       title: "C1.7-T C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8550,11 +8550,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001655",
       title: "C1.7-T C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8571,11 +8571,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001661",
       title: "C1.8-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8592,7 +8592,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001662",
       title: "C1.8-D C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8632,11 +8632,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001664",
       title: "C1.8-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8653,11 +8653,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001665",
       title: "C1.8-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8674,11 +8674,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001671",
       title: "C1.8-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8695,7 +8695,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001672",
       title: "C1.8-C C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8735,11 +8735,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001674",
       title: "C1.8-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8756,11 +8756,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001675",
       title: "C1.8-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8777,11 +8777,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001681",
       title: "C1.9-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8798,7 +8798,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001682",
       title: "C1.9-D C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8858,11 +8858,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001685",
       title: "C1.9-D C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8879,11 +8879,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001691",
       title: "C1.9-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8900,7 +8900,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001692",
       title: "C1.9-C C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8960,11 +8960,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001695",
       title: "C1.9-C C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -8981,11 +8981,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001701",
       title: "C1.10-A C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9002,11 +9002,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001702",
       title: "C1.10-A C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9043,11 +9043,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001711",
       title: "C1.P-Q C1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -9064,7 +9064,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001712",
       title: "C1.P-Q C1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -9106,8 +9106,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -9115,8 +9115,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -9133,8 +9133,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -9142,8 +9142,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -9151,8 +9151,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -9160,8 +9160,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -9169,8 +9169,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -9178,8 +9178,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -9187,7 +9187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

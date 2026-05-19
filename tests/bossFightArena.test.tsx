@@ -123,7 +123,7 @@ async function answerQuestion(
         : question.kind === "matrix"
           ? `${labelPrefix} matrix answer`
           : question.kind === "free-form-latex"
-            ? `${labelPrefix} latex answer`
+            ? `${labelPrefix} math input answer`
             : `${labelPrefix} derivation step 1`;
   const input = screen.getByLabelText(label);
   fireEvent.change(input, { target: { value: String(answer) } });

@@ -1714,7 +1714,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The product is positive outside the roots $0$ and $1$.",
       solutionLatex: "(-\\infty,0)\\cup(1,\\infty)",
@@ -1754,7 +1754,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
         "The region is the triangle with vertices $(0,0)$, $(2,0)$, and $(2,4)$.",
@@ -1811,7 +1811,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Domain exclusions are part of the answer.",
       solutionLatex: "\\text{sign chart with exclusions}",
@@ -1862,7 +1862,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This matches revision answer 3(a).",
       solutionLatex: "-4<x<2",
@@ -1901,7 +1901,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The denominator sign controls the inequality direction.",
       solutionLatex: "-1<x<1",
@@ -1940,7 +1940,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use $\\cos(45^\\circ-30^\\circ)$.",
       solutionLatex: "\\frac{\\sqrt6+\\sqrt2}{4}",
@@ -1979,7 +1979,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Amplitude is the absolute value of the sine coefficient.",
       solutionLatex: "3",
@@ -2035,7 +2035,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Then match signs and quadrant with the chosen form.",
       solutionLatex: "R=\\sqrt{a^2+b^2}",
@@ -2092,7 +2092,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The numerator is $15+48=63$.",
       solutionLatex: "\\sin(A+B)=\\frac{63}{65}",
@@ -2131,7 +2131,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The period is $2\\pi/(1/3)=6\\pi$.",
       solutionLatex: "6\\pi",
@@ -2170,7 +2170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Require $25-x^2\\ge0$.",
       solutionLatex: "[-5,5]",
@@ -2209,7 +2209,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "$f(0)=5$ and $g(5)=22$.",
       solutionLatex: "22",
@@ -2267,7 +2267,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Composition domains must also satisfy the inner function.",
       solutionLatex: "\\text{domain first}",
@@ -2318,7 +2318,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This matches revision answer 12(b).",
       solutionLatex: "g(f(x))=x^2+10x+22",
@@ -2357,7 +2357,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "A principal square root is always non-negative.",
       solutionLatex: "y\\ge0",
@@ -2396,7 +2396,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Cancel $(x-2)$ and substitute into $1/(x-3)$.",
       solutionLatex: "-1",
@@ -2435,7 +2435,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Factor and cancel the common $(x-2)$ term.",
       solutionLatex: "-\\frac15",
@@ -2491,7 +2491,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Leading coefficients give $2/3$.",
       solutionLatex: "\\frac23",
@@ -2548,7 +2548,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The original function has a hole, but the limit exists.",
       solutionLatex: "-1",
@@ -2587,7 +2587,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The top and bottom have the same degree.",
       solutionLatex: "\\frac23",
@@ -2626,7 +2626,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use the product rule.",
       solutionLatex: "1+\\ln x",
@@ -2665,7 +2665,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "$f'(x)=6(2x+5)^2$, so $f'(0)=150$.",
       solutionLatex: "150",
@@ -2720,7 +2720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Differentiate both $x$ and $\\cos2x$.",
       solutionLatex: "\\text{product and chain rules}",
@@ -2777,7 +2777,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This matches revision answer 15(j).",
       solutionLatex: "\\cos2x-2x\\sin2x",
@@ -2816,7 +2816,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use the chain rule on the exponent.",
       solutionLatex: "-xe^{-x^2/2}",
@@ -2855,7 +2855,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The derivative at $x=1$ is $3$.",
       solutionLatex: "y=3x+2",
@@ -2894,7 +2894,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "$y'=4-1/x^2$, so $y'(1)=3$.",
       solutionLatex: "3",
@@ -2950,7 +2950,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Perpendicular nonzero slopes multiply to $-1$.",
       solutionLatex: "m_N=-\\frac13",
@@ -3007,7 +3007,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This is revision answer 16(a).",
       solutionLatex: "x+3y=16",
@@ -3046,7 +3046,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use normal slope $-1/3$ through $(1,5)$.",
       solutionLatex: "x+3y=16",
@@ -3085,7 +3085,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
         "The derivative changes from positive to negative at $1$, then negative to positive at $2$.",
@@ -3125,7 +3125,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Revision answer 17(c) gives $(1/2,e/2)$.",
       solutionLatex: "\\frac12",
@@ -3182,7 +3182,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "A sign chart is often the safest classification method.",
       solutionLatex: "+\\to-\\Rightarrow\\text{max}",
@@ -3239,7 +3239,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The repeated factor at $0$ does not change the sign.",
       solutionLatex:
@@ -3280,7 +3280,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
         "The odd-power factor at $2$ changes the sign from positive to negative.",
@@ -3320,7 +3320,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use integration by parts or reverse the product-rule answer.",
       solutionLatex: "x\\ln x-x+C",
@@ -3359,7 +3359,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This is revision question 23(b).",
       solutionLatex: "\\frac{e^3-1}{3}",
@@ -3415,7 +3415,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Differentiate to check indefinite-integral answers.",
       solutionLatex: "+C\\text{ for indefinite integrals}",
@@ -3472,7 +3472,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This matches revision answer 21.",
       solutionLatex: "f(x)=x^3-x^2+x-3",
@@ -3511,7 +3511,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use the logarithmic integral rule.",
       solutionLatex: "\\frac13\\ln|3x+1|+C",
@@ -3550,7 +3550,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use $u=x^3+1$ and $du=3x^2\\,dx$.",
       solutionLatex: "\\frac1{18}(x^3+1)^6+C",
@@ -3589,7 +3589,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use $u=t-4$ and change the limits.",
       solutionLatex: "66",
@@ -3645,7 +3645,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Do not mix variables and limits.",
       solutionLatex: "u=g(a),\\ g(b)",
@@ -3702,7 +3702,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This matches revision answer 24(i).",
       solutionLatex: "\\ln(1+e^x)+C",
@@ -3741,7 +3741,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use $u=\\ln x$.",
       solutionLatex: "-\\cos(\\ln x)+C",
@@ -3780,7 +3780,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The function is positive on the interval.",
       solutionLatex: "\\frac{11}{3}",
@@ -3820,7 +3820,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use the disc method around the $x$-axis.",
       solutionLatex: "\\frac{28\\pi}{15}",
@@ -3875,7 +3875,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
         "The radius is $|f(x)|$, so the cross-sectional area is $\\pi f(x)^2$.",
@@ -3933,7 +3933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This matches the revision answer.",
       solutionLatex: "3-\\frac3e",
@@ -3972,7 +3972,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use this for revision question 27 style problems.",
       solutionLatex: "\\pi\\int_a^b f(x)^2\\,dx",
@@ -4011,7 +4011,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "$\\log_4(12/3)=\\log_44=1$.",
       solutionLatex: "1",
@@ -4050,7 +4050,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "$x=2^3\\cdot3^2=72$.",
       solutionLatex: "72",
@@ -4106,7 +4106,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Then $x=72$.",
       solutionLatex: "\\ln x=\\ln(2^3 3^2)",
@@ -4163,7 +4163,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This matches revision answer 29(a).",
       solutionLatex: "x=-1,3",
@@ -4202,7 +4202,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "$x^{-3}=125$, so $x=1/5$.",
       solutionLatex: "\\frac15",
@@ -4241,7 +4241,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The remainder on division by $x-a$ is $p(a)$.",
       solutionLatex: "p(a)",
@@ -4273,7 +4273,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "$p(2)=2$.",
       solutionLatex: "2",
@@ -4321,7 +4321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Revision question 30 uses this to identify $x-1$ as a factor.",
       solutionLatex: "p(a)=0",
@@ -4353,7 +4353,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "Use Pascal row $1,5,10,10,5,1$.",
       solutionLatex: "x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5",
@@ -4385,7 +4385,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "This is revision answer 32(a).",
       solutionLatex: "-15120",
@@ -4433,7 +4433,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "One power decreases as the other increases.",
       solutionLatex: "\\binom nk a^{n-k}b^k",
@@ -4465,7 +4465,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The answer section covers all revision questions.",
       solutionLatex: "32\\text{ revision questions}",
@@ -4505,7 +4505,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown: "The sheet lists questions 1 through 32.",
       solutionLatex: "32",
@@ -4561,7 +4561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
-        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
+        "Typed answers should use Maple-style input for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
         "The product remains a local-first study tool, not a PDF reader.",
@@ -4667,11 +4667,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003431",
       title: "R1-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4688,7 +4688,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003432",
       title: "R1-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -4748,11 +4748,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003435",
       title: "R1-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4769,11 +4769,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003441",
       title: "R2-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4790,7 +4790,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003442",
       title: "R2-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -4850,11 +4850,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003445",
       title: "R2-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4871,11 +4871,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003451",
       title: "R3-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4892,7 +4892,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003452",
       title: "R3-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -4952,11 +4952,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003455",
       title: "R3-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4973,11 +4973,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003461",
       title: "R4-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -4994,7 +4994,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003462",
       title: "R4-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5054,11 +5054,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003465",
       title: "R4-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5075,11 +5075,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003471",
       title: "R5-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5096,7 +5096,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003472",
       title: "R5-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5156,11 +5156,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003475",
       title: "R5-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5177,11 +5177,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003481",
       title: "R6-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5198,7 +5198,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003482",
       title: "R6-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5258,11 +5258,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003485",
       title: "R6-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5279,11 +5279,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003491",
       title: "R7-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5300,7 +5300,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003492",
       title: "R7-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5360,11 +5360,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003495",
       title: "R7-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5381,11 +5381,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003501",
       title: "R8-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5402,7 +5402,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003502",
       title: "R8-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5462,11 +5462,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003505",
       title: "R8-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5483,11 +5483,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003511",
       title: "R9-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5504,7 +5504,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003512",
       title: "R9-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5564,11 +5564,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003515",
       title: "R9-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5585,11 +5585,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003521",
       title: "R10-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5606,7 +5606,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003522",
       title: "R10-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5666,11 +5666,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003525",
       title: "R10-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5687,11 +5687,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003531",
       title: "R11-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5708,7 +5708,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003532",
       title: "R11-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5768,11 +5768,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003535",
       title: "R11-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5789,11 +5789,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003541",
       title: "R12-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5810,7 +5810,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003542",
       title: "R12-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5850,11 +5850,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003551",
       title: "R13-Q R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5871,7 +5871,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003552",
       title: "R13-Q R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5911,11 +5911,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003561",
       title: "R14-C R1 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Using backslash commands instead of Maple-style input."
       ],
       sourceRefs: [
         {
@@ -5932,7 +5932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000003562",
       title: "R14-C R1 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -5974,8 +5974,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -5983,8 +5983,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -6001,8 +6001,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -6010,8 +6010,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -6019,8 +6019,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -6028,8 +6028,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -6037,8 +6037,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -6046,8 +6046,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -6055,7 +6055,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],

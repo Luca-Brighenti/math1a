@@ -3029,7 +3029,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Add corresponding entries.",
       solutionLatex: "\\begin{pmatrix}4&4\\\\4&4\\end{pmatrix}",
@@ -3072,7 +3072,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Use row-column products: the columns of the second matrix are swapped standard basis vectors.",
@@ -3132,7 +3132,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The inner dimensions must match; the outer dimensions give the product size.",
@@ -3185,7 +3185,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The products differ, so matrix multiplication is not commutative in general.",
@@ -3226,7 +3226,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product has the outer dimensions $2\\times4$.",
       solutionLatex: "4",
@@ -3269,7 +3269,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Add corresponding entries.",
       solutionLatex: "\\begin{pmatrix}4&4\\\\4&4\\end{pmatrix}",
@@ -3312,7 +3312,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Use row-column products: the columns of the second matrix are swapped standard basis vectors.",
@@ -3372,7 +3372,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The inner dimensions must match; the outer dimensions give the product size.",
@@ -3425,7 +3425,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The products differ, so matrix multiplication is not commutative in general.",
@@ -3466,7 +3466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product has the outer dimensions $2\\times4$.",
       solutionLatex: "4",
@@ -3509,7 +3509,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Add corresponding entries.",
       solutionLatex: "\\begin{pmatrix}4&4\\\\4&4\\end{pmatrix}",
@@ -3552,7 +3552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Use row-column products: the columns of the second matrix are swapped standard basis vectors.",
@@ -3612,7 +3612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The inner dimensions must match; the outer dimensions give the product size.",
@@ -3665,7 +3665,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The products differ, so matrix multiplication is not commutative in general.",
@@ -3706,7 +3706,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product has the outer dimensions $2\\times4$.",
       solutionLatex: "4",
@@ -3749,7 +3749,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Add corresponding entries.",
       solutionLatex: "\\begin{pmatrix}4&4\\\\4&4\\end{pmatrix}",
@@ -3785,7 +3785,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Use row-column products: the columns of the second matrix are swapped standard basis vectors.",
@@ -3838,7 +3838,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The inner dimensions must match; the outer dimensions give the product size.",
@@ -3884,7 +3884,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The products differ, so matrix multiplication is not commutative in general.",
@@ -3918,7 +3918,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product has the outer dimensions $2\\times4$.",
       solutionLatex: "4",
@@ -3954,7 +3954,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Add corresponding entries.",
       solutionLatex: "\\begin{pmatrix}4&4\\\\4&4\\end{pmatrix}",
@@ -3997,7 +3997,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Use row-column products: the columns of the second matrix are swapped standard basis vectors.",
@@ -4057,7 +4057,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The inner dimensions must match; the outer dimensions give the product size.",
@@ -4110,7 +4110,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The products differ, so matrix multiplication is not commutative in general.",
@@ -4151,7 +4151,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.1 Matrix arithmetic and algebra: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product has the outer dimensions $2\\times4$.",
       solutionLatex: "4",
@@ -4194,7 +4194,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Rows become columns.",
       solutionLatex: "\\begin{pmatrix}1&4\\\\2&5\\\\3&6\\end{pmatrix}",
@@ -4234,7 +4234,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$1\\cdot4+2\\cdot0+3\\cdot(-1)=1$.",
       solutionLatex: "1",
@@ -4289,7 +4289,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The dimensions work only when the order is reversed.",
       solutionLatex: "(AB)^T=B^TA^T",
@@ -4341,7 +4341,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The matrix equals its transpose, so it is symmetric.",
       solutionLatex: "A^T=A",
@@ -4380,7 +4380,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Transpose reverses the product order.",
       solutionLatex: "C^TB^TA^T",
@@ -4423,7 +4423,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Rows become columns.",
       solutionLatex: "\\begin{pmatrix}1&4\\\\2&5\\\\3&6\\end{pmatrix}",
@@ -4463,7 +4463,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$1\\cdot4+2\\cdot0+3\\cdot(-1)=1$.",
       solutionLatex: "1",
@@ -4518,7 +4518,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The dimensions work only when the order is reversed.",
       solutionLatex: "(AB)^T=B^TA^T",
@@ -4561,7 +4561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Rows become columns.",
       solutionLatex: "\\begin{pmatrix}1&4\\\\2&5\\\\3&6\\end{pmatrix}",
@@ -4594,7 +4594,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$1\\cdot4+2\\cdot0+3\\cdot(-1)=1$.",
       solutionLatex: "1",
@@ -4642,7 +4642,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The dimensions work only when the order is reversed.",
       solutionLatex: "(AB)^T=B^TA^T",
@@ -4687,7 +4687,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The matrix equals its transpose, so it is symmetric.",
       solutionLatex: "A^T=A",
@@ -4719,7 +4719,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Transpose reverses the product order.",
       solutionLatex: "C^TB^TA^T",
@@ -4755,7 +4755,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Rows become columns.",
       solutionLatex: "\\begin{pmatrix}1&4\\\\2&5\\\\3&6\\end{pmatrix}",
@@ -4795,7 +4795,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$1\\cdot4+2\\cdot0+3\\cdot(-1)=1$.",
       solutionLatex: "1",
@@ -4850,7 +4850,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The dimensions work only when the order is reversed.",
       solutionLatex: "(AB)^T=B^TA^T",
@@ -4902,7 +4902,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The matrix equals its transpose, so it is symmetric.",
       solutionLatex: "A^T=A",
@@ -4941,7 +4941,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.2 Transpose: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Transpose reverses the product order.",
       solutionLatex: "C^TB^TA^T",
@@ -4983,7 +4983,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$.",
       solutionLatex: "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
@@ -5022,7 +5022,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The inverse of a product reverses the order.",
       solutionLatex: "H^{-1}G^{-1}F^{-1}",
@@ -5079,7 +5079,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       solutionLatex: "Ax=0\\Rightarrow x=0",
@@ -5131,7 +5131,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "If the left block cannot become $I$, the matrix is singular.",
       solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
@@ -5172,7 +5172,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product gives $x=(-2,5)$.",
       solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
@@ -5214,7 +5214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$.",
       solutionLatex: "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
@@ -5246,7 +5246,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The inverse of a product reverses the order.",
       solutionLatex: "H^{-1}G^{-1}F^{-1}",
@@ -5296,7 +5296,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       solutionLatex: "Ax=0\\Rightarrow x=0",
@@ -5341,7 +5341,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "If the left block cannot become $I$, the matrix is singular.",
       solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
@@ -5375,7 +5375,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product gives $x=(-2,5)$.",
       solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
@@ -5410,7 +5410,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$.",
       solutionLatex: "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
@@ -5449,7 +5449,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The inverse of a product reverses the order.",
       solutionLatex: "H^{-1}G^{-1}F^{-1}",
@@ -5506,7 +5506,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       solutionLatex: "Ax=0\\Rightarrow x=0",
@@ -5558,7 +5558,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "If the left block cannot become $I$, the matrix is singular.",
       solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
@@ -5599,7 +5599,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product gives $x=(-2,5)$.",
       solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
@@ -5641,7 +5641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$.",
       solutionLatex: "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
@@ -5673,7 +5673,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The inverse of a product reverses the order.",
       solutionLatex: "H^{-1}G^{-1}F^{-1}",
@@ -5723,7 +5723,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       solutionLatex: "Ax=0\\Rightarrow x=0",
@@ -5768,7 +5768,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "If the left block cannot become $I$, the matrix is singular.",
       solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
@@ -5802,7 +5802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product gives $x=(-2,5)$.",
       solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
@@ -5837,7 +5837,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$.",
       solutionLatex: "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
@@ -5876,7 +5876,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The inverse of a product reverses the order.",
       solutionLatex: "H^{-1}G^{-1}F^{-1}",
@@ -5933,7 +5933,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       solutionLatex: "Ax=0\\Rightarrow x=0",
@@ -5985,7 +5985,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "If the left block cannot become $I$, the matrix is singular.",
       solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
@@ -6026,7 +6026,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product gives $x=(-2,5)$.",
       solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
@@ -6068,7 +6068,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$.",
       solutionLatex: "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
@@ -6100,7 +6100,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The inverse of a product reverses the order.",
       solutionLatex: "H^{-1}G^{-1}F^{-1}",
@@ -6150,7 +6150,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       solutionLatex: "Ax=0\\Rightarrow x=0",
@@ -6195,7 +6195,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "If the left block cannot become $I$, the matrix is singular.",
       solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
@@ -6229,7 +6229,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product gives $x=(-2,5)$.",
       solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
@@ -6264,7 +6264,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The determinant is $-2$, so multiply the adjugate by $-1/2$.",
       solutionLatex: "\\begin{pmatrix}-2&1\\\\\\frac{3}{2}&-\\frac{1}{2}\\end{pmatrix}",
@@ -6303,7 +6303,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The inverse of a product reverses the order.",
       solutionLatex: "H^{-1}G^{-1}F^{-1}",
@@ -6360,7 +6360,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A non-trivial homogeneous solution proves singularity.",
       solutionLatex: "Ax=0\\Rightarrow x=0",
@@ -6412,7 +6412,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "If the left block cannot become $I$, the matrix is singular.",
       solutionLatex: "(A\\mid I)\\sim(I\\mid A^{-1})",
@@ -6453,7 +6453,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.3 Inverse: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The product gives $x=(-2,5)$.",
       solutionLatex: "\\begin{pmatrix}-2\\\\5\\end{pmatrix}",
@@ -6492,7 +6492,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$.",
       solutionLatex: "-4",
@@ -6532,7 +6532,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$.",
@@ -6590,7 +6590,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Row replacement preserves determinant value.",
       solutionLatex: "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
@@ -6641,7 +6641,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant.",
@@ -6682,7 +6682,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The second row is twice the first, so the determinant is zero.",
@@ -6722,7 +6722,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$.",
       solutionLatex: "-4",
@@ -6762,7 +6762,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$.",
@@ -6820,7 +6820,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Row replacement preserves determinant value.",
       solutionLatex: "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
@@ -6871,7 +6871,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant.",
@@ -6912,7 +6912,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The second row is twice the first, so the determinant is zero.",
@@ -6952,7 +6952,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$.",
       solutionLatex: "-4",
@@ -6985,7 +6985,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$.",
@@ -7036,7 +7036,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Row replacement preserves determinant value.",
       solutionLatex: "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
@@ -7080,7 +7080,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant.",
@@ -7114,7 +7114,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The second row is twice the first, so the determinant is zero.",
@@ -7147,7 +7147,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$.",
       solutionLatex: "-4",
@@ -7187,7 +7187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$.",
@@ -7245,7 +7245,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Row replacement preserves determinant value.",
       solutionLatex: "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
@@ -7296,7 +7296,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant.",
@@ -7337,7 +7337,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The second row is twice the first, so the determinant is zero.",
@@ -7377,7 +7377,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$.",
       solutionLatex: "-4",
@@ -7417,7 +7417,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$.",
@@ -7475,7 +7475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Row replacement preserves determinant value.",
       solutionLatex: "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
@@ -7526,7 +7526,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant.",
@@ -7567,7 +7567,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The second row is twice the first, so the determinant is zero.",
@@ -7607,7 +7607,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$.",
       solutionLatex: "-4",
@@ -7640,7 +7640,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$.",
@@ -7691,7 +7691,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Row replacement preserves determinant value.",
       solutionLatex: "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
@@ -7735,7 +7735,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant.",
@@ -7769,7 +7769,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The second row is twice the first, so the determinant is zero.",
@@ -7802,7 +7802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "$2\\cdot4-(-4)(-3)=8-12=-4$.",
       solutionLatex: "-4",
@@ -7842,7 +7842,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The only contributing term is $3\\det\\begin{pmatrix}1&2\\\\4&5\\end{pmatrix}=3(-3)$.",
@@ -7900,7 +7900,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Row replacement preserves determinant value.",
       solutionLatex: "R_i\\mapsto R_i+\\lambda R_j\\Rightarrow\\det\\text{ unchanged}",
@@ -7951,7 +7951,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Divide by $\\det(A)$ because an invertible matrix has non-zero determinant.",
@@ -7992,7 +7992,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.4 Determinants: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "The second row is twice the first, so the determinant is zero.",
@@ -8033,7 +8033,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.5 Matrices and Maple: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "The LinearAlgebra command is `Determinant(A)`.",
       solutionLatex: "\\texttt{Determinant}(A)",
@@ -8072,7 +8072,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.5 Matrices and Maple: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Use this only after checking that the matrix is square and invertible.",
@@ -8130,7 +8130,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.5 Matrices and Maple: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Software checks computation; the student still supplies the mathematical conditions.",
@@ -8170,7 +8170,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.P Problems for Chapter 5: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown:
         "Check whether the operation is defined before applying inverse or determinant criteria.",
@@ -8211,7 +8211,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.P Problems for Chapter 5: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "A square matrix with zero determinant is singular.",
       solutionLatex: "0",
@@ -8268,7 +8268,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       },
       hints: [
         "Use the A5 method from A5.P Problems for Chapter 5: check dimensions first, then choose the matrix, transpose, inverse, or determinant rule.",
-        "For matrix answers, enter rows separated by semicolons; for LaTeX answers, use the preview to check inverse, transpose, and determinant notation."
+        "For matrix answers, use Maple-style columns such as <<1,3>|<1,2>>; for symbolic answers, use the preview to check inverse, transpose, and determinant notation."
       ],
       solutionMarkdown: "Inverse methods require an invertibility check.",
       solutionLatex: "\\det(A)\\neq0\\text{ or }A\\sim I",
@@ -8461,11 +8461,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001221",
       title: "A5.1-D A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8482,11 +8482,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001222",
       title: "A5.1-D A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8507,7 +8507,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8528,7 +8528,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8545,11 +8545,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001225",
       title: "A5.1-D A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8566,11 +8566,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001231",
       title: "A5.1-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8587,11 +8587,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001232",
       title: "A5.1-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8612,7 +8612,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8633,7 +8633,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8650,11 +8650,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001235",
       title: "A5.1-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8671,12 +8671,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001241",
       title: "A5.1-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8693,12 +8693,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001242",
       title: "A5.1-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8720,7 +8720,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8742,7 +8742,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8759,12 +8759,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001245",
       title: "A5.1-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
         "Mixing vector components with scalar magnitudes.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8781,11 +8781,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001251",
       title: "A5.1-H A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8802,11 +8802,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001252",
       title: "A5.1-H A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8827,7 +8827,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8848,7 +8848,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8865,11 +8865,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001255",
       title: "A5.1-H A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8886,11 +8886,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001261",
       title: "A5.1-C A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8907,11 +8907,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001262",
       title: "A5.1-C A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8932,7 +8932,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8953,7 +8953,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8970,11 +8970,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001265",
       title: "A5.1-C A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -8991,11 +8991,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001271",
       title: "A5.2-D A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9012,11 +9012,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001272",
       title: "A5.2-D A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9037,7 +9037,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9058,7 +9058,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9075,12 +9075,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001275",
       title: "A5.2-D A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9097,11 +9097,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001281",
       title: "A5.2-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9118,11 +9118,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001282",
       title: "A5.2-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9143,7 +9143,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9160,11 +9160,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001291",
       title: "A5.2-H A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9181,11 +9181,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001292",
       title: "A5.2-H A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9206,7 +9206,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9227,7 +9227,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9244,12 +9244,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001295",
       title: "A5.2-H A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9266,11 +9266,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001301",
       title: "A5.2-C A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9287,11 +9287,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001302",
       title: "A5.2-C A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9312,7 +9312,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9333,7 +9333,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9350,12 +9350,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001305",
       title: "A5.2-C A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9372,11 +9372,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001311",
       title: "A5.3-D A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9393,12 +9393,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001312",
       title: "A5.3-D A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9419,7 +9419,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9440,7 +9440,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9457,11 +9457,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001315",
       title: "A5.3-D A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9478,11 +9478,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001321",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9499,12 +9499,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001322",
       title: "A5.3-T A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9525,7 +9525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9546,7 +9546,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9563,11 +9563,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001325",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9584,11 +9584,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001331",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9605,12 +9605,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001332",
       title: "A5.3-T A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9631,7 +9631,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9652,7 +9652,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9669,11 +9669,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001335",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9690,11 +9690,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001341",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9711,12 +9711,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001342",
       title: "A5.3-T A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9737,7 +9737,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9758,7 +9758,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9775,11 +9775,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001345",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9796,11 +9796,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001351",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9817,12 +9817,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001352",
       title: "A5.3-T A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9843,7 +9843,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9864,7 +9864,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9881,11 +9881,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001355",
       title: "A5.3-T A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9902,11 +9902,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001361",
       title: "A5.3-H A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9923,12 +9923,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001362",
       title: "A5.3-H A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9949,7 +9949,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9970,7 +9970,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -9987,11 +9987,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001365",
       title: "A5.3-H A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10008,11 +10008,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001371",
       title: "A5.3-C A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10029,12 +10029,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001372",
       title: "A5.3-C A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10055,7 +10055,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10076,7 +10076,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10093,11 +10093,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001375",
       title: "A5.3-C A5 answer help",
-      examples: ["1,0;0,1", "2,1;3,4"],
+      examples: ["<<1,0>|<0,1>>", "<<1,3>|<1,2>>"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10114,11 +10114,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001381",
       title: "A5.4-D A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10135,11 +10135,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001382",
       title: "A5.4-D A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10160,7 +10160,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10181,7 +10181,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10198,11 +10198,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001385",
       title: "A5.4-D A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10219,11 +10219,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001391",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10240,11 +10240,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001392",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10265,7 +10265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10286,7 +10286,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10303,11 +10303,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001395",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10324,11 +10324,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001401",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10345,11 +10345,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001402",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10370,7 +10370,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10391,7 +10391,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10408,11 +10408,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001405",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10429,11 +10429,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001411",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10450,11 +10450,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001412",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10475,7 +10475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10496,7 +10496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10513,11 +10513,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001415",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10534,11 +10534,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001421",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10555,11 +10555,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001422",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10580,7 +10580,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10601,7 +10601,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10618,11 +10618,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001425",
       title: "A5.4-T A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10639,11 +10639,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001431",
       title: "A5.4-H A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10660,11 +10660,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001432",
       title: "A5.4-H A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10685,7 +10685,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10706,7 +10706,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10723,11 +10723,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001435",
       title: "A5.4-H A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10744,11 +10744,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001441",
       title: "A5.4-C A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10765,11 +10765,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001442",
       title: "A5.4-C A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10790,7 +10790,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10811,7 +10811,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10828,11 +10828,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001445",
       title: "A5.4-C A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10849,12 +10849,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001451",
       title: "A5.5-A A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10871,12 +10871,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001452",
       title: "A5.5-A A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10897,7 +10897,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10914,12 +10914,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001461",
       title: "A5.P-Q A5 answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      examples: ["(x^2)/(2)+C", "2*x", "r*(cos(theta)+i*sin(theta))"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required.",
-        "Entering columns where rows were requested."
+        "Using backslash commands instead of Maple-style input.",
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10936,11 +10936,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000001462",
       title: "A5.P-Q A5 answer help",
-      examples: ["3", "-1.25", "0.001"],
+      examples: ["3", "-1.25", "sqrt(9)", "exp(0)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10961,7 +10961,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question.",
-        "Entering columns where rows were requested."
+        "Forgetting that <<1,3>|<1,2>> lists columns, not rows."
       ],
       sourceRefs: [
         {
@@ -10980,8 +10980,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "fraction",
       label: "Fraction",
-      latex: "\\frac{a}{b}",
-      renderedHint: "Use braces around numerator and denominator."
+      latex: "(a)/(b)",
+      renderedHint: "Use parentheses around grouped numerators and denominators."
     },
     {
       id: "00000015-0000-4000-8000-000000000002",
@@ -10989,8 +10989,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "root",
       label: "Square root",
-      latex: "\\sqrt{x}",
-      renderedHint: "Use \\sqrt{...} for radicals."
+      latex: "sqrt(x)",
+      renderedHint: "Use sqrt(...) for radicals."
     },
     {
       id: "00000015-0000-4000-8000-000000000003",
@@ -11007,8 +11007,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "vector",
       label: "Vector",
-      latex: "(1,-2,3)",
-      renderedHint: "Separate vector components with commas."
+      latex: "<1,-2,3>",
+      renderedHint: "Use angle brackets for vectors."
     },
     {
       id: "00000015-0000-4000-8000-000000000005",
@@ -11016,8 +11016,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "matrix",
       label: "Matrix",
-      latex: "1,0;0,1",
-      renderedHint: "Separate rows with semicolons in answer fields."
+      latex: "<<1,3>|<1,2>>",
+      renderedHint: "Use Maple column notation: each <...> is one column."
     },
     {
       id: "00000015-0000-4000-8000-000000000006",
@@ -11025,8 +11025,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "trig",
       label: "Trigonometry",
-      latex: "\\sin x",
-      renderedHint: "Use backslash commands for trig functions."
+      latex: "sin(x)",
+      renderedHint: "Use function notation for trig functions."
     },
     {
       id: "00000015-0000-4000-8000-000000000007",
@@ -11034,8 +11034,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "limit",
       label: "Limit",
-      latex: "\\lim_{x\\to a}f(x)",
-      renderedHint: "Use subscript braces for the approach statement."
+      latex: "limit(f(x), x=a)",
+      renderedHint: "Use function-style notation when a typed limit is requested."
     },
     {
       id: "00000015-0000-4000-8000-000000000008",
@@ -11043,8 +11043,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "derivative",
       label: "Derivative",
-      latex: "\\frac{d}{dx}x^2",
-      renderedHint: "Use a fraction for Leibniz notation."
+      latex: "diff(x^2,x)",
+      renderedHint: "Use diff(expression, variable) for derivative notation."
     },
     {
       id: "00000015-0000-4000-8000-000000000009",
@@ -11052,8 +11052,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "integral",
       label: "Integral",
-      latex: "\\int x\\,dx",
-      renderedHint: "Include dx and constants where required."
+      latex: "int(x,x)",
+      renderedHint: "Use int(expression, variable) when typing an integral formula."
     },
     {
       id: "00000015-0000-4000-8000-000000000010",
@@ -11061,7 +11061,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       category: "complex",
       label: "Complex",
-      latex: "r(\\cos\\theta+i\\sin\\theta)",
+      latex: "r*(cos(theta)+i*sin(theta))",
       renderedHint: "Use i for the imaginary unit."
     }
   ],
