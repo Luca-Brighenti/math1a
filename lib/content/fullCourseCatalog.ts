@@ -8341,7 +8341,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002465"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions."
+      "An inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs."
   },
   {
     id: "00000003-0000-4000-8000-000000000248",
@@ -8370,7 +8370,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002475"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "A function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function."
   },
   {
     id: "00000003-0000-4000-8000-000000000249",
@@ -8399,7 +8399,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002485"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "For real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain."
   },
   {
     id: "00000003-0000-4000-8000-000000000250",
@@ -8428,7 +8428,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002495"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "To disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one."
   },
   {
     id: "00000003-0000-4000-8000-000000000251",
@@ -8458,7 +8458,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002505"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "If $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal."
   },
   {
     id: "00000003-0000-4000-8000-000000000252",
@@ -8488,7 +8488,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002515"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "The inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions."
   },
   {
     id: "00000003-0000-4000-8000-000000000253",
@@ -8517,7 +8517,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002525"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "To find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$."
   },
   {
     id: "00000003-0000-4000-8000-000000000254",
@@ -8545,7 +8545,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002533"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
+      "If $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$."
   },
   {
     id: "00000003-0000-4000-8000-000000000255",
@@ -8575,7 +8575,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002545"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
+      "To compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$."
   },
   {
     id: "00000003-0000-4000-8000-000000000256",
@@ -8604,7 +8604,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002555"
     ],
     lessonMarkdown:
-      "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "The ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions."
   },
   {
     id: "00000003-0000-4000-8000-000000000257",
@@ -8633,7 +8633,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002565"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "The inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$."
   },
   {
     id: "00000003-0000-4000-8000-000000000258",
@@ -8663,7 +8663,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002575"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+      "For mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule."
   },
   {
     id: "00000003-0000-4000-8000-000000000259",
@@ -8690,7 +8690,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002583"
     ],
     lessonMarkdown:
-      "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions."
+      "Maple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$."
   },
   {
     id: "00000003-0000-4000-8000-000000000260",
@@ -8718,7 +8718,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000002593"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions."
+      "C6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction."
   },
   {
     id: "00000003-0000-4000-8000-000000000261",
@@ -19110,10 +19110,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000247",
     inventoryCode: "C6.1-T",
     kind: "definition",
-    title: "C6.1-T Topic",
+    title: "C6.1 Undoing Functions",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "An inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs.",
+    bodyLatex: "g(f(x))=x,\\qquad f(g(y))=y",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19141,10 +19141,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000248",
     inventoryCode: "C6.2-D",
     kind: "definition",
-    title: "C6.2-D Definitions",
+    title: "C6.2 One-to-One Functions",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "A function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function.",
+    bodyLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19172,10 +19172,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000249",
     inventoryCode: "C6.2-H",
     kind: "theorem",
-    title: "C6.2-H Theorem/proposition family",
+    title: "C6.2 Horizontal Line Test and Monotonicity",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "For real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain.",
+    bodyLatex:
+      "\\text{one-to-one}\\Longleftrightarrow\\text{every horizontal line cuts the graph at most once}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19203,10 +19204,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000250",
     inventoryCode: "C6.2-C",
     kind: "computation",
-    title: "C6.2-C Worked examples",
+    title: "C6.2 Testing and Restricting Domains",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "answer",
+      "To disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one.",
+    bodyLatex: "f(-2)=f(2)\\text{ but }-2\\ne2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19234,10 +19235,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000251",
     inventoryCode: "C6.3-D",
     kind: "definition",
-    title: "C6.3-D Definitions",
+    title: "C6.3 Inverse Function Definition",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "If $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal.",
+    bodyLatex: "f^{-1}(f(x))=x,\\qquad f(f^{-1}(y))=y",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19265,10 +19266,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000252",
     inventoryCode: "C6.3-H",
     kind: "theorem",
-    title: "C6.3-H Theorem",
+    title: "C6.3 Existence and Uniqueness of Inverses",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions.",
+    bodyLatex:
+      "f\\text{ one-to-one}\\Rightarrow \\exists!\\ f^{-1}:\\operatorname{Range}(f)\\to\\operatorname{Dom}(f)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19296,10 +19298,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000253",
     inventoryCode: "C6.3-C",
     kind: "computation",
-    title: "C6.3-C Worked examples",
+    title: "C6.3 Finding Inverse Formulae",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "answer",
+      "To find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$.",
+    bodyLatex: "y=3x+1\\quad\\Longrightarrow\\quad x=\\frac{y-1}{3}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19327,10 +19329,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000254",
     inventoryCode: "C6.4-H",
     kind: "theorem",
-    title: "C6.4-H Theorem",
+    title: "C6.4 Inverse Function Theorem",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "If $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$.",
+    bodyLatex: "g'(x)=\\frac{1}{f'(g(x))}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19356,10 +19358,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000255",
     inventoryCode: "C6.4-C",
     kind: "computation",
-    title: "C6.4-C Worked examples",
+    title: "C6.4 Computing Inverse Derivatives",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "answer",
+      "To compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$.",
+    bodyLatex: "g'(a)=\\frac{1}{f'(g(a))}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19387,10 +19389,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000256",
     inventoryCode: "C6.5-D",
     kind: "definition",
-    title: "C6.5-D Definitions",
+    title: "C6.5 Inverse Trigonometric Functions",
     bodyMarkdown:
-      "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "x\\in\\mathbb{R}",
+      "The ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions.",
+    bodyLatex:
+      "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],\\quad \\cos^{-1}:[-1,1]\\to[0,\\pi]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19418,10 +19421,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000257",
     inventoryCode: "C6.5-H",
     kind: "theorem",
-    title: "C6.5-H Theorem/formula family",
+    title: "C6.5 Inverse Trig Derivatives and Identities",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$.",
+    bodyLatex:
+      "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},\\quad \\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},\\quad \\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19449,10 +19453,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000258",
     inventoryCode: "C6.5-C",
     kind: "computation",
-    title: "C6.5-C Worked examples",
+    title: "C6.5 Exact Values and Differentiation",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "answer",
+      "For mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule.",
+    bodyLatex: "\\sin(\\cos^{-1}(3/5))=4/5",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19480,10 +19484,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000259",
     inventoryCode: "C6.6-A",
     kind: "application",
-    title: "C6.6-A Application",
+    title: "C6.6 Maple Inverse-Function Syntax",
     bodyMarkdown:
-      "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "model\\to result",
+      "Maple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$.",
+    bodyLatex: "\\texttt{arcsin},\\ \\texttt{arccos},\\ \\texttt{arctan}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -19509,10 +19513,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000260",
     inventoryCode: "C6.P-Q",
     kind: "computation",
-    title: "C6.P-Q Practice categories",
+    title: "C6 Practice Strategy",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions.",
-    bodyLatex: "answer",
+      "C6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction.",
+    bodyLatex:
+      "\\text{one-to-one}\\to\\text{inverse}\\to\\text{domain/range}\\to\\text{derivative}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28965,18 +28970,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000247",
     inventoryCode: "C6.1-T",
-    title: "Worked example for C6.1-T",
+    title: "Verify that square and square root undo each other",
     promptMarkdown:
-      "Use the notes' topic material to handle: undoing functions and graphical intuition for inverses.",
+      "Let $f:[0,\\infty)\\to[0,\\infty)$ be $f(x)=x^2$ and $g(x)=\\sqrt{x}$. Verify that $g$ is the inverse of $f$.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C6.1 Preliminary examples.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "For $x\\ge0$, $g(f(x))=\\sqrt{x^2}=x$.",
+      "For $y\\ge0$, $f(g(y))=(\\sqrt{y})^2=y$.",
+      "Both compositions return the starting input on the relevant domain."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The functions are inverses on the stated domains.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -28994,18 +28996,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000248",
     inventoryCode: "C6.2-D",
-    title: "Worked example for C6.2-D",
-    promptMarkdown:
-      "Use the notes' definitions material to handle: one-to-one/injective function and horizontal-line test.",
+    title: "Prove a linear function is one-to-one",
+    promptMarkdown: "Show that $f(x)=2x-3$ is one-to-one.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C6.2 One-to-one functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Assume $f(x_1)=f(x_2)$.",
+      "Then $2x_1-3=2x_2-3$.",
+      "Add $3$ and divide by $2$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "Since $x_1=x_2$, the function is one-to-one.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29023,18 +29021,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000249",
     inventoryCode: "C6.2-H",
-    title: "Worked example for C6.2-H",
-    promptMarkdown:
-      "Use the notes' theorem/proposition family material to handle: horizontal line test; monotone increasing or decreasing functions are one-to-one.",
+    title: "Use a derivative to prove injectivity",
+    promptMarkdown: "Show that $f(x)=2x^5+x^3+x-10$ is one-to-one.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C6.2 One-to-one functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Compute $f'(x)=10x^4+3x^2+1$.",
+      "Since $f'(x)\\ge1$ for all $x$, the function is increasing on $\\mathbb{R}$.",
+      "An increasing function is one-to-one."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "Therefore $f$ has an inverse function on its range.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29052,18 +29046,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000250",
     inventoryCode: "C6.2-C",
-    title: "Worked example for C6.2-C",
+    title: "Diagnose a failed inverse",
     promptMarkdown:
-      "Use the notes' worked examples material to handle: test one-to-one behaviour and restrict domains.",
+      "Explain why $f:\\mathbb{R}\\to[0,\\infty)$, $f(x)=x^2$, has no inverse function.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C6.2 One-to-one functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Find two different inputs with the same output.",
+      "$f(-2)=f(2)=4$.",
+      "An inverse would need to send $4$ to both $-2$ and $2$, which is impossible for a function."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The unrestricted square function is not one-to-one.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29081,18 +29072,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000251",
     inventoryCode: "C6.3-D",
-    title: "Worked example for C6.3-D",
-    promptMarkdown:
-      "Use the notes' definitions material to handle: inverse function, inverse domain/range relationship, composition identity.",
+    title: "Use the inverse identities",
+    promptMarkdown: "State the two composition identities for an inverse function.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C6.3 Inverse functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Start with an input of $f$, apply $f$, then apply $f^{-1}$.",
+      "Start with an input in the range of $f$, apply $f^{-1}$, then apply $f$.",
+      "Both routes return the starting value."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      "$f^{-1}(f(x))=x$ and $f(f^{-1}(y))=y$ on the appropriate domains.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29110,18 +29098,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000252",
     inventoryCode: "C6.3-H",
-    title: "Worked example for C6.3-H",
-    promptMarkdown:
-      "Use the notes' theorem material to handle: a one-to-one function has a unique inverse with swapped domain/range and composition identities.",
+    title: "Build the inverse from unique preimages",
+    promptMarkdown: "Explain why one-to-one behaviour makes the inverse well-defined.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C6.3 Inverse functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Every $y$ in the range has at least one preimage because it is in the range.",
+      "One-to-one behaviour says that preimage is unique.",
+      "So assigning $f^{-1}(y)$ to that preimage gives a genuine function."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The inverse exists uniquely on $\\operatorname{Range}(f)$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29139,18 +29123,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000253",
     inventoryCode: "C6.3-C",
-    title: "Worked example for C6.3-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: find inverse formulae and graph inverse functions.",
+    title: "Find a linear inverse",
+    promptMarkdown: "Find $f^{-1}(x)$ for $f(x)=3x+1$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C6.3 Inverse functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Write $y=3x+1$.",
+      "Solve for $x$: $x=\\frac{y-1}{3}$.",
+      "Swap the input letter to write the inverse function."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$f^{-1}(x)=\\frac{x-1}{3}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29168,18 +29148,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000254",
     inventoryCode: "C6.4-H",
-    title: "Worked example for C6.4-H",
-    promptMarkdown:
-      "Use the notes' theorem material to handle: derivative of an inverse function and hypotheses for local inverse behaviour.",
+    title: "Derive the inverse derivative formula",
+    promptMarkdown: "Derive $g'(x)=\\frac1{f'(g(x))}$ from $f(g(x))=x$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C6.4 Inverse function theorem.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Differentiate both sides of $f(g(x))=x$.",
+      "The chain rule gives $f'(g(x))g'(x)=1$.",
+      "Divide by $f'(g(x))$, which is non-zero under the theorem hypotheses."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$g'(x)=\\frac1{f'(g(x))}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29197,18 +29173,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000255",
     inventoryCode: "C6.4-C",
-    title: "Worked example for C6.4-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: compute inverse derivatives without explicitly finding the inverse.",
+    title: "Use the theorem without solving the whole inverse",
+    promptMarkdown: "Let $f(x)=4x+\\cos x$ and let $g=f^{-1}$. Find $g'(2\\pi)$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C6.4 Inverse function theorem.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Find the preimage: $f(\\frac{\\pi}{2})=2\\pi$.",
+      "Differentiate: $f'(x)=4-\\sin x$.",
+      "Use $g'(2\\pi)=1/f'(\\frac{\\pi}{2})$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$g'(2\\pi)=\\frac13$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29226,18 +29198,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000256",
     inventoryCode: "C6.5-D",
-    title: "Worked example for C6.5-D",
-    promptMarkdown:
-      "Use the notes' definitions material to handle: arcsin, arccos, arctan and their restricted domains/ranges.",
+    title: "Use the principal range",
+    promptMarkdown: "Evaluate $\\sin^{-1}(\\sin(5\\pi/4))$.",
     stepsMarkdown: [
-      "Identify the item as a definition task from C6.5 Inverse trigonometric functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "$5\\pi/4$ is not in the principal range $[-\\pi/2,\\pi/2]$.",
+      "$\\sin(5\\pi/4)=-\\sqrt{2}/2$.",
+      "The principal angle with sine $-\\sqrt{2}/2$ is $-\\pi/4$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\sin^{-1}(\\sin(5\\pi/4))=-\\pi/4$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29255,18 +29223,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000257",
     inventoryCode: "C6.5-H",
-    title: "Worked example for C6.5-H",
-    promptMarkdown:
-      "Use the notes' theorem/formula family material to handle: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions.",
+    title: "Derive the derivative of arcsine",
+    promptMarkdown: "Derive $\\frac{d}{dx}\\sin^{-1}x$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C6.5 Inverse trigonometric functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Let $y=\\sin^{-1}x$, so $\\sin y=x$.",
+      "Differentiate implicitly: $\\cos y\\,dy/dx=1$.",
+      "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29284,18 +29248,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000258",
     inventoryCode: "C6.5-C",
-    title: "Worked example for C6.5-C",
-    promptMarkdown:
-      "Use the notes' worked examples material to handle: evaluate inverse trig expressions and differentiate inverse trig functions.",
+    title: "Evaluate a mixed inverse trig expression",
+    promptMarkdown: "Evaluate $\\sin(\\cos^{-1}(3/5))$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C6.5 Inverse trigonometric functions.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Let $\\theta=\\cos^{-1}(3/5)$.",
+      "Then $\\cos\\theta=3/5$ and $\\theta\\in[0,\\pi]$.",
+      "Use $\\sin^2\\theta=1-\\cos^2\\theta$ and choose the non-negative sine."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\sin(\\cos^{-1}(3/5))=4/5$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29313,18 +29273,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000259",
     inventoryCode: "C6.6-A",
-    title: "Worked example for C6.6-A",
-    promptMarkdown:
-      "Use the notes' application material to handle: Maple inverse-function and inverse-trig syntax.",
+    title: "Translate inverse trig into Maple syntax",
+    promptMarkdown: "Write a Maple-style expression for $\\tan^{-1}x$.",
     stepsMarkdown: [
-      "Identify the item as a application task from C6.6 Maple notes.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Use the arc prefix for inverse trig functions.",
+      "Use ordinary function-call parentheses.",
+      "Keep the variable inside the parentheses."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "Maple-style syntax is $\\texttt{arctan}(x)$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -29342,18 +29298,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000260",
     inventoryCode: "C6.P-Q",
-    title: "Worked example for C6.P-Q",
-    promptMarkdown:
-      "Use the notes' practice categories material to handle: injectivity, inverse functions, inverse derivatives, inverse trig, Maple.",
+    title: "Choose the correct C6 workflow",
+    promptMarkdown: "Build a checklist for inverse-function exam questions.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C6.P Problems for Chapter 6.",
-      "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-      "Restrict to one-to-one intervals and relate inverse values through the original function.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Show one-to-one behaviour before differentiating an inverse."
+      "Check one-to-one behaviour before claiming an inverse.",
+      "Swap domain and range when writing the inverse.",
+      "Use the inverse function theorem only after identifying the relevant preimage."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      "The safe workflow is one-to-one, inverse relation, domain/range, then derivative or exact-value work.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85216,20 +85169,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C6.1-T: undoing functions and graphical intuition for inverses. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+      "C6.1-T: Type one composition identity showing that $g$ undoes $f$.",
+    promptLatex: "g=f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["g(f(x))=x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.1 Preliminary examples.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+      "On the domain of $f$, applying $f$ then $g$ returns the original input.",
+    solutionLatex: "g(f(x))=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85238,7 +85191,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.1-T"
       }
     ],
-    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85250,20 +85203,20 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C6.1-T: undoing functions and graphical intuition for inverses. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+      "C6.1-T: A positive number squares to $49$. Enter the original number.",
+    promptLatex: "x^2=49,\\quad x>0",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: 7,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C6.1 Preliminary examples.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+      "On the positive domain, the inverse of squaring is the positive square root.",
+    solutionLatex: "7",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85272,7 +85225,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.1-T"
       }
     ],
-    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85283,40 +85236,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000247",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.1-T: undoing functions and graphical intuition for inverses. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.1-T: Choose the correct domain warning for inverse functions.",
+    promptLatex: "f(x)=x^2",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002463-3",
+        id: "00000007-0000-4000-8000-000000002463-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "The inverse of $x^2$ depends on whether the domain is positive, negative, or all real numbers."
       },
       {
-        id: "00000007-0000-4000-8000-000000002463-4",
+        id: "00000007-0000-4000-8000-000000002463-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "$x^2$ has the same inverse on every possible domain."
       },
       {
-        id: "00000007-0000-4000-8000-000000002463-5",
+        id: "00000007-0000-4000-8000-000000002463-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "$x^2$ has no inverse on any restricted domain."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002463-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002463-a"]
     },
     hints: [
-      "Use the definition role and the section C6.1 Preliminary examples.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+      "Restricting the domain can turn a non-injective function into an invertible one.",
+    solutionLatex: "\\text{domain matters}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85325,7 +85275,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.1-T"
       }
     ],
-    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85334,23 +85284,40 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000247",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C6.1-T: undoing functions and graphical intuition for inverses. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+      "C6.1-T: Fill the verification that $f$ and $g$ are inverses on $[0,\\infty)$.",
+    promptLatex: "f(x)=x^2,\\quad g(x)=\\sqrt{x}",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000024791",
+          promptMarkdown: "Expression for $g(f(x))$.",
+          acceptedLatex: ["\\sqrt{x^2}"],
+          hintMarkdown: "Substitute $f(x)=x^2$ into $g$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000024792",
+          promptMarkdown: "Simplified $g(f(x))$.",
+          acceptedLatex: ["x"],
+          hintMarkdown: "Use $x\\ge0$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000024793",
+          promptMarkdown: "Simplified $f(g(x))$.",
+          acceptedLatex: ["x"],
+          hintMarkdown: "Compute $(\\sqrt{x})^2$."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C6.1 Preliminary examples.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "Both identities hold on the stated domains.",
+    solutionLatex: "g(f(x))=x,\\quad f(g(x))=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85359,7 +85326,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.1-T"
       }
     ],
-    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85371,20 +85338,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C6.1-T: undoing functions and graphical intuition for inverses. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+      "C6.1-T: If $y=f(x)$ and $g=f^{-1}$, type $x$ as a function of $y$.",
+    promptLatex: "y=f(x)",
     validation: {
       kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["x=g(y)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.1 Preliminary examples.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "The inverse reverses the input-output relationship.",
+    solutionLatex: "x=g(y)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85393,7 +85359,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.1-T"
       }
     ],
-    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+    tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85404,21 +85370,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000248",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.2-D: one-to-one/injective function and horizontal-line test. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.2-D: Type the algebraic definition of one-to-one.",
+    promptLatex: "\\text{one-to-one}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(x_1)=f(x_2)\\Rightarrow x_1=x_2"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "Equal outputs must force equal inputs.",
+    solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85427,7 +85391,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-D"
       }
     ],
-    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85436,23 +85400,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000248",
-    kind: "vector",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C6.2-D: one-to-one/injective function and horizontal-line test. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C6.2-D: Enter $1$ if $f(x)=x^2$ is one-to-one on $\\mathbb{R}$, and $0$ if it is not.",
+    promptLatex: "f:\\mathbb{R}\\to\\mathbb{R},\\quad f(x)=x^2",
     validation: {
-      kind: "vector",
-      expected: [1, 2, 13],
+      kind: "numeric",
+      expected: 0,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,2,13)",
+    solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
+    solutionLatex: "0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85461,7 +85424,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-D"
       }
     ],
-    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85472,40 +85435,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000248",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.2-D: one-to-one/injective function and horizontal-line test. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.2-D: Choose the correct one-to-one graph test.",
+    promptLatex: "\\text{horizontal line test}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002473-3",
+        id: "00000007-0000-4000-8000-000000002473-a",
         label: "A",
-        bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+        bodyMarkdown: "Every horizontal line must meet the graph at most once."
       },
       {
-        id: "00000007-0000-4000-8000-000000002473-4",
+        id: "00000007-0000-4000-8000-000000002473-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every vertical line must meet the graph at most once."
       },
       {
-        id: "00000007-0000-4000-8000-000000002473-5",
+        id: "00000007-0000-4000-8000-000000002473-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Every tangent line must have positive slope."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002473-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002473-a"]
     },
     hints: [
-      "Use the definition role and the section C6.2 One-to-one functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+      "Two intersections on one horizontal line would mean one output has two inputs.",
+    solutionLatex: "\\text{horizontal lines cut at most once}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85514,7 +85473,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-D"
       }
     ],
-    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85523,23 +85482,39 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000248",
-    kind: "vector",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Vector answer. C6.2-D: one-to-one/injective function and horizontal-line test. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+    promptMarkdown: "C6.2-D: Fill the proof that $f(x)=2x-3$ is one-to-one.",
+    promptLatex: "f(x)=2x-3",
     validation: {
-      kind: "vector",
-      expected: [1, 4, 13],
-      tolerance: 0.001
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000024891",
+          promptMarkdown: "Equation after substitution.",
+          acceptedLatex: ["2x_1-3=2x_2-3"],
+          hintMarkdown: "Start from $f(x_1)=f(x_2)$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000024892",
+          promptMarkdown: "Equation after adding $3$.",
+          acceptedLatex: ["2x_1=2x_2"],
+          hintMarkdown: "Add $3$ to both sides."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000024893",
+          promptMarkdown: "Final equality.",
+          acceptedLatex: ["x_1=x_2"],
+          hintMarkdown: "Divide by $2$."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,4,13)",
+    solutionMarkdown: "The definition of one-to-one is satisfied.",
+    solutionLatex: "x_1=x_2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85548,7 +85523,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-D"
       }
     ],
-    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85557,23 +85532,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000248",
-    kind: "vector",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C6.2-D: one-to-one/injective function and horizontal-line test. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C6.2-D: Type the monotonicity implication used to prove injectivity.",
+    promptLatex: "f\\text{ increasing}",
     validation: {
-      kind: "vector",
-      expected: [1, 5, 13],
-      tolerance: 0.001
+      kind: "latex",
+      acceptedLatex: ["f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,5,13)",
+    solutionMarkdown: "A decreasing function is also one-to-one.",
+    solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85582,7 +85556,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-D"
       }
     ],
-    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+    tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85593,21 +85567,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000249",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.2-H: Type the algebraic definition of one-to-one.",
+    promptLatex: "\\text{one-to-one}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["P\\Rightarrow Q", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(x_1)=f(x_2)\\Rightarrow x_1=x_2"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "Equal outputs must force equal inputs.",
+    solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85616,7 +85588,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-H"
       }
     ],
-    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85625,23 +85597,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000249",
-    kind: "vector",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C6.2-H: Enter $1$ if $f(x)=x^2$ is one-to-one on $\\mathbb{R}$, and $0$ if it is not.",
+    promptLatex: "f:\\mathbb{R}\\to\\mathbb{R},\\quad f(x)=x^2",
     validation: {
-      kind: "vector",
-      expected: [1, 2, 13],
+      kind: "numeric",
+      expected: 0,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,2,13)",
+    solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
+    solutionLatex: "0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85650,7 +85621,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-H"
       }
     ],
-    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85661,40 +85632,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000249",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.2-H: Choose the correct one-to-one graph test.",
+    promptLatex: "\\text{horizontal line test}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002483-3",
+        id: "00000007-0000-4000-8000-000000002483-a",
         label: "A",
-        bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+        bodyMarkdown: "Every horizontal line must meet the graph at most once."
       },
       {
-        id: "00000007-0000-4000-8000-000000002483-4",
+        id: "00000007-0000-4000-8000-000000002483-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every vertical line must meet the graph at most once."
       },
       {
-        id: "00000007-0000-4000-8000-000000002483-5",
+        id: "00000007-0000-4000-8000-000000002483-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Every tangent line must have positive slope."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002483-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002483-a"]
     },
     hints: [
-      "Use the theorem role and the section C6.2 One-to-one functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+      "Two intersections on one horizontal line would mean one output has two inputs.",
+    solutionLatex: "\\text{horizontal lines cut at most once}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85703,7 +85670,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-H"
       }
     ],
-    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85712,23 +85679,39 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000249",
-    kind: "vector",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Vector answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+    promptMarkdown: "C6.2-H: Fill the proof that $f(x)=2x-3$ is one-to-one.",
+    promptLatex: "f(x)=2x-3",
     validation: {
-      kind: "vector",
-      expected: [1, 4, 13],
-      tolerance: 0.001
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000024991",
+          promptMarkdown: "Equation after substitution.",
+          acceptedLatex: ["2x_1-3=2x_2-3"],
+          hintMarkdown: "Start from $f(x_1)=f(x_2)$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000024992",
+          promptMarkdown: "Equation after adding $3$.",
+          acceptedLatex: ["2x_1=2x_2"],
+          hintMarkdown: "Add $3$ to both sides."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000024993",
+          promptMarkdown: "Final equality.",
+          acceptedLatex: ["x_1=x_2"],
+          hintMarkdown: "Divide by $2$."
+        }
+      ]
     },
     hints: [
-      "Use the theorem role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,4,13)",
+    solutionMarkdown: "The definition of one-to-one is satisfied.",
+    solutionLatex: "x_1=x_2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85737,7 +85720,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-H"
       }
     ],
-    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85746,23 +85729,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000249",
-    kind: "vector",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Vector answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Enter the resulting vector components.",
-    promptLatex: "\\mathbf{u}+\\mathbf{v}",
+      "C6.2-H: Type the monotonicity implication used to prove injectivity.",
+    promptLatex: "f\\text{ increasing}",
     validation: {
-      kind: "vector",
-      expected: [1, 5, 13],
-      tolerance: 0.001
+      kind: "latex",
+      acceptedLatex: ["f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "(1,5,13)",
+    solutionMarkdown: "A decreasing function is also one-to-one.",
+    solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85771,7 +85753,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-H"
       }
     ],
-    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+    tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85782,21 +85764,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000250",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.2-C: test one-to-one behaviour and restrict domains. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.2-C: Type the algebraic definition of one-to-one.",
+    promptLatex: "\\text{one-to-one}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f(x_1)=f(x_2)\\Rightarrow x_1=x_2"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "Equal outputs must force equal inputs.",
+    solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85805,7 +85785,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-C"
       }
     ],
-    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85817,20 +85797,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C6.2-C: test one-to-one behaviour and restrict domains. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+      "C6.2-C: Enter $1$ if $f(x)=x^2$ is one-to-one on $\\mathbb{R}$, and $0$ if it is not.",
+    promptLatex: "f:\\mathbb{R}\\to\\mathbb{R},\\quad f(x)=x^2",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: 0,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
+    solutionLatex: "0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85839,7 +85818,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-C"
       }
     ],
-    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85850,40 +85829,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000250",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.2-C: test one-to-one behaviour and restrict domains. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.2-C: Choose the correct one-to-one graph test.",
+    promptLatex: "\\text{horizontal line test}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002493-3",
+        id: "00000007-0000-4000-8000-000000002493-a",
         label: "A",
-        bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+        bodyMarkdown: "Every horizontal line must meet the graph at most once."
       },
       {
-        id: "00000007-0000-4000-8000-000000002493-4",
+        id: "00000007-0000-4000-8000-000000002493-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Every vertical line must meet the graph at most once."
       },
       {
-        id: "00000007-0000-4000-8000-000000002493-5",
+        id: "00000007-0000-4000-8000-000000002493-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Every tangent line must have positive slope."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002493-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002493-a"]
     },
     hints: [
-      "Use the computation role and the section C6.2 One-to-one functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+      "Two intersections on one horizontal line would mean one output has two inputs.",
+    solutionLatex: "\\text{horizontal lines cut at most once}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85892,7 +85867,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-C"
       }
     ],
-    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85901,23 +85876,39 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000250",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.2-C: test one-to-one behaviour and restrict domains. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.2-C: Fill the proof that $f(x)=2x-3$ is one-to-one.",
+    promptLatex: "f(x)=2x-3",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000025091",
+          promptMarkdown: "Equation after substitution.",
+          acceptedLatex: ["2x_1-3=2x_2-3"],
+          hintMarkdown: "Start from $f(x_1)=f(x_2)$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025092",
+          promptMarkdown: "Equation after adding $3$.",
+          acceptedLatex: ["2x_1=2x_2"],
+          hintMarkdown: "Add $3$ to both sides."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025093",
+          promptMarkdown: "Final equality.",
+          acceptedLatex: ["x_1=x_2"],
+          hintMarkdown: "Divide by $2$."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The definition of one-to-one is satisfied.",
+    solutionLatex: "x_1=x_2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85926,7 +85917,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-C"
       }
     ],
-    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85938,20 +85929,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C6.2-C: test one-to-one behaviour and restrict domains. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+      "C6.2-C: Type the monotonicity implication used to prove injectivity.",
+    promptLatex: "f\\text{ increasing}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.2 One-to-one functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "A decreasing function is also one-to-one.",
+    solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85960,7 +85950,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.2-C"
       }
     ],
-    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+    tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -85971,21 +85961,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000251",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.3-D: Type the identity for applying $f$ then $f^{-1}$.",
+    promptLatex: "f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f^{-1}(f(x))=x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
+    solutionLatex: "f^{-1}(f(x))=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -85994,7 +85982,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-D"
       }
     ],
-    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86005,21 +85993,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000251",
     kind: "numeric",
     difficulty: 1,
-    promptMarkdown:
-      "Exam-style computation. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+    promptMarkdown: "C6.3-D: For $f(x)=3x+1$, enter $f^{-1}(10)$.",
+    promptLatex: "f(x)=3x+1",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: 3,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
+    solutionLatex: "3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86028,7 +86014,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-D"
       }
     ],
-    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86039,40 +86025,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000251",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.3-D: Choose the correct inverse-notation warning.",
+    promptLatex: "f^{-1}(x)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002503-3",
+        id: "00000007-0000-4000-8000-000000002503-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "$f^{-1}$ means the inverse function, not the reciprocal $1/f(x)$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002503-4",
+        id: "00000007-0000-4000-8000-000000002503-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "$f^{-1}(x)$ always means $1/f(x)$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002503-5",
+        id: "00000007-0000-4000-8000-000000002503-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "$f^{-1}$ is defined even when $f$ is not one-to-one."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002503-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002503-a"]
     },
     hints: [
-      "Use the definition role and the section C6.3 Inverse functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
+    solutionLatex: "f^{-1}\\ne 1/f",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86081,7 +86063,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-D"
       }
     ],
-    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86090,23 +86072,39 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000251",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.3-D: Fill the inverse formula calculation for $f(x)=3x+1$.",
+    promptLatex: "f(x)=3x+1",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000025191",
+          promptMarkdown: "Initial equation.",
+          acceptedLatex: ["y=3x+1"],
+          hintMarkdown: "Start with $y=f(x)$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025192",
+          promptMarkdown: "Solved equation.",
+          acceptedLatex: ["x=\\frac{y-1}{3}", "(y-1)/3"],
+          hintMarkdown: "Solve for $x$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025193",
+          promptMarkdown: "Inverse formula.",
+          acceptedLatex: ["f^{-1}(x)=\\frac{x-1}{3}"],
+          hintMarkdown: "Rename the input variable."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
+    solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86115,7 +86113,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-D"
       }
     ],
-    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86127,20 +86125,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+      "C6.3-D: Type the graph relationship between a function and its inverse.",
+    promptLatex: "f\\text{ and }f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\text{reflection in }y=x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
+    solutionLatex: "\\text{reflection in }y=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86149,7 +86146,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-D"
       }
     ],
-    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+    tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86160,21 +86157,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000252",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.3-H: Type the identity for applying $f$ then $f^{-1}$.",
+    promptLatex: "f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["P\\Rightarrow Q", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f^{-1}(f(x))=x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
+    solutionLatex: "f^{-1}(f(x))=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86183,7 +86178,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-H"
       }
     ],
-    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86194,21 +86189,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000252",
     kind: "numeric",
     difficulty: 1,
-    promptMarkdown:
-      "Exam-style computation. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+    promptMarkdown: "C6.3-H: For $f(x)=3x+1$, enter $f^{-1}(10)$.",
+    promptLatex: "f(x)=3x+1",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: 3,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
+    solutionLatex: "3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86217,7 +86210,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-H"
       }
     ],
-    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86228,40 +86221,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000252",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.3-H: Choose the correct inverse-notation warning.",
+    promptLatex: "f^{-1}(x)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002513-3",
+        id: "00000007-0000-4000-8000-000000002513-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "$f^{-1}$ means the inverse function, not the reciprocal $1/f(x)$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002513-4",
+        id: "00000007-0000-4000-8000-000000002513-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "$f^{-1}(x)$ always means $1/f(x)$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002513-5",
+        id: "00000007-0000-4000-8000-000000002513-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "$f^{-1}$ is defined even when $f$ is not one-to-one."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002513-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002513-a"]
     },
     hints: [
-      "Use the theorem role and the section C6.3 Inverse functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
+    solutionLatex: "f^{-1}\\ne 1/f",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86270,7 +86259,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-H"
       }
     ],
-    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86281,33 +86270,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000252",
     kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Proof step-fill. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.3-H: Fill the inverse formula calculation for $f(x)=3x+1$.",
+    promptLatex: "f(x)=3x+1",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000013031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000025291",
+          promptMarkdown: "Initial equation.",
+          acceptedLatex: ["y=3x+1"],
+          hintMarkdown: "Start with $y=f(x)$."
         },
         {
-          id: "00000012-0000-4000-8000-000000013032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000025292",
+          promptMarkdown: "Solved equation.",
+          acceptedLatex: ["x=\\frac{y-1}{3}", "(y-1)/3"],
+          hintMarkdown: "Solve for $x$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025293",
+          promptMarkdown: "Inverse formula.",
+          acceptedLatex: ["f^{-1}(x)=\\frac{x-1}{3}"],
+          hintMarkdown: "Rename the input variable."
         }
       ]
     },
     hints: [
-      "Use the theorem role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
+    solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86316,7 +86309,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-H"
       }
     ],
-    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86325,35 +86318,22 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000252",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Proof step-fill. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+      "C6.3-H: Type the graph relationship between a function and its inverse.",
+    promptLatex: "f\\text{ and }f^{-1}",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000013041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000013042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["\\text{reflection in }y=x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
+    solutionLatex: "\\text{reflection in }y=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86362,7 +86342,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-H"
       }
     ],
-    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+    tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86373,21 +86353,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000253",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.3-C: find inverse formulae and graph inverse functions. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.3-C: Type the identity for applying $f$ then $f^{-1}$.",
+    promptLatex: "f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["f^{-1}(f(x))=x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
+    solutionLatex: "f^{-1}(f(x))=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86396,7 +86374,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-C"
       }
     ],
-    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86407,21 +86385,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000253",
     kind: "numeric",
     difficulty: 1,
-    promptMarkdown:
-      "Exam-style computation. C6.3-C: find inverse formulae and graph inverse functions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+    promptMarkdown: "C6.3-C: For $f(x)=3x+1$, enter $f^{-1}(10)$.",
+    promptLatex: "f(x)=3x+1",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: 3,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
+    solutionLatex: "3",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86430,7 +86406,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-C"
       }
     ],
-    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86441,40 +86417,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000253",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.3-C: find inverse formulae and graph inverse functions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.3-C: Choose the correct inverse-notation warning.",
+    promptLatex: "f^{-1}(x)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002523-3",
+        id: "00000007-0000-4000-8000-000000002523-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "$f^{-1}$ means the inverse function, not the reciprocal $1/f(x)$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002523-4",
+        id: "00000007-0000-4000-8000-000000002523-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "$f^{-1}(x)$ always means $1/f(x)$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002523-5",
+        id: "00000007-0000-4000-8000-000000002523-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "$f^{-1}$ is defined even when $f$ is not one-to-one."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002523-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002523-a"]
     },
     hints: [
-      "Use the computation role and the section C6.3 Inverse functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
+    solutionLatex: "f^{-1}\\ne 1/f",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86483,7 +86455,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-C"
       }
     ],
-    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86492,23 +86464,39 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000253",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.3-C: find inverse formulae and graph inverse functions. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.3-C: Fill the inverse formula calculation for $f(x)=3x+1$.",
+    promptLatex: "f(x)=3x+1",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000025391",
+          promptMarkdown: "Initial equation.",
+          acceptedLatex: ["y=3x+1"],
+          hintMarkdown: "Start with $y=f(x)$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025392",
+          promptMarkdown: "Solved equation.",
+          acceptedLatex: ["x=\\frac{y-1}{3}", "(y-1)/3"],
+          hintMarkdown: "Solve for $x$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025393",
+          promptMarkdown: "Inverse formula.",
+          acceptedLatex: ["f^{-1}(x)=\\frac{x-1}{3}"],
+          hintMarkdown: "Rename the input variable."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
+    solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86517,7 +86505,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-C"
       }
     ],
-    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86529,20 +86517,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "free-form-latex",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C6.3-C: find inverse formulae and graph inverse functions. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+      "C6.3-C: Type the graph relationship between a function and its inverse.",
+    promptLatex: "f\\text{ and }f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\text{reflection in }y=x"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.3 Inverse functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
+    solutionLatex: "\\text{reflection in }y=x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86551,7 +86538,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.3-C"
       }
     ],
-    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+    tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86562,21 +86549,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000254",
     kind: "free-form-latex",
     difficulty: 2,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.4-H: derivative of an inverse function and hypotheses for local inverse behaviour. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.4-H: Type the inverse function theorem derivative formula.",
+    promptLatex: "g=f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["P\\Rightarrow Q", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["g'(x)=\\frac{1}{f'(g(x))}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C6.4 Inverse function theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The denominator is the derivative of $f$ at the preimage.",
+    solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86585,7 +86570,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-H"
       }
     ],
-    tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style"],
+    tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86597,20 +86582,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 2,
     promptMarkdown:
-      "Exam-style computation. C6.4-H: derivative of an inverse function and hypotheses for local inverse behaviour. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "16",
+      "C6.4-H: For $f(x)=4x+\\cos x$ and $g=f^{-1}$, enter $g'(2\\pi)$ as a decimal.",
+    promptLatex: "f(x)=4x+\\cos x,\\quad g=f^{-1}",
     validation: {
       kind: "numeric",
-      expected: 16,
+      expected: 0.333333,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C6.4 Inverse function theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "16",
+    solutionMarkdown: "$g(2\\pi)=\\pi/2$ and $f'(\\pi/2)=3$, so $g'(2\\pi)=1/3$.",
+    solutionLatex: "\\frac13",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86619,7 +86603,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-H"
       }
     ],
-    tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style"],
+    tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86630,40 +86614,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000254",
     kind: "mcq",
     difficulty: 2,
-    promptMarkdown:
-      "Concept discrimination. C6.4-H: derivative of an inverse function and hypotheses for local inverse behaviour. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.4-H: Choose the correct inverse-function-theorem warning.",
+    promptLatex: "f'(u)=0",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002533-3",
+        id: "00000007-0000-4000-8000-000000002533-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "A zero derivative for $f$ can become a vertical tangent for the inverse."
       },
       {
-        id: "00000007-0000-4000-8000-000000002533-4",
+        id: "00000007-0000-4000-8000-000000002533-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "A zero derivative for $f$ makes the inverse derivative equal to zero."
       },
       {
-        id: "00000007-0000-4000-8000-000000002533-5",
+        id: "00000007-0000-4000-8000-000000002533-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The inverse function theorem does not need $f'$ to be non-zero."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002533-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002533-a"]
     },
     hints: [
-      "Use the theorem role and the section C6.4 Inverse function theorem.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The formula $g'(x)=1/f'(g(x))$ cannot divide by zero.",
+    solutionLatex: "\\text{vertical tangent risk}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86672,7 +86653,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-H"
       }
     ],
-    tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style"],
+    tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86683,21 +86664,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000255",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.4-C: Type the inverse function theorem derivative formula.",
+    promptLatex: "g=f^{-1}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["g'(x)=\\frac{1}{f'(g(x))}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.4 Inverse function theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The denominator is the derivative of $f$ at the preimage.",
+    solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86706,7 +86685,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-C"
       }
     ],
-    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86718,20 +86697,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+      "C6.4-C: For $f(x)=4x+\\cos x$ and $g=f^{-1}$, enter $g'(2\\pi)$ as a decimal.",
+    promptLatex: "f(x)=4x+\\cos x,\\quad g=f^{-1}",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: 0.333333,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C6.4 Inverse function theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "$g(2\\pi)=\\pi/2$ and $f'(\\pi/2)=3$, so $g'(2\\pi)=1/3$.",
+    solutionLatex: "\\frac13",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86740,7 +86718,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-C"
       }
     ],
-    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86751,40 +86729,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000255",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.4-C: Choose the correct inverse-function-theorem warning.",
+    promptLatex: "f'(u)=0",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002543-3",
+        id: "00000007-0000-4000-8000-000000002543-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "A zero derivative for $f$ can become a vertical tangent for the inverse."
       },
       {
-        id: "00000007-0000-4000-8000-000000002543-4",
+        id: "00000007-0000-4000-8000-000000002543-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "A zero derivative for $f$ makes the inverse derivative equal to zero."
       },
       {
-        id: "00000007-0000-4000-8000-000000002543-5",
+        id: "00000007-0000-4000-8000-000000002543-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "The inverse function theorem does not need $f'$ to be non-zero."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002543-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002543-a"]
     },
     hints: [
-      "Use the computation role and the section C6.4 Inverse function theorem.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The formula $g'(x)=1/f'(g(x))$ cannot divide by zero.",
+    solutionLatex: "\\text{vertical tangent risk}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86793,7 +86768,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-C"
       }
     ],
-    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86802,23 +86777,33 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000255",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.4-C: Fill the derivation of the inverse derivative formula.",
+    promptLatex: "f(g(x))=x",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000025591",
+          promptMarkdown: "Differentiated identity.",
+          acceptedLatex: ["f'(g(x))g'(x)=1"],
+          hintMarkdown: "Use the chain rule on $f(g(x))$."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025592",
+          promptMarkdown: "Solved formula.",
+          acceptedLatex: ["g'(x)=\\frac{1}{f'(g(x))}"],
+          hintMarkdown: "Divide by $f'(g(x))$."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C6.4 Inverse function theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The theorem hypotheses guarantee the denominator is non-zero.",
+    solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86827,7 +86812,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-C"
       }
     ],
-    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86836,23 +86821,23 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000255",
-    kind: "free-form-latex",
+    kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Typed LaTeX answer. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+      "C6.4-C: Enter $1$ if $g(x)=\\sqrt[3]{x}$ is differentiable at $0$, and $0$ if it is not.",
+    promptLatex: "f(x)=x^3,\\quad g(x)=\\sqrt[3]{x}",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      kind: "numeric",
+      expected: 0,
+      tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C6.4 Inverse function theorem.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+      "The original function has $f'(0)=0$, and the inverse has a vertical tangent at $0$.",
+    solutionLatex: "0",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86861,7 +86846,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.4-C"
       }
     ],
-    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+    tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86872,21 +86857,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000256",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.5-D: Type the domain of $\\sin^{-1}x$.",
+    promptLatex: "\\sin^{-1}x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["[-1,1]"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "The restricted sine range is $[-1,1]$.",
+    solutionLatex: "[-1,1]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86895,7 +86878,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-D"
       }
     ],
-    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86907,20 +86890,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+      "C6.5-D: Enter $\\sin^{-1}(\\sin(5\\pi/4))$ as a decimal approximation.",
+    promptLatex: "\\sin^{-1}(\\sin(5\\pi/4))",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: -0.785398,
       tolerance: 0.001
     },
     hints: [
-      "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "The principal angle is $-\\pi/4$.",
+    solutionLatex: "-\\frac{\\pi}{4}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86929,7 +86911,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-D"
       }
     ],
-    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86940,40 +86922,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000256",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.5-D: Choose the correct inverse-sine statement.",
+    promptLatex: "\\sin^{-1}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002553-3",
+        id: "00000007-0000-4000-8000-000000002553-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "$\\sin^{-1}$ is the inverse of sine restricted to $[-\\pi/2,\\pi/2]$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002553-4",
+        id: "00000007-0000-4000-8000-000000002553-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "$\\sin^{-1}x$ means $1/\\sin x$ in inverse-function notation."
       },
       {
-        id: "00000007-0000-4000-8000-000000002553-5",
+        id: "00000007-0000-4000-8000-000000002553-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "$\\sin^{-1}(\\sin x)=x$ for every real $x$."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002553-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002553-a"]
     },
     hints: [
-      "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "The principal range is what makes the inverse a function.",
+    solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -86982,7 +86960,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-D"
       }
     ],
-    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -86991,23 +86969,39 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000256",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.5-D: Fill the derivative derivation for $\\sin^{-1}x$.",
+    promptLatex: "y=\\sin^{-1}x",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000025691",
+          promptMarkdown: "Implicit equation.",
+          acceptedLatex: ["\\sin y=x"],
+          hintMarkdown: "Apply sine to both sides."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025692",
+          promptMarkdown: "Differentiated equation.",
+          acceptedLatex: ["\\cos y\\frac{dy}{dx}=1"],
+          hintMarkdown: "Differentiate implicitly."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025693",
+          promptMarkdown: "Derivative.",
+          acceptedLatex: ["\\frac{1}{\\sqrt{1-x^2}}"],
+          hintMarkdown: "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
+        }
+      ]
     },
     hints: [
-      "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "The positive square root is chosen from the arcsine range.",
+    solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87016,7 +87010,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-D"
       }
     ],
-    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87027,21 +87021,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000256",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "x\\in\\mathbb{R}",
+    promptMarkdown: "C6.5-D: Type the derivative of $\\tan^{-1}x$.",
+    promptLatex: "\\frac{d}{dx}\\tan^{-1}x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\frac{1}{1+x^2}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "x\\in\\mathbb{R}",
+    solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
+    solutionLatex: "\\frac{1}{1+x^2}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87050,7 +87042,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-D"
       }
     ],
-    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+    tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87061,21 +87053,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000257",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.5-H: Type the domain of $\\sin^{-1}x$.",
+    promptLatex: "\\sin^{-1}x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["P\\Rightarrow Q", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["[-1,1]"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The restricted sine range is $[-1,1]$.",
+    solutionLatex: "[-1,1]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87084,7 +87074,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-H"
       }
     ],
-    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87096,20 +87086,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+      "C6.5-H: Enter $\\sin^{-1}(\\sin(5\\pi/4))$ as a decimal approximation.",
+    promptLatex: "\\sin^{-1}(\\sin(5\\pi/4))",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: -0.785398,
       tolerance: 0.001
     },
     hints: [
-      "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "The principal angle is $-\\pi/4$.",
+    solutionLatex: "-\\frac{\\pi}{4}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87118,7 +87107,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-H"
       }
     ],
-    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87129,40 +87118,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000257",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.5-H: Choose the correct inverse-sine statement.",
+    promptLatex: "\\sin^{-1}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002563-3",
+        id: "00000007-0000-4000-8000-000000002563-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "$\\sin^{-1}$ is the inverse of sine restricted to $[-\\pi/2,\\pi/2]$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002563-4",
+        id: "00000007-0000-4000-8000-000000002563-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "$\\sin^{-1}x$ means $1/\\sin x$ in inverse-function notation."
       },
       {
-        id: "00000007-0000-4000-8000-000000002563-5",
+        id: "00000007-0000-4000-8000-000000002563-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "$\\sin^{-1}(\\sin x)=x$ for every real $x$."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002563-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002563-a"]
     },
     hints: [
-      "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The principal range is what makes the inverse a function.",
+    solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87171,7 +87156,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-H"
       }
     ],
-    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87182,33 +87167,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000257",
     kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Proof step-fill. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.5-H: Fill the derivative derivation for $\\sin^{-1}x$.",
+    promptLatex: "y=\\sin^{-1}x",
     validation: {
       kind: "step-derivation",
       steps: [
         {
-          id: "00000012-0000-4000-8000-000000013031",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
+          id: "00000012-0000-4000-8000-000000025791",
+          promptMarkdown: "Implicit equation.",
+          acceptedLatex: ["\\sin y=x"],
+          hintMarkdown: "Apply sine to both sides."
         },
         {
-          id: "00000012-0000-4000-8000-000000013032",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
+          id: "00000012-0000-4000-8000-000000025792",
+          promptMarkdown: "Differentiated equation.",
+          acceptedLatex: ["\\cos y\\frac{dy}{dx}=1"],
+          hintMarkdown: "Differentiate implicitly."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025793",
+          promptMarkdown: "Derivative.",
+          acceptedLatex: ["\\frac{1}{\\sqrt{1-x^2}}"],
+          hintMarkdown: "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
         }
       ]
     },
     hints: [
-      "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The positive square root is chosen from the arcsine range.",
+    solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87217,7 +87206,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-H"
       }
     ],
-    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87226,35 +87215,21 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000257",
-    kind: "step-derivation",
+    kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Proof step-fill. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Fill the condition and conclusion fields in order.",
-    promptLatex: "P\\Rightarrow Q",
+    promptMarkdown: "C6.5-H: Type the derivative of $\\tan^{-1}x$.",
+    promptLatex: "\\frac{d}{dx}\\tan^{-1}x",
     validation: {
-      kind: "step-derivation",
-      steps: [
-        {
-          id: "00000012-0000-4000-8000-000000013041",
-          promptMarkdown: "State the condition or hypothesis used first.",
-          acceptedLatex: ["P", "condition", "hypothesis"],
-          hintMarkdown: "Name the condition before applying the result."
-        },
-        {
-          id: "00000012-0000-4000-8000-000000013042",
-          promptMarkdown: "State the conclusion or computed target.",
-          acceptedLatex: ["Q", "result", "answer"],
-          hintMarkdown: "Finish with the theorem conclusion or final quantity."
-        }
-      ]
+      kind: "latex",
+      acceptedLatex: ["\\frac{1}{1+x^2}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "P\\Rightarrow Q",
+    solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
+    solutionLatex: "\\frac{1}{1+x^2}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87263,7 +87238,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-H"
       }
     ],
-    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+    tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87274,21 +87249,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000258",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.5-C: Type the domain of $\\sin^{-1}x$.",
+    promptLatex: "\\sin^{-1}x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["[-1,1]"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The restricted sine range is $[-1,1]$.",
+    solutionLatex: "[-1,1]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87297,7 +87270,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-C"
       }
     ],
-    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87309,20 +87282,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 1,
     promptMarkdown:
-      "Exam-style computation. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "15",
+      "C6.5-C: Enter $\\sin^{-1}(\\sin(5\\pi/4))$ as a decimal approximation.",
+    promptLatex: "\\sin^{-1}(\\sin(5\\pi/4))",
     validation: {
       kind: "numeric",
-      expected: 15,
+      expected: -0.785398,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "15",
+    solutionMarkdown: "The principal angle is $-\\pi/4$.",
+    solutionLatex: "-\\frac{\\pi}{4}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87331,7 +87303,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-C"
       }
     ],
-    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87342,40 +87314,36 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000258",
     kind: "mcq",
     difficulty: 1,
-    promptMarkdown:
-      "Concept discrimination. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.5-C: Choose the correct inverse-sine statement.",
+    promptLatex: "\\sin^{-1}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002573-3",
+        id: "00000007-0000-4000-8000-000000002573-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "$\\sin^{-1}$ is the inverse of sine restricted to $[-\\pi/2,\\pi/2]$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002573-4",
+        id: "00000007-0000-4000-8000-000000002573-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "$\\sin^{-1}x$ means $1/\\sin x$ in inverse-function notation."
       },
       {
-        id: "00000007-0000-4000-8000-000000002573-5",
+        id: "00000007-0000-4000-8000-000000002573-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "$\\sin^{-1}(\\sin x)=x$ for every real $x$."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002573-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002573-a"]
     },
     hints: [
-      "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The principal range is what makes the inverse a function.",
+    solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87384,7 +87352,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-C"
       }
     ],
-    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87393,23 +87361,39 @@ export const fullCourseQuestions: Question[] = [
     updatedAt: "2026-05-19T00:00:00.000Z",
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000258",
-    kind: "free-form-latex",
+    kind: "step-derivation",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.5-C: Fill the derivative derivation for $\\sin^{-1}x$.",
+    promptLatex: "y=\\sin^{-1}x",
     validation: {
-      kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      kind: "step-derivation",
+      steps: [
+        {
+          id: "00000012-0000-4000-8000-000000025891",
+          promptMarkdown: "Implicit equation.",
+          acceptedLatex: ["\\sin y=x"],
+          hintMarkdown: "Apply sine to both sides."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025892",
+          promptMarkdown: "Differentiated equation.",
+          acceptedLatex: ["\\cos y\\frac{dy}{dx}=1"],
+          hintMarkdown: "Differentiate implicitly."
+        },
+        {
+          id: "00000012-0000-4000-8000-000000025893",
+          promptMarkdown: "Derivative.",
+          acceptedLatex: ["\\frac{1}{\\sqrt{1-x^2}}"],
+          hintMarkdown: "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
+        }
+      ]
     },
     hints: [
-      "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The positive square root is chosen from the arcsine range.",
+    solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87418,7 +87402,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-C"
       }
     ],
-    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87429,21 +87413,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000258",
     kind: "free-form-latex",
     difficulty: 1,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.5-C: Type the derivative of $\\tan^{-1}x$.",
+    promptLatex: "\\frac{d}{dx}\\tan^{-1}x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\frac{1}{1+x^2}"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+    solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
+    solutionLatex: "\\frac{1}{1+x^2}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87452,7 +87434,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.5-C"
       }
     ],
-    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+    tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87463,21 +87445,19 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000259",
     kind: "free-form-latex",
     difficulty: 2,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.6-A: Maple inverse-function and inverse-trig syntax. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "model\\to result",
+    promptMarkdown: "C6.6-A: Type Maple-style syntax for $\\sin^{-1}x$.",
+    promptLatex: "\\sin^{-1}x",
     validation: {
       kind: "latex",
-      acceptedLatex: ["model\\to result", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: ["\\texttt{arcsin}(x)"],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the application role and the section C6.6 Maple notes.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "model\\to result",
+    solutionMarkdown: "Maple uses the arc prefix for inverse trig functions.",
+    solutionLatex: "\\texttt{arcsin}(x)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87486,7 +87466,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.6-A"
       }
     ],
-    tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style"],
+    tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87498,20 +87478,21 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 2,
     promptMarkdown:
-      "Exam-style computation. C6.6-A: Maple inverse-function and inverse-trig syntax. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "16",
+      "C6.6-A: Enter the number of inverse trig names listed in the C6 Maple notes.",
+    promptLatex:
+      "\\texttt{arcsin},\\texttt{arccos},\\texttt{arctan},\\texttt{arccsc},\\texttt{arcsec},\\texttt{arccot}",
     validation: {
       kind: "numeric",
-      expected: 16,
+      expected: 6,
       tolerance: 0.001
     },
     hints: [
-      "Use the application role and the section C6.6 Maple notes.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "16",
+      "The notes list arcsin, arccos, arctan, arccsc, arcsec, and arccot.",
+    solutionLatex: "6",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87520,7 +87501,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.6-A"
       }
     ],
-    tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style"],
+    tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87532,39 +87513,39 @@ export const fullCourseQuestions: Question[] = [
     kind: "mcq",
     difficulty: 2,
     promptMarkdown:
-      "Concept discrimination. C6.6-A: Maple inverse-function and inverse-trig syntax. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "model\\to result",
+      "C6.6-A: Choose the correct explanation for the graph gap around zero.",
+    promptLatex: "\\texttt{arccsc}(x)",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002583-3",
+        id: "00000007-0000-4000-8000-000000002583-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "$\\texttt{arccsc}(x)$ has a gap around zero because cosecant values satisfy $|x|\\ge1$."
       },
       {
-        id: "00000007-0000-4000-8000-000000002583-4",
+        id: "00000007-0000-4000-8000-000000002583-b",
         label: "B",
         bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+          "$\\texttt{arccsc}(x)$ is missing near zero because Maple cannot plot inverse functions."
       },
       {
-        id: "00000007-0000-4000-8000-000000002583-5",
+        id: "00000007-0000-4000-8000-000000002583-c",
         label: "C",
         bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+          "$\\texttt{arccsc}(x)$ has the same domain as $\\texttt{arctan}(x)$."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002583-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002583-a"]
     },
     hints: [
-      "Use the application role and the section C6.6 Maple notes.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "model\\to result",
+      "The reciprocal sine cannot produce outputs between $-1$ and $1$.",
+    solutionLatex: "|x|\\ge1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87573,7 +87554,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.6-A"
       }
     ],
-    tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style"],
+    tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87584,21 +87565,23 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000260",
     kind: "free-form-latex",
     difficulty: 2,
-    promptMarkdown:
-      "Typed LaTeX answer. C6.P-Q: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Show one-to-one behaviour before differentiating an inverse.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.P-Q: Type the C6 inverse-function checklist.",
+    promptLatex: "C6\\text{ checklist}",
     validation: {
       kind: "latex",
-      acceptedLatex: ["answer", "answer"],
-      requireEquivalentExpression: true
+      acceptedLatex: [
+        "\\text{one-to-one}\\to\\text{inverse}\\to\\text{domain/range}\\to\\text{derivative}"
+      ],
+      requireEquivalentExpression: false
     },
     hints: [
-      "Use the computation role and the section C6.P Problems for Chapter 6.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+      "This order prevents unsupported inverse claims and lost domain restrictions.",
+    solutionLatex:
+      "\\text{one-to-one}\\to\\text{inverse}\\to\\text{domain/range}\\to\\text{derivative}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87607,7 +87590,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.P-Q"
       }
     ],
-    tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style"],
+    tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87619,20 +87602,19 @@ export const fullCourseQuestions: Question[] = [
     kind: "numeric",
     difficulty: 2,
     promptMarkdown:
-      "Exam-style computation. C6.P-Q: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Compute the checkpoint value requested by the scaffold.",
-    promptLatex: "16",
+      "C6.P-Q: As a C6 review, enter $g'(2\\pi)$ for $f(x)=4x+\\cos x$ as a decimal.",
+    promptLatex: "f(x)=4x+\\cos x,\\quad g=f^{-1}",
     validation: {
       kind: "numeric",
-      expected: 16,
+      expected: 0.333333,
       tolerance: 0.001
     },
     hints: [
-      "Use the computation role and the section C6.P Problems for Chapter 6.",
-      "Write the formal object first, then simplify or compute."
+      "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
-    solutionMarkdown:
-      "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "16",
+    solutionMarkdown: "Use the preimage $\\pi/2$ and $f'(\\pi/2)=3$.",
+    solutionLatex: "\\frac13",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87641,7 +87623,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.P-Q"
       }
     ],
-    tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style"],
+    tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -87652,40 +87634,37 @@ export const fullCourseQuestions: Question[] = [
     subTopicId: "00000003-0000-4000-8000-000000000260",
     kind: "mcq",
     difficulty: 2,
-    promptMarkdown:
-      "Concept discrimination. C6.P-Q: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Choose the statement that matches the notes and the exam move.",
-    promptLatex: "answer",
+    promptMarkdown: "C6.P-Q: Choose the safest C6 exam habit.",
+    promptLatex: "f^{-1}",
     options: [
       {
-        id: "00000007-0000-4000-8000-000000002593-3",
+        id: "00000007-0000-4000-8000-000000002593-a",
         label: "A",
         bodyMarkdown:
-          "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+          "Check one-to-one behaviour and domain/range before finding or differentiating an inverse."
       },
       {
-        id: "00000007-0000-4000-8000-000000002593-4",
+        id: "00000007-0000-4000-8000-000000002593-b",
         label: "B",
-        bodyMarkdown:
-          "Use a memorised final answer without checking the hypotheses or notation."
+        bodyMarkdown: "Start by taking reciprocals of the function formula."
       },
       {
-        id: "00000007-0000-4000-8000-000000002593-5",
+        id: "00000007-0000-4000-8000-000000002593-c",
         label: "C",
-        bodyMarkdown:
-          "Treat the leaf as optional background and skip the worked-example step."
+        bodyMarkdown: "Ignore domain restrictions once a formula has been solved."
       }
     ],
     validation: {
       kind: "mcq",
-      correctOptionIds: ["00000007-0000-4000-8000-000000002593-3"]
+      correctOptionIds: ["00000007-0000-4000-8000-000000002593-a"]
     },
     hints: [
-      "Use the computation role and the section C6.P Problems for Chapter 6.",
-      "Reject any option that skips hypotheses or notation."
+      "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
+      "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
     ],
     solutionMarkdown:
-      "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-    solutionLatex: "answer",
+      "Inverse-function answers are only meaningful on the correct domains.",
+    solutionLatex: "\\text{check one-to-one and domain/range}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -87694,7 +87673,7 @@ export const fullCourseQuestions: Question[] = [
         note: "C6.P-Q"
       }
     ],
-    tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style"],
+    tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style", "authored-c6-practice"],
     isExtension: false
   },
   {
@@ -106023,13 +106002,13 @@ export const fullCourseBossFights: BossFight[] = [
       "00000007-0000-4000-8000-000000002461",
       "00000007-0000-4000-8000-000000002462",
       "00000007-0000-4000-8000-000000002463",
-      "00000007-0000-4000-8000-000000002464",
       "00000007-0000-4000-8000-000000002465",
       "00000007-0000-4000-8000-000000002471",
       "00000007-0000-4000-8000-000000002472",
       "00000007-0000-4000-8000-000000002473",
-      "00000007-0000-4000-8000-000000002474",
-      "00000007-0000-4000-8000-000000002475"
+      "00000007-0000-4000-8000-000000002475",
+      "00000007-0000-4000-8000-000000002481",
+      "00000007-0000-4000-8000-000000002482"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -131402,7 +131381,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002461",
-    title: "C6.1-T answer help",
+    title: "C6.1-T C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131423,7 +131402,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002462",
-    title: "C6.1-T answer help",
+    title: "C6.1-T C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131443,7 +131422,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002463",
-    title: "C6.1-T answer help",
+    title: "C6.1-T C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131463,12 +131442,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002464",
-    title: "C6.1-T answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.1-T C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -131484,7 +131462,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002465",
-    title: "C6.1-T answer help",
+    title: "C6.1-T C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131505,7 +131483,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002471",
-    title: "C6.2-D answer help",
+    title: "C6.2-D C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131527,8 +131505,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002472",
-    title: "C6.2-D answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C6.2-D C6 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -131548,7 +131526,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002473",
-    title: "C6.2-D answer help",
+    title: "C6.2-D C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131569,8 +131547,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002474",
-    title: "C6.2-D answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C6.2-D C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -131590,11 +131568,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002475",
-    title: "C6.2-D answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C6.2-D C6 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required.",
       "Mixing vector components with scalar magnitudes."
     ],
     sourceRefs: [
@@ -131611,7 +131590,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002481",
-    title: "C6.2-H answer help",
+    title: "C6.2-H C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131633,8 +131612,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002482",
-    title: "C6.2-H answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C6.2-H C6 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -131654,7 +131633,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002483",
-    title: "C6.2-H answer help",
+    title: "C6.2-H C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131675,8 +131654,8 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002484",
-    title: "C6.2-H answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C6.2-H C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
@@ -131696,11 +131675,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002485",
-    title: "C6.2-H answer help",
-    examples: ["1, -2, 3", "(1,0,4)"],
+    title: "C6.2-H C6 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
       "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required.",
       "Mixing vector components with scalar magnitudes."
     ],
     sourceRefs: [
@@ -131717,7 +131697,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002491",
-    title: "C6.2-C answer help",
+    title: "C6.2-C C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131738,7 +131718,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002492",
-    title: "C6.2-C answer help",
+    title: "C6.2-C C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131758,7 +131738,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002493",
-    title: "C6.2-C answer help",
+    title: "C6.2-C C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131778,12 +131758,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002494",
-    title: "C6.2-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.2-C C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -131799,7 +131778,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002495",
-    title: "C6.2-C answer help",
+    title: "C6.2-C C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131820,7 +131799,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002501",
-    title: "C6.3-D answer help",
+    title: "C6.3-D C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131841,7 +131820,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002502",
-    title: "C6.3-D answer help",
+    title: "C6.3-D C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131861,7 +131840,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002503",
-    title: "C6.3-D answer help",
+    title: "C6.3-D C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131881,12 +131860,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002504",
-    title: "C6.3-D answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.3-D C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -131902,7 +131880,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002505",
-    title: "C6.3-D answer help",
+    title: "C6.3-D C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131923,7 +131901,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002511",
-    title: "C6.3-H answer help",
+    title: "C6.3-H C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131944,7 +131922,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002512",
-    title: "C6.3-H answer help",
+    title: "C6.3-H C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131964,7 +131942,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002513",
-    title: "C6.3-H answer help",
+    title: "C6.3-H C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -131984,7 +131962,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002514",
-    title: "C6.3-H answer help",
+    title: "C6.3-H C6 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132004,11 +131982,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002515",
-    title: "C6.3-H answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C6.3-H C6 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -132024,7 +132003,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002521",
-    title: "C6.3-C answer help",
+    title: "C6.3-C C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132045,7 +132024,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002522",
-    title: "C6.3-C answer help",
+    title: "C6.3-C C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132065,7 +132044,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002523",
-    title: "C6.3-C answer help",
+    title: "C6.3-C C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132085,12 +132064,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002524",
-    title: "C6.3-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.3-C C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -132106,7 +132084,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002525",
-    title: "C6.3-C answer help",
+    title: "C6.3-C C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132127,7 +132105,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002531",
-    title: "C6.4-H answer help",
+    title: "C6.4-H C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132148,7 +132126,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002532",
-    title: "C6.4-H answer help",
+    title: "C6.4-H C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132168,7 +132146,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002533",
-    title: "C6.4-H answer help",
+    title: "C6.4-H C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132188,7 +132166,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002541",
-    title: "C6.4-C answer help",
+    title: "C6.4-C C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132209,7 +132187,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002542",
-    title: "C6.4-C answer help",
+    title: "C6.4-C C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132229,7 +132207,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002543",
-    title: "C6.4-C answer help",
+    title: "C6.4-C C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132249,12 +132227,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002544",
-    title: "C6.4-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.4-C C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -132270,12 +132247,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002545",
-    title: "C6.4-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.4-C C6 answer help",
+    examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -132291,7 +132267,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002551",
-    title: "C6.5-D answer help",
+    title: "C6.5-D C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132312,7 +132288,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002552",
-    title: "C6.5-D answer help",
+    title: "C6.5-D C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132332,7 +132308,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002553",
-    title: "C6.5-D answer help",
+    title: "C6.5-D C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132352,12 +132328,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002554",
-    title: "C6.5-D answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.5-D C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -132373,7 +132348,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002555",
-    title: "C6.5-D answer help",
+    title: "C6.5-D C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132394,7 +132369,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002561",
-    title: "C6.5-H answer help",
+    title: "C6.5-H C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132415,7 +132390,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002562",
-    title: "C6.5-H answer help",
+    title: "C6.5-H C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132435,7 +132410,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002563",
-    title: "C6.5-H answer help",
+    title: "C6.5-H C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132455,7 +132430,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002564",
-    title: "C6.5-H answer help",
+    title: "C6.5-H C6 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132475,11 +132450,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002565",
-    title: "C6.5-H answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "C6.5-H C6 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -132495,7 +132471,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002571",
-    title: "C6.5-C answer help",
+    title: "C6.5-C C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132516,7 +132492,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002572",
-    title: "C6.5-C answer help",
+    title: "C6.5-C C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132536,7 +132512,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002573",
-    title: "C6.5-C answer help",
+    title: "C6.5-C C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132556,12 +132532,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002574",
-    title: "C6.5-C answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "C6.5-C C6 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -132577,7 +132552,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002575",
-    title: "C6.5-C answer help",
+    title: "C6.5-C C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132598,7 +132573,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002581",
-    title: "C6.6-A answer help",
+    title: "C6.6-A C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132619,7 +132594,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002582",
-    title: "C6.6-A answer help",
+    title: "C6.6-A C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132639,7 +132614,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002583",
-    title: "C6.6-A answer help",
+    title: "C6.6-A C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132659,7 +132634,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002591",
-    title: "C6.P-Q answer help",
+    title: "C6.P-Q C6 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132680,7 +132655,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002592",
-    title: "C6.P-Q answer help",
+    title: "C6.P-Q C6 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -132700,7 +132675,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000002593",
-    title: "C6.P-Q answer help",
+    title: "C6.P-Q C6 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -148768,7 +148743,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000247",
     lessonBlockId: "00000004-0000-4000-8000-000000000247",
@@ -148795,7 +148770,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "line-plane-explorer",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000248",
     lessonBlockId: "00000004-0000-4000-8000-000000000248",
@@ -148823,7 +148798,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "line-plane-explorer",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000249",
     lessonBlockId: "00000004-0000-4000-8000-000000000249",
@@ -148850,7 +148825,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000250",
     lessonBlockId: "00000004-0000-4000-8000-000000000250",
@@ -148878,7 +148853,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000251",
     lessonBlockId: "00000004-0000-4000-8000-000000000251",
@@ -148906,7 +148881,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000252",
     lessonBlockId: "00000004-0000-4000-8000-000000000252",
@@ -148933,7 +148908,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000253",
     lessonBlockId: "00000004-0000-4000-8000-000000000253",
@@ -148961,7 +148936,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000254",
     lessonBlockId: "00000004-0000-4000-8000-000000000254",
@@ -148987,7 +148962,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000255",
     lessonBlockId: "00000004-0000-4000-8000-000000000255",
@@ -149014,7 +148989,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000256",
     lessonBlockId: "00000004-0000-4000-8000-000000000256",
@@ -149042,7 +149017,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000257",
     lessonBlockId: "00000004-0000-4000-8000-000000000257",
@@ -149070,7 +149045,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "function-inequality-refresher",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000258",
     lessonBlockId: "00000004-0000-4000-8000-000000000258",
@@ -149097,7 +149072,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "maple-sandbox",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000259",
     lessonBlockId: "00000004-0000-4000-8000-000000000259",
@@ -149123,7 +149098,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "maple-sandbox",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000013",
     subTopicId: "00000003-0000-4000-8000-000000000260",
     lessonBlockId: "00000004-0000-4000-8000-000000000260",
@@ -264516,7 +264491,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002465"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions."
+          "An inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs."
       },
       {
         id: "00000003-0000-4000-8000-000000000248",
@@ -264545,7 +264520,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002475"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "A function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function."
       },
       {
         id: "00000003-0000-4000-8000-000000000249",
@@ -264574,7 +264549,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002485"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "For real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain."
       },
       {
         id: "00000003-0000-4000-8000-000000000250",
@@ -264603,7 +264578,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002495"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "To disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one."
       },
       {
         id: "00000003-0000-4000-8000-000000000251",
@@ -264633,7 +264608,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002505"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "If $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal."
       },
       {
         id: "00000003-0000-4000-8000-000000000252",
@@ -264663,7 +264638,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002515"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "The inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions."
       },
       {
         id: "00000003-0000-4000-8000-000000000253",
@@ -264692,7 +264667,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002525"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "To find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$."
       },
       {
         id: "00000003-0000-4000-8000-000000000254",
@@ -264720,7 +264695,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002533"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
+          "If $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$."
       },
       {
         id: "00000003-0000-4000-8000-000000000255",
@@ -264750,7 +264725,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002545"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions."
+          "To compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$."
       },
       {
         id: "00000003-0000-4000-8000-000000000256",
@@ -264780,7 +264755,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002555"
         ],
         lessonMarkdown:
-          "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "The ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions."
       },
       {
         id: "00000003-0000-4000-8000-000000000257",
@@ -264809,7 +264784,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002565"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "The inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$."
       },
       {
         id: "00000003-0000-4000-8000-000000000258",
@@ -264839,7 +264814,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002575"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions."
+          "For mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule."
       },
       {
         id: "00000003-0000-4000-8000-000000000259",
@@ -264866,7 +264841,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002583"
         ],
         lessonMarkdown:
-          "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions."
+          "Maple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$."
       },
       {
         id: "00000003-0000-4000-8000-000000000260",
@@ -264894,7 +264869,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002593"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions."
+          "C6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction."
       }
     ],
     lessonBlocks: [
@@ -264907,10 +264882,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000247",
         inventoryCode: "C6.1-T",
         kind: "definition",
-        title: "C6.1-T Topic",
+        title: "C6.1 Undoing Functions",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. undoing functions and graphical intuition for inverses. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.1 Preliminary examples and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "An inverse function undoes another function. If $f$ sends an input $x$ to an output $y$, then its inverse $g$ sends that output back to the original input:\n\n$$y=f(x)\\quad\\Longleftrightarrow\\quad x=g(y).$$\n\nFor $f(x)=x^2$, the inverse depends on the domain. On $[0,\\infty)$ the inverse is $g(x)=\\sqrt{x}$; on $(-\\infty,0]$ the inverse is $g(x)=-\\sqrt{x}$. On all of $\\mathbb{R}$, $x^2$ has no inverse function because most outputs come from two inputs.",
+        bodyLatex: "g(f(x))=x,\\qquad f(g(y))=y",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -264938,10 +264913,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000248",
         inventoryCode: "C6.2-D",
         kind: "definition",
-        title: "C6.2-D Definitions",
+        title: "C6.2 One-to-One Functions",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. one-to-one/injective function and horizontal-line test. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "A function is one-to-one, or injective, when each output comes from at most one input. Algebraically,\n\n$$f(x_1)=f(x_2)\\Rightarrow x_1=x_2.$$\n\nEquivalently, different inputs must give different outputs. This is exactly the condition needed before a function can have an inverse function.",
+        bodyLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -264969,10 +264944,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000249",
         inventoryCode: "C6.2-H",
         kind: "theorem",
-        title: "C6.2-H Theorem/proposition family",
+        title: "C6.2 Horizontal Line Test and Monotonicity",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. horizontal line test; monotone increasing or decreasing functions are one-to-one. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "For real-valued functions, the horizontal line test says that $f$ is one-to-one exactly when every horizontal line meets the graph at most once. A useful sufficient test is monotonicity:\n\n$$f\\text{ increasing or decreasing}\\Rightarrow f\\text{ one-to-one}.$$\n\nThe domain must be a single interval for derivative-sign monotonicity arguments. The tangent function has positive derivative on its pieces but is not one-to-one on its disconnected full domain.",
+        bodyLatex:
+          "\\text{one-to-one}\\Longleftrightarrow\\text{every horizontal line cuts the graph at most once}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265000,10 +264976,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000250",
         inventoryCode: "C6.2-C",
         kind: "computation",
-        title: "C6.2-C Worked examples",
+        title: "C6.2 Testing and Restricting Domains",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. test one-to-one behaviour and restrict domains. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.2 One-to-one functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "answer",
+          "To disprove one-to-one behaviour, find two different inputs with the same output. For $f(x)=x^2$ on $\\mathbb{R}$,\n\n$$f(-2)=4=f(2),\\qquad -2\\ne2,$$\n\nso $f$ is not one-to-one. Restricting the domain to $[0,\\infty)$ or $(-\\infty,0]$ makes $x^2$ one-to-one.",
+        bodyLatex: "f(-2)=f(2)\\text{ but }-2\\ne2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265031,10 +265007,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000251",
         inventoryCode: "C6.3-D",
         kind: "definition",
-        title: "C6.3-D Definitions",
+        title: "C6.3 Inverse Function Definition",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. inverse function, inverse domain/range relationship, composition identity. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "If $f$ is one-to-one, its inverse is written $f^{-1}$. The inverse has domain equal to the range of $f$ and range equal to the domain of $f$. The composition identities are\n\n$$f^{-1}(f(x))=x\\quad(x\\in\\operatorname{Dom}(f)),$$\n\n$$f(f^{-1}(y))=y\\quad(y\\in\\operatorname{Range}(f)).$$\n\nThe notation $f^{-1}$ means inverse function, not reciprocal.",
+        bodyLatex: "f^{-1}(f(x))=x,\\qquad f(f^{-1}(y))=y",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265062,10 +265038,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000252",
         inventoryCode: "C6.3-H",
         kind: "theorem",
-        title: "C6.3-H Theorem",
+        title: "C6.3 Existence and Uniqueness of Inverses",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. a one-to-one function has a unique inverse with swapped domain/range and composition identities. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The inverse-existence theorem says that a one-to-one function has a unique inverse function. For every output $y$ in the range of $f$, there is a unique input $x$ in the domain with $f(x)=y$. Define $f^{-1}(y)=x$. This is why one-to-one behaviour is the exact condition needed for inverse functions.",
+        bodyLatex:
+          "f\\text{ one-to-one}\\Rightarrow \\exists!\\ f^{-1}:\\operatorname{Range}(f)\\to\\operatorname{Dom}(f)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265093,10 +265070,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000253",
         inventoryCode: "C6.3-C",
         kind: "computation",
-        title: "C6.3-C Worked examples",
+        title: "C6.3 Finding Inverse Formulae",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. find inverse formulae and graph inverse functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.3 Inverse functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "answer",
+          "To find an inverse formula, write $y=f(x)$, solve for $x$ in terms of $y$, then rename the input. For $f(x)=3x+1$,\n\n$$y=3x+1\\Longrightarrow x=\\frac{y-1}{3},$$\n\nso\n\n$$f^{-1}(x)=\\frac{x-1}{3}.$$\n\nGraphs of inverse functions are reflections of each other in the line $y=x$.",
+        bodyLatex: "y=3x+1\\quad\\Longrightarrow\\quad x=\\frac{y-1}{3}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265124,10 +265101,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000254",
         inventoryCode: "C6.4-H",
         kind: "theorem",
-        title: "C6.4-H Theorem",
+        title: "C6.4 Inverse Function Theorem",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. derivative of an inverse function and hypotheses for local inverse behaviour. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "If $I$ is an open interval, $f:I\\to\\mathbb{R}$ is differentiable, and $f'(x)\\ne0$ on $I$, then $f$ is one-to-one and its inverse $g$ is differentiable on $\\operatorname{Range}(f)$. The derivative is\n\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\nThe formula comes from differentiating $f(g(x))=x$ and solving for $g'(x)$.",
+        bodyLatex: "g'(x)=\\frac{1}{f'(g(x))}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265153,10 +265130,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000255",
         inventoryCode: "C6.4-C",
         kind: "computation",
-        title: "C6.4-C Worked examples",
+        title: "C6.4 Computing Inverse Derivatives",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. compute inverse derivatives without explicitly finding the inverse. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.4 Inverse function theorem and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "answer",
+          "To compute an inverse derivative at a target output $a$, first find the input $u$ such that $f(u)=a$. Then\n\n$$g'(a)=\\frac{1}{f'(u)}.$$\n\nFor $f(x)=4x+\\cos x$, the inverse value at $2\\pi$ is $g(2\\pi)=\\frac{\\pi}{2}$ because $f(\\frac{\\pi}{2})=2\\pi$. Since $f'(x)=4-\\sin x$, $f'(\\frac{\\pi}{2})=3$, so $g'(2\\pi)=\\frac13$.",
+        bodyLatex: "g'(a)=\\frac{1}{f'(g(a))}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265184,10 +265161,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000256",
         inventoryCode: "C6.5-D",
         kind: "definition",
-        title: "C6.5-D Definitions",
+        title: "C6.5 Inverse Trigonometric Functions",
         bodyMarkdown:
-          "Know the precise meaning and the conditions under which it applies. arcsin, arccos, arctan and their restricted domains/ranges. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "x\\in\\mathbb{R}",
+          "The ordinary sine, cosine, and tangent functions must be restricted before they have inverses. The principal inverse trig functions are\n\n$$\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],$$\n\n$$\\cos^{-1}:[-1,1]\\to[0,\\pi],$$\n\n$$\\tan^{-1}:\\mathbb{R}\\to(-\\pi/2,\\pi/2).$$\n\nThese ranges determine the correct signs in exact-value questions.",
+        bodyLatex:
+          "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2],\\quad \\cos^{-1}:[-1,1]\\to[0,\\pi]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265215,10 +265193,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000257",
         inventoryCode: "C6.5-H",
         kind: "theorem",
-        title: "C6.5-H Theorem/formula family",
+        title: "C6.5 Inverse Trig Derivatives and Identities",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The inverse trig derivatives are\n\n$$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},$$\n\n$$\\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}.$$\n\nThey can be derived using implicit differentiation and the principal ranges. A key identity is $\\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}$ for $-1\\le x\\le1$.",
+        bodyLatex:
+          "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}},\\quad \\frac{d}{dx}\\cos^{-1}x=-\\frac1{\\sqrt{1-x^2}},\\quad \\frac{d}{dx}\\tan^{-1}x=\\frac1{1+x^2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265246,10 +265225,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000258",
         inventoryCode: "C6.5-C",
         kind: "computation",
-        title: "C6.5-C Worked examples",
+        title: "C6.5 Exact Values and Differentiation",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate inverse trig expressions and differentiate inverse trig functions. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.5 Inverse trigonometric functions and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "answer",
+          "For mixed inverse trig expressions, introduce an angle in the principal range. If $\\theta=\\cos^{-1}(3/5)$, then $\\cos\\theta=3/5$ and $0\\le\\theta\\le\\pi$. Since the sine is non-negative in this range,\n\n$$\\sin\\theta=\\sqrt{1-(3/5)^2}=4/5.$$\n\nFor derivatives, combine the inverse trig derivative with the chain rule.",
+        bodyLatex: "\\sin(\\cos^{-1}(3/5))=4/5",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265277,10 +265256,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000259",
         inventoryCode: "C6.6-A",
         kind: "application",
-        title: "C6.6-A Application",
+        title: "C6.6 Maple Inverse-Function Syntax",
         bodyMarkdown:
-          "Translate the situation into mathematical objects before applying the rule. Maple inverse-function and inverse-trig syntax. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.6 Maple notes and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "model\\to result",
+          "Maple writes inverse trigonometric functions with arc names:\n\n$$\\sin^{-1}x\\leftrightarrow\\texttt{arcsin}(x),\\quad \\cos^{-1}x\\leftrightarrow\\texttt{arccos}(x),\\quad \\tan^{-1}x\\leftrightarrow\\texttt{arctan}(x).$$\n\nIt also recognises $\\texttt{arccsc}$, $\\texttt{arcsec}$, and $\\texttt{arccot}$. The notes' plot example compares $\\texttt{arctan}(x)$ and $\\texttt{arccsc}(x)$ and asks students to explain the gap around zero in $\\texttt{arccsc}(x)$.",
+        bodyLatex: "\\texttt{arcsin},\\ \\texttt{arccos},\\ \\texttt{arctan}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265306,10 +265285,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000260",
         inventoryCode: "C6.P-Q",
         kind: "computation",
-        title: "C6.P-Q Practice categories",
+        title: "C6 Practice Strategy",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Core method: Restrict to one-to-one intervals and relate inverse values through the original function. Formal anchor: $(f^{-1})'(y)=\\frac{1}{f'(x)}$. Common trap: Forgetting the domain restriction for inverse trig functions. Exam move: Show one-to-one behaviour before differentiating an inverse. This lesson is tied to C6.P Problems for Chapter 6 and is included as an exam-ready study unit for C6. Inverse Functions.",
-        bodyLatex: "answer",
+          "C6 questions usually ask for one of four moves: prove one-to-one, find or interpret an inverse, compute an inverse derivative, or handle inverse trig principal ranges. A complete answer tracks the domain and range at every step. The common trap is treating $f^{-1}$ as $1/f$ or ignoring a required domain restriction.",
+        bodyLatex:
+          "\\text{one-to-one}\\to\\text{inverse}\\to\\text{domain/range}\\to\\text{derivative}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265336,18 +265316,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000247",
         inventoryCode: "C6.1-T",
-        title: "Worked example for C6.1-T",
+        title: "Verify that square and square root undo each other",
         promptMarkdown:
-          "Use the notes' topic material to handle: undoing functions and graphical intuition for inverses.",
+          "Let $f:[0,\\infty)\\to[0,\\infty)$ be $f(x)=x^2$ and $g(x)=\\sqrt{x}$. Verify that $g$ is the inverse of $f$.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C6.1 Preliminary examples.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "For $x\\ge0$, $g(f(x))=\\sqrt{x^2}=x$.",
+          "For $y\\ge0$, $f(g(y))=(\\sqrt{y})^2=y$.",
+          "Both compositions return the starting input on the relevant domain."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The functions are inverses on the stated domains.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265365,18 +265342,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000248",
         inventoryCode: "C6.2-D",
-        title: "Worked example for C6.2-D",
-        promptMarkdown:
-          "Use the notes' definitions material to handle: one-to-one/injective function and horizontal-line test.",
+        title: "Prove a linear function is one-to-one",
+        promptMarkdown: "Show that $f(x)=2x-3$ is one-to-one.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C6.2 One-to-one functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Assume $f(x_1)=f(x_2)$.",
+          "Then $2x_1-3=2x_2-3$.",
+          "Add $3$ and divide by $2$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "Since $x_1=x_2$, the function is one-to-one.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265394,18 +265367,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000249",
         inventoryCode: "C6.2-H",
-        title: "Worked example for C6.2-H",
-        promptMarkdown:
-          "Use the notes' theorem/proposition family material to handle: horizontal line test; monotone increasing or decreasing functions are one-to-one.",
+        title: "Use a derivative to prove injectivity",
+        promptMarkdown: "Show that $f(x)=2x^5+x^3+x-10$ is one-to-one.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C6.2 One-to-one functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Compute $f'(x)=10x^4+3x^2+1$.",
+          "Since $f'(x)\\ge1$ for all $x$, the function is increasing on $\\mathbb{R}$.",
+          "An increasing function is one-to-one."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "Therefore $f$ has an inverse function on its range.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265423,18 +265392,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000250",
         inventoryCode: "C6.2-C",
-        title: "Worked example for C6.2-C",
+        title: "Diagnose a failed inverse",
         promptMarkdown:
-          "Use the notes' worked examples material to handle: test one-to-one behaviour and restrict domains.",
+          "Explain why $f:\\mathbb{R}\\to[0,\\infty)$, $f(x)=x^2$, has no inverse function.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C6.2 One-to-one functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Find two different inputs with the same output.",
+          "$f(-2)=f(2)=4$.",
+          "An inverse would need to send $4$ to both $-2$ and $2$, which is impossible for a function."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The unrestricted square function is not one-to-one.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265452,18 +265418,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000251",
         inventoryCode: "C6.3-D",
-        title: "Worked example for C6.3-D",
-        promptMarkdown:
-          "Use the notes' definitions material to handle: inverse function, inverse domain/range relationship, composition identity.",
+        title: "Use the inverse identities",
+        promptMarkdown: "State the two composition identities for an inverse function.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C6.3 Inverse functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Start with an input of $f$, apply $f$, then apply $f^{-1}$.",
+          "Start with an input in the range of $f$, apply $f^{-1}$, then apply $f$.",
+          "Both routes return the starting value."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+          "$f^{-1}(f(x))=x$ and $f(f^{-1}(y))=y$ on the appropriate domains.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265481,18 +265444,16 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000252",
         inventoryCode: "C6.3-H",
-        title: "Worked example for C6.3-H",
+        title: "Build the inverse from unique preimages",
         promptMarkdown:
-          "Use the notes' theorem material to handle: a one-to-one function has a unique inverse with swapped domain/range and composition identities.",
+          "Explain why one-to-one behaviour makes the inverse well-defined.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C6.3 Inverse functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Every $y$ in the range has at least one preimage because it is in the range.",
+          "One-to-one behaviour says that preimage is unique.",
+          "So assigning $f^{-1}(y)$ to that preimage gives a genuine function."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+          "The inverse exists uniquely on $\\operatorname{Range}(f)$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265510,18 +265471,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000253",
         inventoryCode: "C6.3-C",
-        title: "Worked example for C6.3-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: find inverse formulae and graph inverse functions.",
+        title: "Find a linear inverse",
+        promptMarkdown: "Find $f^{-1}(x)$ for $f(x)=3x+1$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C6.3 Inverse functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Write $y=3x+1$.",
+          "Solve for $x$: $x=\\frac{y-1}{3}$.",
+          "Swap the input letter to write the inverse function."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$f^{-1}(x)=\\frac{x-1}{3}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265539,18 +265496,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000254",
         inventoryCode: "C6.4-H",
-        title: "Worked example for C6.4-H",
-        promptMarkdown:
-          "Use the notes' theorem material to handle: derivative of an inverse function and hypotheses for local inverse behaviour.",
+        title: "Derive the inverse derivative formula",
+        promptMarkdown: "Derive $g'(x)=\\frac1{f'(g(x))}$ from $f(g(x))=x$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C6.4 Inverse function theorem.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Differentiate both sides of $f(g(x))=x$.",
+          "The chain rule gives $f'(g(x))g'(x)=1$.",
+          "Divide by $f'(g(x))$, which is non-zero under the theorem hypotheses."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$g'(x)=\\frac1{f'(g(x))}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265568,18 +265521,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000255",
         inventoryCode: "C6.4-C",
-        title: "Worked example for C6.4-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: compute inverse derivatives without explicitly finding the inverse.",
+        title: "Use the theorem without solving the whole inverse",
+        promptMarkdown: "Let $f(x)=4x+\\cos x$ and let $g=f^{-1}$. Find $g'(2\\pi)$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C6.4 Inverse function theorem.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Find the preimage: $f(\\frac{\\pi}{2})=2\\pi$.",
+          "Differentiate: $f'(x)=4-\\sin x$.",
+          "Use $g'(2\\pi)=1/f'(\\frac{\\pi}{2})$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$g'(2\\pi)=\\frac13$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265597,18 +265546,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000256",
         inventoryCode: "C6.5-D",
-        title: "Worked example for C6.5-D",
-        promptMarkdown:
-          "Use the notes' definitions material to handle: arcsin, arccos, arctan and their restricted domains/ranges.",
+        title: "Use the principal range",
+        promptMarkdown: "Evaluate $\\sin^{-1}(\\sin(5\\pi/4))$.",
         stepsMarkdown: [
-          "Identify the item as a definition task from C6.5 Inverse trigonometric functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "$5\\pi/4$ is not in the principal range $[-\\pi/2,\\pi/2]$.",
+          "$\\sin(5\\pi/4)=-\\sqrt{2}/2$.",
+          "The principal angle with sine $-\\sqrt{2}/2$ is $-\\pi/4$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\sin^{-1}(\\sin(5\\pi/4))=-\\pi/4$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265626,18 +265571,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000257",
         inventoryCode: "C6.5-H",
-        title: "Worked example for C6.5-H",
-        promptMarkdown:
-          "Use the notes' theorem/formula family material to handle: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions.",
+        title: "Derive the derivative of arcsine",
+        promptMarkdown: "Derive $\\frac{d}{dx}\\sin^{-1}x$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C6.5 Inverse trigonometric functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Let $y=\\sin^{-1}x$, so $\\sin y=x$.",
+          "Differentiate implicitly: $\\cos y\\,dy/dx=1$.",
+          "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265655,18 +265596,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000258",
         inventoryCode: "C6.5-C",
-        title: "Worked example for C6.5-C",
-        promptMarkdown:
-          "Use the notes' worked examples material to handle: evaluate inverse trig expressions and differentiate inverse trig functions.",
+        title: "Evaluate a mixed inverse trig expression",
+        promptMarkdown: "Evaluate $\\sin(\\cos^{-1}(3/5))$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C6.5 Inverse trigonometric functions.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Let $\\theta=\\cos^{-1}(3/5)$.",
+          "Then $\\cos\\theta=3/5$ and $\\theta\\in[0,\\pi]$.",
+          "Use $\\sin^2\\theta=1-\\cos^2\\theta$ and choose the non-negative sine."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\sin(\\cos^{-1}(3/5))=4/5$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265684,18 +265621,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000259",
         inventoryCode: "C6.6-A",
-        title: "Worked example for C6.6-A",
-        promptMarkdown:
-          "Use the notes' application material to handle: Maple inverse-function and inverse-trig syntax.",
+        title: "Translate inverse trig into Maple syntax",
+        promptMarkdown: "Write a Maple-style expression for $\\tan^{-1}x$.",
         stepsMarkdown: [
-          "Identify the item as a application task from C6.6 Maple notes.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Use the arc prefix for inverse trig functions.",
+          "Use ordinary function-call parentheses.",
+          "Keep the variable inside the parentheses."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "Maple-style syntax is $\\texttt{arctan}(x)$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -265713,18 +265646,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000260",
         inventoryCode: "C6.P-Q",
-        title: "Worked example for C6.P-Q",
-        promptMarkdown:
-          "Use the notes' practice categories material to handle: injectivity, inverse functions, inverse derivatives, inverse trig, Maple.",
+        title: "Choose the correct C6 workflow",
+        promptMarkdown: "Build a checklist for inverse-function exam questions.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C6.P Problems for Chapter 6.",
-          "Write the formal anchor first: $(f^{-1})'(y)=\\frac{1}{f'(x)}$.",
-          "Restrict to one-to-one intervals and relate inverse values through the original function.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Show one-to-one behaviour before differentiating an inverse."
+          "Check one-to-one behaviour before claiming an inverse.",
+          "Swap domain and range when writing the inverse.",
+          "Use the inverse function theorem only after identifying the relevant preimage."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+          "The safe workflow is one-to-one, inverse relation, domain/range, then derivative or exact-value work.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266105,20 +266035,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.1-T: undoing functions and graphical intuition for inverses. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C6.1-T: Type one composition identity showing that $g$ undoes $f$.",
+        promptLatex: "g=f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["g(f(x))=x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.1 Preliminary examples.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+          "On the domain of $f$, applying $f$ then $g$ returns the original input.",
+        solutionLatex: "g(f(x))=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266127,7 +266057,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.1-T"
           }
         ],
-        tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+        tags: [
+          "C6",
+          "C6.1",
+          "definition",
+          "C6.1-T",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266139,20 +266076,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C6.1-T: undoing functions and graphical intuition for inverses. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+          "C6.1-T: A positive number squares to $49$. Enter the original number.",
+        promptLatex: "x^2=49,\\quad x>0",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: 7,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C6.1 Preliminary examples.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+          "On the positive domain, the inverse of squaring is the positive square root.",
+        solutionLatex: "7",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266161,7 +266098,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.1-T"
           }
         ],
-        tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+        tags: [
+          "C6",
+          "C6.1",
+          "definition",
+          "C6.1-T",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266173,39 +266117,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "mcq",
         difficulty: 1,
         promptMarkdown:
-          "Concept discrimination. C6.1-T: undoing functions and graphical intuition for inverses. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C6.1-T: Choose the correct domain warning for inverse functions.",
+        promptLatex: "f(x)=x^2",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002463-3",
+            id: "00000007-0000-4000-8000-000000002463-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "The inverse of $x^2$ depends on whether the domain is positive, negative, or all real numbers."
           },
           {
-            id: "00000007-0000-4000-8000-000000002463-4",
+            id: "00000007-0000-4000-8000-000000002463-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "$x^2$ has the same inverse on every possible domain."
           },
           {
-            id: "00000007-0000-4000-8000-000000002463-5",
+            id: "00000007-0000-4000-8000-000000002463-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$x^2$ has no inverse on any restricted domain."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002463-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002463-a"]
         },
         hints: [
-          "Use the definition role and the section C6.1 Preliminary examples.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+          "Restricting the domain can turn a non-injective function into an invertible one.",
+        solutionLatex: "\\text{domain matters}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266214,7 +266156,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.1-T"
           }
         ],
-        tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+        tags: [
+          "C6",
+          "C6.1",
+          "definition",
+          "C6.1-T",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266223,23 +266172,40 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000247",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.1-T: undoing functions and graphical intuition for inverses. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C6.1-T: Fill the verification that $f$ and $g$ are inverses on $[0,\\infty)$.",
+        promptLatex: "f(x)=x^2,\\quad g(x)=\\sqrt{x}",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000024791",
+              promptMarkdown: "Expression for $g(f(x))$.",
+              acceptedLatex: ["\\sqrt{x^2}"],
+              hintMarkdown: "Substitute $f(x)=x^2$ into $g$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000024792",
+              promptMarkdown: "Simplified $g(f(x))$.",
+              acceptedLatex: ["x"],
+              hintMarkdown: "Use $x\\ge0$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000024793",
+              promptMarkdown: "Simplified $f(g(x))$.",
+              acceptedLatex: ["x"],
+              hintMarkdown: "Compute $(\\sqrt{x})^2$."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C6.1 Preliminary examples.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "Both identities hold on the stated domains.",
+        solutionLatex: "g(f(x))=x,\\quad f(g(x))=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266248,7 +266214,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.1-T"
           }
         ],
-        tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+        tags: [
+          "C6",
+          "C6.1",
+          "definition",
+          "C6.1-T",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266260,20 +266233,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.1-T: undoing functions and graphical intuition for inverses. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C6.1-T: If $y=f(x)$ and $g=f^{-1}$, type $x$ as a function of $y$.",
+        promptLatex: "y=f(x)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["x=g(y)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.1 Preliminary examples.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.1 Preliminary examples: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.1-T as a definition study unit: undoing functions and graphical intuition for inverses. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "The inverse reverses the input-output relationship.",
+        solutionLatex: "x=g(y)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266282,7 +266254,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.1-T"
           }
         ],
-        tags: ["C6", "C6.1", "definition", "C6.1-T", "exam-style"],
+        tags: [
+          "C6",
+          "C6.1",
+          "definition",
+          "C6.1-T",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266293,21 +266272,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000248",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.2-D: one-to-one/injective function and horizontal-line test. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.2-D: Type the algebraic definition of one-to-one.",
+        promptLatex: "\\text{one-to-one}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(x_1)=f(x_2)\\Rightarrow x_1=x_2"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "Equal outputs must force equal inputs.",
+        solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266316,7 +266293,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-D"
           }
         ],
-        tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "definition",
+          "C6.2-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266325,23 +266309,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000248",
-        kind: "vector",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C6.2-D: one-to-one/injective function and horizontal-line test. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C6.2-D: Enter $1$ if $f(x)=x^2$ is one-to-one on $\\mathbb{R}$, and $0$ if it is not.",
+        promptLatex: "f:\\mathbb{R}\\to\\mathbb{R},\\quad f(x)=x^2",
         validation: {
-          kind: "vector",
-          expected: [1, 2, 13],
+          kind: "numeric",
+          expected: 0,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,2,13)",
+        solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
+        solutionLatex: "0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266350,7 +266333,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-D"
           }
         ],
-        tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "definition",
+          "C6.2-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266361,40 +266351,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000248",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.2-D: one-to-one/injective function and horizontal-line test. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.2-D: Choose the correct one-to-one graph test.",
+        promptLatex: "\\text{horizontal line test}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002473-3",
+            id: "00000007-0000-4000-8000-000000002473-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+            bodyMarkdown: "Every horizontal line must meet the graph at most once."
           },
           {
-            id: "00000007-0000-4000-8000-000000002473-4",
+            id: "00000007-0000-4000-8000-000000002473-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every vertical line must meet the graph at most once."
           },
           {
-            id: "00000007-0000-4000-8000-000000002473-5",
+            id: "00000007-0000-4000-8000-000000002473-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Every tangent line must have positive slope."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002473-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002473-a"]
         },
         hints: [
-          "Use the definition role and the section C6.2 One-to-one functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+          "Two intersections on one horizontal line would mean one output has two inputs.",
+        solutionLatex: "\\text{horizontal lines cut at most once}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266403,7 +266389,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-D"
           }
         ],
-        tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "definition",
+          "C6.2-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266412,23 +266405,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000248",
-        kind: "vector",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Vector answer. C6.2-D: one-to-one/injective function and horizontal-line test. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        promptMarkdown: "C6.2-D: Fill the proof that $f(x)=2x-3$ is one-to-one.",
+        promptLatex: "f(x)=2x-3",
         validation: {
-          kind: "vector",
-          expected: [1, 4, 13],
-          tolerance: 0.001
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000024891",
+              promptMarkdown: "Equation after substitution.",
+              acceptedLatex: ["2x_1-3=2x_2-3"],
+              hintMarkdown: "Start from $f(x_1)=f(x_2)$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000024892",
+              promptMarkdown: "Equation after adding $3$.",
+              acceptedLatex: ["2x_1=2x_2"],
+              hintMarkdown: "Add $3$ to both sides."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000024893",
+              promptMarkdown: "Final equality.",
+              acceptedLatex: ["x_1=x_2"],
+              hintMarkdown: "Divide by $2$."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,4,13)",
+        solutionMarkdown: "The definition of one-to-one is satisfied.",
+        solutionLatex: "x_1=x_2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266437,7 +266446,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-D"
           }
         ],
-        tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "definition",
+          "C6.2-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266446,23 +266462,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000248",
-        kind: "vector",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C6.2-D: one-to-one/injective function and horizontal-line test. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C6.2-D: Type the monotonicity implication used to prove injectivity.",
+        promptLatex: "f\\text{ increasing}",
         validation: {
-          kind: "vector",
-          expected: [1, 5, 13],
-          tolerance: 0.001
+          kind: "latex",
+          acceptedLatex: ["f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-D as a definition study unit: one-to-one/injective function and horizontal-line test. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,5,13)",
+        solutionMarkdown: "A decreasing function is also one-to-one.",
+        solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266471,7 +266486,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-D"
           }
         ],
-        tags: ["C6", "C6.2", "definition", "C6.2-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "definition",
+          "C6.2-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266482,21 +266504,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000249",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.2-H: Type the algebraic definition of one-to-one.",
+        promptLatex: "\\text{one-to-one}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["P\\Rightarrow Q", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(x_1)=f(x_2)\\Rightarrow x_1=x_2"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "Equal outputs must force equal inputs.",
+        solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266505,7 +266525,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-H"
           }
         ],
-        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -266514,23 +266534,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000249",
-        kind: "vector",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C6.2-H: Enter $1$ if $f(x)=x^2$ is one-to-one on $\\mathbb{R}$, and $0$ if it is not.",
+        promptLatex: "f:\\mathbb{R}\\to\\mathbb{R},\\quad f(x)=x^2",
         validation: {
-          kind: "vector",
-          expected: [1, 2, 13],
+          kind: "numeric",
+          expected: 0,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,2,13)",
+        solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
+        solutionLatex: "0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266539,7 +266558,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-H"
           }
         ],
-        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -266550,40 +266569,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000249",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.2-H: Choose the correct one-to-one graph test.",
+        promptLatex: "\\text{horizontal line test}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002483-3",
+            id: "00000007-0000-4000-8000-000000002483-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+            bodyMarkdown: "Every horizontal line must meet the graph at most once."
           },
           {
-            id: "00000007-0000-4000-8000-000000002483-4",
+            id: "00000007-0000-4000-8000-000000002483-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every vertical line must meet the graph at most once."
           },
           {
-            id: "00000007-0000-4000-8000-000000002483-5",
+            id: "00000007-0000-4000-8000-000000002483-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Every tangent line must have positive slope."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002483-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002483-a"]
         },
         hints: [
-          "Use the theorem role and the section C6.2 One-to-one functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "Two intersections on one horizontal line would mean one output has two inputs.",
+        solutionLatex: "\\text{horizontal lines cut at most once}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266592,7 +266607,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-H"
           }
         ],
-        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -266601,23 +266616,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000249",
-        kind: "vector",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Vector answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+        promptMarkdown: "C6.2-H: Fill the proof that $f(x)=2x-3$ is one-to-one.",
+        promptLatex: "f(x)=2x-3",
         validation: {
-          kind: "vector",
-          expected: [1, 4, 13],
-          tolerance: 0.001
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000024991",
+              promptMarkdown: "Equation after substitution.",
+              acceptedLatex: ["2x_1-3=2x_2-3"],
+              hintMarkdown: "Start from $f(x_1)=f(x_2)$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000024992",
+              promptMarkdown: "Equation after adding $3$.",
+              acceptedLatex: ["2x_1=2x_2"],
+              hintMarkdown: "Add $3$ to both sides."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000024993",
+              promptMarkdown: "Final equality.",
+              acceptedLatex: ["x_1=x_2"],
+              hintMarkdown: "Divide by $2$."
+            }
+          ]
         },
         hints: [
-          "Use the theorem role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,4,13)",
+        solutionMarkdown: "The definition of one-to-one is satisfied.",
+        solutionLatex: "x_1=x_2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266626,7 +266657,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-H"
           }
         ],
-        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -266635,23 +266666,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000249",
-        kind: "vector",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Vector answer. C6.2-H: horizontal line test; monotone increasing or decreasing functions are one-to-one. Enter the resulting vector components.",
-        promptLatex: "\\mathbf{u}+\\mathbf{v}",
+          "C6.2-H: Type the monotonicity implication used to prove injectivity.",
+        promptLatex: "f\\text{ increasing}",
         validation: {
-          kind: "vector",
-          expected: [1, 5, 13],
-          tolerance: 0.001
+          kind: "latex",
+          acceptedLatex: ["f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-H as a theorem study unit: horizontal line test; monotone increasing or decreasing functions are one-to-one. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This vector response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "(1,5,13)",
+        solutionMarkdown: "A decreasing function is also one-to-one.",
+        solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266660,7 +266690,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-H"
           }
         ],
-        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style"],
+        tags: ["C6", "C6.2", "theorem", "C6.2-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -266671,21 +266701,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000250",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.2-C: test one-to-one behaviour and restrict domains. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.2-C: Type the algebraic definition of one-to-one.",
+        promptLatex: "\\text{one-to-one}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f(x_1)=f(x_2)\\Rightarrow x_1=x_2"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Equal outputs must force equal inputs.",
+        solutionLatex: "f(x_1)=f(x_2)\\Rightarrow x_1=x_2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266694,7 +266722,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-C"
           }
         ],
-        tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "computation",
+          "C6.2-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266706,20 +266741,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C6.2-C: test one-to-one behaviour and restrict domains. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+          "C6.2-C: Enter $1$ if $f(x)=x^2$ is one-to-one on $\\mathbb{R}$, and $0$ if it is not.",
+        promptLatex: "f:\\mathbb{R}\\to\\mathbb{R},\\quad f(x)=x^2",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: 0,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "$f(-2)=f(2)$, so the function is not one-to-one.",
+        solutionLatex: "0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266728,7 +266762,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-C"
           }
         ],
-        tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "computation",
+          "C6.2-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266739,40 +266780,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000250",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.2-C: test one-to-one behaviour and restrict domains. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.2-C: Choose the correct one-to-one graph test.",
+        promptLatex: "\\text{horizontal line test}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002493-3",
+            id: "00000007-0000-4000-8000-000000002493-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+            bodyMarkdown: "Every horizontal line must meet the graph at most once."
           },
           {
-            id: "00000007-0000-4000-8000-000000002493-4",
+            id: "00000007-0000-4000-8000-000000002493-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every vertical line must meet the graph at most once."
           },
           {
-            id: "00000007-0000-4000-8000-000000002493-5",
+            id: "00000007-0000-4000-8000-000000002493-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Every tangent line must have positive slope."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002493-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002493-a"]
         },
         hints: [
-          "Use the computation role and the section C6.2 One-to-one functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "Two intersections on one horizontal line would mean one output has two inputs.",
+        solutionLatex: "\\text{horizontal lines cut at most once}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266781,7 +266818,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-C"
           }
         ],
-        tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "computation",
+          "C6.2-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266790,23 +266834,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000250",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.2-C: test one-to-one behaviour and restrict domains. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.2-C: Fill the proof that $f(x)=2x-3$ is one-to-one.",
+        promptLatex: "f(x)=2x-3",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000025091",
+              promptMarkdown: "Equation after substitution.",
+              acceptedLatex: ["2x_1-3=2x_2-3"],
+              hintMarkdown: "Start from $f(x_1)=f(x_2)$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025092",
+              promptMarkdown: "Equation after adding $3$.",
+              acceptedLatex: ["2x_1=2x_2"],
+              hintMarkdown: "Add $3$ to both sides."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025093",
+              promptMarkdown: "Final equality.",
+              acceptedLatex: ["x_1=x_2"],
+              hintMarkdown: "Divide by $2$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The definition of one-to-one is satisfied.",
+        solutionLatex: "x_1=x_2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266815,7 +266875,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-C"
           }
         ],
-        tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "computation",
+          "C6.2-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266827,20 +266894,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.2-C: test one-to-one behaviour and restrict domains. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+          "C6.2-C: Type the monotonicity implication used to prove injectivity.",
+        promptLatex: "f\\text{ increasing}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.2 One-to-one functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.2 One-to-one functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.2-C as a computation study unit: test one-to-one behaviour and restrict domains. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "A decreasing function is also one-to-one.",
+        solutionLatex: "f\\text{ increasing}\\Rightarrow f\\text{ one-to-one}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266849,7 +266915,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.2-C"
           }
         ],
-        tags: ["C6", "C6.2", "computation", "C6.2-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.2",
+          "computation",
+          "C6.2-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266860,21 +266933,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000251",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.3-D: Type the identity for applying $f$ then $f^{-1}$.",
+        promptLatex: "f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f^{-1}(f(x))=x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
+        solutionLatex: "f^{-1}(f(x))=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266883,7 +266954,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-D"
           }
         ],
-        tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "definition",
+          "C6.3-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266894,21 +266972,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000251",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+        promptMarkdown: "C6.3-D: For $f(x)=3x+1$, enter $f^{-1}(10)$.",
+        promptLatex: "f(x)=3x+1",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266917,7 +266993,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-D"
           }
         ],
-        tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "definition",
+          "C6.3-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266928,40 +267011,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000251",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.3-D: Choose the correct inverse-notation warning.",
+        promptLatex: "f^{-1}(x)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002503-3",
+            id: "00000007-0000-4000-8000-000000002503-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "$f^{-1}$ means the inverse function, not the reciprocal $1/f(x)$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002503-4",
+            id: "00000007-0000-4000-8000-000000002503-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "$f^{-1}(x)$ always means $1/f(x)$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002503-5",
+            id: "00000007-0000-4000-8000-000000002503-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$f^{-1}$ is defined even when $f$ is not one-to-one."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002503-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002503-a"]
         },
         hints: [
-          "Use the definition role and the section C6.3 Inverse functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
+        solutionLatex: "f^{-1}\\ne 1/f",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -266970,7 +267049,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-D"
           }
         ],
-        tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "definition",
+          "C6.3-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -266979,23 +267065,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000251",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.3-D: Fill the inverse formula calculation for $f(x)=3x+1$.",
+        promptLatex: "f(x)=3x+1",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000025191",
+              promptMarkdown: "Initial equation.",
+              acceptedLatex: ["y=3x+1"],
+              hintMarkdown: "Start with $y=f(x)$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025192",
+              promptMarkdown: "Solved equation.",
+              acceptedLatex: ["x=\\frac{y-1}{3}", "(y-1)/3"],
+              hintMarkdown: "Solve for $x$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025193",
+              promptMarkdown: "Inverse formula.",
+              acceptedLatex: ["f^{-1}(x)=\\frac{x-1}{3}"],
+              hintMarkdown: "Rename the input variable."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
+        solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267004,7 +267106,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-D"
           }
         ],
-        tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "definition",
+          "C6.3-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267016,20 +267125,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.3-D: inverse function, inverse domain/range relationship, composition identity. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+          "C6.3-D: Type the graph relationship between a function and its inverse.",
+        promptLatex: "f\\text{ and }f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\text{reflection in }y=x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-D as a definition study unit: inverse function, inverse domain/range relationship, composition identity. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
+        solutionLatex: "\\text{reflection in }y=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267038,7 +267146,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-D"
           }
         ],
-        tags: ["C6", "C6.3", "definition", "C6.3-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "definition",
+          "C6.3-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267049,21 +267164,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000252",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.3-H: Type the identity for applying $f$ then $f^{-1}$.",
+        promptLatex: "f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["P\\Rightarrow Q", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f^{-1}(f(x))=x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
+        solutionLatex: "f^{-1}(f(x))=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267072,7 +267185,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-H"
           }
         ],
-        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267083,21 +267196,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000252",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+        promptMarkdown: "C6.3-H: For $f(x)=3x+1$, enter $f^{-1}(10)$.",
+        promptLatex: "f(x)=3x+1",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267106,7 +267217,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-H"
           }
         ],
-        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267117,40 +267228,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000252",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.3-H: Choose the correct inverse-notation warning.",
+        promptLatex: "f^{-1}(x)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002513-3",
+            id: "00000007-0000-4000-8000-000000002513-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "$f^{-1}$ means the inverse function, not the reciprocal $1/f(x)$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002513-4",
+            id: "00000007-0000-4000-8000-000000002513-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "$f^{-1}(x)$ always means $1/f(x)$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002513-5",
+            id: "00000007-0000-4000-8000-000000002513-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$f^{-1}$ is defined even when $f$ is not one-to-one."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002513-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002513-a"]
         },
         hints: [
-          "Use the theorem role and the section C6.3 Inverse functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
+        solutionLatex: "f^{-1}\\ne 1/f",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267159,7 +267266,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-H"
           }
         ],
-        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267170,33 +267277,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000252",
         kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Proof step-fill. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.3-H: Fill the inverse formula calculation for $f(x)=3x+1$.",
+        promptLatex: "f(x)=3x+1",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000013031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000025291",
+              promptMarkdown: "Initial equation.",
+              acceptedLatex: ["y=3x+1"],
+              hintMarkdown: "Start with $y=f(x)$."
             },
             {
-              id: "00000012-0000-4000-8000-000000013032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000025292",
+              promptMarkdown: "Solved equation.",
+              acceptedLatex: ["x=\\frac{y-1}{3}", "(y-1)/3"],
+              hintMarkdown: "Solve for $x$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025293",
+              promptMarkdown: "Inverse formula.",
+              acceptedLatex: ["f^{-1}(x)=\\frac{x-1}{3}"],
+              hintMarkdown: "Rename the input variable."
             }
           ]
         },
         hints: [
-          "Use the theorem role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
+        solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267205,7 +267316,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-H"
           }
         ],
-        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267214,35 +267325,22 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000252",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Proof step-fill. C6.3-H: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+          "C6.3-H: Type the graph relationship between a function and its inverse.",
+        promptLatex: "f\\text{ and }f^{-1}",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000013041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000013042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["\\text{reflection in }y=x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-H as a theorem study unit: a one-to-one function has a unique inverse with swapped domain/range and composition identities. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
+        solutionLatex: "\\text{reflection in }y=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267251,7 +267349,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-H"
           }
         ],
-        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style"],
+        tags: ["C6", "C6.3", "theorem", "C6.3-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267262,21 +267360,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000253",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.3-C: find inverse formulae and graph inverse functions. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.3-C: Type the identity for applying $f$ then $f^{-1}$.",
+        promptLatex: "f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["f^{-1}(f(x))=x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The identity holds for $x$ in the domain of $f$.",
+        solutionLatex: "f^{-1}(f(x))=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267285,7 +267381,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-C"
           }
         ],
-        tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "computation",
+          "C6.3-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267296,21 +267399,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000253",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. C6.3-C: find inverse formulae and graph inverse functions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+        promptMarkdown: "C6.3-C: For $f(x)=3x+1$, enter $f^{-1}(10)$.",
+        promptLatex: "f(x)=3x+1",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "$f^{-1}(x)=(x-1)/3$, so $f^{-1}(10)=3$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267319,7 +267420,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-C"
           }
         ],
-        tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "computation",
+          "C6.3-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267330,40 +267438,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000253",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.3-C: find inverse formulae and graph inverse functions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.3-C: Choose the correct inverse-notation warning.",
+        promptLatex: "f^{-1}(x)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002523-3",
+            id: "00000007-0000-4000-8000-000000002523-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "$f^{-1}$ means the inverse function, not the reciprocal $1/f(x)$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002523-4",
+            id: "00000007-0000-4000-8000-000000002523-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "$f^{-1}(x)$ always means $1/f(x)$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002523-5",
+            id: "00000007-0000-4000-8000-000000002523-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$f^{-1}$ is defined even when $f$ is not one-to-one."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002523-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002523-a"]
         },
         hints: [
-          "Use the computation role and the section C6.3 Inverse functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use $[f(x)]^{-1}$ for a reciprocal.",
+        solutionLatex: "f^{-1}\\ne 1/f",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267372,7 +267476,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-C"
           }
         ],
-        tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "computation",
+          "C6.3-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267381,23 +267492,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000253",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.3-C: find inverse formulae and graph inverse functions. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.3-C: Fill the inverse formula calculation for $f(x)=3x+1$.",
+        promptLatex: "f(x)=3x+1",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000025391",
+              promptMarkdown: "Initial equation.",
+              acceptedLatex: ["y=3x+1"],
+              hintMarkdown: "Start with $y=f(x)$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025392",
+              promptMarkdown: "Solved equation.",
+              acceptedLatex: ["x=\\frac{y-1}{3}", "(y-1)/3"],
+              hintMarkdown: "Solve for $x$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025393",
+              promptMarkdown: "Inverse formula.",
+              acceptedLatex: ["f^{-1}(x)=\\frac{x-1}{3}"],
+              hintMarkdown: "Rename the input variable."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The inverse graph is the reflection in $y=x$.",
+        solutionLatex: "f^{-1}(x)=\\frac{x-1}{3}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267406,7 +267533,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-C"
           }
         ],
-        tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "computation",
+          "C6.3-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267418,20 +267552,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.3-C: find inverse formulae and graph inverse functions. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+          "C6.3-C: Type the graph relationship between a function and its inverse.",
+        promptLatex: "f\\text{ and }f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\text{reflection in }y=x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.3 Inverse functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.3 Inverse functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.3-C as a computation study unit: find inverse formulae and graph inverse functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Points $(x,y)$ on $f$ correspond to $(y,x)$ on $f^{-1}$.",
+        solutionLatex: "\\text{reflection in }y=x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267440,7 +267573,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.3-C"
           }
         ],
-        tags: ["C6", "C6.3", "computation", "C6.3-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.3",
+          "computation",
+          "C6.3-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267451,21 +267591,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000254",
         kind: "free-form-latex",
         difficulty: 2,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.4-H: derivative of an inverse function and hypotheses for local inverse behaviour. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.4-H: Type the inverse function theorem derivative formula.",
+        promptLatex: "g=f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["P\\Rightarrow Q", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["g'(x)=\\frac{1}{f'(g(x))}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C6.4 Inverse function theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The denominator is the derivative of $f$ at the preimage.",
+        solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267474,7 +267612,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-H"
           }
         ],
-        tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style"],
+        tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267486,20 +267624,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 2,
         promptMarkdown:
-          "Exam-style computation. C6.4-H: derivative of an inverse function and hypotheses for local inverse behaviour. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "16",
+          "C6.4-H: For $f(x)=4x+\\cos x$ and $g=f^{-1}$, enter $g'(2\\pi)$ as a decimal.",
+        promptLatex: "f(x)=4x+\\cos x,\\quad g=f^{-1}",
         validation: {
           kind: "numeric",
-          expected: 16,
+          expected: 0.333333,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C6.4 Inverse function theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "16",
+        solutionMarkdown: "$g(2\\pi)=\\pi/2$ and $f'(\\pi/2)=3$, so $g'(2\\pi)=1/3$.",
+        solutionLatex: "\\frac13",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267508,7 +267645,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-H"
           }
         ],
-        tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style"],
+        tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267519,40 +267656,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000254",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. C6.4-H: derivative of an inverse function and hypotheses for local inverse behaviour. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.4-H: Choose the correct inverse-function-theorem warning.",
+        promptLatex: "f'(u)=0",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002533-3",
+            id: "00000007-0000-4000-8000-000000002533-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "A zero derivative for $f$ can become a vertical tangent for the inverse."
           },
           {
-            id: "00000007-0000-4000-8000-000000002533-4",
+            id: "00000007-0000-4000-8000-000000002533-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "A zero derivative for $f$ makes the inverse derivative equal to zero."
           },
           {
-            id: "00000007-0000-4000-8000-000000002533-5",
+            id: "00000007-0000-4000-8000-000000002533-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "The inverse function theorem does not need $f'$ to be non-zero."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002533-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002533-a"]
         },
         hints: [
-          "Use the theorem role and the section C6.4 Inverse function theorem.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.4-H as a theorem study unit: derivative of an inverse function and hypotheses for local inverse behaviour. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The formula $g'(x)=1/f'(g(x))$ cannot divide by zero.",
+        solutionLatex: "\\text{vertical tangent risk}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267561,7 +267696,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-H"
           }
         ],
-        tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style"],
+        tags: ["C6", "C6.4", "theorem", "C6.4-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267572,21 +267707,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000255",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.4-C: Type the inverse function theorem derivative formula.",
+        promptLatex: "g=f^{-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["g'(x)=\\frac{1}{f'(g(x))}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.4 Inverse function theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The denominator is the derivative of $f$ at the preimage.",
+        solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267595,7 +267728,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-C"
           }
         ],
-        tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.4",
+          "computation",
+          "C6.4-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267607,20 +267747,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+          "C6.4-C: For $f(x)=4x+\\cos x$ and $g=f^{-1}$, enter $g'(2\\pi)$ as a decimal.",
+        promptLatex: "f(x)=4x+\\cos x,\\quad g=f^{-1}",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: 0.333333,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C6.4 Inverse function theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "$g(2\\pi)=\\pi/2$ and $f'(\\pi/2)=3$, so $g'(2\\pi)=1/3$.",
+        solutionLatex: "\\frac13",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267629,7 +267768,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-C"
           }
         ],
-        tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.4",
+          "computation",
+          "C6.4-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267640,40 +267786,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000255",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.4-C: Choose the correct inverse-function-theorem warning.",
+        promptLatex: "f'(u)=0",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002543-3",
+            id: "00000007-0000-4000-8000-000000002543-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "A zero derivative for $f$ can become a vertical tangent for the inverse."
           },
           {
-            id: "00000007-0000-4000-8000-000000002543-4",
+            id: "00000007-0000-4000-8000-000000002543-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "A zero derivative for $f$ makes the inverse derivative equal to zero."
           },
           {
-            id: "00000007-0000-4000-8000-000000002543-5",
+            id: "00000007-0000-4000-8000-000000002543-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "The inverse function theorem does not need $f'$ to be non-zero."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002543-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002543-a"]
         },
         hints: [
-          "Use the computation role and the section C6.4 Inverse function theorem.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The formula $g'(x)=1/f'(g(x))$ cannot divide by zero.",
+        solutionLatex: "\\text{vertical tangent risk}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267682,7 +267826,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-C"
           }
         ],
-        tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.4",
+          "computation",
+          "C6.4-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267691,23 +267842,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000255",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+          "C6.4-C: Fill the derivation of the inverse derivative formula.",
+        promptLatex: "f(g(x))=x",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000025591",
+              promptMarkdown: "Differentiated identity.",
+              acceptedLatex: ["f'(g(x))g'(x)=1"],
+              hintMarkdown: "Use the chain rule on $f(g(x))$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025592",
+              promptMarkdown: "Solved formula.",
+              acceptedLatex: ["g'(x)=\\frac{1}{f'(g(x))}"],
+              hintMarkdown: "Divide by $f'(g(x))$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C6.4 Inverse function theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "The theorem hypotheses guarantee the denominator is non-zero.",
+        solutionLatex: "g'(x)=\\frac{1}{f'(g(x))}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267716,7 +267879,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-C"
           }
         ],
-        tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.4",
+          "computation",
+          "C6.4-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267725,23 +267895,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000255",
-        kind: "free-form-latex",
+        kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. C6.4-C: compute inverse derivatives without explicitly finding the inverse. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+          "C6.4-C: Enter $1$ if $g(x)=\\sqrt[3]{x}$ is differentiable at $0$, and $0$ if it is not.",
+        promptLatex: "f(x)=x^3,\\quad g(x)=\\sqrt[3]{x}",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "numeric",
+          expected: 0,
+          tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C6.4 Inverse function theorem.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.4 Inverse function theorem: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.4-C as a computation study unit: compute inverse derivatives without explicitly finding the inverse. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "The original function has $f'(0)=0$, and the inverse has a vertical tangent at $0$.",
+        solutionLatex: "0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267750,7 +267920,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.4-C"
           }
         ],
-        tags: ["C6", "C6.4", "computation", "C6.4-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.4",
+          "computation",
+          "C6.4-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267761,21 +267938,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000256",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.5-D: Type the domain of $\\sin^{-1}x$.",
+        promptLatex: "\\sin^{-1}x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["[-1,1]"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "The restricted sine range is $[-1,1]$.",
+        solutionLatex: "[-1,1]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267784,7 +267959,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-D"
           }
         ],
-        tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "definition",
+          "C6.5-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267796,20 +267978,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+          "C6.5-D: Enter $\\sin^{-1}(\\sin(5\\pi/4))$ as a decimal approximation.",
+        promptLatex: "\\sin^{-1}(\\sin(5\\pi/4))",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: -0.785398,
           tolerance: 0.001
         },
         hints: [
-          "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "The principal angle is $-\\pi/4$.",
+        solutionLatex: "-\\frac{\\pi}{4}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267818,7 +267999,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-D"
           }
         ],
-        tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "definition",
+          "C6.5-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267829,40 +268017,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000256",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.5-D: Choose the correct inverse-sine statement.",
+        promptLatex: "\\sin^{-1}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002553-3",
+            id: "00000007-0000-4000-8000-000000002553-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "$\\sin^{-1}$ is the inverse of sine restricted to $[-\\pi/2,\\pi/2]$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002553-4",
+            id: "00000007-0000-4000-8000-000000002553-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "$\\sin^{-1}x$ means $1/\\sin x$ in inverse-function notation."
           },
           {
-            id: "00000007-0000-4000-8000-000000002553-5",
+            id: "00000007-0000-4000-8000-000000002553-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$\\sin^{-1}(\\sin x)=x$ for every real $x$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002553-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002553-a"]
         },
         hints: [
-          "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "The principal range is what makes the inverse a function.",
+        solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267871,7 +268056,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-D"
           }
         ],
-        tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "definition",
+          "C6.5-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267880,23 +268072,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000256",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.5-D: Fill the derivative derivation for $\\sin^{-1}x$.",
+        promptLatex: "y=\\sin^{-1}x",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000025691",
+              promptMarkdown: "Implicit equation.",
+              acceptedLatex: ["\\sin y=x"],
+              hintMarkdown: "Apply sine to both sides."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025692",
+              promptMarkdown: "Differentiated equation.",
+              acceptedLatex: ["\\cos y\\frac{dy}{dx}=1"],
+              hintMarkdown: "Differentiate implicitly."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025693",
+              promptMarkdown: "Derivative.",
+              acceptedLatex: ["\\frac{1}{\\sqrt{1-x^2}}"],
+              hintMarkdown: "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
+            }
+          ]
         },
         hints: [
-          "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "The positive square root is chosen from the arcsine range.",
+        solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267905,7 +268113,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-D"
           }
         ],
-        tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "definition",
+          "C6.5-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267916,21 +268131,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000256",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.5-D: arcsin, arccos, arctan and their restricted domains/ranges. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "x\\in\\mathbb{R}",
+        promptMarkdown: "C6.5-D: Type the derivative of $\\tan^{-1}x$.",
+        promptLatex: "\\frac{d}{dx}\\tan^{-1}x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["x\\in\\mathbb{R}", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{1}{1+x^2}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the definition role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-D as a definition study unit: arcsin, arccos, arctan and their restricted domains/ranges. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "x\\in\\mathbb{R}",
+        solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
+        solutionLatex: "\\frac{1}{1+x^2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267939,7 +268152,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-D"
           }
         ],
-        tags: ["C6", "C6.5", "definition", "C6.5-D", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "definition",
+          "C6.5-D",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -267950,21 +268170,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000257",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.5-H: Type the domain of $\\sin^{-1}x$.",
+        promptLatex: "\\sin^{-1}x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["P\\Rightarrow Q", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["[-1,1]"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The restricted sine range is $[-1,1]$.",
+        solutionLatex: "[-1,1]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -267973,7 +268191,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-H"
           }
         ],
-        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -267985,20 +268203,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+          "C6.5-H: Enter $\\sin^{-1}(\\sin(5\\pi/4))$ as a decimal approximation.",
+        promptLatex: "\\sin^{-1}(\\sin(5\\pi/4))",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: -0.785398,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "The principal angle is $-\\pi/4$.",
+        solutionLatex: "-\\frac{\\pi}{4}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268007,7 +268224,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-H"
           }
         ],
-        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -268018,40 +268235,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000257",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.5-H: Choose the correct inverse-sine statement.",
+        promptLatex: "\\sin^{-1}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002563-3",
+            id: "00000007-0000-4000-8000-000000002563-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "$\\sin^{-1}$ is the inverse of sine restricted to $[-\\pi/2,\\pi/2]$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002563-4",
+            id: "00000007-0000-4000-8000-000000002563-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "$\\sin^{-1}x$ means $1/\\sin x$ in inverse-function notation."
           },
           {
-            id: "00000007-0000-4000-8000-000000002563-5",
+            id: "00000007-0000-4000-8000-000000002563-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$\\sin^{-1}(\\sin x)=x$ for every real $x$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002563-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002563-a"]
         },
         hints: [
-          "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The principal range is what makes the inverse a function.",
+        solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268060,7 +268274,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-H"
           }
         ],
-        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -268071,33 +268285,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000257",
         kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Proof step-fill. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.5-H: Fill the derivative derivation for $\\sin^{-1}x$.",
+        promptLatex: "y=\\sin^{-1}x",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000013031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000025791",
+              promptMarkdown: "Implicit equation.",
+              acceptedLatex: ["\\sin y=x"],
+              hintMarkdown: "Apply sine to both sides."
             },
             {
-              id: "00000012-0000-4000-8000-000000013032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000025792",
+              promptMarkdown: "Differentiated equation.",
+              acceptedLatex: ["\\cos y\\frac{dy}{dx}=1"],
+              hintMarkdown: "Differentiate implicitly."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025793",
+              promptMarkdown: "Derivative.",
+              acceptedLatex: ["\\frac{1}{\\sqrt{1-x^2}}"],
+              hintMarkdown: "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
             }
           ]
         },
         hints: [
-          "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The positive square root is chosen from the arcsine range.",
+        solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268106,7 +268324,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-H"
           }
         ],
-        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -268115,35 +268333,21 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000257",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Proof step-fill. C6.5-H: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "C6.5-H: Type the derivative of $\\tan^{-1}x$.",
+        promptLatex: "\\frac{d}{dx}\\tan^{-1}x",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000013041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000013042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["\\frac{1}{1+x^2}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-H as a theorem study unit: applications to the trigonometric functions; derivatives and identities for inverse trigonometric functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
+        solutionLatex: "\\frac{1}{1+x^2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268152,7 +268356,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-H"
           }
         ],
-        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style"],
+        tags: ["C6", "C6.5", "theorem", "C6.5-H", "exam-style", "authored-c6-practice"],
         isExtension: false
       },
       {
@@ -268163,21 +268367,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000258",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.5-C: Type the domain of $\\sin^{-1}x$.",
+        promptLatex: "\\sin^{-1}x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["[-1,1]"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The restricted sine range is $[-1,1]$.",
+        solutionLatex: "[-1,1]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268186,7 +268388,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-C"
           }
         ],
-        tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "computation",
+          "C6.5-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268198,20 +268407,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "15",
+          "C6.5-C: Enter $\\sin^{-1}(\\sin(5\\pi/4))$ as a decimal approximation.",
+        promptLatex: "\\sin^{-1}(\\sin(5\\pi/4))",
         validation: {
           kind: "numeric",
-          expected: 15,
+          expected: -0.785398,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "15",
+        solutionMarkdown: "The principal angle is $-\\pi/4$.",
+        solutionLatex: "-\\frac{\\pi}{4}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268220,7 +268428,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-C"
           }
         ],
-        tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "computation",
+          "C6.5-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268231,40 +268446,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000258",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.5-C: Choose the correct inverse-sine statement.",
+        promptLatex: "\\sin^{-1}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002573-3",
+            id: "00000007-0000-4000-8000-000000002573-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "$\\sin^{-1}$ is the inverse of sine restricted to $[-\\pi/2,\\pi/2]$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002573-4",
+            id: "00000007-0000-4000-8000-000000002573-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "$\\sin^{-1}x$ means $1/\\sin x$ in inverse-function notation."
           },
           {
-            id: "00000007-0000-4000-8000-000000002573-5",
+            id: "00000007-0000-4000-8000-000000002573-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$\\sin^{-1}(\\sin x)=x$ for every real $x$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002573-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002573-a"]
         },
         hints: [
-          "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The principal range is what makes the inverse a function.",
+        solutionLatex: "\\sin^{-1}:[-1,1]\\to[-\\pi/2,\\pi/2]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268273,7 +268485,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-C"
           }
         ],
-        tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "computation",
+          "C6.5-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268282,23 +268501,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000013",
         subTopicId: "00000003-0000-4000-8000-000000000258",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.5-C: Fill the derivative derivation for $\\sin^{-1}x$.",
+        promptLatex: "y=\\sin^{-1}x",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000025891",
+              promptMarkdown: "Implicit equation.",
+              acceptedLatex: ["\\sin y=x"],
+              hintMarkdown: "Apply sine to both sides."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025892",
+              promptMarkdown: "Differentiated equation.",
+              acceptedLatex: ["\\cos y\\frac{dy}{dx}=1"],
+              hintMarkdown: "Differentiate implicitly."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000025893",
+              promptMarkdown: "Derivative.",
+              acceptedLatex: ["\\frac{1}{\\sqrt{1-x^2}}"],
+              hintMarkdown: "Use $\\cos y=\\sqrt{1-x^2}$ on the principal range."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The positive square root is chosen from the arcsine range.",
+        solutionLatex: "\\frac{d}{dx}\\sin^{-1}x=\\frac1{\\sqrt{1-x^2}}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268307,7 +268542,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-C"
           }
         ],
-        tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "computation",
+          "C6.5-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268318,21 +268560,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000258",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.5-C: evaluate inverse trig expressions and differentiate inverse trig functions. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.5-C: Type the derivative of $\\tan^{-1}x$.",
+        promptLatex: "\\frac{d}{dx}\\tan^{-1}x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{1}{1+x^2}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.5 Inverse trigonometric functions.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.5 Inverse trigonometric functions: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.5-C as a computation study unit: evaluate inverse trig expressions and differentiate inverse trig functions. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The arctangent derivative is defined for all real $x$.",
+        solutionLatex: "\\frac{1}{1+x^2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268341,7 +268581,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.5-C"
           }
         ],
-        tags: ["C6", "C6.5", "computation", "C6.5-C", "exam-style"],
+        tags: [
+          "C6",
+          "C6.5",
+          "computation",
+          "C6.5-C",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268352,21 +268599,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000259",
         kind: "free-form-latex",
         difficulty: 2,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.6-A: Maple inverse-function and inverse-trig syntax. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "model\\to result",
+        promptMarkdown: "C6.6-A: Type Maple-style syntax for $\\sin^{-1}x$.",
+        promptLatex: "\\sin^{-1}x",
         validation: {
           kind: "latex",
-          acceptedLatex: ["model\\to result", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\texttt{arcsin}(x)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the application role and the section C6.6 Maple notes.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "model\\to result",
+        solutionMarkdown: "Maple uses the arc prefix for inverse trig functions.",
+        solutionLatex: "\\texttt{arcsin}(x)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268375,7 +268620,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.6-A"
           }
         ],
-        tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style"],
+        tags: [
+          "C6",
+          "C6.6",
+          "application",
+          "C6.6-A",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268387,20 +268639,21 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 2,
         promptMarkdown:
-          "Exam-style computation. C6.6-A: Maple inverse-function and inverse-trig syntax. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "16",
+          "C6.6-A: Enter the number of inverse trig names listed in the C6 Maple notes.",
+        promptLatex:
+          "\\texttt{arcsin},\\texttt{arccos},\\texttt{arctan},\\texttt{arccsc},\\texttt{arcsec},\\texttt{arccot}",
         validation: {
           kind: "numeric",
-          expected: 16,
+          expected: 6,
           tolerance: 0.001
         },
         hints: [
-          "Use the application role and the section C6.6 Maple notes.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "16",
+          "The notes list arcsin, arccos, arctan, arccsc, arcsec, and arccot.",
+        solutionLatex: "6",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268409,7 +268662,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.6-A"
           }
         ],
-        tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style"],
+        tags: [
+          "C6",
+          "C6.6",
+          "application",
+          "C6.6-A",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268421,39 +268681,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "mcq",
         difficulty: 2,
         promptMarkdown:
-          "Concept discrimination. C6.6-A: Maple inverse-function and inverse-trig syntax. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "model\\to result",
+          "C6.6-A: Choose the correct explanation for the graph gap around zero.",
+        promptLatex: "\\texttt{arccsc}(x)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002583-3",
+            id: "00000007-0000-4000-8000-000000002583-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "$\\texttt{arccsc}(x)$ has a gap around zero because cosecant values satisfy $|x|\\ge1$."
           },
           {
-            id: "00000007-0000-4000-8000-000000002583-4",
+            id: "00000007-0000-4000-8000-000000002583-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "$\\texttt{arccsc}(x)$ is missing near zero because Maple cannot plot inverse functions."
           },
           {
-            id: "00000007-0000-4000-8000-000000002583-5",
+            id: "00000007-0000-4000-8000-000000002583-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "$\\texttt{arccsc}(x)$ has the same domain as $\\texttt{arctan}(x)$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002583-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002583-a"]
         },
         hints: [
-          "Use the application role and the section C6.6 Maple notes.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.6 Maple notes: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.6-A as a application study unit: Maple inverse-function and inverse-trig syntax. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "model\\to result",
+          "The reciprocal sine cannot produce outputs between $-1$ and $1$.",
+        solutionLatex: "|x|\\ge1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268462,7 +268722,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.6-A"
           }
         ],
-        tags: ["C6", "C6.6", "application", "C6.6-A", "exam-style"],
+        tags: [
+          "C6",
+          "C6.6",
+          "application",
+          "C6.6-A",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268473,21 +268740,23 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000260",
         kind: "free-form-latex",
         difficulty: 2,
-        promptMarkdown:
-          "Typed LaTeX answer. C6.P-Q: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Show one-to-one behaviour before differentiating an inverse.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.P-Q: Type the C6 inverse-function checklist.",
+        promptLatex: "C6\\text{ checklist}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: [
+            "\\text{one-to-one}\\to\\text{inverse}\\to\\text{domain/range}\\to\\text{derivative}"
+          ],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C6.P Problems for Chapter 6.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "This order prevents unsupported inverse claims and lost domain restrictions.",
+        solutionLatex:
+          "\\text{one-to-one}\\to\\text{inverse}\\to\\text{domain/range}\\to\\text{derivative}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268496,7 +268765,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.P-Q"
           }
         ],
-        tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style"],
+        tags: [
+          "C6",
+          "C6.P",
+          "computation",
+          "C6.P-Q",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268508,20 +268784,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 2,
         promptMarkdown:
-          "Exam-style computation. C6.P-Q: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "16",
+          "C6.P-Q: As a C6 review, enter $g'(2\\pi)$ for $f(x)=4x+\\cos x$ as a decimal.",
+        promptLatex: "f(x)=4x+\\cos x,\\quad g=f^{-1}",
         validation: {
           kind: "numeric",
-          expected: 16,
+          expected: 0.333333,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C6.P Problems for Chapter 6.",
-          "Write the formal object first, then simplify or compute."
+          "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
-        solutionMarkdown:
-          "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "16",
+        solutionMarkdown: "Use the preimage $\\pi/2$ and $f'(\\pi/2)=3$.",
+        solutionLatex: "\\frac13",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268530,7 +268805,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.P-Q"
           }
         ],
-        tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style"],
+        tags: [
+          "C6",
+          "C6.P",
+          "computation",
+          "C6.P-Q",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       },
       {
@@ -268541,40 +268823,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000260",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. C6.P-Q: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "C6.P-Q: Choose the safest C6 exam habit.",
+        promptLatex: "f^{-1}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000002593-3",
+            id: "00000007-0000-4000-8000-000000002593-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Restrict to one-to-one intervals and relate inverse values through the original function."
+              "Check one-to-one behaviour and domain/range before finding or differentiating an inverse."
           },
           {
-            id: "00000007-0000-4000-8000-000000002593-4",
+            id: "00000007-0000-4000-8000-000000002593-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Start by taking reciprocals of the function formula."
           },
           {
-            id: "00000007-0000-4000-8000-000000002593-5",
+            id: "00000007-0000-4000-8000-000000002593-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Ignore domain restrictions once a formula has been solved."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000002593-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000002593-a"]
         },
         hints: [
-          "Use the computation role and the section C6.P Problems for Chapter 6.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the C6 method from C6.P Problems for Chapter 6: check one-to-one behaviour, domain, and range before writing an inverse.",
+          "Typed answers should be LaTeX for inverse identities, domain intervals, inverse derivatives, and inverse trig formulae; use the rendered preview to distinguish inverse notation from reciprocals."
         ],
         solutionMarkdown:
-          "Use C6.P-Q as a computation study unit: injectivity, inverse functions, inverse derivatives, inverse trig, Maple. Start from $(f^{-1})'(y)=\\frac{1}{f'(x)}$, apply the chapter method (Restrict to one-to-one intervals and relate inverse values through the original function.), and avoid the common trap: Forgetting the domain restriction for inverse trig functions.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "Inverse-function answers are only meaningful on the correct domains.",
+        solutionLatex: "\\text{check one-to-one and domain/range}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -268583,7 +268862,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "C6.P-Q"
           }
         ],
-        tags: ["C6", "C6.P", "computation", "C6.P-Q", "exam-style"],
+        tags: [
+          "C6",
+          "C6.P",
+          "computation",
+          "C6.P-Q",
+          "exam-style",
+          "authored-c6-practice"
+        ],
         isExtension: false
       }
     ],
@@ -268712,7 +268998,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002461",
-        title: "C6.1-T answer help",
+        title: "C6.1-T C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268733,7 +269019,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002462",
-        title: "C6.1-T answer help",
+        title: "C6.1-T C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268753,7 +269039,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002463",
-        title: "C6.1-T answer help",
+        title: "C6.1-T C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268773,12 +269059,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002464",
-        title: "C6.1-T answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.1-T C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -268794,7 +269079,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002465",
-        title: "C6.1-T answer help",
+        title: "C6.1-T C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268815,7 +269100,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002471",
-        title: "C6.2-D answer help",
+        title: "C6.2-D C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268837,8 +269122,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002472",
-        title: "C6.2-D answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C6.2-D C6 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -268858,7 +269143,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002473",
-        title: "C6.2-D answer help",
+        title: "C6.2-D C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268879,8 +269164,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002474",
-        title: "C6.2-D answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C6.2-D C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -268900,11 +269185,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002475",
-        title: "C6.2-D answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C6.2-D C6 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required.",
           "Mixing vector components with scalar magnitudes."
         ],
         sourceRefs: [
@@ -268921,7 +269207,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002481",
-        title: "C6.2-H answer help",
+        title: "C6.2-H C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268943,8 +269229,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002482",
-        title: "C6.2-H answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C6.2-H C6 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -268964,7 +269250,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002483",
-        title: "C6.2-H answer help",
+        title: "C6.2-H C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -268985,8 +269271,8 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002484",
-        title: "C6.2-H answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C6.2-H C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
@@ -269006,11 +269292,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002485",
-        title: "C6.2-H answer help",
-        examples: ["1, -2, 3", "(1,0,4)"],
+        title: "C6.2-H C6 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
           "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required.",
           "Mixing vector components with scalar magnitudes."
         ],
         sourceRefs: [
@@ -269027,7 +269314,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002491",
-        title: "C6.2-C answer help",
+        title: "C6.2-C C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269048,7 +269335,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002492",
-        title: "C6.2-C answer help",
+        title: "C6.2-C C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269068,7 +269355,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002493",
-        title: "C6.2-C answer help",
+        title: "C6.2-C C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269088,12 +269375,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002494",
-        title: "C6.2-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.2-C C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -269109,7 +269395,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002495",
-        title: "C6.2-C answer help",
+        title: "C6.2-C C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269130,7 +269416,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002501",
-        title: "C6.3-D answer help",
+        title: "C6.3-D C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269151,7 +269437,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002502",
-        title: "C6.3-D answer help",
+        title: "C6.3-D C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269171,7 +269457,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002503",
-        title: "C6.3-D answer help",
+        title: "C6.3-D C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269191,12 +269477,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002504",
-        title: "C6.3-D answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.3-D C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -269212,7 +269497,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002505",
-        title: "C6.3-D answer help",
+        title: "C6.3-D C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269233,7 +269518,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002511",
-        title: "C6.3-H answer help",
+        title: "C6.3-H C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269254,7 +269539,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002512",
-        title: "C6.3-H answer help",
+        title: "C6.3-H C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269274,7 +269559,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002513",
-        title: "C6.3-H answer help",
+        title: "C6.3-H C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269294,7 +269579,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002514",
-        title: "C6.3-H answer help",
+        title: "C6.3-H C6 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269314,11 +269599,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002515",
-        title: "C6.3-H answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C6.3-H C6 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -269334,7 +269620,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002521",
-        title: "C6.3-C answer help",
+        title: "C6.3-C C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269355,7 +269641,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002522",
-        title: "C6.3-C answer help",
+        title: "C6.3-C C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269375,7 +269661,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002523",
-        title: "C6.3-C answer help",
+        title: "C6.3-C C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269395,12 +269681,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002524",
-        title: "C6.3-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.3-C C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -269416,7 +269701,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002525",
-        title: "C6.3-C answer help",
+        title: "C6.3-C C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269437,7 +269722,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002531",
-        title: "C6.4-H answer help",
+        title: "C6.4-H C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269458,7 +269743,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002532",
-        title: "C6.4-H answer help",
+        title: "C6.4-H C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269478,7 +269763,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002533",
-        title: "C6.4-H answer help",
+        title: "C6.4-H C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269498,7 +269783,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002541",
-        title: "C6.4-C answer help",
+        title: "C6.4-C C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269519,7 +269804,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002542",
-        title: "C6.4-C answer help",
+        title: "C6.4-C C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269539,7 +269824,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002543",
-        title: "C6.4-C answer help",
+        title: "C6.4-C C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269559,12 +269844,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002544",
-        title: "C6.4-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.4-C C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -269580,12 +269864,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002545",
-        title: "C6.4-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.4-C C6 answer help",
+        examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -269601,7 +269884,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002551",
-        title: "C6.5-D answer help",
+        title: "C6.5-D C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269622,7 +269905,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002552",
-        title: "C6.5-D answer help",
+        title: "C6.5-D C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269642,7 +269925,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002553",
-        title: "C6.5-D answer help",
+        title: "C6.5-D C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269662,12 +269945,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002554",
-        title: "C6.5-D answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.5-D C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -269683,7 +269965,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002555",
-        title: "C6.5-D answer help",
+        title: "C6.5-D C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269704,7 +269986,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002561",
-        title: "C6.5-H answer help",
+        title: "C6.5-H C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269725,7 +270007,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002562",
-        title: "C6.5-H answer help",
+        title: "C6.5-H C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269745,7 +270027,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002563",
-        title: "C6.5-H answer help",
+        title: "C6.5-H C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269765,7 +270047,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002564",
-        title: "C6.5-H answer help",
+        title: "C6.5-H C6 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269785,11 +270067,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002565",
-        title: "C6.5-H answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "C6.5-H C6 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -269805,7 +270088,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002571",
-        title: "C6.5-C answer help",
+        title: "C6.5-C C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269826,7 +270109,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002572",
-        title: "C6.5-C answer help",
+        title: "C6.5-C C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269846,7 +270129,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002573",
-        title: "C6.5-C answer help",
+        title: "C6.5-C C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269866,12 +270149,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002574",
-        title: "C6.5-C answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "C6.5-C C6 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -269887,7 +270169,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002575",
-        title: "C6.5-C answer help",
+        title: "C6.5-C C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269908,7 +270190,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002581",
-        title: "C6.6-A answer help",
+        title: "C6.6-A C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269929,7 +270211,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002582",
-        title: "C6.6-A answer help",
+        title: "C6.6-A C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269949,7 +270231,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002583",
-        title: "C6.6-A answer help",
+        title: "C6.6-A C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269969,7 +270251,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002591",
-        title: "C6.P-Q answer help",
+        title: "C6.P-Q C6 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -269990,7 +270272,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002592",
-        title: "C6.P-Q answer help",
+        title: "C6.P-Q C6 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -270010,7 +270292,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000002593",
-        title: "C6.P-Q answer help",
+        title: "C6.P-Q C6 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -270131,13 +270413,13 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         "00000007-0000-4000-8000-000000002461",
         "00000007-0000-4000-8000-000000002462",
         "00000007-0000-4000-8000-000000002463",
-        "00000007-0000-4000-8000-000000002464",
         "00000007-0000-4000-8000-000000002465",
         "00000007-0000-4000-8000-000000002471",
         "00000007-0000-4000-8000-000000002472",
         "00000007-0000-4000-8000-000000002473",
-        "00000007-0000-4000-8000-000000002474",
-        "00000007-0000-4000-8000-000000002475"
+        "00000007-0000-4000-8000-000000002475",
+        "00000007-0000-4000-8000-000000002481",
+        "00000007-0000-4000-8000-000000002482"
       ],
       timeLimitSeconds: 600,
       passingScorePercent: 70,
@@ -270169,20 +270451,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002461",
           "00000007-0000-4000-8000-000000002462",
           "00000007-0000-4000-8000-000000002463",
-          "00000007-0000-4000-8000-000000002464",
           "00000007-0000-4000-8000-000000002465"
         ]
       },
@@ -270199,18 +270481,24 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002474",
           "00000007-0000-4000-8000-000000002475"
         ],
-        questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+        questionKinds: [
+          "free-form-latex",
+          "numeric",
+          "mcq",
+          "step-derivation",
+          "free-form-latex"
+        ],
         questionCount: 5,
         widgetKey: "line-plane-explorer",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002471",
           "00000007-0000-4000-8000-000000002472",
           "00000007-0000-4000-8000-000000002473",
-          "00000007-0000-4000-8000-000000002474",
           "00000007-0000-4000-8000-000000002475"
         ]
       },
@@ -270227,18 +270515,24 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000002484",
           "00000007-0000-4000-8000-000000002485"
         ],
-        questionKinds: ["free-form-latex", "vector", "mcq", "vector", "vector"],
+        questionKinds: [
+          "free-form-latex",
+          "numeric",
+          "mcq",
+          "step-derivation",
+          "free-form-latex"
+        ],
         questionCount: 5,
         widgetKey: "line-plane-explorer",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002481",
           "00000007-0000-4000-8000-000000002482",
           "00000007-0000-4000-8000-000000002483",
-          "00000007-0000-4000-8000-000000002484",
           "00000007-0000-4000-8000-000000002485"
         ]
       },
@@ -270259,20 +270553,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002491",
           "00000007-0000-4000-8000-000000002492",
           "00000007-0000-4000-8000-000000002493",
-          "00000007-0000-4000-8000-000000002494",
           "00000007-0000-4000-8000-000000002495"
         ]
       },
@@ -270293,20 +270587,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002501",
           "00000007-0000-4000-8000-000000002502",
           "00000007-0000-4000-8000-000000002503",
-          "00000007-0000-4000-8000-000000002504",
           "00000007-0000-4000-8000-000000002505"
         ]
       },
@@ -270328,18 +270622,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002511",
           "00000007-0000-4000-8000-000000002512",
-          "00000007-0000-4000-8000-000000002513"
+          "00000007-0000-4000-8000-000000002513",
+          "00000007-0000-4000-8000-000000002515"
         ]
       },
       {
@@ -270359,20 +270655,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002521",
           "00000007-0000-4000-8000-000000002522",
           "00000007-0000-4000-8000-000000002523",
-          "00000007-0000-4000-8000-000000002524",
           "00000007-0000-4000-8000-000000002525"
         ]
       },
@@ -270390,8 +270686,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -270417,20 +270714,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
-          "free-form-latex"
+          "step-derivation",
+          "numeric"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002541",
           "00000007-0000-4000-8000-000000002542",
           "00000007-0000-4000-8000-000000002543",
-          "00000007-0000-4000-8000-000000002544",
           "00000007-0000-4000-8000-000000002545"
         ]
       },
@@ -270451,20 +270748,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002551",
           "00000007-0000-4000-8000-000000002552",
           "00000007-0000-4000-8000-000000002553",
-          "00000007-0000-4000-8000-000000002554",
           "00000007-0000-4000-8000-000000002555"
         ]
       },
@@ -270486,18 +270783,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002561",
           "00000007-0000-4000-8000-000000002562",
-          "00000007-0000-4000-8000-000000002563"
+          "00000007-0000-4000-8000-000000002563",
+          "00000007-0000-4000-8000-000000002565"
         ]
       },
       {
@@ -270517,20 +270816,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "function-inequality-refresher",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000002571",
           "00000007-0000-4000-8000-000000002572",
           "00000007-0000-4000-8000-000000002573",
-          "00000007-0000-4000-8000-000000002574",
           "00000007-0000-4000-8000-000000002575"
         ]
       },
@@ -270548,8 +270847,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "maple-sandbox",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -270572,8 +270872,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "maple-sandbox",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "C6 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
