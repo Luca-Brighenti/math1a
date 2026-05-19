@@ -11157,7 +11157,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003435"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch regions, solve polynomial/rational/absolute inequalities. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point."
   },
   {
     id: "00000003-0000-4000-8000-000000000345",
@@ -11187,7 +11187,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003445"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. exact values, compound/double-angle formulae, amplitude/period, single-sine form. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$."
   },
   {
     id: "00000003-0000-4000-8000-000000000346",
@@ -11217,7 +11217,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003455"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. domain/range, graph sketching, split functions, tangent identity. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points."
   },
   {
     id: "00000003-0000-4000-8000-000000000347",
@@ -11246,7 +11246,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003465"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate finite and infinite rational limits. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "For rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients."
   },
   {
     id: "00000003-0000-4000-8000-000000000348",
@@ -11276,7 +11276,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003475"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule."
   },
   {
     id: "00000003-0000-4000-8000-000000000349",
@@ -11305,7 +11305,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003485"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. compute tangent/normal equations from derivatives. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "Tangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical."
   },
   {
     id: "00000003-0000-4000-8000-000000000350",
@@ -11334,7 +11334,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003495"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. locate and classify stationary points. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "Stationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection."
   },
   {
     id: "00000003-0000-4000-8000-000000000351",
@@ -11363,7 +11363,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003505"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. basic antiderivatives and definite integrals. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$."
   },
   {
     id: "00000003-0000-4000-8000-000000000352",
@@ -11392,7 +11392,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003515"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions and evaluate. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral."
   },
   {
     id: "00000003-0000-4000-8000-000000000353",
@@ -11421,7 +11421,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003525"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. areas under/between curves and volumes where included. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "Area questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area."
   },
   {
     id: "00000003-0000-4000-8000-000000000354",
@@ -11450,7 +11450,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003535"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify and solve logarithmic expressions/equations. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$."
   },
   {
     id: "00000003-0000-4000-8000-000000000355",
@@ -11477,7 +11477,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003543"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. use polynomial division/remainders. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division."
   },
   {
     id: "00000003-0000-4000-8000-000000000356",
@@ -11504,7 +11504,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003553"
     ],
     lessonMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. expand and identify binomial coefficients/terms. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$."
   },
   {
     id: "00000003-0000-4000-8000-000000000357",
@@ -11532,7 +11532,7 @@ export const fullCourseSubTopics: SubTopic[] = [
       "00000007-0000-4000-8000-000000003563"
     ],
     lessonMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+      "The answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution."
   }
 ];
 
@@ -22105,10 +22105,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000344",
     inventoryCode: "R1-Q",
     kind: "computation",
-    title: "R1-Q Inequalities and absolute values",
+    title: "R1 Inequalities And Absolute Values",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch regions, solve polynomial/rational/absolute inequalities. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point.",
+    bodyLatex:
+      "x(x-1)>0\\Rightarrow x<0\\text{ or }x>1,\\qquad |x+1|<3\\Rightarrow -4<x<2",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22136,10 +22137,11 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000345",
     inventoryCode: "R2-Q",
     kind: "computation",
-    title: "R2-Q Trigonometry",
+    title: "R2 Trigonometry Revision",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. exact values, compound/double-angle formulae, amplitude/period, single-sine form. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$.",
+    bodyLatex:
+      "\\cos\\frac{\\pi}{12}=\\frac{\\sqrt6+\\sqrt2}{4},\\qquad R\\sin(x+\\alpha)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22167,10 +22169,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000346",
     inventoryCode: "R3-Q",
     kind: "computation",
-    title: "R3-Q Functions",
+    title: "R3 Functions Revision",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. domain/range, graph sketching, split functions, tangent identity. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points.",
+    bodyLatex: "g(f(x))=(x+5)^2-3=x^2+10x+22",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22198,10 +22200,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000347",
     inventoryCode: "R4-Q",
     kind: "computation",
-    title: "R4-Q Limits of rational functions",
+    title: "R4 Rational Function Limits",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate finite and infinite rational limits. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "For rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients.",
+    bodyLatex: "\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}=-1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22229,10 +22231,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000348",
     inventoryCode: "R5-Q",
     kind: "computation",
-    title: "R5-Q Simple differentiation",
+    title: "R5 Simple Differentiation Revision",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule.",
+    bodyLatex: "\\frac{d}{dx}(x\\ln x)=1+ln x",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22260,10 +22262,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000349",
     inventoryCode: "R6-Q",
     kind: "computation",
-    title: "R6-Q Tangents and normals",
+    title: "R6 Tangents And Normals",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. compute tangent/normal equations from derivatives. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "Tangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical.",
+    bodyLatex: "m_T=f'(a),\\qquad m_N=-\\frac1{m_T}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22291,10 +22293,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000350",
     inventoryCode: "R7-Q",
     kind: "computation",
-    title: "R7-Q Stationary points",
+    title: "R7 Stationary Points",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. locate and classify stationary points. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "Stationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection.",
+    bodyLatex: "f'(x)=0\\quad\\text{and sign changes classify maxima/minima}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22322,10 +22324,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000351",
     inventoryCode: "R8-Q",
     kind: "computation",
-    title: "R8-Q Integration",
+    title: "R8 Integration Revision",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. basic antiderivatives and definite integrals. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$.",
+    bodyLatex: "\\int\\ln x\\,dx=x\\ln x-x+C",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22353,10 +22355,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000352",
     inventoryCode: "R9-Q",
     kind: "computation",
-    title: "R9-Q Integration by substitution",
+    title: "R9 Integration By Substitution",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions and evaluate. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral.",
+    bodyLatex: "u=x^3+1\\Rightarrow du=3x^2\\,dx",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22384,10 +22386,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000353",
     inventoryCode: "R10-Q",
     kind: "computation",
-    title: "R10-Q Area and volume",
+    title: "R10 Area And Volume Revision",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. areas under/between curves and volumes where included. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "Area questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area.",
+    bodyLatex: "A=\\int_a^b |f(x)|\\,dx,\\qquad V=\\pi\\int_a^b f(x)^2\\,dx",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22415,10 +22417,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000354",
     inventoryCode: "R11-Q",
     kind: "computation",
-    title: "R11-Q Logarithms",
+    title: "R11 Logarithms Revision",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify and solve logarithmic expressions/equations. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$.",
+    bodyLatex: "\\log_4 12-\\log_4 3=\\log_4 4=1",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22446,10 +22448,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000355",
     inventoryCode: "R12-Q",
     kind: "theorem",
-    title: "R12-Q Remainder theorem",
+    title: "R12 Remainder Theorem",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. use polynomial division/remainders. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division.",
+    bodyLatex: "p(x)\\text{ divided by }x-a\\text{ has remainder }p(a)",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22475,10 +22477,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000356",
     inventoryCode: "R13-Q",
     kind: "theorem",
-    title: "R13-Q Binomial theorem",
+    title: "R13 Binomial Theorem",
     bodyMarkdown:
-      "Know the hypotheses, conclusion, and how it is used in computations or proofs. expand and identify binomial coefficients/terms. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "P\\Rightarrow Q",
+      "The binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$.",
+    bodyLatex: "(a+b)^n=\\sum_{k=0}^n\\binom nk a^{n-k}b^k",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -22504,10 +22506,10 @@ export const fullCourseLessonBlocks: LessonBlock[] = [
     subTopicId: "00000003-0000-4000-8000-000000000357",
     inventoryCode: "R14-C",
     kind: "computation",
-    title: "R14-C Answers for Revision Questions",
+    title: "R14 Revision Answer Data",
     bodyMarkdown:
-      "Set up the calculation cleanly, execute each algebraic step, and check the result. revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-    bodyLatex: "answer",
+      "The answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution.",
+    bodyLatex: "32\\text{ revision questions with selected-answer validation}",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31446,18 +31448,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000344",
     inventoryCode: "R1-Q",
-    title: "Worked example for R1-Q",
-    promptMarkdown:
-      "Use the notes' inequalities and absolute values material to handle: sketch regions, solve polynomial/rational/absolute inequalities.",
+    title: "Solve a polynomial inequality",
+    promptMarkdown: "Solve $x(x-1)>0$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Find critical points $x=0$ and $x=1$.",
+      "Test the signs on $(-\\infty,0)$, $(0,1)$, and $(1,\\infty)$.",
+      "Keep intervals where the product is positive."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The solution is $x<0$ or $x>1$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31475,18 +31473,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000345",
     inventoryCode: "R2-Q",
-    title: "Worked example for R2-Q",
+    title: "Use compound angles",
     promptMarkdown:
-      "Use the notes' trigonometry material to handle: exact values, compound/double-angle formulae, amplitude/period, single-sine form.",
+      "If $\\sin A=3/5$ and $\\tan B=12/5$ with $A,B$ acute, find $\\sin(A+B)$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Find $\\cos A=4/5$.",
+      "From $\\tan B=12/5$, use a $5$-$12$-$13$ triangle.",
+      "Use $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\sin(A+B)=63/65$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31504,18 +31499,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000346",
     inventoryCode: "R3-Q",
-    title: "Worked example for R3-Q",
-    promptMarkdown:
-      "Use the notes' functions material to handle: domain/range, graph sketching, split functions, tangent identity.",
+    title: "Compose two functions",
+    promptMarkdown: "Given $f(x)=x+5$ and $g(x)=x^2-3$, find $g(f(x))$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Substitute $f(x)$ into $g$.",
+      "Compute $(x+5)^2-3$.",
+      "Expand and simplify."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$g(f(x))=x^2+10x+22$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31533,18 +31524,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000347",
     inventoryCode: "R4-Q",
-    title: "Worked example for R4-Q",
-    promptMarkdown:
-      "Use the notes' limits of rational functions material to handle: evaluate finite and infinite rational limits.",
+    title: "Factor a removable limit",
+    promptMarkdown: "Evaluate $\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Factor the denominator as $(x-2)(x-3)$.",
+      "Cancel the common factor for the limit calculation.",
+      "Substitute $x=2$ into $1/(x-3)$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The limit is $-1$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31562,18 +31549,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000348",
     inventoryCode: "R5-Q",
-    title: "Worked example for R5-Q",
-    promptMarkdown:
-      "Use the notes' simple differentiation material to handle: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions.",
+    title: "Differentiate a product with a logarithm",
+    promptMarkdown: "Differentiate $h(x)=x\\ln x$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Use the product rule with $u=x$ and $v=\\ln x$.",
+      "Compute $u'=1$ and $v'=1/x$.",
+      "Simplify $1\\cdot\\ln x+x\\cdot1/x$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$h'(x)=1+ln x$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31591,18 +31574,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000349",
     inventoryCode: "R6-Q",
-    title: "Worked example for R6-Q",
-    promptMarkdown:
-      "Use the notes' tangents and normals material to handle: compute tangent/normal equations from derivatives.",
+    title: "Find tangent and normal lines",
+    promptMarkdown: "For $y=4x+1/x$ at $(1,5)$, find the tangent and normal equations.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Differentiate: $y'=4-1/x^2$.",
+      "At $x=1$, the tangent slope is $3$.",
+      "Use slopes $3$ and $-1/3$ through $(1,5)$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The tangent is $y=3x+2$ and the normal is $x+3y=16$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31620,18 +31599,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000350",
     inventoryCode: "R7-Q",
-    title: "Worked example for R7-Q",
-    promptMarkdown:
-      "Use the notes' stationary points material to handle: locate and classify stationary points.",
+    title: "Classify cubic stationary points",
+    promptMarkdown: "Classify the stationary points of $y=2x^3-9x^2+12x-3$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Differentiate to get $y'=6(x-1)(x-2)$.",
+      "Stationary points occur at $x=1$ and $x=2$.",
+      "Check the sign of $y'$ across those points."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$(1,2)$ is a local maximum and $(2,1)$ is a local minimum.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31649,18 +31624,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000351",
     inventoryCode: "R8-Q",
-    title: "Worked example for R8-Q",
-    promptMarkdown:
-      "Use the notes' integration material to handle: basic antiderivatives and definite integrals.",
+    title: "Recover a function from its derivative",
+    promptMarkdown: "If $f'(x)=3x^2-2x+1$ and $f(2)=3$, find $f(x)$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Integrate to get $f(x)=x^3-x^2+x+C$.",
+      "Substitute $x=2$ and $f(2)=3$.",
+      "Solve for $C$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$f(x)=x^3-x^2+x-3$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31678,18 +31649,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000352",
     inventoryCode: "R9-Q",
-    title: "Worked example for R9-Q",
-    promptMarkdown:
-      "Use the notes' integration by substitution material to handle: choose substitutions and evaluate.",
+    title: "Use a suggested substitution",
+    promptMarkdown: "Evaluate $\\int x^2(x^3+1)^5\\,dx$ using $u=x^3+1$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Compute $du=3x^2\\,dx$.",
+      "Rewrite the integral as $\\frac13\\int u^5\\,du$.",
+      "Integrate and substitute back."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$\\int x^2(x^3+1)^5\\,dx=\\frac1{18}(x^3+1)^6+C$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31707,18 +31674,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000353",
     inventoryCode: "R10-Q",
-    title: "Worked example for R10-Q",
-    promptMarkdown:
-      "Use the notes' area and volume material to handle: areas under/between curves and volumes where included.",
+    title: "Area under a positive curve",
+    promptMarkdown: "Find the area under $f(x)=2x^2-1$ from $x=1$ to $2$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "The function is positive on $[1,2]$.",
+      "Integrate $2x^2-1$.",
+      "Evaluate from $1$ to $2$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The area is $11/3$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31736,18 +31699,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000354",
     inventoryCode: "R11-Q",
-    title: "Worked example for R11-Q",
-    promptMarkdown:
-      "Use the notes' logarithms material to handle: simplify and solve logarithmic expressions/equations.",
+    title: "Solve a logarithmic equation",
+    promptMarkdown: "Solve $\\ln x=3\\ln2+2\\ln3$.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Use $3\\ln2=\\ln2^3$ and $2\\ln3=\\ln3^2$.",
+      "Combine logs to get $\\ln(2^3\\cdot3^2)$.",
+      "Use one-to-one behaviour of $\\ln$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$x=72$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31765,18 +31724,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000355",
     inventoryCode: "R12-Q",
-    title: "Worked example for R12-Q",
+    title: "Find a remainder without division",
     promptMarkdown:
-      "Use the notes' remainder theorem material to handle: use polynomial division/remainders.",
+      "For $p(x)=x^3-5x^2+10x-6$, find the remainder on division by $x-2$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Use the remainder theorem with $a=2$.",
+      "Compute $p(2)=8-20+20-6$.",
+      "Simplify."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "The remainder is $2$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31794,18 +31750,14 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000356",
     inventoryCode: "R13-Q",
-    title: "Worked example for R13-Q",
-    promptMarkdown:
-      "Use the notes' binomial theorem material to handle: expand and identify binomial coefficients/terms.",
+    title: "Expand with Pascal's triangle",
+    promptMarkdown: "Expand $(x+y)^5$.",
     stepsMarkdown: [
-      "Identify the item as a theorem task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Use row $1,5,10,10,5,1$.",
+      "Decrease powers of $x$ from $5$ to $0$.",
+      "Increase powers of $y$ from $0$ to $5$."
     ],
-    conclusionMarkdown:
-      "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+    conclusionMarkdown: "$(x+y)^5=x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5$.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -31823,18 +31775,15 @@ export const fullCourseWorkedExamples: WorkedExample[] = [
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000357",
     inventoryCode: "R14-C",
-    title: "Worked example for R14-C",
-    promptMarkdown:
-      "Use the notes' answers for revision questions material to handle: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation.",
+    title: "Use answers as validation",
+    promptMarkdown: "Explain how the revision answers should be used in the app.",
     stepsMarkdown: [
-      "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-      "Write the formal anchor first: mixed prerequisite technique.",
-      "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-      "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-      "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+      "Attempt the revision problem first.",
+      "Submit the answer in the relevant format.",
+      "Use the answer section to validate and trigger remediation when needed."
     ],
     conclusionMarkdown:
-      "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      "The answer data closes the local-first revision loop without requiring the PDF.",
     sourceRefs: [
       {
         sourceId: "math1a-notes",
@@ -111247,21 +111196,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000344",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R1-Q: Solve $x(x-1)>0$ in interval notation.",
+      promptLatex: "x(x-1)>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(-\\infty,0)\\cup(1,\\infty)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The product is positive outside the roots $0$ and $1$.",
+      solutionLatex: "(-\\infty,0)\\cup(1,\\infty)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111270,7 +111217,14 @@ fullCourseQuestions.push(
           note: "R1-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R1-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111282,20 +111236,20 @@ fullCourseQuestions.push(
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+        "R1-Q: Enter the number of vertices in the triangular region from revision question 1(a).",
+      promptLatex: "0\\le y\\le2x,\\quad0\\le x\\le2",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
-        "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+        "The region is the triangle with vertices $(0,0)$, $(2,0)$, and $(2,4)$.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111304,7 +111258,14 @@ fullCourseQuestions.push(
           note: "R1-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R1-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111315,40 +111276,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000344",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R1-Q: Choose the safest rational-inequality method.",
+      promptLatex: "\\frac{x-1}{x+1}<1",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003433-3",
+          id: "00000007-0000-4000-8000-000000003433-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "Mark zeros of numerator and denominator, exclude denominator zeros, then test signs."
         },
         {
-          id: "00000007-0000-4000-8000-000000003433-4",
+          id: "00000007-0000-4000-8000-000000003433-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Cancel all denominator factors before checking the domain."
         },
         {
-          id: "00000007-0000-4000-8000-000000003433-5",
+          id: "00000007-0000-4000-8000-000000003433-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Solve rational inequalities by testing only the numerator."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003433-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003433-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Domain exclusions are part of the answer.",
+      solutionLatex: "\\text{sign chart with exclusions}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111357,7 +111314,14 @@ fullCourseQuestions.push(
           note: "R1-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R1-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111366,23 +111330,33 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000344",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R1-Q: Fill the absolute-value solution.",
+      promptLatex: "|x+1|<3",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000034491",
+            promptMarkdown: "Compound inequality.",
+            acceptedLatex: ["-3<x+1<3"],
+            hintMarkdown: "Use $|u|<a\\Rightarrow -a<u<a$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034492",
+            promptMarkdown: "Solution interval.",
+            acceptedLatex: ["-4<x<2"],
+            hintMarkdown: "Subtract $1$ throughout."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This matches revision answer 3(a).",
+      solutionLatex: "-4<x<2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111391,7 +111365,14 @@ fullCourseQuestions.push(
           note: "R1-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R1-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111402,21 +111383,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000344",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R1-Q: Type the revision-sheet answer for $1/(1-x)>1/2$.",
+      promptLatex: "\\frac1{1-x}>\\frac12",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["-1<x<1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The denominator sign controls the inequality direction.",
+      solutionLatex: "-1<x<1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111425,7 +111404,14 @@ fullCourseQuestions.push(
           note: "R1-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R1-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111436,21 +111422,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000345",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R2-Q: Type the exact value of $\\cos(\\pi/12)$.",
+      promptLatex: "\\cos\\frac{\\pi}{12}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{\\sqrt6+\\sqrt2}{4}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use $\\cos(45^\\circ-30^\\circ)$.",
+      solutionLatex: "\\frac{\\sqrt6+\\sqrt2}{4}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111459,7 +111443,14 @@ fullCourseQuestions.push(
           note: "R2-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R2-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111470,21 +111461,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000345",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R2-Q: Enter the amplitude.",
+      promptLatex: "y=3\\sin(2x-\\pi/4)",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "Amplitude is the absolute value of the sine coefficient.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111493,7 +111482,14 @@ fullCourseQuestions.push(
           note: "R2-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R2-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111504,40 +111500,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000345",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R2-Q: Choose the correct single-sine setup.",
+      promptLatex: "a\\sin x+b\\cos x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003443-3",
+          id: "00000007-0000-4000-8000-000000003443-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "For $a\\sin x+b\\cos x$, use $R=\\sqrt{a^2+b^2}$ and an acute angle from the coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000003443-4",
+          id: "00000007-0000-4000-8000-000000003443-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Set $R=a+b$ for every single-sine rewrite."
         },
         {
-          id: "00000007-0000-4000-8000-000000003443-5",
+          id: "00000007-0000-4000-8000-000000003443-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The phase angle is always $\\pi/4$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003443-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003443-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Then match signs and quadrant with the chosen form.",
+      solutionLatex: "R=\\sqrt{a^2+b^2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111546,7 +111538,14 @@ fullCourseQuestions.push(
           note: "R2-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R2-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111555,23 +111554,39 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000345",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R2-Q: Fill $\\sin(A+B)$ for acute $A,B$.",
+      promptLatex: "\\sin A=3/5,\\quad \\tan B=12/5",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000034591",
+            promptMarkdown: "$\\cos A$.",
+            acceptedLatex: ["\\cos A=\\frac45"],
+            hintMarkdown: "Use the $3$-$4$-$5$ triangle."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034592",
+            promptMarkdown: "$B$ triangle values.",
+            acceptedLatex: ["\\sin B=\\frac{12}{13},\\ \\cos B=\\frac5{13}"],
+            hintMarkdown: "Use the $5$-$12$-$13$ triangle."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034593",
+            promptMarkdown: "$\\sin(A+B)$.",
+            acceptedLatex: ["\\frac{63}{65}"],
+            hintMarkdown: "Use $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The numerator is $15+48=63$.",
+      solutionLatex: "\\sin(A+B)=\\frac{63}{65}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111580,7 +111595,14 @@ fullCourseQuestions.push(
           note: "R2-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R2-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111591,21 +111613,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000345",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R2-Q: Type the period.",
+      promptLatex: "y=-2\\cos(x/3+\\pi/2)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["6\\pi"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The period is $2\\pi/(1/3)=6\\pi$.",
+      solutionLatex: "6\\pi",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111614,7 +111634,14 @@ fullCourseQuestions.push(
           note: "R2-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R2-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111625,21 +111652,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000346",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R3-Q: domain/range, graph sketching, split functions, tangent identity. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R3-Q: Type the maximal domain of $f(x)=\\sqrt{25-x^2}$.",
+      promptLatex: "f(x)=\\sqrt{25-x^2}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["[-5,5]"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Require $25-x^2\\ge0$.",
+      solutionLatex: "[-5,5]",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111648,7 +111673,14 @@ fullCourseQuestions.push(
           note: "R3-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R3-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111659,21 +111691,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000346",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R3-Q: domain/range, graph sketching, split functions, tangent identity. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R3-Q: Enter $g(f(0))$.",
+      promptLatex: "f(x)=x+5,\\quad g(x)=x^2-3",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 22,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "$f(0)=5$ and $g(5)=22$.",
+      solutionLatex: "22",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111682,7 +111712,14 @@ fullCourseQuestions.push(
           note: "R3-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R3-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111693,40 +111730,38 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000346",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R3-Q: domain/range, graph sketching, split functions, tangent identity. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R3-Q: Choose the safest domain habit.",
+      promptLatex: "f(g(x))",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003453-3",
+          id: "00000007-0000-4000-8000-000000003453-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "Find domain restrictions before simplifying or composing functions."
         },
         {
-          id: "00000007-0000-4000-8000-000000003453-4",
+          id: "00000007-0000-4000-8000-000000003453-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Ignore square-root and denominator restrictions until after graphing."
         },
         {
-          id: "00000007-0000-4000-8000-000000003453-5",
+          id: "00000007-0000-4000-8000-000000003453-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "A composition always has the same domain as the outer function."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003453-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003453-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Composition domains must also satisfy the inner function.",
+      solutionLatex: "\\text{domain first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111735,7 +111770,14 @@ fullCourseQuestions.push(
           note: "R3-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R3-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111744,23 +111786,33 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000346",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R3-Q: domain/range, graph sketching, split functions, tangent identity. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R3-Q: Fill the composition calculation.",
+      promptLatex: "g(f(x)),\\quad f(x)=x+5,\\ g(x)=x^2-3",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000034691",
+            promptMarkdown: "Unexpanded composition.",
+            acceptedLatex: ["(x+5)^2-3"],
+            hintMarkdown: "Substitute $x+5$ into $g$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034692",
+            promptMarkdown: "Expanded form.",
+            acceptedLatex: ["x^2+10x+22"],
+            hintMarkdown: "Expand and collect terms."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This matches revision answer 12(b).",
+      solutionLatex: "g(f(x))=x^2+10x+22",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111769,7 +111821,14 @@ fullCourseQuestions.push(
           note: "R3-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R3-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111780,21 +111839,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000346",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R3-Q: domain/range, graph sketching, split functions, tangent identity. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R3-Q: Type the range condition for $f(x)=\\sqrt{x^2-5}$.",
+      promptLatex: "f(x)=\\sqrt{x^2-5}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["y\\ge0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "A principal square root is always non-negative.",
+      solutionLatex: "y\\ge0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111803,7 +111860,14 @@ fullCourseQuestions.push(
           note: "R3-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R3-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111814,21 +111878,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000347",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R4-Q: evaluate finite and infinite rational limits. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R4-Q: Type the limit value.",
+      promptLatex: "\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["-1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Cancel $(x-2)$ and substitute into $1/(x-3)$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111837,7 +111899,14 @@ fullCourseQuestions.push(
           note: "R4-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R4-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111848,21 +111917,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000347",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R4-Q: evaluate finite and infinite rational limits. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R4-Q: Enter the value of revision limit 14(b) as a decimal.",
+      promptLatex: "\\lim_{x\\to2}\\frac{x^2-5x+6}{2x^2-3x-2}",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: -0.2,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "Factor and cancel the common $(x-2)$ term.",
+      solutionLatex: "-\\frac15",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111871,7 +111938,14 @@ fullCourseQuestions.push(
           note: "R4-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R4-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111882,40 +111956,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000347",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R4-Q: evaluate finite and infinite rational limits. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R4-Q: Choose the correct infinite-limit method.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2-3x+7}{3x^2+x-1}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003463-3",
+          id: "00000007-0000-4000-8000-000000003463-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "For equal highest powers at infinity, use the ratio of leading coefficients."
         },
         {
-          id: "00000007-0000-4000-8000-000000003463-4",
+          id: "00000007-0000-4000-8000-000000003463-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "For equal highest powers, every rational limit is $0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003463-5",
+          id: "00000007-0000-4000-8000-000000003463-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Always substitute infinity into every term separately."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003463-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003463-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Leading coefficients give $2/3$.",
+      solutionLatex: "\\frac23",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111924,7 +111994,14 @@ fullCourseQuestions.push(
           note: "R4-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R4-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111933,23 +112010,39 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000347",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R4-Q: evaluate finite and infinite rational limits. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R4-Q: Fill the removable-limit calculation.",
+      promptLatex: "\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000034791",
+            promptMarkdown: "Denominator factorisation.",
+            acceptedLatex: ["(x-2)(x-3)"],
+            hintMarkdown: "Factor the denominator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034792",
+            promptMarkdown: "Simplified expression.",
+            acceptedLatex: ["\\frac1{x-3}"],
+            hintMarkdown: "Cancel the common nonzero factor for the limit."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034793",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["-1"],
+            hintMarkdown: "Substitute $x=2$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The original function has a hole, but the limit exists.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111958,7 +112051,14 @@ fullCourseQuestions.push(
           note: "R4-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R4-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -111969,21 +112069,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000347",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R4-Q: evaluate finite and infinite rational limits. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R4-Q: Type the infinite rational limit.",
+      promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2-3x+7}{3x^2+x-1}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac23"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The top and bottom have the same degree.",
+      solutionLatex: "\\frac23",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -111992,7 +112090,14 @@ fullCourseQuestions.push(
           note: "R4-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R4-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112003,21 +112108,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000348",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R5-Q: Type the derivative of $x\\ln x$.",
+      promptLatex: "\\frac{d}{dx}(x\\ln x)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["1+\\ln x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use the product rule.",
+      solutionLatex: "1+\\ln x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112026,7 +112129,14 @@ fullCourseQuestions.push(
           note: "R5-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R5-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112037,21 +112147,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000348",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R5-Q: Enter $f'(0)$.",
+      promptLatex: "f(x)=(2x+5)^3",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 150,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "$f'(x)=6(2x+5)^2$, so $f'(0)=150$.",
+      solutionLatex: "150",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112060,7 +112168,14 @@ fullCourseQuestions.push(
           note: "R5-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R5-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112071,40 +112186,35 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000348",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R5-Q: Choose the correct differentiation rule combination.",
+      promptLatex: "x\\cos2x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003473-3",
+          id: "00000007-0000-4000-8000-000000003473-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+          bodyMarkdown: "$x\\cos2x$ needs the product rule and the chain rule."
         },
         {
-          id: "00000007-0000-4000-8000-000000003473-4",
+          id: "00000007-0000-4000-8000-000000003473-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$x\\cos2x$ needs only the power rule."
         },
         {
-          id: "00000007-0000-4000-8000-000000003473-5",
+          id: "00000007-0000-4000-8000-000000003473-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "$x\\cos2x$ has derivative $\\cos2x$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003473-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003473-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Differentiate both $x$ and $\\cos2x$.",
+      solutionLatex: "\\text{product and chain rules}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112113,7 +112223,14 @@ fullCourseQuestions.push(
           note: "R5-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R5-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112122,23 +112239,39 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000348",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R5-Q: Fill the product-rule derivative.",
+      promptLatex: "\\frac{d}{dx}(x\\cos2x)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000034891",
+            promptMarkdown: "First product-rule term.",
+            acceptedLatex: ["\\cos2x"],
+            hintMarkdown: "Differentiate $x$ and leave $\\cos2x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034892",
+            promptMarkdown: "Second product-rule term.",
+            acceptedLatex: ["-2x\\sin2x"],
+            hintMarkdown: "Leave $x$ and differentiate $\\cos2x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034893",
+            promptMarkdown: "Final derivative.",
+            acceptedLatex: ["\\cos2x-2x\\sin2x"],
+            hintMarkdown: "Add the two terms."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This matches revision answer 15(j).",
+      solutionLatex: "\\cos2x-2x\\sin2x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112147,7 +112280,14 @@ fullCourseQuestions.push(
           note: "R5-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R5-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     }
   ] as Question[])
@@ -112162,21 +112302,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000348",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R5-Q: Type the derivative.",
+      promptLatex: "\\frac{d}{dx}e^{-x^2/2}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["-xe^{-x^2/2}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use the chain rule on the exponent.",
+      solutionLatex: "-xe^{-x^2/2}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112185,7 +112323,14 @@ fullCourseQuestions.push(
           note: "R5-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R5-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112196,21 +112341,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000349",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R6-Q: compute tangent/normal equations from derivatives. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R6-Q: Type the tangent line.",
+      promptLatex: "y=4x+\\frac1x,\\quad (1,5)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["y=3x+2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The derivative at $x=1$ is $3$.",
+      solutionLatex: "y=3x+2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112219,7 +112362,14 @@ fullCourseQuestions.push(
           note: "R6-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R6-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112230,21 +112380,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000349",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R6-Q: compute tangent/normal equations from derivatives. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R6-Q: Enter the tangent slope at $x=1$.",
+      promptLatex: "y=4x+\\frac1x",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "$y'=4-1/x^2$, so $y'(1)=3$.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112253,7 +112401,14 @@ fullCourseQuestions.push(
           note: "R6-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R6-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112264,40 +112419,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000349",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R6-Q: compute tangent/normal equations from derivatives. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R6-Q: Choose the normal-line rule.",
+      promptLatex: "m_T=3",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003483-3",
+          id: "00000007-0000-4000-8000-000000003483-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "The normal slope is the negative reciprocal of the tangent slope."
         },
         {
-          id: "00000007-0000-4000-8000-000000003483-4",
+          id: "00000007-0000-4000-8000-000000003483-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The normal slope is always equal to the tangent slope."
         },
         {
-          id: "00000007-0000-4000-8000-000000003483-5",
+          id: "00000007-0000-4000-8000-000000003483-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The normal slope is the reciprocal without changing sign."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003483-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003483-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Perpendicular nonzero slopes multiply to $-1$.",
+      solutionLatex: "m_N=-\\frac13",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112306,7 +112457,14 @@ fullCourseQuestions.push(
           note: "R6-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R6-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112315,23 +112473,39 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000349",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R6-Q: compute tangent/normal equations from derivatives. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R6-Q: Fill the normal-line calculation.",
+      promptLatex: "m_T=3,\\quad (1,5)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000034991",
+            promptMarkdown: "Normal slope.",
+            acceptedLatex: ["-\\frac13"],
+            hintMarkdown: "Take the negative reciprocal."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034992",
+            promptMarkdown: "Point-slope equation.",
+            acceptedLatex: ["y-5=-\\frac13(x-1)"],
+            hintMarkdown: "Use point-slope form."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000034993",
+            promptMarkdown: "Standard form.",
+            acceptedLatex: ["x+3y=16"],
+            hintMarkdown: "Rearrange."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This is revision answer 16(a).",
+      solutionLatex: "x+3y=16",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112340,7 +112514,14 @@ fullCourseQuestions.push(
           note: "R6-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R6-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112351,21 +112532,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000349",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R6-Q: compute tangent/normal equations from derivatives. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R6-Q: Type the normal line.",
+      promptLatex: "y=4x+\\frac1x,\\quad (1,5)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x+3y=16"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use normal slope $-1/3$ through $(1,5)$.",
+      solutionLatex: "x+3y=16",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112374,7 +112553,14 @@ fullCourseQuestions.push(
           note: "R6-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R6-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112385,21 +112571,20 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000350",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R7-Q: locate and classify stationary points. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R7-Q: Type the classified stationary points.",
+      promptLatex: "y=2x^3-9x^2+12x-3",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["(1,2)\\text{ max},\\ (2,1)\\text{ min}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
-        "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The derivative changes from positive to negative at $1$, then negative to positive at $2$.",
+      solutionLatex: "(1,2)\\text{ max},\\ (2,1)\\text{ min}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112408,7 +112593,14 @@ fullCourseQuestions.push(
           note: "R7-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R7-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112419,21 +112611,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000350",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R7-Q: locate and classify stationary points. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R7-Q: Enter the $x$-coordinate of the local maximum.",
+      promptLatex: "y=e^{2x}(1-x)",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 0.5,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "Revision answer 17(c) gives $(1/2,e/2)$.",
+      solutionLatex: "\\frac12",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112442,7 +112632,14 @@ fullCourseQuestions.push(
           note: "R7-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R7-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112453,40 +112650,37 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000350",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R7-Q: locate and classify stationary points. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R7-Q: Choose the correct first-derivative test statement.",
+      promptLatex: "f'\\text{ sign}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003493-3",
+          id: "00000007-0000-4000-8000-000000003493-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "A derivative changing from positive to negative gives a local maximum."
         },
         {
-          id: "00000007-0000-4000-8000-000000003493-4",
+          id: "00000007-0000-4000-8000-000000003493-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "A derivative changing from positive to negative gives a local minimum."
         },
         {
-          id: "00000007-0000-4000-8000-000000003493-5",
+          id: "00000007-0000-4000-8000-000000003493-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Any root of $f'$ is automatically a local maximum."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003493-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003493-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "A sign chart is often the safest classification method.",
+      solutionLatex: "+\\to-\\Rightarrow\\text{max}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112495,7 +112689,14 @@ fullCourseQuestions.push(
           note: "R7-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R7-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112504,23 +112705,40 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000350",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R7-Q: locate and classify stationary points. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R7-Q: Fill the classification from revision question 18.",
+      promptLatex: "f'(x)=x^2(2x-1)(x-1)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000035091",
+            promptMarkdown: "Stationary $x$-values.",
+            acceptedLatex: ["x=0,\\frac12,1"],
+            hintMarkdown: "Set each factor equal to zero."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035092",
+            promptMarkdown: "Local maximum.",
+            acceptedLatex: ["x=\\frac12\\text{ max}"],
+            hintMarkdown: "The derivative changes from positive to negative."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035093",
+            promptMarkdown: "Local minimum.",
+            acceptedLatex: ["x=1\\text{ min}"],
+            hintMarkdown: "The derivative changes from negative to positive."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The repeated factor at $0$ does not change the sign.",
+      solutionLatex:
+        "x=0\\text{ inflection},\\ x=\\frac12\\text{ max},\\ x=1\\text{ min}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112529,7 +112747,14 @@ fullCourseQuestions.push(
           note: "R7-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R7-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112541,20 +112766,20 @@ fullCourseQuestions.push(
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. R7-Q: locate and classify stationary points. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+        "R7-Q: Type the revision answer for the local maximum in question 19.",
+      promptLatex: "3(x-1)^2(x-2)^3(x-3)^4(x-4)",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x=2"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
-        "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The odd-power factor at $2$ changes the sign from positive to negative.",
+      solutionLatex: "x=2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112563,7 +112788,14 @@ fullCourseQuestions.push(
           note: "R7-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R7-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112574,21 +112806,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000351",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R8-Q: basic antiderivatives and definite integrals. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R8-Q: Type a primitive of $\\ln x$.",
+      promptLatex: "\\int\\ln x\\,dx",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x\\ln x-x+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use integration by parts or reverse the product-rule answer.",
+      solutionLatex: "x\\ln x-x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112597,7 +112827,14 @@ fullCourseQuestions.push(
           note: "R8-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R8-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112608,21 +112845,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000351",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R8-Q: basic antiderivatives and definite integrals. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R8-Q: Enter $\\int_0^1e^{3x}\\,dx$ as a decimal.",
+      promptLatex: "\\int_0^1e^{3x}\\,dx",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 6.361846,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "This is revision question 23(b).",
+      solutionLatex: "\\frac{e^3-1}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112631,7 +112866,14 @@ fullCourseQuestions.push(
           note: "R8-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R8-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112642,40 +112884,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000351",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R8-Q: basic antiderivatives and definite integrals. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R8-Q: Choose the correct constant rule.",
+      promptLatex: "\\int f(x)\\,dx",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003503-3",
+          id: "00000007-0000-4000-8000-000000003503-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "An indefinite integral needs a constant of integration; a definite integral does not."
         },
         {
-          id: "00000007-0000-4000-8000-000000003503-4",
+          id: "00000007-0000-4000-8000-000000003503-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "A definite integral needs $+C$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003503-5",
+          id: "00000007-0000-4000-8000-000000003503-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "No integral answer should ever include $+C$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003503-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003503-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Differentiate to check indefinite-integral answers.",
+      solutionLatex: "+C\\text{ for indefinite integrals}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112684,7 +112922,14 @@ fullCourseQuestions.push(
           note: "R8-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R8-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112693,23 +112938,39 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000351",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R8-Q: basic antiderivatives and definite integrals. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R8-Q: Fill the recovery calculation.",
+      promptLatex: "f'(x)=3x^2-2x+1,\\quad f(2)=3",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000035191",
+            promptMarkdown: "General antiderivative.",
+            acceptedLatex: ["x^3-x^2+x+C"],
+            hintMarkdown: "Integrate term by term."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035192",
+            promptMarkdown: "Equation for $C$.",
+            acceptedLatex: ["6+C=3"],
+            hintMarkdown: "Substitute $x=2$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035193",
+            promptMarkdown: "Function.",
+            acceptedLatex: ["x^3-x^2+x-3"],
+            hintMarkdown: "Solve $C=-3$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This matches revision answer 21.",
+      solutionLatex: "f(x)=x^3-x^2+x-3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112718,7 +112979,14 @@ fullCourseQuestions.push(
           note: "R8-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R8-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112729,21 +112997,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000351",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R8-Q: basic antiderivatives and definite integrals. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R8-Q: Type the antiderivative.",
+      promptLatex: "\\int\\frac{dx}{3x+1}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac13\\ln|3x+1|+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use the logarithmic integral rule.",
+      solutionLatex: "\\frac13\\ln|3x+1|+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112752,7 +113018,14 @@ fullCourseQuestions.push(
           note: "R8-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R8-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112763,21 +113036,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000352",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R9-Q: choose substitutions and evaluate. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R9-Q: Type the substituted antiderivative.",
+      promptLatex: "\\int x^2(x^3+1)^5\\,dx",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac1{18}(x^3+1)^6+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use $u=x^3+1$ and $du=3x^2\\,dx$.",
+      solutionLatex: "\\frac1{18}(x^3+1)^6+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112786,7 +113057,14 @@ fullCourseQuestions.push(
           note: "R9-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R9-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112797,21 +113075,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000352",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R9-Q: choose substitutions and evaluate. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R9-Q: Enter the revision answer for question 25(d).",
+      promptLatex: "\\int_5^{20}\\frac{t}{\\sqrt{t-4}}\\,dt",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 66,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "Use $u=t-4$ and change the limits.",
+      solutionLatex: "66",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112820,7 +113096,14 @@ fullCourseQuestions.push(
           note: "R9-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R9-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112831,40 +113114,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000352",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R9-Q: choose substitutions and evaluate. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R9-Q: Choose the correct definite-substitution habit.",
+      promptLatex: "u=g(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003513-3",
+          id: "00000007-0000-4000-8000-000000003513-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "For a definite substitution, change the limits to $u$-values or substitute back before evaluating."
         },
         {
-          id: "00000007-0000-4000-8000-000000003513-4",
+          id: "00000007-0000-4000-8000-000000003513-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Keep $x$-limits after converting the integrand to $u$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003513-5",
+          id: "00000007-0000-4000-8000-000000003513-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Never change limits in substitution."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003513-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003513-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Do not mix variables and limits.",
+      solutionLatex: "u=g(a),\\ g(b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112873,7 +113152,14 @@ fullCourseQuestions.push(
           note: "R9-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R9-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112884,33 +113170,37 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000352",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. R9-Q: choose substitutions and evaluate. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "R9-Q: Fill the substitution calculation.",
+      promptLatex: "\\int\\frac{e^x}{1+e^x}\\,dx",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000018031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000035291",
+            promptMarkdown: "Substitution.",
+            acceptedLatex: ["u=1+e^x"],
+            hintMarkdown: "Use the suggested inside expression."
           },
           {
-            id: "00000012-0000-4000-8000-000000018032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000035292",
+            promptMarkdown: "Differential.",
+            acceptedLatex: ["du=e^x\\,dx"],
+            hintMarkdown: "Differentiate $u$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035293",
+            promptMarkdown: "Final answer.",
+            acceptedLatex: ["\\ln(1+e^x)+C"],
+            hintMarkdown: "Integrate $1/u$ and substitute back."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This matches revision answer 24(i).",
+      solutionLatex: "\\ln(1+e^x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112919,7 +113209,14 @@ fullCourseQuestions.push(
           note: "R9-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R9-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112928,35 +113225,21 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000352",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. R9-Q: choose substitutions and evaluate. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "R9-Q: Type the antiderivative.",
+      promptLatex: "\\int\\frac{\\sin(\\ln x)}{x}\\,dx",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000018041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000018042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["-\\cos(\\ln x)+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use $u=\\ln x$.",
+      solutionLatex: "-\\cos(\\ln x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112965,7 +113248,14 @@ fullCourseQuestions.push(
           note: "R9-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R9-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -112976,21 +113266,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000353",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R10-Q: areas under/between curves and volumes where included. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R10-Q: Type the area for revision question 26(a).",
+      promptLatex: "\\int_1^2(2x^2-1)\\,dx",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac{11}{3}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The function is positive on the interval.",
+      solutionLatex: "\\frac{11}{3}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -112999,7 +113287,14 @@ fullCourseQuestions.push(
           note: "R10-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R10-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113011,20 +113306,19 @@ fullCourseQuestions.push(
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. R10-Q: areas under/between curves and volumes where included. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+        "R10-Q: Enter the volume for revision question 27(a) as a decimal.",
+      promptLatex: "V=\\pi\\int_0^1(x^2+1)^2\\,dx",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 5.864306,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "Use the disc method around the $x$-axis.",
+      solutionLatex: "\\frac{28\\pi}{15}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113033,7 +113327,14 @@ fullCourseQuestions.push(
           note: "R10-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R10-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113044,40 +113345,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000353",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R10-Q: areas under/between curves and volumes where included. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R10-Q: Choose the correct volume formula.",
+      promptLatex: "\\text{x-axis rotation}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003523-3",
+          id: "00000007-0000-4000-8000-000000003523-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+          bodyMarkdown: "Volume about the $x$-axis uses $V=\\pi\\int_a^b f(x)^2\\,dx$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003523-4",
+          id: "00000007-0000-4000-8000-000000003523-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Volume about the $x$-axis uses $V=\\int_a^b f(x)\\,dx$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003523-5",
+          id: "00000007-0000-4000-8000-000000003523-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Volume about the $x$-axis uses $V=2\\pi\\int_a^b f(x)\\,dx$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003523-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003523-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
-        "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The radius is $|f(x)|$, so the cross-sectional area is $\\pi f(x)^2$.",
+      solutionLatex: "V=\\pi\\int_a^bf(x)^2\\,dx",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113086,7 +113383,14 @@ fullCourseQuestions.push(
           note: "R10-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R10-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113095,23 +113399,39 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000353",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R10-Q: areas under/between curves and volumes where included. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R10-Q: Fill the area calculation for revision question 26(d).",
+      promptLatex: "\\int_0^3e^{-x/3}\\,dx",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000035391",
+            promptMarkdown: "Antiderivative.",
+            acceptedLatex: ["-3e^{-x/3}"],
+            hintMarkdown: "Find an antiderivative."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035392",
+            promptMarkdown: "Endpoint result.",
+            acceptedLatex: ["-3e^{-1}+3"],
+            hintMarkdown: "Evaluate from $0$ to $3$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035393",
+            promptMarkdown: "Final area.",
+            acceptedLatex: ["3-\\frac3e"],
+            hintMarkdown: "Rewrite $3e^{-1}$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This matches the revision answer.",
+      solutionLatex: "3-\\frac3e",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113120,7 +113440,14 @@ fullCourseQuestions.push(
           note: "R10-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R10-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113131,21 +113458,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000353",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R10-Q: areas under/between curves and volumes where included. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R10-Q: Type the disc-method formula.",
+      promptLatex: "\\text{volume about the }x\\text{-axis}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\pi\\int_a^b f(x)^2\\,dx"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Use this for revision question 27 style problems.",
+      solutionLatex: "\\pi\\int_a^b f(x)^2\\,dx",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113154,7 +113479,14 @@ fullCourseQuestions.push(
           note: "R10-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R10-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113165,21 +113497,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000354",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R11-Q: simplify and solve logarithmic expressions/equations. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R11-Q: Type the simplified value.",
+      promptLatex: "\\log_4 12-\\log_4 3",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "$\\log_4(12/3)=\\log_44=1$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113188,7 +113518,14 @@ fullCourseQuestions.push(
           note: "R11-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R11-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113199,21 +113536,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000354",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. R11-Q: simplify and solve logarithmic expressions/equations. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "20",
+      promptMarkdown: "R11-Q: Enter the solution for $x$.",
+      promptLatex: "\\ln x=3\\ln2+2\\ln3",
       validation: {
         kind: "numeric",
-        expected: 20,
+        expected: 72,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "20",
+      solutionMarkdown: "$x=2^3\\cdot3^2=72$.",
+      solutionLatex: "72",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113222,7 +113557,14 @@ fullCourseQuestions.push(
           note: "R11-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R11-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113233,40 +113575,36 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000354",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. R11-Q: simplify and solve logarithmic expressions/equations. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R11-Q: Choose the correct solving habit.",
+      promptLatex: "\\ln x=3\\ln2+2\\ln3",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003533-3",
+          id: "00000007-0000-4000-8000-000000003533-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "Use log laws to combine the right side before using one-to-one behaviour."
         },
         {
-          id: "00000007-0000-4000-8000-000000003533-4",
+          id: "00000007-0000-4000-8000-000000003533-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Divide by $\\ln$ as if it were a common factor."
         },
         {
-          id: "00000007-0000-4000-8000-000000003533-5",
+          id: "00000007-0000-4000-8000-000000003533-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Drop logarithms without first combining them."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003533-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003533-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Then $x=72$.",
+      solutionLatex: "\\ln x=\\ln(2^3 3^2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113275,7 +113613,14 @@ fullCourseQuestions.push(
           note: "R11-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R11-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113284,23 +113629,39 @@ fullCourseQuestions.push(
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000018",
       subTopicId: "00000003-0000-4000-8000-000000000354",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R11-Q: simplify and solve logarithmic expressions/equations. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R11-Q: Fill the exponential-equation substitution.",
+      promptLatex: "2^{2x+1}-17\\cdot2^x+8=0",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000035491",
+            promptMarkdown: "Substitution.",
+            acceptedLatex: ["u=2^x"],
+            hintMarkdown: "Use the repeated base."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035492",
+            promptMarkdown: "Quadratic in $u$.",
+            acceptedLatex: ["2u^2-17u+8=0"],
+            hintMarkdown: "Rewrite $2^{2x+1}$ as $2(2^x)^2$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000035493",
+            promptMarkdown: "Solutions.",
+            acceptedLatex: ["x=-1,3"],
+            hintMarkdown: "Solve for $u$, then for $x$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This matches revision answer 29(a).",
+      solutionLatex: "x=-1,3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113309,7 +113670,14 @@ fullCourseQuestions.push(
           note: "R11-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R11-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113320,21 +113688,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000354",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. R11-Q: simplify and solve logarithmic expressions/equations. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R11-Q: Type the solution for $x$.",
+      promptLatex: "\\log_x125=-3",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\frac15"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "$x^{-3}=125$, so $x=1/5$.",
+      solutionLatex: "\\frac15",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113343,7 +113709,14 @@ fullCourseQuestions.push(
           note: "R11-Q"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R11-Q",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113354,21 +113727,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000355",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. R12-Q: use polynomial division/remainders. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "R12-Q: Type the remainder theorem result.",
+      promptLatex: "\\frac{p(x)}{x-a}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["P\\Rightarrow Q", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["p(a)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R12-Q as a theorem study unit: use polynomial division/remainders. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The remainder on division by $x-a$ is $p(a)$.",
+      solutionLatex: "p(a)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113377,7 +113748,7 @@ fullCourseQuestions.push(
           note: "R12-Q"
         }
       ],
-      tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style"],
+      tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style", "authored-r1-practice"],
       isExtension: false
     },
     {
@@ -113388,21 +113759,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000355",
       kind: "numeric",
       difficulty: 2,
-      promptMarkdown:
-        "Exam-style computation. R12-Q: use polynomial division/remainders. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "21",
+      promptMarkdown: "R12-Q: Enter the remainder.",
+      promptLatex: "p(x)=x^3-5x^2+10x-6,\\quad x-2",
       validation: {
         kind: "numeric",
-        expected: 21,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R12-Q as a theorem study unit: use polynomial division/remainders. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "21",
+      solutionMarkdown: "$p(2)=2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113411,7 +113780,7 @@ fullCourseQuestions.push(
           note: "R12-Q"
         }
       ],
-      tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style"],
+      tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style", "authored-r1-practice"],
       isExtension: false
     },
     {
@@ -113422,40 +113791,35 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000355",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. R12-Q: use polynomial division/remainders. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "R12-Q: Choose the correct factor test.",
+      promptLatex: "x-a\\mid p(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003543-3",
+          id: "00000007-0000-4000-8000-000000003543-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+          bodyMarkdown: "$x-a$ is a factor exactly when $p(a)=0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003543-4",
+          id: "00000007-0000-4000-8000-000000003543-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "$x-a$ is a factor exactly when $p(a)=1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003543-5",
+          id: "00000007-0000-4000-8000-000000003543-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The remainder theorem only works for quadratics."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003543-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003543-a"]
       },
       hints: [
-        "Use the theorem role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R12-Q as a theorem study unit: use polynomial division/remainders. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Revision question 30 uses this to identify $x-1$ as a factor.",
+      solutionLatex: "p(a)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113464,7 +113828,7 @@ fullCourseQuestions.push(
           note: "R12-Q"
         }
       ],
-      tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style"],
+      tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style", "authored-r1-practice"],
       isExtension: false
     },
     {
@@ -113475,21 +113839,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000356",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. R13-Q: expand and identify binomial coefficients/terms. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "R13-Q: Type the binomial expansion.",
+      promptLatex: "(x+y)^5",
       validation: {
         kind: "latex",
-        acceptedLatex: ["P\\Rightarrow Q", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R13-Q as a theorem study unit: expand and identify binomial coefficients/terms. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Use Pascal row $1,5,10,10,5,1$.",
+      solutionLatex: "x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113498,7 +113860,7 @@ fullCourseQuestions.push(
           note: "R13-Q"
         }
       ],
-      tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style"],
+      tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style", "authored-r1-practice"],
       isExtension: false
     },
     {
@@ -113509,21 +113871,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000356",
       kind: "numeric",
       difficulty: 2,
-      promptMarkdown:
-        "Exam-style computation. R13-Q: expand and identify binomial coefficients/terms. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "21",
+      promptMarkdown: "R13-Q: Enter the coefficient of $x^{12}$.",
+      promptLatex: "(2x^3-3)^7",
       validation: {
         kind: "numeric",
-        expected: 21,
+        expected: -15120,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R13-Q as a theorem study unit: expand and identify binomial coefficients/terms. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "21",
+      solutionMarkdown: "This is revision answer 32(a).",
+      solutionLatex: "-15120",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113532,7 +113892,7 @@ fullCourseQuestions.push(
           note: "R13-Q"
         }
       ],
-      tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style"],
+      tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style", "authored-r1-practice"],
       isExtension: false
     },
     {
@@ -113543,40 +113903,35 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000356",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. R13-Q: expand and identify binomial coefficients/terms. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "R13-Q: Choose the binomial theorem pattern.",
+      promptLatex: "(a+b)^n",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003553-3",
+          id: "00000007-0000-4000-8000-000000003553-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+          bodyMarkdown: "The coefficient of $a^{n-k}b^k$ is $\\binom nk$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003553-4",
+          id: "00000007-0000-4000-8000-000000003553-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Every term in $(a+b)^n$ has coefficient $1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000003553-5",
+          id: "00000007-0000-4000-8000-000000003553-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The powers of $a$ and $b$ both increase together."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003553-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003553-a"]
       },
       hints: [
-        "Use the theorem role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R13-Q as a theorem study unit: expand and identify binomial coefficients/terms. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "One power decreases as the other increases.",
+      solutionLatex: "\\binom nk a^{n-k}b^k",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113585,7 +113940,7 @@ fullCourseQuestions.push(
           note: "R13-Q"
         }
       ],
-      tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style"],
+      tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style", "authored-r1-practice"],
       isExtension: false
     },
     {
@@ -113596,21 +113951,19 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000357",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. R14-C: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Classify, solve, check conditions, and compare with selected-answer form.",
-      promptLatex: "answer",
+      promptMarkdown: "R14-C: Type the scope of the revision answer bank.",
+      promptLatex: "R1\\text{ answer bank}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["answer", "answer"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["32\\text{ revision questions}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R14-C as a computation study unit: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The answer section covers all revision questions.",
+      solutionLatex: "32\\text{ revision questions}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113619,7 +113972,14 @@ fullCourseQuestions.push(
           note: "R14-C"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R14-C", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R14-C",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113631,20 +113991,19 @@ fullCourseQuestions.push(
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. R14-C: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "21",
+        "R14-C: Enter the number of revision questions covered by the answer bank.",
+      promptLatex: "\\text{Revision questions}",
       validation: {
         kind: "numeric",
-        expected: 21,
+        expected: 32,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Write the formal object first, then simplify or compute."
+        "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
-      solutionMarkdown:
-        "Use R14-C as a computation study unit: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "21",
+      solutionMarkdown: "The sheet lists questions 1 through 32.",
+      solutionLatex: "32",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113653,7 +114012,14 @@ fullCourseQuestions.push(
           note: "R14-C"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R14-C", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R14-C",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     },
     {
@@ -113664,40 +114030,37 @@ fullCourseQuestions.push(
       subTopicId: "00000003-0000-4000-8000-000000000357",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. R14-C: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "R14-C: Choose how the app should use the answer section.",
+      promptLatex: "R1\\text{ answers}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000003563-3",
+          id: "00000007-0000-4000-8000-000000003563-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            "The answer bank validates attempts and routes weak areas back into warmup/remediation."
         },
         {
-          id: "00000007-0000-4000-8000-000000003563-4",
+          id: "00000007-0000-4000-8000-000000003563-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The answer bank replaces all worked solution steps."
         },
         {
-          id: "00000007-0000-4000-8000-000000003563-5",
+          id: "00000007-0000-4000-8000-000000003563-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The answer bank is only a PDF-viewer index."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000003563-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000003563-a"]
       },
       hints: [
-        "Use the computation role and the section C10.P Problems for Chapter 10.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
+        "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
       ],
       solutionMarkdown:
-        "Use R14-C as a computation study unit: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The product remains a local-first study tool, not a PDF reader.",
+      solutionLatex: "\\text{validation and remediation}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -113706,7 +114069,14 @@ fullCourseQuestions.push(
           note: "R14-C"
         }
       ],
-      tags: ["R1", "C10.P", "computation", "R14-C", "exam-style"],
+      tags: [
+        "R1",
+        "C10.P",
+        "computation",
+        "R14-C",
+        "exam-style",
+        "authored-r1-practice"
+      ],
       isExtension: false
     }
   ] as Question[])
@@ -114640,13 +115010,13 @@ export const fullCourseBossFights: BossFight[] = [
       "00000007-0000-4000-8000-000000003431",
       "00000007-0000-4000-8000-000000003432",
       "00000007-0000-4000-8000-000000003433",
-      "00000007-0000-4000-8000-000000003434",
       "00000007-0000-4000-8000-000000003435",
       "00000007-0000-4000-8000-000000003441",
       "00000007-0000-4000-8000-000000003442",
       "00000007-0000-4000-8000-000000003443",
-      "00000007-0000-4000-8000-000000003444",
-      "00000007-0000-4000-8000-000000003445"
+      "00000007-0000-4000-8000-000000003445",
+      "00000007-0000-4000-8000-000000003451",
+      "00000007-0000-4000-8000-000000003452"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -149060,7 +149430,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003431",
-    title: "R1-Q answer help",
+    title: "R1-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149081,7 +149451,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003432",
-    title: "R1-Q answer help",
+    title: "R1-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149101,7 +149471,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003433",
-    title: "R1-Q answer help",
+    title: "R1-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149121,12 +149491,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003434",
-    title: "R1-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R1-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149142,7 +149511,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003435",
-    title: "R1-Q answer help",
+    title: "R1-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149163,7 +149532,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003441",
-    title: "R2-Q answer help",
+    title: "R2-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149184,7 +149553,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003442",
-    title: "R2-Q answer help",
+    title: "R2-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149204,7 +149573,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003443",
-    title: "R2-Q answer help",
+    title: "R2-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149224,12 +149593,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003444",
-    title: "R2-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R2-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149245,7 +149613,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003445",
-    title: "R2-Q answer help",
+    title: "R2-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149266,7 +149634,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003451",
-    title: "R3-Q answer help",
+    title: "R3-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149287,7 +149655,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003452",
-    title: "R3-Q answer help",
+    title: "R3-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149307,7 +149675,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003453",
-    title: "R3-Q answer help",
+    title: "R3-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149327,12 +149695,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003454",
-    title: "R3-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R3-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149348,7 +149715,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003455",
-    title: "R3-Q answer help",
+    title: "R3-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149369,7 +149736,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003461",
-    title: "R4-Q answer help",
+    title: "R4-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149390,7 +149757,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003462",
-    title: "R4-Q answer help",
+    title: "R4-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149410,7 +149777,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003463",
-    title: "R4-Q answer help",
+    title: "R4-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149430,12 +149797,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003464",
-    title: "R4-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R4-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149451,7 +149817,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003465",
-    title: "R4-Q answer help",
+    title: "R4-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149472,7 +149838,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003471",
-    title: "R5-Q answer help",
+    title: "R5-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149493,7 +149859,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003472",
-    title: "R5-Q answer help",
+    title: "R5-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149513,7 +149879,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003473",
-    title: "R5-Q answer help",
+    title: "R5-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149533,12 +149899,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003474",
-    title: "R5-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R5-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149554,7 +149919,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003475",
-    title: "R5-Q answer help",
+    title: "R5-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149575,7 +149940,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003481",
-    title: "R6-Q answer help",
+    title: "R6-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149596,7 +149961,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003482",
-    title: "R6-Q answer help",
+    title: "R6-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149616,7 +149981,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003483",
-    title: "R6-Q answer help",
+    title: "R6-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149636,12 +150001,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003484",
-    title: "R6-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R6-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149657,7 +150021,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003485",
-    title: "R6-Q answer help",
+    title: "R6-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149678,7 +150042,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003491",
-    title: "R7-Q answer help",
+    title: "R7-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149699,7 +150063,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003492",
-    title: "R7-Q answer help",
+    title: "R7-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149719,7 +150083,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003493",
-    title: "R7-Q answer help",
+    title: "R7-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149739,12 +150103,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003494",
-    title: "R7-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R7-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149760,7 +150123,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003495",
-    title: "R7-Q answer help",
+    title: "R7-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149781,7 +150144,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003501",
-    title: "R8-Q answer help",
+    title: "R8-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149802,7 +150165,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003502",
-    title: "R8-Q answer help",
+    title: "R8-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149822,7 +150185,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003503",
-    title: "R8-Q answer help",
+    title: "R8-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149842,12 +150205,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003504",
-    title: "R8-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R8-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -149863,7 +150225,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003505",
-    title: "R8-Q answer help",
+    title: "R8-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149884,7 +150246,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003511",
-    title: "R9-Q answer help",
+    title: "R9-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149905,7 +150267,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003512",
-    title: "R9-Q answer help",
+    title: "R9-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149925,7 +150287,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003513",
-    title: "R9-Q answer help",
+    title: "R9-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149945,7 +150307,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003514",
-    title: "R9-Q answer help",
+    title: "R9-Q R1 answer help",
     examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -149965,11 +150327,12 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003515",
-    title: "R9-Q answer help",
-    examples: ["condition then result", "P then Q"],
+    title: "R9-Q R1 answer help",
+    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question."
+      "Giving only a final answer without the method implied by the question.",
+      "Using plain text where LaTeX grouping is required."
     ],
     sourceRefs: [
       {
@@ -149985,7 +150348,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003521",
-    title: "R10-Q answer help",
+    title: "R10-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150006,7 +150369,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003522",
-    title: "R10-Q answer help",
+    title: "R10-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150026,7 +150389,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003523",
-    title: "R10-Q answer help",
+    title: "R10-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150046,12 +150409,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003524",
-    title: "R10-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R10-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -150067,7 +150429,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003525",
-    title: "R10-Q answer help",
+    title: "R10-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150088,7 +150450,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003531",
-    title: "R11-Q answer help",
+    title: "R11-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150109,7 +150471,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003532",
-    title: "R11-Q answer help",
+    title: "R11-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150129,7 +150491,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003533",
-    title: "R11-Q answer help",
+    title: "R11-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150149,12 +150511,11 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003534",
-    title: "R11-Q answer help",
-    examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+    title: "R11-Q R1 answer help",
+    examples: ["condition then result", "P then Q"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
-      "Giving only a final answer without the method implied by the question.",
-      "Using plain text where LaTeX grouping is required."
+      "Giving only a final answer without the method implied by the question."
     ],
     sourceRefs: [
       {
@@ -150170,7 +150531,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003535",
-    title: "R11-Q answer help",
+    title: "R11-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150191,7 +150552,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003541",
-    title: "R12-Q answer help",
+    title: "R12-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150212,7 +150573,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003542",
-    title: "R12-Q answer help",
+    title: "R12-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150232,7 +150593,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003543",
-    title: "R12-Q answer help",
+    title: "R12-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150252,7 +150613,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003551",
-    title: "R13-Q answer help",
+    title: "R13-Q R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150273,7 +150634,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003552",
-    title: "R13-Q answer help",
+    title: "R13-Q R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150293,7 +150654,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003553",
-    title: "R13-Q answer help",
+    title: "R13-Q R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150313,7 +150674,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003561",
-    title: "R14-C answer help",
+    title: "R14-C R1 answer help",
     examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150334,7 +150695,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003562",
-    title: "R14-C answer help",
+    title: "R14-C R1 answer help",
     examples: ["3", "-1.25", "0.001"],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -150354,7 +150715,7 @@ export const fullCourseAnswerHelp: AnswerHelp[] = [
     createdAt: "2026-05-19T00:00:00.000Z",
     updatedAt: "2026-05-19T00:00:00.000Z",
     questionId: "00000007-0000-4000-8000-000000003563",
-    title: "R14-C answer help",
+    title: "R14-C R1 answer help",
     examples: ["Choose one option only."],
     commonMistakes: [
       "Dropping the condition or domain restriction.",
@@ -159822,7 +160183,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000344",
     lessonBlockId: "00000004-0000-4000-8000-000000000344",
@@ -159850,7 +160211,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000345",
     lessonBlockId: "00000004-0000-4000-8000-000000000345",
@@ -159878,7 +160239,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000346",
     lessonBlockId: "00000004-0000-4000-8000-000000000346",
@@ -159906,7 +160267,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000347",
     lessonBlockId: "00000004-0000-4000-8000-000000000347",
@@ -159934,7 +160295,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000348",
     lessonBlockId: "00000004-0000-4000-8000-000000000348",
@@ -159961,7 +160322,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000349",
     lessonBlockId: "00000004-0000-4000-8000-000000000349",
@@ -159988,7 +160349,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000350",
     lessonBlockId: "00000004-0000-4000-8000-000000000350",
@@ -160015,7 +160376,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000351",
     lessonBlockId: "00000004-0000-4000-8000-000000000351",
@@ -160042,7 +160403,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000352",
     lessonBlockId: "00000004-0000-4000-8000-000000000352",
@@ -160069,7 +160430,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000353",
     lessonBlockId: "00000004-0000-4000-8000-000000000353",
@@ -160096,7 +160457,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 5,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000354",
     lessonBlockId: "00000004-0000-4000-8000-000000000354",
@@ -160123,7 +160484,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000355",
     lessonBlockId: "00000004-0000-4000-8000-000000000355",
@@ -160148,7 +160509,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000356",
     lessonBlockId: "00000004-0000-4000-8000-000000000356",
@@ -160174,7 +160535,7 @@ export const fullCourseInventoryEntries: FullCourseInventoryEntry[] = [
     widgetKey: "revision-gauntlet",
     questionCount: 3,
     qualityStatus: "exam-ready",
-    authoredOverlay: false,
+    authoredOverlay: true,
     topicId: "00000002-0000-4000-8000-000000000018",
     subTopicId: "00000003-0000-4000-8000-000000000357",
     lessonBlockId: "00000004-0000-4000-8000-000000000357",
@@ -318183,7 +318544,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003435"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch regions, solve polynomial/rational/absolute inequalities. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point."
       },
       {
         id: "00000003-0000-4000-8000-000000000345",
@@ -318213,7 +318574,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003445"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. exact values, compound/double-angle formulae, amplitude/period, single-sine form. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$."
       },
       {
         id: "00000003-0000-4000-8000-000000000346",
@@ -318243,7 +318604,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003455"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. domain/range, graph sketching, split functions, tangent identity. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points."
       },
       {
         id: "00000003-0000-4000-8000-000000000347",
@@ -318273,7 +318634,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003465"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate finite and infinite rational limits. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "For rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients."
       },
       {
         id: "00000003-0000-4000-8000-000000000348",
@@ -318303,7 +318664,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003475"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule."
       },
       {
         id: "00000003-0000-4000-8000-000000000349",
@@ -318333,7 +318694,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003485"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. compute tangent/normal equations from derivatives. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "Tangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical."
       },
       {
         id: "00000003-0000-4000-8000-000000000350",
@@ -318362,7 +318723,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003495"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. locate and classify stationary points. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "Stationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection."
       },
       {
         id: "00000003-0000-4000-8000-000000000351",
@@ -318391,7 +318752,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003505"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. basic antiderivatives and definite integrals. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$."
       },
       {
         id: "00000003-0000-4000-8000-000000000352",
@@ -318420,7 +318781,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003515"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions and evaluate. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral."
       },
       {
         id: "00000003-0000-4000-8000-000000000353",
@@ -318449,7 +318810,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003525"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. areas under/between curves and volumes where included. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "Area questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area."
       },
       {
         id: "00000003-0000-4000-8000-000000000354",
@@ -318478,7 +318839,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003535"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify and solve logarithmic expressions/equations. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$."
       },
       {
         id: "00000003-0000-4000-8000-000000000355",
@@ -318505,7 +318866,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003543"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. use polynomial division/remainders. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division."
       },
       {
         id: "00000003-0000-4000-8000-000000000356",
@@ -318532,7 +318893,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003553"
         ],
         lessonMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. expand and identify binomial coefficients/terms. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$."
       },
       {
         id: "00000003-0000-4000-8000-000000000357",
@@ -318560,7 +318921,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "00000007-0000-4000-8000-000000003563"
         ],
         lessonMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision."
+          "The answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution."
       }
     ],
     lessonBlocks: [
@@ -318573,10 +318934,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000344",
         inventoryCode: "R1-Q",
         kind: "computation",
-        title: "R1-Q Inequalities and absolute values",
+        title: "R1 Inequalities And Absolute Values",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. sketch regions, solve polynomial/rational/absolute inequalities. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The revision sheet starts with graphing regions and solving polynomial, rational, and absolute-value inequalities. Use sign charts for factored polynomial/rational expressions, remember to exclude zeros of denominators, and split absolute-value inequalities into distance statements or cases. For sketching regions, draw every boundary first and then test one point.",
+        bodyLatex:
+          "x(x-1)>0\\Rightarrow x<0\\text{ or }x>1,\\qquad |x+1|<3\\Rightarrow -4<x<2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318604,10 +318966,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000345",
         inventoryCode: "R2-Q",
         kind: "computation",
-        title: "R2-Q Trigonometry",
+        title: "R2 Trigonometry Revision",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. exact values, compound/double-angle formulae, amplitude/period, single-sine form. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The trigonometry revision covers exact values, compound-angle formulae, double-angle formulae, amplitude and period, and rewriting $a\\sin x+b\\cos x$ as a single sine function. Keep exact triangles visible: if $\\sin A=3/5$ and $A$ is acute, then $\\cos A=4/5$.",
+        bodyLatex:
+          "\\cos\\frac{\\pi}{12}=\\frac{\\sqrt6+\\sqrt2}{4},\\qquad R\\sin(x+\\alpha)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318635,10 +318998,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000346",
         inventoryCode: "R3-Q",
         kind: "computation",
-        title: "R3-Q Functions",
+        title: "R3 Functions Revision",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. domain/range, graph sketching, split functions, tangent identity. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The functions revision asks for domains, ranges, sketches, even/odd extensions, compositions, products, quotients, and explicit formulae. Work from restrictions first: square roots need non-negative radicands, denominators cannot vanish, and trig functions bring their own excluded points.",
+        bodyLatex: "g(f(x))=(x+5)^2-3=x^2+10x+22",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318666,10 +319029,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000347",
         inventoryCode: "R4-Q",
         kind: "computation",
-        title: "R4-Q Limits of rational functions",
+        title: "R4 Rational Function Limits",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate finite and infinite rational limits. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "For rational limits, try direct substitution first. If it gives $0/0$, factor and cancel only common factors, while remembering the original function may still have a hole. For limits at infinity, compare leading powers and leading coefficients.",
+        bodyLatex: "\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}=-1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318697,10 +319060,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000348",
         inventoryCode: "R5-Q",
         kind: "computation",
-        title: "R5-Q Simple differentiation",
+        title: "R5 Simple Differentiation Revision",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The differentiation revision mixes power, chain, product, quotient, trig, exponential, and logarithmic derivatives. Classify the expression before differentiating. Products such as $x\\cos2x$ need the product rule; composites such as $\\cos(x^3)$ need the chain rule.",
+        bodyLatex: "\\frac{d}{dx}(x\\ln x)=1+ln x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318728,10 +319091,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000349",
         inventoryCode: "R6-Q",
         kind: "computation",
-        title: "R6-Q Tangents and normals",
+        title: "R6 Tangents And Normals",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. compute tangent/normal equations from derivatives. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "Tangent and normal questions require a point and a slope. Differentiate to find the tangent slope, then use point-slope form. The normal slope is the negative reciprocal of the tangent slope, unless the tangent is horizontal or vertical.",
+        bodyLatex: "m_T=f'(a),\\qquad m_N=-\\frac1{m_T}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318759,10 +319122,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000350",
         inventoryCode: "R7-Q",
         kind: "computation",
-        title: "R7-Q Stationary points",
+        title: "R7 Stationary Points",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. locate and classify stationary points. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "Stationary-point revision focuses on locating $f'(x)=0$ and classifying by sign changes or second-derivative information. A derivative that changes from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change often indicates a stationary point of inflection.",
+        bodyLatex: "f'(x)=0\\quad\\text{and sign changes classify maxima/minima}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318790,10 +319153,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000351",
         inventoryCode: "R8-Q",
         kind: "computation",
-        title: "R8-Q Integration",
+        title: "R8 Integration Revision",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. basic antiderivatives and definite integrals. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The integration revision covers basic antiderivatives, definite integrals, and recovering a function from its derivative plus one point. Always differentiate an indefinite-integral answer to check it. For a recovery problem, integrate first, then use the point to determine $C$.",
+        bodyLatex: "\\int\\ln x\\,dx=x\\ln x-x+C",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318821,10 +319184,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000352",
         inventoryCode: "R9-Q",
         kind: "computation",
-        title: "R9-Q Integration by substitution",
+        title: "R9 Integration By Substitution",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. choose substitutions and evaluate. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The substitution revision asks you to choose a suggested $u$, rewrite the differential, and either substitute back for indefinite integrals or change limits for definite integrals. The common trap is leaving a spare factor of $x$ or mixing $x$-limits with a $u$-integral.",
+        bodyLatex: "u=x^3+1\\Rightarrow du=3x^2\\,dx",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318852,10 +319215,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000353",
         inventoryCode: "R10-Q",
         kind: "computation",
-        title: "R10-Q Area and volume",
+        title: "R10 Area And Volume Revision",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. areas under/between curves and volumes where included. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "Area questions ask for geometric area, so split at zeros or use $|f|$ when necessary. Volume about the $x$-axis uses the disc formula\n\n$$V=\\pi\\int_a^b f(x)^2\\,dx.$$\n\nCheck whether the curve crosses the axis before using a signed integral as an area.",
+        bodyLatex: "A=\\int_a^b |f(x)|\\,dx,\\qquad V=\\pi\\int_a^b f(x)^2\\,dx",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318883,10 +319246,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000354",
         inventoryCode: "R11-Q",
         kind: "computation",
-        title: "R11-Q Logarithms",
+        title: "R11 Logarithms Revision",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. simplify and solve logarithmic expressions/equations. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The logarithms revision asks for simplification and solving. Use product, quotient, and power laws, then convert exponential equations to a single base where possible. For $\\ln x=3\\ln2+2\\ln3$, combine the right side as $\\ln(2^3 3^2)$.",
+        bodyLatex: "\\log_4 12-\\log_4 3=\\log_4 4=1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318914,10 +319277,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000355",
         inventoryCode: "R12-Q",
         kind: "theorem",
-        title: "R12-Q Remainder theorem",
+        title: "R12 Remainder Theorem",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. use polynomial division/remainders. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The remainder theorem says that when $p(x)$ is divided by $x-a$, the remainder is $p(a)$. A linear factor $x-a$ is a factor exactly when $p(a)=0$. This lets you test remainders without polynomial division.",
+        bodyLatex: "p(x)\\text{ divided by }x-a\\text{ has remainder }p(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318943,10 +319306,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000356",
         inventoryCode: "R13-Q",
         kind: "theorem",
-        title: "R13-Q Binomial theorem",
+        title: "R13 Binomial Theorem",
         bodyMarkdown:
-          "Know the hypotheses, conclusion, and how it is used in computations or proofs. expand and identify binomial coefficients/terms. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "P\\Rightarrow Q",
+          "The binomial theorem expands powers of two-term expressions. Track the coefficient, the power chosen from each term, and the target power of $x$. Pascal's triangle is a quick way to expand small powers such as $(x+y)^5$.",
+        bodyLatex: "(a+b)^n=\\sum_{k=0}^n\\binom nk a^{n-k}b^k",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -318972,10 +319335,10 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000357",
         inventoryCode: "R14-C",
         kind: "computation",
-        title: "R14-C Answers for Revision Questions",
+        title: "R14 Revision Answer Data",
         bodyMarkdown:
-          "Set up the calculation cleanly, execute each algebraic step, and check the result. revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Core method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing. Formal anchor: mixed prerequisite technique. Common trap: Jumping to a memorised method before classifying the problem. Exam move: Classify, solve, check conditions, and compare with selected-answer form. This lesson is tied to C10.P Problems for Chapter 10 and is included as an exam-ready study unit for R1. Prerequisite algebra and calculus revision.",
-        bodyLatex: "answer",
+          "The answer section supplies validation targets for the revision gauntlet and warmup remediation. It covers all 32 revision questions across inequalities, trig, functions, rational limits, differentiation, tangents/normals, stationary points, integration, substitution, area/volume, logarithms, the remainder theorem, and the binomial theorem. Treat the answers as checks after doing the method, not as a replacement for the worked solution.",
+        bodyLatex: "32\\text{ revision questions with selected-answer validation}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319002,18 +319365,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000344",
         inventoryCode: "R1-Q",
-        title: "Worked example for R1-Q",
-        promptMarkdown:
-          "Use the notes' inequalities and absolute values material to handle: sketch regions, solve polynomial/rational/absolute inequalities.",
+        title: "Solve a polynomial inequality",
+        promptMarkdown: "Solve $x(x-1)>0$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Find critical points $x=0$ and $x=1$.",
+          "Test the signs on $(-\\infty,0)$, $(0,1)$, and $(1,\\infty)$.",
+          "Keep intervals where the product is positive."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The solution is $x<0$ or $x>1$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319031,18 +319390,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000345",
         inventoryCode: "R2-Q",
-        title: "Worked example for R2-Q",
+        title: "Use compound angles",
         promptMarkdown:
-          "Use the notes' trigonometry material to handle: exact values, compound/double-angle formulae, amplitude/period, single-sine form.",
+          "If $\\sin A=3/5$ and $\\tan B=12/5$ with $A,B$ acute, find $\\sin(A+B)$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Find $\\cos A=4/5$.",
+          "From $\\tan B=12/5$, use a $5$-$12$-$13$ triangle.",
+          "Use $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\sin(A+B)=63/65$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319060,18 +319416,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000346",
         inventoryCode: "R3-Q",
-        title: "Worked example for R3-Q",
-        promptMarkdown:
-          "Use the notes' functions material to handle: domain/range, graph sketching, split functions, tangent identity.",
+        title: "Compose two functions",
+        promptMarkdown: "Given $f(x)=x+5$ and $g(x)=x^2-3$, find $g(f(x))$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Substitute $f(x)$ into $g$.",
+          "Compute $(x+5)^2-3$.",
+          "Expand and simplify."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$g(f(x))=x^2+10x+22$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319089,18 +319441,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000347",
         inventoryCode: "R4-Q",
-        title: "Worked example for R4-Q",
-        promptMarkdown:
-          "Use the notes' limits of rational functions material to handle: evaluate finite and infinite rational limits.",
+        title: "Factor a removable limit",
+        promptMarkdown: "Evaluate $\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Factor the denominator as $(x-2)(x-3)$.",
+          "Cancel the common factor for the limit calculation.",
+          "Substitute $x=2$ into $1/(x-3)$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The limit is $-1$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319118,18 +319466,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000348",
         inventoryCode: "R5-Q",
-        title: "Worked example for R5-Q",
-        promptMarkdown:
-          "Use the notes' simple differentiation material to handle: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions.",
+        title: "Differentiate a product with a logarithm",
+        promptMarkdown: "Differentiate $h(x)=x\\ln x$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Use the product rule with $u=x$ and $v=\\ln x$.",
+          "Compute $u'=1$ and $v'=1/x$.",
+          "Simplify $1\\cdot\\ln x+x\\cdot1/x$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$h'(x)=1+ln x$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319147,18 +319491,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000349",
         inventoryCode: "R6-Q",
-        title: "Worked example for R6-Q",
+        title: "Find tangent and normal lines",
         promptMarkdown:
-          "Use the notes' tangents and normals material to handle: compute tangent/normal equations from derivatives.",
+          "For $y=4x+1/x$ at $(1,5)$, find the tangent and normal equations.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Differentiate: $y'=4-1/x^2$.",
+          "At $x=1$, the tangent slope is $3$.",
+          "Use slopes $3$ and $-1/3$ through $(1,5)$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The tangent is $y=3x+2$ and the normal is $x+3y=16$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319176,18 +319517,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000350",
         inventoryCode: "R7-Q",
-        title: "Worked example for R7-Q",
-        promptMarkdown:
-          "Use the notes' stationary points material to handle: locate and classify stationary points.",
+        title: "Classify cubic stationary points",
+        promptMarkdown: "Classify the stationary points of $y=2x^3-9x^2+12x-3$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Differentiate to get $y'=6(x-1)(x-2)$.",
+          "Stationary points occur at $x=1$ and $x=2$.",
+          "Check the sign of $y'$ across those points."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+          "$(1,2)$ is a local maximum and $(2,1)$ is a local minimum.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319205,18 +319543,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000351",
         inventoryCode: "R8-Q",
-        title: "Worked example for R8-Q",
-        promptMarkdown:
-          "Use the notes' integration material to handle: basic antiderivatives and definite integrals.",
+        title: "Recover a function from its derivative",
+        promptMarkdown: "If $f'(x)=3x^2-2x+1$ and $f(2)=3$, find $f(x)$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Integrate to get $f(x)=x^3-x^2+x+C$.",
+          "Substitute $x=2$ and $f(2)=3$.",
+          "Solve for $C$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$f(x)=x^3-x^2+x-3$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319234,18 +319568,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000352",
         inventoryCode: "R9-Q",
-        title: "Worked example for R9-Q",
-        promptMarkdown:
-          "Use the notes' integration by substitution material to handle: choose substitutions and evaluate.",
+        title: "Use a suggested substitution",
+        promptMarkdown: "Evaluate $\\int x^2(x^3+1)^5\\,dx$ using $u=x^3+1$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Compute $du=3x^2\\,dx$.",
+          "Rewrite the integral as $\\frac13\\int u^5\\,du$.",
+          "Integrate and substitute back."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$\\int x^2(x^3+1)^5\\,dx=\\frac1{18}(x^3+1)^6+C$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319263,18 +319593,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000353",
         inventoryCode: "R10-Q",
-        title: "Worked example for R10-Q",
-        promptMarkdown:
-          "Use the notes' area and volume material to handle: areas under/between curves and volumes where included.",
+        title: "Area under a positive curve",
+        promptMarkdown: "Find the area under $f(x)=2x^2-1$ from $x=1$ to $2$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "The function is positive on $[1,2]$.",
+          "Integrate $2x^2-1$.",
+          "Evaluate from $1$ to $2$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The area is $11/3$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319292,18 +319618,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000354",
         inventoryCode: "R11-Q",
-        title: "Worked example for R11-Q",
-        promptMarkdown:
-          "Use the notes' logarithms material to handle: simplify and solve logarithmic expressions/equations.",
+        title: "Solve a logarithmic equation",
+        promptMarkdown: "Solve $\\ln x=3\\ln2+2\\ln3$.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Use $3\\ln2=\\ln2^3$ and $2\\ln3=\\ln3^2$.",
+          "Combine logs to get $\\ln(2^3\\cdot3^2)$.",
+          "Use one-to-one behaviour of $\\ln$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$x=72$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319321,18 +319643,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000355",
         inventoryCode: "R12-Q",
-        title: "Worked example for R12-Q",
+        title: "Find a remainder without division",
         promptMarkdown:
-          "Use the notes' remainder theorem material to handle: use polynomial division/remainders.",
+          "For $p(x)=x^3-5x^2+10x-6$, find the remainder on division by $x-2$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Use the remainder theorem with $a=2$.",
+          "Compute $p(2)=8-20+20-6$.",
+          "Simplify."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "The remainder is $2$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319350,18 +319669,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000356",
         inventoryCode: "R13-Q",
-        title: "Worked example for R13-Q",
-        promptMarkdown:
-          "Use the notes' binomial theorem material to handle: expand and identify binomial coefficients/terms.",
+        title: "Expand with Pascal's triangle",
+        promptMarkdown: "Expand $(x+y)^5$.",
         stepsMarkdown: [
-          "Identify the item as a theorem task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Use row $1,5,10,10,5,1$.",
+          "Decrease powers of $x$ from $5$ to $0$.",
+          "Increase powers of $y$ from $0$ to $5$."
         ],
-        conclusionMarkdown:
-          "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        conclusionMarkdown: "$(x+y)^5=x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5$.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319379,18 +319694,15 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000357",
         inventoryCode: "R14-C",
-        title: "Worked example for R14-C",
-        promptMarkdown:
-          "Use the notes' answers for revision questions material to handle: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation.",
+        title: "Use answers as validation",
+        promptMarkdown: "Explain how the revision answers should be used in the app.",
         stepsMarkdown: [
-          "Identify the item as a computation task from C10.P Problems for Chapter 10.",
-          "Write the formal anchor first: mixed prerequisite technique.",
-          "Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.",
-          "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-          "Exam check: Classify, solve, check conditions, and compare with selected-answer form."
+          "Attempt the revision problem first.",
+          "Submit the answer in the relevant format.",
+          "Use the answer section to validate and trigger remediation when needed."
         ],
         conclusionMarkdown:
-          "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+          "The answer data closes the local-first revision loop without requiring the PDF.",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319770,21 +320082,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000344",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R1-Q: Solve $x(x-1)>0$ in interval notation.",
+        promptLatex: "x(x-1)>0",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["(-\\infty,0)\\cup(1,\\infty)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The product is positive outside the roots $0$ and $1$.",
+        solutionLatex: "(-\\infty,0)\\cup(1,\\infty)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319793,7 +320103,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R1-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R1-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -319805,20 +320122,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+          "R1-Q: Enter the number of vertices in the triangular region from revision question 1(a).",
+        promptLatex: "0\\le y\\le2x,\\quad0\\le x\\le2",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
         solutionMarkdown:
-          "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+          "The region is the triangle with vertices $(0,0)$, $(2,0)$, and $(2,4)$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319827,7 +320144,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R1-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R1-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -319838,40 +320162,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000344",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R1-Q: Choose the safest rational-inequality method.",
+        promptLatex: "\\frac{x-1}{x+1}<1",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003433-3",
+            id: "00000007-0000-4000-8000-000000003433-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "Mark zeros of numerator and denominator, exclude denominator zeros, then test signs."
           },
           {
-            id: "00000007-0000-4000-8000-000000003433-4",
+            id: "00000007-0000-4000-8000-000000003433-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Cancel all denominator factors before checking the domain."
           },
           {
-            id: "00000007-0000-4000-8000-000000003433-5",
+            id: "00000007-0000-4000-8000-000000003433-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Solve rational inequalities by testing only the numerator."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003433-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003433-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Domain exclusions are part of the answer.",
+        solutionLatex: "\\text{sign chart with exclusions}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319880,7 +320200,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R1-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R1-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -319889,23 +320216,33 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000344",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R1-Q: Fill the absolute-value solution.",
+        promptLatex: "|x+1|<3",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000034491",
+              promptMarkdown: "Compound inequality.",
+              acceptedLatex: ["-3<x+1<3"],
+              hintMarkdown: "Use $|u|<a\\Rightarrow -a<u<a$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034492",
+              promptMarkdown: "Solution interval.",
+              acceptedLatex: ["-4<x<2"],
+              hintMarkdown: "Subtract $1$ throughout."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This matches revision answer 3(a).",
+        solutionLatex: "-4<x<2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319914,7 +320251,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R1-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R1-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -319925,21 +320269,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000344",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R1-Q: sketch regions, solve polynomial/rational/absolute inequalities. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R1-Q: Type the revision-sheet answer for $1/(1-x)>1/2$.",
+        promptLatex: "\\frac1{1-x}>\\frac12",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["-1<x<1"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R1-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R1-Q as a computation study unit: sketch regions, solve polynomial/rational/absolute inequalities. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The denominator sign controls the inequality direction.",
+        solutionLatex: "-1<x<1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319948,7 +320290,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R1-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R1-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R1-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -319959,21 +320308,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000345",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R2-Q: Type the exact value of $\\cos(\\pi/12)$.",
+        promptLatex: "\\cos\\frac{\\pi}{12}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{\\sqrt6+\\sqrt2}{4}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use $\\cos(45^\\circ-30^\\circ)$.",
+        solutionLatex: "\\frac{\\sqrt6+\\sqrt2}{4}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -319982,7 +320329,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R2-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R2-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -319993,21 +320347,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000345",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R2-Q: Enter the amplitude.",
+        promptLatex: "y=3\\sin(2x-\\pi/4)",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "Amplitude is the absolute value of the sine coefficient.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320016,7 +320368,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R2-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R2-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320027,40 +320386,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000345",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R2-Q: Choose the correct single-sine setup.",
+        promptLatex: "a\\sin x+b\\cos x",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003443-3",
+            id: "00000007-0000-4000-8000-000000003443-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "For $a\\sin x+b\\cos x$, use $R=\\sqrt{a^2+b^2}$ and an acute angle from the coefficients."
           },
           {
-            id: "00000007-0000-4000-8000-000000003443-4",
+            id: "00000007-0000-4000-8000-000000003443-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Set $R=a+b$ for every single-sine rewrite."
           },
           {
-            id: "00000007-0000-4000-8000-000000003443-5",
+            id: "00000007-0000-4000-8000-000000003443-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The phase angle is always $\\pi/4$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003443-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003443-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Then match signs and quadrant with the chosen form.",
+        solutionLatex: "R=\\sqrt{a^2+b^2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320069,7 +320424,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R2-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R2-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320078,23 +320440,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000345",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R2-Q: Fill $\\sin(A+B)$ for acute $A,B$.",
+        promptLatex: "\\sin A=3/5,\\quad \\tan B=12/5",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000034591",
+              promptMarkdown: "$\\cos A$.",
+              acceptedLatex: ["\\cos A=\\frac45"],
+              hintMarkdown: "Use the $3$-$4$-$5$ triangle."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034592",
+              promptMarkdown: "$B$ triangle values.",
+              acceptedLatex: ["\\sin B=\\frac{12}{13},\\ \\cos B=\\frac5{13}"],
+              hintMarkdown: "Use the $5$-$12$-$13$ triangle."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034593",
+              promptMarkdown: "$\\sin(A+B)$.",
+              acceptedLatex: ["\\frac{63}{65}"],
+              hintMarkdown: "Use $\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The numerator is $15+48=63$.",
+        solutionLatex: "\\sin(A+B)=\\frac{63}{65}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320103,7 +320481,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R2-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R2-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320114,21 +320499,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000345",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R2-Q: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R2-Q: Type the period.",
+        promptLatex: "y=-2\\cos(x/3+\\pi/2)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["6\\pi"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R2-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R2-Q as a computation study unit: exact values, compound/double-angle formulae, amplitude/period, single-sine form. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The period is $2\\pi/(1/3)=6\\pi$.",
+        solutionLatex: "6\\pi",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320137,7 +320520,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R2-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R2-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R2-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320148,21 +320538,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000346",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R3-Q: domain/range, graph sketching, split functions, tangent identity. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R3-Q: Type the maximal domain of $f(x)=\\sqrt{25-x^2}$.",
+        promptLatex: "f(x)=\\sqrt{25-x^2}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["[-5,5]"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Require $25-x^2\\ge0$.",
+        solutionLatex: "[-5,5]",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320171,7 +320559,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R3-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R3-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320182,21 +320577,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000346",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R3-Q: domain/range, graph sketching, split functions, tangent identity. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R3-Q: Enter $g(f(0))$.",
+        promptLatex: "f(x)=x+5,\\quad g(x)=x^2-3",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 22,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "$f(0)=5$ and $g(5)=22$.",
+        solutionLatex: "22",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320205,7 +320598,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R3-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R3-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320216,40 +320616,38 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000346",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R3-Q: domain/range, graph sketching, split functions, tangent identity. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R3-Q: Choose the safest domain habit.",
+        promptLatex: "f(g(x))",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003453-3",
+            id: "00000007-0000-4000-8000-000000003453-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "Find domain restrictions before simplifying or composing functions."
           },
           {
-            id: "00000007-0000-4000-8000-000000003453-4",
+            id: "00000007-0000-4000-8000-000000003453-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "Ignore square-root and denominator restrictions until after graphing."
           },
           {
-            id: "00000007-0000-4000-8000-000000003453-5",
+            id: "00000007-0000-4000-8000-000000003453-c",
             label: "C",
             bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+              "A composition always has the same domain as the outer function."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003453-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003453-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Composition domains must also satisfy the inner function.",
+        solutionLatex: "\\text{domain first}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320258,7 +320656,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R3-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R3-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320267,23 +320672,33 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000346",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R3-Q: domain/range, graph sketching, split functions, tangent identity. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R3-Q: Fill the composition calculation.",
+        promptLatex: "g(f(x)),\\quad f(x)=x+5,\\ g(x)=x^2-3",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000034691",
+              promptMarkdown: "Unexpanded composition.",
+              acceptedLatex: ["(x+5)^2-3"],
+              hintMarkdown: "Substitute $x+5$ into $g$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034692",
+              promptMarkdown: "Expanded form.",
+              acceptedLatex: ["x^2+10x+22"],
+              hintMarkdown: "Expand and collect terms."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This matches revision answer 12(b).",
+        solutionLatex: "g(f(x))=x^2+10x+22",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320292,7 +320707,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R3-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R3-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320303,21 +320725,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000346",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R3-Q: domain/range, graph sketching, split functions, tangent identity. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R3-Q: Type the range condition for $f(x)=\\sqrt{x^2-5}$.",
+        promptLatex: "f(x)=\\sqrt{x^2-5}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["y\\ge0"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R3-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R3-Q as a computation study unit: domain/range, graph sketching, split functions, tangent identity. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "A principal square root is always non-negative.",
+        solutionLatex: "y\\ge0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320326,7 +320746,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R3-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R3-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R3-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320337,21 +320764,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000347",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R4-Q: evaluate finite and infinite rational limits. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R4-Q: Type the limit value.",
+        promptLatex: "\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["-1"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Cancel $(x-2)$ and substitute into $1/(x-3)$.",
+        solutionLatex: "-1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320360,7 +320785,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R4-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R4-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320371,21 +320803,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000347",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R4-Q: evaluate finite and infinite rational limits. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R4-Q: Enter the value of revision limit 14(b) as a decimal.",
+        promptLatex: "\\lim_{x\\to2}\\frac{x^2-5x+6}{2x^2-3x-2}",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: -0.2,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "Factor and cancel the common $(x-2)$ term.",
+        solutionLatex: "-\\frac15",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320394,7 +320824,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R4-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R4-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320405,40 +320842,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000347",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R4-Q: evaluate finite and infinite rational limits. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R4-Q: Choose the correct infinite-limit method.",
+        promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2-3x+7}{3x^2+x-1}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003463-3",
+            id: "00000007-0000-4000-8000-000000003463-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "For equal highest powers at infinity, use the ratio of leading coefficients."
           },
           {
-            id: "00000007-0000-4000-8000-000000003463-4",
+            id: "00000007-0000-4000-8000-000000003463-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "For equal highest powers, every rational limit is $0$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003463-5",
+            id: "00000007-0000-4000-8000-000000003463-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Always substitute infinity into every term separately."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003463-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003463-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Leading coefficients give $2/3$.",
+        solutionLatex: "\\frac23",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320447,7 +320880,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R4-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R4-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320456,23 +320896,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000347",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R4-Q: evaluate finite and infinite rational limits. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R4-Q: Fill the removable-limit calculation.",
+        promptLatex: "\\lim_{x\\to2}\\frac{x-2}{x^2-5x+6}",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000034791",
+              promptMarkdown: "Denominator factorisation.",
+              acceptedLatex: ["(x-2)(x-3)"],
+              hintMarkdown: "Factor the denominator."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034792",
+              promptMarkdown: "Simplified expression.",
+              acceptedLatex: ["\\frac1{x-3}"],
+              hintMarkdown: "Cancel the common nonzero factor for the limit."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034793",
+              promptMarkdown: "Limit value.",
+              acceptedLatex: ["-1"],
+              hintMarkdown: "Substitute $x=2$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The original function has a hole, but the limit exists.",
+        solutionLatex: "-1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320481,7 +320937,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R4-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R4-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320492,21 +320955,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000347",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R4-Q: evaluate finite and infinite rational limits. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R4-Q: Type the infinite rational limit.",
+        promptLatex: "\\lim_{x\\to\\infty}\\frac{2x^2-3x+7}{3x^2+x-1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac23"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R4-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R4-Q as a computation study unit: evaluate finite and infinite rational limits. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The top and bottom have the same degree.",
+        solutionLatex: "\\frac23",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320515,7 +320976,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R4-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R4-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R4-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320526,21 +320994,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000348",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R5-Q: Type the derivative of $x\\ln x$.",
+        promptLatex: "\\frac{d}{dx}(x\\ln x)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["1+\\ln x"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use the product rule.",
+        solutionLatex: "1+\\ln x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320549,7 +321015,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R5-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R5-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320560,21 +321033,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000348",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R5-Q: Enter $f'(0)$.",
+        promptLatex: "f(x)=(2x+5)^3",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 150,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "$f'(x)=6(2x+5)^2$, so $f'(0)=150$.",
+        solutionLatex: "150",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320583,7 +321054,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R5-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R5-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320594,40 +321072,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000348",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R5-Q: Choose the correct differentiation rule combination.",
+        promptLatex: "x\\cos2x",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003473-3",
+            id: "00000007-0000-4000-8000-000000003473-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            bodyMarkdown: "$x\\cos2x$ needs the product rule and the chain rule."
           },
           {
-            id: "00000007-0000-4000-8000-000000003473-4",
+            id: "00000007-0000-4000-8000-000000003473-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "$x\\cos2x$ needs only the power rule."
           },
           {
-            id: "00000007-0000-4000-8000-000000003473-5",
+            id: "00000007-0000-4000-8000-000000003473-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "$x\\cos2x$ has derivative $\\cos2x$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003473-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003473-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Differentiate both $x$ and $\\cos2x$.",
+        solutionLatex: "\\text{product and chain rules}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320636,7 +321109,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R5-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R5-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320645,23 +321125,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000348",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R5-Q: Fill the product-rule derivative.",
+        promptLatex: "\\frac{d}{dx}(x\\cos2x)",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000034891",
+              promptMarkdown: "First product-rule term.",
+              acceptedLatex: ["\\cos2x"],
+              hintMarkdown: "Differentiate $x$ and leave $\\cos2x$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034892",
+              promptMarkdown: "Second product-rule term.",
+              acceptedLatex: ["-2x\\sin2x"],
+              hintMarkdown: "Leave $x$ and differentiate $\\cos2x$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034893",
+              promptMarkdown: "Final derivative.",
+              acceptedLatex: ["\\cos2x-2x\\sin2x"],
+              hintMarkdown: "Add the two terms."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This matches revision answer 15(j).",
+        solutionLatex: "\\cos2x-2x\\sin2x",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320670,7 +321166,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R5-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R5-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320681,21 +321184,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000348",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R5-Q: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R5-Q: Type the derivative.",
+        promptLatex: "\\frac{d}{dx}e^{-x^2/2}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["-xe^{-x^2/2}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R5-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R5-Q as a computation study unit: differentiate algebraic, trigonometric, exponential/logarithmic-style expressions. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use the chain rule on the exponent.",
+        solutionLatex: "-xe^{-x^2/2}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320704,7 +321205,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R5-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R5-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R5-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320715,21 +321223,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000349",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R6-Q: compute tangent/normal equations from derivatives. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R6-Q: Type the tangent line.",
+        promptLatex: "y=4x+\\frac1x,\\quad (1,5)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["y=3x+2"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The derivative at $x=1$ is $3$.",
+        solutionLatex: "y=3x+2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320738,7 +321244,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R6-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R6-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320749,21 +321262,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000349",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R6-Q: compute tangent/normal equations from derivatives. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R6-Q: Enter the tangent slope at $x=1$.",
+        promptLatex: "y=4x+\\frac1x",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 3,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "$y'=4-1/x^2$, so $y'(1)=3$.",
+        solutionLatex: "3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320772,7 +321283,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R6-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R6-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320783,40 +321301,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000349",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R6-Q: compute tangent/normal equations from derivatives. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R6-Q: Choose the normal-line rule.",
+        promptLatex: "m_T=3",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003483-3",
+            id: "00000007-0000-4000-8000-000000003483-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "The normal slope is the negative reciprocal of the tangent slope."
           },
           {
-            id: "00000007-0000-4000-8000-000000003483-4",
+            id: "00000007-0000-4000-8000-000000003483-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The normal slope is always equal to the tangent slope."
           },
           {
-            id: "00000007-0000-4000-8000-000000003483-5",
+            id: "00000007-0000-4000-8000-000000003483-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The normal slope is the reciprocal without changing sign."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003483-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003483-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Perpendicular nonzero slopes multiply to $-1$.",
+        solutionLatex: "m_N=-\\frac13",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320825,7 +321339,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R6-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R6-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320834,23 +321355,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000349",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R6-Q: compute tangent/normal equations from derivatives. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R6-Q: Fill the normal-line calculation.",
+        promptLatex: "m_T=3,\\quad (1,5)",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000034991",
+              promptMarkdown: "Normal slope.",
+              acceptedLatex: ["-\\frac13"],
+              hintMarkdown: "Take the negative reciprocal."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034992",
+              promptMarkdown: "Point-slope equation.",
+              acceptedLatex: ["y-5=-\\frac13(x-1)"],
+              hintMarkdown: "Use point-slope form."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000034993",
+              promptMarkdown: "Standard form.",
+              acceptedLatex: ["x+3y=16"],
+              hintMarkdown: "Rearrange."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This is revision answer 16(a).",
+        solutionLatex: "x+3y=16",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320859,7 +321396,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R6-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R6-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320870,21 +321414,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000349",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R6-Q: compute tangent/normal equations from derivatives. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R6-Q: Type the normal line.",
+        promptLatex: "y=4x+\\frac1x,\\quad (1,5)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["x+3y=16"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R6-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R6-Q as a computation study unit: compute tangent/normal equations from derivatives. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use normal slope $-1/3$ through $(1,5)$.",
+        solutionLatex: "x+3y=16",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320893,7 +321435,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R6-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R6-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R6-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320904,21 +321453,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000350",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R7-Q: locate and classify stationary points. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R7-Q: Type the classified stationary points.",
+        promptLatex: "y=2x^3-9x^2+12x-3",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["(1,2)\\text{ max},\\ (2,1)\\text{ min}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
         solutionMarkdown:
-          "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "The derivative changes from positive to negative at $1$, then negative to positive at $2$.",
+        solutionLatex: "(1,2)\\text{ max},\\ (2,1)\\text{ min}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320927,7 +321475,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R7-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R7-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320938,21 +321493,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000350",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R7-Q: locate and classify stationary points. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R7-Q: Enter the $x$-coordinate of the local maximum.",
+        promptLatex: "y=e^{2x}(1-x)",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 0.5,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "Revision answer 17(c) gives $(1/2,e/2)$.",
+        solutionLatex: "\\frac12",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -320961,7 +321514,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R7-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R7-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -320972,40 +321532,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000350",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R7-Q: locate and classify stationary points. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R7-Q: Choose the correct first-derivative test statement.",
+        promptLatex: "f'\\text{ sign}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003493-3",
+            id: "00000007-0000-4000-8000-000000003493-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "A derivative changing from positive to negative gives a local maximum."
           },
           {
-            id: "00000007-0000-4000-8000-000000003493-4",
+            id: "00000007-0000-4000-8000-000000003493-b",
             label: "B",
             bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+              "A derivative changing from positive to negative gives a local minimum."
           },
           {
-            id: "00000007-0000-4000-8000-000000003493-5",
+            id: "00000007-0000-4000-8000-000000003493-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Any root of $f'$ is automatically a local maximum."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003493-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003493-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "A sign chart is often the safest classification method.",
+        solutionLatex: "+\\to-\\Rightarrow\\text{max}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321014,7 +321571,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R7-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R7-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321023,23 +321587,40 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000350",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R7-Q: locate and classify stationary points. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R7-Q: Fill the classification from revision question 18.",
+        promptLatex: "f'(x)=x^2(2x-1)(x-1)",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000035091",
+              promptMarkdown: "Stationary $x$-values.",
+              acceptedLatex: ["x=0,\\frac12,1"],
+              hintMarkdown: "Set each factor equal to zero."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035092",
+              promptMarkdown: "Local maximum.",
+              acceptedLatex: ["x=\\frac12\\text{ max}"],
+              hintMarkdown: "The derivative changes from positive to negative."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035093",
+              promptMarkdown: "Local minimum.",
+              acceptedLatex: ["x=1\\text{ min}"],
+              hintMarkdown: "The derivative changes from negative to positive."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The repeated factor at $0$ does not change the sign.",
+        solutionLatex:
+          "x=0\\text{ inflection},\\ x=\\frac12\\text{ max},\\ x=1\\text{ min}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321048,7 +321629,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R7-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R7-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321060,20 +321648,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "free-form-latex",
         difficulty: 1,
         promptMarkdown:
-          "Typed LaTeX answer. R7-Q: locate and classify stationary points. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+          "R7-Q: Type the revision answer for the local maximum in question 19.",
+        promptLatex: "3(x-1)^2(x-2)^3(x-3)^4(x-4)",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["x=2"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R7-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
         solutionMarkdown:
-          "Use R7-Q as a computation study unit: locate and classify stationary points. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "The odd-power factor at $2$ changes the sign from positive to negative.",
+        solutionLatex: "x=2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321082,7 +321670,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R7-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R7-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R7-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321093,21 +321688,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000351",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R8-Q: basic antiderivatives and definite integrals. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R8-Q: Type a primitive of $\\ln x$.",
+        promptLatex: "\\int\\ln x\\,dx",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["x\\ln x-x+C"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
         solutionMarkdown:
-          "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "Use integration by parts or reverse the product-rule answer.",
+        solutionLatex: "x\\ln x-x+C",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321116,7 +321710,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R8-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R8-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321127,21 +321728,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000351",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R8-Q: basic antiderivatives and definite integrals. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R8-Q: Enter $\\int_0^1e^{3x}\\,dx$ as a decimal.",
+        promptLatex: "\\int_0^1e^{3x}\\,dx",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 6.361846,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "This is revision question 23(b).",
+        solutionLatex: "\\frac{e^3-1}{3}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321150,7 +321749,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R8-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R8-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321161,40 +321767,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000351",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R8-Q: basic antiderivatives and definite integrals. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R8-Q: Choose the correct constant rule.",
+        promptLatex: "\\int f(x)\\,dx",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003503-3",
+            id: "00000007-0000-4000-8000-000000003503-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "An indefinite integral needs a constant of integration; a definite integral does not."
           },
           {
-            id: "00000007-0000-4000-8000-000000003503-4",
+            id: "00000007-0000-4000-8000-000000003503-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "A definite integral needs $+C$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003503-5",
+            id: "00000007-0000-4000-8000-000000003503-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "No integral answer should ever include $+C$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003503-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003503-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Differentiate to check indefinite-integral answers.",
+        solutionLatex: "+C\\text{ for indefinite integrals}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321203,7 +321805,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R8-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R8-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321212,23 +321821,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000351",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R8-Q: basic antiderivatives and definite integrals. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R8-Q: Fill the recovery calculation.",
+        promptLatex: "f'(x)=3x^2-2x+1,\\quad f(2)=3",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000035191",
+              promptMarkdown: "General antiderivative.",
+              acceptedLatex: ["x^3-x^2+x+C"],
+              hintMarkdown: "Integrate term by term."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035192",
+              promptMarkdown: "Equation for $C$.",
+              acceptedLatex: ["6+C=3"],
+              hintMarkdown: "Substitute $x=2$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035193",
+              promptMarkdown: "Function.",
+              acceptedLatex: ["x^3-x^2+x-3"],
+              hintMarkdown: "Solve $C=-3$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This matches revision answer 21.",
+        solutionLatex: "f(x)=x^3-x^2+x-3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321237,7 +321862,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R8-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R8-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321248,21 +321880,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000351",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R8-Q: basic antiderivatives and definite integrals. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R8-Q: Type the antiderivative.",
+        promptLatex: "\\int\\frac{dx}{3x+1}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac13\\ln|3x+1|+C"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R8-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R8-Q as a computation study unit: basic antiderivatives and definite integrals. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use the logarithmic integral rule.",
+        solutionLatex: "\\frac13\\ln|3x+1|+C",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321271,7 +321901,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R8-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R8-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R8-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321282,21 +321919,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000352",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R9-Q: choose substitutions and evaluate. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R9-Q: Type the substituted antiderivative.",
+        promptLatex: "\\int x^2(x^3+1)^5\\,dx",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac1{18}(x^3+1)^6+C"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use $u=x^3+1$ and $du=3x^2\\,dx$.",
+        solutionLatex: "\\frac1{18}(x^3+1)^6+C",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321305,7 +321940,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R9-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R9-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321316,21 +321958,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000352",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R9-Q: choose substitutions and evaluate. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R9-Q: Enter the revision answer for question 25(d).",
+        promptLatex: "\\int_5^{20}\\frac{t}{\\sqrt{t-4}}\\,dt",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 66,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "Use $u=t-4$ and change the limits.",
+        solutionLatex: "66",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321339,7 +321979,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R9-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R9-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321350,40 +321997,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000352",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R9-Q: choose substitutions and evaluate. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R9-Q: Choose the correct definite-substitution habit.",
+        promptLatex: "u=g(x)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003513-3",
+            id: "00000007-0000-4000-8000-000000003513-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "For a definite substitution, change the limits to $u$-values or substitute back before evaluating."
           },
           {
-            id: "00000007-0000-4000-8000-000000003513-4",
+            id: "00000007-0000-4000-8000-000000003513-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Keep $x$-limits after converting the integrand to $u$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003513-5",
+            id: "00000007-0000-4000-8000-000000003513-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Never change limits in substitution."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003513-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003513-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Do not mix variables and limits.",
+        solutionLatex: "u=g(a),\\ g(b)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321392,7 +322035,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R9-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R9-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321403,33 +322053,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000352",
         kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Proof step-fill. R9-Q: choose substitutions and evaluate. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "R9-Q: Fill the substitution calculation.",
+        promptLatex: "\\int\\frac{e^x}{1+e^x}\\,dx",
         validation: {
           kind: "step-derivation",
           steps: [
             {
-              id: "00000012-0000-4000-8000-000000018031",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
+              id: "00000012-0000-4000-8000-000000035291",
+              promptMarkdown: "Substitution.",
+              acceptedLatex: ["u=1+e^x"],
+              hintMarkdown: "Use the suggested inside expression."
             },
             {
-              id: "00000012-0000-4000-8000-000000018032",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
+              id: "00000012-0000-4000-8000-000000035292",
+              promptMarkdown: "Differential.",
+              acceptedLatex: ["du=e^x\\,dx"],
+              hintMarkdown: "Differentiate $u$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035293",
+              promptMarkdown: "Final answer.",
+              acceptedLatex: ["\\ln(1+e^x)+C"],
+              hintMarkdown: "Integrate $1/u$ and substitute back."
             }
           ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This matches revision answer 24(i).",
+        solutionLatex: "\\ln(1+e^x)+C",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321438,7 +322092,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R9-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R9-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321447,35 +322108,21 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000352",
-        kind: "step-derivation",
+        kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Proof step-fill. R9-Q: choose substitutions and evaluate. Fill the condition and conclusion fields in order.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "R9-Q: Type the antiderivative.",
+        promptLatex: "\\int\\frac{\\sin(\\ln x)}{x}\\,dx",
         validation: {
-          kind: "step-derivation",
-          steps: [
-            {
-              id: "00000012-0000-4000-8000-000000018041",
-              promptMarkdown: "State the condition or hypothesis used first.",
-              acceptedLatex: ["P", "condition", "hypothesis"],
-              hintMarkdown: "Name the condition before applying the result."
-            },
-            {
-              id: "00000012-0000-4000-8000-000000018042",
-              promptMarkdown: "State the conclusion or computed target.",
-              acceptedLatex: ["Q", "result", "answer"],
-              hintMarkdown: "Finish with the theorem conclusion or final quantity."
-            }
-          ]
+          kind: "latex",
+          acceptedLatex: ["-\\cos(\\ln x)+C"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R9-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R9-Q as a computation study unit: choose substitutions and evaluate. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use $u=\\ln x$.",
+        solutionLatex: "-\\cos(\\ln x)+C",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321484,7 +322131,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R9-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R9-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R9-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321495,21 +322149,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000353",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R10-Q: areas under/between curves and volumes where included. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R10-Q: Type the area for revision question 26(a).",
+        promptLatex: "\\int_1^2(2x^2-1)\\,dx",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac{11}{3}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The function is positive on the interval.",
+        solutionLatex: "\\frac{11}{3}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321518,7 +322170,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R10-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R10-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321530,20 +322189,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 1,
         promptMarkdown:
-          "Exam-style computation. R10-Q: areas under/between curves and volumes where included. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+          "R10-Q: Enter the volume for revision question 27(a) as a decimal.",
+        promptLatex: "V=\\pi\\int_0^1(x^2+1)^2\\,dx",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 5.864306,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "Use the disc method around the $x$-axis.",
+        solutionLatex: "\\frac{28\\pi}{15}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321552,7 +322210,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R10-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R10-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321563,40 +322228,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000353",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R10-Q: areas under/between curves and volumes where included. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R10-Q: Choose the correct volume formula.",
+        promptLatex: "\\text{x-axis rotation}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003523-3",
+            id: "00000007-0000-4000-8000-000000003523-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "Volume about the $x$-axis uses $V=\\pi\\int_a^b f(x)^2\\,dx$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003523-4",
+            id: "00000007-0000-4000-8000-000000003523-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Volume about the $x$-axis uses $V=\\int_a^b f(x)\\,dx$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003523-5",
+            id: "00000007-0000-4000-8000-000000003523-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Volume about the $x$-axis uses $V=2\\pi\\int_a^b f(x)\\,dx$."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003523-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003523-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
         solutionMarkdown:
-          "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "The radius is $|f(x)|$, so the cross-sectional area is $\\pi f(x)^2$.",
+        solutionLatex: "V=\\pi\\int_a^bf(x)^2\\,dx",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321605,7 +322267,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R10-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R10-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321614,23 +322283,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000353",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R10-Q: areas under/between curves and volumes where included. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R10-Q: Fill the area calculation for revision question 26(d).",
+        promptLatex: "\\int_0^3e^{-x/3}\\,dx",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000035391",
+              promptMarkdown: "Antiderivative.",
+              acceptedLatex: ["-3e^{-x/3}"],
+              hintMarkdown: "Find an antiderivative."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035392",
+              promptMarkdown: "Endpoint result.",
+              acceptedLatex: ["-3e^{-1}+3"],
+              hintMarkdown: "Evaluate from $0$ to $3$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035393",
+              promptMarkdown: "Final area.",
+              acceptedLatex: ["3-\\frac3e"],
+              hintMarkdown: "Rewrite $3e^{-1}$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This matches the revision answer.",
+        solutionLatex: "3-\\frac3e",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321639,7 +322324,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R10-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R10-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321650,21 +322342,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000353",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R10-Q: areas under/between curves and volumes where included. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R10-Q: Type the disc-method formula.",
+        promptLatex: "\\text{volume about the }x\\text{-axis}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\pi\\int_a^b f(x)^2\\,dx"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R10-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R10-Q as a computation study unit: areas under/between curves and volumes where included. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Use this for revision question 27 style problems.",
+        solutionLatex: "\\pi\\int_a^b f(x)^2\\,dx",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321673,7 +322363,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R10-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R10-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R10-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321684,21 +322381,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000354",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R11-Q: simplify and solve logarithmic expressions/equations. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R11-Q: Type the simplified value.",
+        promptLatex: "\\log_4 12-\\log_4 3",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["1"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "$\\log_4(12/3)=\\log_44=1$.",
+        solutionLatex: "1",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321707,7 +322402,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R11-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R11-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321718,21 +322420,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000354",
         kind: "numeric",
         difficulty: 1,
-        promptMarkdown:
-          "Exam-style computation. R11-Q: simplify and solve logarithmic expressions/equations. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "20",
+        promptMarkdown: "R11-Q: Enter the solution for $x$.",
+        promptLatex: "\\ln x=3\\ln2+2\\ln3",
         validation: {
           kind: "numeric",
-          expected: 20,
+          expected: 72,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "20",
+        solutionMarkdown: "$x=2^3\\cdot3^2=72$.",
+        solutionLatex: "72",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321741,7 +322441,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R11-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R11-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321752,40 +322459,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000354",
         kind: "mcq",
         difficulty: 1,
-        promptMarkdown:
-          "Concept discrimination. R11-Q: simplify and solve logarithmic expressions/equations. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R11-Q: Choose the correct solving habit.",
+        promptLatex: "\\ln x=3\\ln2+2\\ln3",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003533-3",
+            id: "00000007-0000-4000-8000-000000003533-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "Use log laws to combine the right side before using one-to-one behaviour."
           },
           {
-            id: "00000007-0000-4000-8000-000000003533-4",
+            id: "00000007-0000-4000-8000-000000003533-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Divide by $\\ln$ as if it were a common factor."
           },
           {
-            id: "00000007-0000-4000-8000-000000003533-5",
+            id: "00000007-0000-4000-8000-000000003533-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "Drop logarithms without first combining them."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003533-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003533-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "Then $x=72$.",
+        solutionLatex: "\\ln x=\\ln(2^3 3^2)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321794,7 +322497,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R11-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R11-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321803,23 +322513,39 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         updatedAt: "2026-05-19T00:00:00.000Z",
         topicId: "00000002-0000-4000-8000-000000000018",
         subTopicId: "00000003-0000-4000-8000-000000000354",
-        kind: "free-form-latex",
+        kind: "step-derivation",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R11-Q: simplify and solve logarithmic expressions/equations. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R11-Q: Fill the exponential-equation substitution.",
+        promptLatex: "2^{2x+1}-17\\cdot2^x+8=0",
         validation: {
-          kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          kind: "step-derivation",
+          steps: [
+            {
+              id: "00000012-0000-4000-8000-000000035491",
+              promptMarkdown: "Substitution.",
+              acceptedLatex: ["u=2^x"],
+              hintMarkdown: "Use the repeated base."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035492",
+              promptMarkdown: "Quadratic in $u$.",
+              acceptedLatex: ["2u^2-17u+8=0"],
+              hintMarkdown: "Rewrite $2^{2x+1}$ as $2(2^x)^2$."
+            },
+            {
+              id: "00000012-0000-4000-8000-000000035493",
+              promptMarkdown: "Solutions.",
+              acceptedLatex: ["x=-1,3"],
+              hintMarkdown: "Solve for $u$, then for $x$."
+            }
+          ]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "This matches revision answer 29(a).",
+        solutionLatex: "x=-1,3",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321828,7 +322554,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R11-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R11-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321839,21 +322572,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000354",
         kind: "free-form-latex",
         difficulty: 1,
-        promptMarkdown:
-          "Typed LaTeX answer. R11-Q: simplify and solve logarithmic expressions/equations. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R11-Q: Type the solution for $x$.",
+        promptLatex: "\\log_x125=-3",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["\\frac15"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R11-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R11-Q as a computation study unit: simplify and solve logarithmic expressions/equations. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "$x^{-3}=125$, so $x=1/5$.",
+        solutionLatex: "\\frac15",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321862,7 +322593,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R11-Q"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R11-Q", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R11-Q",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -321873,21 +322611,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000355",
         kind: "free-form-latex",
         difficulty: 2,
-        promptMarkdown:
-          "Typed LaTeX answer. R12-Q: use polynomial division/remainders. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "R12-Q: Type the remainder theorem result.",
+        promptLatex: "\\frac{p(x)}{x-a}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["P\\Rightarrow Q", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["p(a)"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R12-Q as a theorem study unit: use polynomial division/remainders. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "The remainder on division by $x-a$ is $p(a)$.",
+        solutionLatex: "p(a)",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321896,7 +322632,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R12-Q"
           }
         ],
-        tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style"],
+        tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style", "authored-r1-practice"],
         isExtension: false
       },
       {
@@ -321907,21 +322643,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000355",
         kind: "numeric",
         difficulty: 2,
-        promptMarkdown:
-          "Exam-style computation. R12-Q: use polynomial division/remainders. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "21",
+        promptMarkdown: "R12-Q: Enter the remainder.",
+        promptLatex: "p(x)=x^3-5x^2+10x-6,\\quad x-2",
         validation: {
           kind: "numeric",
-          expected: 21,
+          expected: 2,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R12-Q as a theorem study unit: use polynomial division/remainders. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "21",
+        solutionMarkdown: "$p(2)=2$.",
+        solutionLatex: "2",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321930,7 +322664,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R12-Q"
           }
         ],
-        tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style"],
+        tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style", "authored-r1-practice"],
         isExtension: false
       },
       {
@@ -321941,40 +322675,36 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000355",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. R12-Q: use polynomial division/remainders. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "R12-Q: Choose the correct factor test.",
+        promptLatex: "x-a\\mid p(x)",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003543-3",
+            id: "00000007-0000-4000-8000-000000003543-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            bodyMarkdown: "$x-a$ is a factor exactly when $p(a)=0$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003543-4",
+            id: "00000007-0000-4000-8000-000000003543-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "$x-a$ is a factor exactly when $p(a)=1$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003543-5",
+            id: "00000007-0000-4000-8000-000000003543-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The remainder theorem only works for quadratics."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003543-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003543-a"]
         },
         hints: [
-          "Use the theorem role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R12-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
         solutionMarkdown:
-          "Use R12-Q as a theorem study unit: use polynomial division/remainders. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+          "Revision question 30 uses this to identify $x-1$ as a factor.",
+        solutionLatex: "p(a)=0",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -321983,7 +322713,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R12-Q"
           }
         ],
-        tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style"],
+        tags: ["R1", "C10.P", "theorem", "R12-Q", "exam-style", "authored-r1-practice"],
         isExtension: false
       },
       {
@@ -321994,21 +322724,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000356",
         kind: "free-form-latex",
         difficulty: 2,
-        promptMarkdown:
-          "Typed LaTeX answer. R13-Q: expand and identify binomial coefficients/terms. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "R13-Q: Type the binomial expansion.",
+        promptLatex: "(x+y)^5",
         validation: {
           kind: "latex",
-          acceptedLatex: ["P\\Rightarrow Q", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the theorem role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R13-Q as a theorem study unit: expand and identify binomial coefficients/terms. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "Use Pascal row $1,5,10,10,5,1$.",
+        solutionLatex: "x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -322017,7 +322745,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R13-Q"
           }
         ],
-        tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style"],
+        tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style", "authored-r1-practice"],
         isExtension: false
       },
       {
@@ -322028,21 +322756,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000356",
         kind: "numeric",
         difficulty: 2,
-        promptMarkdown:
-          "Exam-style computation. R13-Q: expand and identify binomial coefficients/terms. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "21",
+        promptMarkdown: "R13-Q: Enter the coefficient of $x^{12}$.",
+        promptLatex: "(2x^3-3)^7",
         validation: {
           kind: "numeric",
-          expected: 21,
+          expected: -15120,
           tolerance: 0.001
         },
         hints: [
-          "Use the theorem role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R13-Q as a theorem study unit: expand and identify binomial coefficients/terms. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "21",
+        solutionMarkdown: "This is revision answer 32(a).",
+        solutionLatex: "-15120",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -322051,7 +322777,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R13-Q"
           }
         ],
-        tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style"],
+        tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style", "authored-r1-practice"],
         isExtension: false
       },
       {
@@ -322062,40 +322788,35 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000356",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. R13-Q: expand and identify binomial coefficients/terms. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "P\\Rightarrow Q",
+        promptMarkdown: "R13-Q: Choose the binomial theorem pattern.",
+        promptLatex: "(a+b)^n",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003553-3",
+            id: "00000007-0000-4000-8000-000000003553-a",
             label: "A",
-            bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+            bodyMarkdown: "The coefficient of $a^{n-k}b^k$ is $\\binom nk$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003553-4",
+            id: "00000007-0000-4000-8000-000000003553-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "Every term in $(a+b)^n$ has coefficient $1$."
           },
           {
-            id: "00000007-0000-4000-8000-000000003553-5",
+            id: "00000007-0000-4000-8000-000000003553-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The powers of $a$ and $b$ both increase together."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003553-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003553-a"]
         },
         hints: [
-          "Use the theorem role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R13-Q: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R13-Q as a theorem study unit: expand and identify binomial coefficients/terms. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "P\\Rightarrow Q",
+        solutionMarkdown: "One power decreases as the other increases.",
+        solutionLatex: "\\binom nk a^{n-k}b^k",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -322104,7 +322825,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R13-Q"
           }
         ],
-        tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style"],
+        tags: ["R1", "C10.P", "theorem", "R13-Q", "exam-style", "authored-r1-practice"],
         isExtension: false
       },
       {
@@ -322115,21 +322836,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000357",
         kind: "free-form-latex",
         difficulty: 2,
-        promptMarkdown:
-          "Typed LaTeX answer. R14-C: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Classify, solve, check conditions, and compare with selected-answer form.",
-        promptLatex: "answer",
+        promptMarkdown: "R14-C: Type the scope of the revision answer bank.",
+        promptLatex: "R1\\text{ answer bank}",
         validation: {
           kind: "latex",
-          acceptedLatex: ["answer", "answer"],
-          requireEquivalentExpression: true
+          acceptedLatex: ["32\\text{ revision questions}"],
+          requireEquivalentExpression: false
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R14-C as a computation study unit: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+        solutionMarkdown: "The answer section covers all revision questions.",
+        solutionLatex: "32\\text{ revision questions}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -322138,7 +322857,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R14-C"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R14-C", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R14-C",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -322150,20 +322876,19 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         kind: "numeric",
         difficulty: 2,
         promptMarkdown:
-          "Exam-style computation. R14-C: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Compute the checkpoint value requested by the scaffold.",
-        promptLatex: "21",
+          "R14-C: Enter the number of revision questions covered by the answer bank.",
+        promptLatex: "\\text{Revision questions}",
         validation: {
           kind: "numeric",
-          expected: 21,
+          expected: 32,
           tolerance: 0.001
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Write the formal object first, then simplify or compute."
+          "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
-        solutionMarkdown:
-          "Use R14-C as a computation study unit: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "21",
+        solutionMarkdown: "The sheet lists questions 1 through 32.",
+        solutionLatex: "32",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -322172,7 +322897,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R14-C"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R14-C", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R14-C",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       },
       {
@@ -322183,40 +322915,37 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         subTopicId: "00000003-0000-4000-8000-000000000357",
         kind: "mcq",
         difficulty: 2,
-        promptMarkdown:
-          "Concept discrimination. R14-C: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Choose the statement that matches the notes and the exam move.",
-        promptLatex: "answer",
+        promptMarkdown: "R14-C: Choose how the app should use the answer section.",
+        promptLatex: "R1\\text{ answers}",
         options: [
           {
-            id: "00000007-0000-4000-8000-000000003563-3",
+            id: "00000007-0000-4000-8000-000000003563-a",
             label: "A",
             bodyMarkdown:
-              "Apply the chapter method: Identify the topic, choose the matching chapter method, and complete the calculation under exam timing."
+              "The answer bank validates attempts and routes weak areas back into warmup/remediation."
           },
           {
-            id: "00000007-0000-4000-8000-000000003563-4",
+            id: "00000007-0000-4000-8000-000000003563-b",
             label: "B",
-            bodyMarkdown:
-              "Use a memorised final answer without checking the hypotheses or notation."
+            bodyMarkdown: "The answer bank replaces all worked solution steps."
           },
           {
-            id: "00000007-0000-4000-8000-000000003563-5",
+            id: "00000007-0000-4000-8000-000000003563-c",
             label: "C",
-            bodyMarkdown:
-              "Treat the leaf as optional background and skip the worked-example step."
+            bodyMarkdown: "The answer bank is only a PDF-viewer index."
           }
         ],
         validation: {
           kind: "mcq",
-          correctOptionIds: ["00000007-0000-4000-8000-000000003563-3"]
+          correctOptionIds: ["00000007-0000-4000-8000-000000003563-a"]
         },
         hints: [
-          "Use the computation role and the section C10.P Problems for Chapter 10.",
-          "Reject any option that skips hypotheses or notation."
+          "Use the R1 revision method for R14-C: identify the underlying algebra or calculus skill before trying to match an answer.",
+          "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
         ],
         solutionMarkdown:
-          "Use R14-C as a computation study unit: revision problem sheet answers for all 32 questions as validation data for generated warmups and remediation. Start from mixed prerequisite technique, apply the chapter method (Identify the topic, choose the matching chapter method, and complete the calculation under exam timing.), and avoid the common trap: Jumping to a memorised method before classifying the problem.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-        solutionLatex: "answer",
+          "The product remains a local-first study tool, not a PDF reader.",
+        solutionLatex: "\\text{validation and remediation}",
         sourceRefs: [
           {
             sourceId: "math1a-notes",
@@ -322225,7 +322954,14 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
             note: "R14-C"
           }
         ],
-        tags: ["R1", "C10.P", "computation", "R14-C", "exam-style"],
+        tags: [
+          "R1",
+          "C10.P",
+          "computation",
+          "R14-C",
+          "exam-style",
+          "authored-r1-practice"
+        ],
         isExtension: false
       }
     ],
@@ -322310,7 +323046,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003431",
-        title: "R1-Q answer help",
+        title: "R1-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322331,7 +323067,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003432",
-        title: "R1-Q answer help",
+        title: "R1-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322351,7 +323087,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003433",
-        title: "R1-Q answer help",
+        title: "R1-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322371,12 +323107,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003434",
-        title: "R1-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R1-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -322392,7 +323127,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003435",
-        title: "R1-Q answer help",
+        title: "R1-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322413,7 +323148,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003441",
-        title: "R2-Q answer help",
+        title: "R2-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322434,7 +323169,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003442",
-        title: "R2-Q answer help",
+        title: "R2-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322454,7 +323189,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003443",
-        title: "R2-Q answer help",
+        title: "R2-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322474,12 +323209,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003444",
-        title: "R2-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R2-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -322495,7 +323229,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003445",
-        title: "R2-Q answer help",
+        title: "R2-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322516,7 +323250,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003451",
-        title: "R3-Q answer help",
+        title: "R3-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322537,7 +323271,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003452",
-        title: "R3-Q answer help",
+        title: "R3-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322557,7 +323291,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003453",
-        title: "R3-Q answer help",
+        title: "R3-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322577,12 +323311,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003454",
-        title: "R3-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R3-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -322598,7 +323331,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003455",
-        title: "R3-Q answer help",
+        title: "R3-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322619,7 +323352,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003461",
-        title: "R4-Q answer help",
+        title: "R4-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322640,7 +323373,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003462",
-        title: "R4-Q answer help",
+        title: "R4-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322660,7 +323393,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003463",
-        title: "R4-Q answer help",
+        title: "R4-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322680,12 +323413,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003464",
-        title: "R4-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R4-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -322701,7 +323433,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003465",
-        title: "R4-Q answer help",
+        title: "R4-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322722,7 +323454,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003471",
-        title: "R5-Q answer help",
+        title: "R5-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322743,7 +323475,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003472",
-        title: "R5-Q answer help",
+        title: "R5-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322763,7 +323495,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003473",
-        title: "R5-Q answer help",
+        title: "R5-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322783,12 +323515,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003474",
-        title: "R5-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R5-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -322804,7 +323535,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003475",
-        title: "R5-Q answer help",
+        title: "R5-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322825,7 +323556,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003481",
-        title: "R6-Q answer help",
+        title: "R6-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322846,7 +323577,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003482",
-        title: "R6-Q answer help",
+        title: "R6-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322866,7 +323597,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003483",
-        title: "R6-Q answer help",
+        title: "R6-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322886,12 +323617,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003484",
-        title: "R6-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R6-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -322907,7 +323637,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003485",
-        title: "R6-Q answer help",
+        title: "R6-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322928,7 +323658,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003491",
-        title: "R7-Q answer help",
+        title: "R7-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322949,7 +323679,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003492",
-        title: "R7-Q answer help",
+        title: "R7-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322969,7 +323699,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003493",
-        title: "R7-Q answer help",
+        title: "R7-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -322989,12 +323719,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003494",
-        title: "R7-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R7-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -323010,7 +323739,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003495",
-        title: "R7-Q answer help",
+        title: "R7-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323031,7 +323760,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003501",
-        title: "R8-Q answer help",
+        title: "R8-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323052,7 +323781,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003502",
-        title: "R8-Q answer help",
+        title: "R8-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323072,7 +323801,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003503",
-        title: "R8-Q answer help",
+        title: "R8-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323092,12 +323821,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003504",
-        title: "R8-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R8-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -323113,7 +323841,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003505",
-        title: "R8-Q answer help",
+        title: "R8-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323134,7 +323862,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003511",
-        title: "R9-Q answer help",
+        title: "R9-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323155,7 +323883,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003512",
-        title: "R9-Q answer help",
+        title: "R9-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323175,7 +323903,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003513",
-        title: "R9-Q answer help",
+        title: "R9-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323195,7 +323923,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003514",
-        title: "R9-Q answer help",
+        title: "R9-Q R1 answer help",
         examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323215,11 +323943,12 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003515",
-        title: "R9-Q answer help",
-        examples: ["condition then result", "P then Q"],
+        title: "R9-Q R1 answer help",
+        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question."
+          "Giving only a final answer without the method implied by the question.",
+          "Using plain text where LaTeX grouping is required."
         ],
         sourceRefs: [
           {
@@ -323235,7 +323964,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003521",
-        title: "R10-Q answer help",
+        title: "R10-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323256,7 +323985,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003522",
-        title: "R10-Q answer help",
+        title: "R10-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323276,7 +324005,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003523",
-        title: "R10-Q answer help",
+        title: "R10-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323296,12 +324025,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003524",
-        title: "R10-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R10-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -323317,7 +324045,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003525",
-        title: "R10-Q answer help",
+        title: "R10-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323338,7 +324066,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003531",
-        title: "R11-Q answer help",
+        title: "R11-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323359,7 +324087,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003532",
-        title: "R11-Q answer help",
+        title: "R11-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323379,7 +324107,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003533",
-        title: "R11-Q answer help",
+        title: "R11-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323399,12 +324127,11 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003534",
-        title: "R11-Q answer help",
-        examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+        title: "R11-Q R1 answer help",
+        examples: ["condition then result", "P then Q"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
-          "Giving only a final answer without the method implied by the question.",
-          "Using plain text where LaTeX grouping is required."
+          "Giving only a final answer without the method implied by the question."
         ],
         sourceRefs: [
           {
@@ -323420,7 +324147,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003535",
-        title: "R11-Q answer help",
+        title: "R11-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323441,7 +324168,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003541",
-        title: "R12-Q answer help",
+        title: "R12-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323462,7 +324189,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003542",
-        title: "R12-Q answer help",
+        title: "R12-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323482,7 +324209,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003543",
-        title: "R12-Q answer help",
+        title: "R12-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323502,7 +324229,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003551",
-        title: "R13-Q answer help",
+        title: "R13-Q R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323523,7 +324250,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003552",
-        title: "R13-Q answer help",
+        title: "R13-Q R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323543,7 +324270,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003553",
-        title: "R13-Q answer help",
+        title: "R13-Q R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323563,7 +324290,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003561",
-        title: "R14-C answer help",
+        title: "R14-C R1 answer help",
         examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323584,7 +324311,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003562",
-        title: "R14-C answer help",
+        title: "R14-C R1 answer help",
         examples: ["3", "-1.25", "0.001"],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323604,7 +324331,7 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         createdAt: "2026-05-19T00:00:00.000Z",
         updatedAt: "2026-05-19T00:00:00.000Z",
         questionId: "00000007-0000-4000-8000-000000003563",
-        title: "R14-C answer help",
+        title: "R14-C R1 answer help",
         examples: ["Choose one option only."],
         commonMistakes: [
           "Dropping the condition or domain restriction.",
@@ -323725,13 +324452,13 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         "00000007-0000-4000-8000-000000003431",
         "00000007-0000-4000-8000-000000003432",
         "00000007-0000-4000-8000-000000003433",
-        "00000007-0000-4000-8000-000000003434",
         "00000007-0000-4000-8000-000000003435",
         "00000007-0000-4000-8000-000000003441",
         "00000007-0000-4000-8000-000000003442",
         "00000007-0000-4000-8000-000000003443",
-        "00000007-0000-4000-8000-000000003444",
-        "00000007-0000-4000-8000-000000003445"
+        "00000007-0000-4000-8000-000000003445",
+        "00000007-0000-4000-8000-000000003451",
+        "00000007-0000-4000-8000-000000003452"
       ],
       timeLimitSeconds: 600,
       passingScorePercent: 70,
@@ -323763,20 +324490,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003431",
           "00000007-0000-4000-8000-000000003432",
           "00000007-0000-4000-8000-000000003433",
-          "00000007-0000-4000-8000-000000003434",
           "00000007-0000-4000-8000-000000003435"
         ]
       },
@@ -323797,20 +324524,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003441",
           "00000007-0000-4000-8000-000000003442",
           "00000007-0000-4000-8000-000000003443",
-          "00000007-0000-4000-8000-000000003444",
           "00000007-0000-4000-8000-000000003445"
         ]
       },
@@ -323831,20 +324558,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003451",
           "00000007-0000-4000-8000-000000003452",
           "00000007-0000-4000-8000-000000003453",
-          "00000007-0000-4000-8000-000000003454",
           "00000007-0000-4000-8000-000000003455"
         ]
       },
@@ -323865,20 +324592,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003461",
           "00000007-0000-4000-8000-000000003462",
           "00000007-0000-4000-8000-000000003463",
-          "00000007-0000-4000-8000-000000003464",
           "00000007-0000-4000-8000-000000003465"
         ]
       },
@@ -323899,20 +324626,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003471",
           "00000007-0000-4000-8000-000000003472",
           "00000007-0000-4000-8000-000000003473",
-          "00000007-0000-4000-8000-000000003474",
           "00000007-0000-4000-8000-000000003475"
         ]
       },
@@ -323933,20 +324660,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003481",
           "00000007-0000-4000-8000-000000003482",
           "00000007-0000-4000-8000-000000003483",
-          "00000007-0000-4000-8000-000000003484",
           "00000007-0000-4000-8000-000000003485"
         ]
       },
@@ -323967,20 +324694,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003491",
           "00000007-0000-4000-8000-000000003492",
           "00000007-0000-4000-8000-000000003493",
-          "00000007-0000-4000-8000-000000003494",
           "00000007-0000-4000-8000-000000003495"
         ]
       },
@@ -324001,20 +324728,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003501",
           "00000007-0000-4000-8000-000000003502",
           "00000007-0000-4000-8000-000000003503",
-          "00000007-0000-4000-8000-000000003504",
           "00000007-0000-4000-8000-000000003505"
         ]
       },
@@ -324036,18 +324763,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "numeric",
           "mcq",
           "step-derivation",
-          "step-derivation"
+          "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003511",
           "00000007-0000-4000-8000-000000003512",
-          "00000007-0000-4000-8000-000000003513"
+          "00000007-0000-4000-8000-000000003513",
+          "00000007-0000-4000-8000-000000003515"
         ]
       },
       {
@@ -324067,20 +324796,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003521",
           "00000007-0000-4000-8000-000000003522",
           "00000007-0000-4000-8000-000000003523",
-          "00000007-0000-4000-8000-000000003524",
           "00000007-0000-4000-8000-000000003525"
         ]
       },
@@ -324101,20 +324830,20 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
           "free-form-latex",
           "numeric",
           "mcq",
-          "free-form-latex",
+          "step-derivation",
           "free-form-latex"
         ],
         questionCount: 5,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 5,
         nonMcqCount: 4,
         requiredNonMcqCount: 3,
         bossEligibleQuestionIds: [
           "00000007-0000-4000-8000-000000003531",
           "00000007-0000-4000-8000-000000003532",
           "00000007-0000-4000-8000-000000003533",
-          "00000007-0000-4000-8000-000000003534",
           "00000007-0000-4000-8000-000000003535"
         ]
       },
@@ -324132,8 +324861,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -324156,8 +324886,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [
@@ -324180,8 +324911,9 @@ export const fullCourseChapterBundles: ChapterContentBundle[] = [
         questionKinds: ["free-form-latex", "numeric", "mcq"],
         questionCount: 3,
         widgetKey: "revision-gauntlet",
-        authoredOverlay: false,
-        authoredQuestionCount: 0,
+        authoredOverlay: true,
+        authoredReview: "R1 manual authored exam-quality pass",
+        authoredQuestionCount: 3,
         nonMcqCount: 2,
         requiredNonMcqCount: 2,
         bossEligibleQuestionIds: [

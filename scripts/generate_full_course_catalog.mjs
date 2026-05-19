@@ -16,6 +16,7 @@ import { C7_AUTHORED_OVERLAYS, c7QuestionScenario } from "./content_overlays/c7.
 import { C8_AUTHORED_OVERLAYS, c8QuestionScenario } from "./content_overlays/c8.mjs";
 import { C9_AUTHORED_OVERLAYS, c9QuestionScenario } from "./content_overlays/c9.mjs";
 import { C10_AUTHORED_OVERLAYS, c10QuestionScenario } from "./content_overlays/c10.mjs";
+import { R1_AUTHORED_OVERLAYS, r1QuestionScenario } from "./content_overlays/r1.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -5152,6 +5153,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC10Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "R1") {
+    return buildR1Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -5460,6 +5465,24 @@ function buildC10Question(entry, id, entryIndex, questionIndex) {
     scenario,
     tag: "authored-c10-practice",
     titleSuffix: "C10 answer help"
+  });
+}
+
+function buildR1Question(entry, id, entryIndex, questionIndex) {
+  const scenario = r1QuestionScenario(entry, id, questionIndex, {
+    latex: r1Latex,
+    mcq: r1Mcq,
+    numeric: r1Numeric,
+    step: r1Step
+  });
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-r1-practice",
+    titleSuffix: "R1 answer help"
   });
 }
 
@@ -7445,6 +7468,125 @@ function c10Step({
   };
 }
 
+function r1Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: r1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function r1Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: r1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function r1Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: r1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function r1Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: r1Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -7551,6 +7693,13 @@ function c10Hints(entry) {
   return [
     `Use the C10 method from ${entry.section}: start from the exponential definitions, the identity cosh^2-sinh^2=1, or the inverse-hyperbolic derivative table.`,
     "Typed answers should be LaTeX for hyperbolic definitions, identities, inverse forms, derivatives, integrals, and Maple-style names; use the rendered preview to check operator names, signs, square roots, and inverse domains."
+  ];
+}
+
+function r1Hints(entry) {
+  return [
+    `Use the R1 revision method for ${entry.code}: identify the underlying algebra or calculus skill before trying to match an answer.`,
+    "Typed answers should be LaTeX for intervals, exact values, derivatives, integrals, equations, and expansions; use the rendered preview to check inequalities, roots, powers, and constants of integration."
   ];
 }
 
@@ -8138,6 +8287,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "C10" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    r1AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "R1" && entry.authoredOverlay
+    ).length,
+    r1AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "R1" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -8334,7 +8491,8 @@ function authoredOverlayFor(entry) {
     C7_AUTHORED_OVERLAYS[entry.leafKey] ??
     C8_AUTHORED_OVERLAYS[entry.leafKey] ??
     C9_AUTHORED_OVERLAYS[entry.leafKey] ??
-    C10_AUTHORED_OVERLAYS[entry.leafKey]
+    C10_AUTHORED_OVERLAYS[entry.leafKey] ??
+    R1_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 
