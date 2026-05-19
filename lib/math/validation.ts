@@ -98,7 +98,10 @@ export async function validateLatexAnswer(
     return pass(submittedAnswer, "Correct.");
   }
 
-  if (expectedFormat === "interval" && isEquivalentInterval(submittedAnswer, acceptedLatex)) {
+  if (
+    expectedFormat === "interval" &&
+    isEquivalentInterval(submittedAnswer, acceptedLatex)
+  ) {
     return pass(submittedAnswer, "Correct.");
   }
 
@@ -109,7 +112,10 @@ export async function validateLatexAnswer(
     return pass(submittedAnswer, "Correct.");
   }
 
-  if (expectedFormat === "complex" && isEquivalentComplex(submittedAnswer, acceptedLatex)) {
+  if (
+    expectedFormat === "complex" &&
+    isEquivalentComplex(submittedAnswer, acceptedLatex)
+  ) {
     return pass(submittedAnswer, "Correct.");
   }
 
@@ -152,11 +158,7 @@ export async function validateLatexAnswer(
     );
   }
 
-  return fail(
-    submittedAnswer,
-    "Not quite. Check the algebraic form.",
-    "incorrect"
-  );
+  return fail(submittedAnswer, "Not quite. Check the algebraic form.", "incorrect");
 }
 
 export function normalizeLatexForComparison(latex: string) {
@@ -218,7 +220,9 @@ function normalizeInequalityAnswer(answer: string) {
 
 function isEquivalentComplex(candidate: string, acceptedLatex: string[]) {
   const normalized = normalizeComplexAnswer(candidate);
-  if (acceptedLatex.some((accepted) => normalized === normalizeComplexAnswer(accepted))) {
+  if (
+    acceptedLatex.some((accepted) => normalized === normalizeComplexAnswer(accepted))
+  ) {
     return true;
   }
 
@@ -354,7 +358,11 @@ function validateVector(rule: VectorValidationRule, submittedAnswer: JsonValue) 
 function validateMatrix(rule: MatrixValidationRule, submittedAnswer: JsonValue) {
   const matrix = parseMatrixInput(submittedAnswer);
   if (!matrix) {
-    return fail(submittedAnswer, "Enter rows separated by semicolons.", "matrix-format");
+    return fail(
+      submittedAnswer,
+      "Enter rows separated by semicolons.",
+      "matrix-format"
+    );
   }
 
   const correct =
@@ -509,9 +517,9 @@ function normalizeStructuredInput(value: string) {
     .replace(/&/g, ",");
 }
 
-function latexMistakeFeedback(answer: string):
-  | { code: ValidationFeedbackCode; message: string }
-  | null {
+function latexMistakeFeedback(
+  answer: string
+): { code: ValidationFeedbackCode; message: string } | null {
   const openBraces = [...answer].filter((character) => character === "{").length;
   const closeBraces = [...answer].filter((character) => character === "}").length;
 

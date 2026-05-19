@@ -4,7 +4,11 @@ import dynamic from "next/dynamic";
 import * as React from "react";
 
 type WidgetStrand = "Algebra" | "Calculus" | "Revision";
-type WidgetKind = "bespoke" | "maple-sandbox" | "revision-gauntlet" | "no-widget-needed";
+type WidgetKind =
+  | "bespoke"
+  | "maple-sandbox"
+  | "revision-gauntlet"
+  | "no-widget-needed";
 
 export type CourseWidgetKey =
   | "active-recall"
@@ -110,9 +114,7 @@ const ComplexRootsLociLab = dynamic(
 );
 const ContinuityIvtVisualiser = dynamic(
   () =>
-    import("./advanced-topic-widgets").then(
-      (module) => module.ContinuityIvtVisualiser
-    ),
+    import("./advanced-topic-widgets").then((module) => module.ContinuityIvtVisualiser),
   { loading: LoadingWidget, ssr: false }
 );
 const CurveSketchingLab = dynamic(
@@ -127,7 +129,8 @@ const FunctionInequalityRefresher = dynamic(
   { loading: LoadingWidget, ssr: false }
 );
 const HyperbolicVisualiser = dynamic(
-  () => import("./advanced-topic-widgets").then((module) => module.HyperbolicVisualiser),
+  () =>
+    import("./advanced-topic-widgets").then((module) => module.HyperbolicVisualiser),
   { loading: LoadingWidget, ssr: false }
 );
 const IntegrationTechniqueTrainer = dynamic(
@@ -161,9 +164,7 @@ const MatrixInverseDeterminantTrainer = dynamic(
 );
 const MvtOptimisationExplorer = dynamic(
   () =>
-    import("./advanced-topic-widgets").then(
-      (module) => module.MvtOptimisationExplorer
-    ),
+    import("./advanced-topic-widgets").then((module) => module.MvtOptimisationExplorer),
   { loading: LoadingWidget, ssr: false }
 );
 const ParameterGaussianTrainer = dynamic(
@@ -205,7 +206,10 @@ export const REQUIRED_BESPOKE_WIDGET_KEYS: CourseWidgetKey[] = [
   "revision-gauntlet"
 ];
 
-export const COURSE_WIDGET_DEFINITIONS: Record<CourseWidgetKey, CourseWidgetDefinition> = {
+export const COURSE_WIDGET_DEFINITIONS: Record<
+  CourseWidgetKey,
+  CourseWidgetDefinition
+> = {
   "active-recall": {
     key: "active-recall",
     kind: "no-widget-needed",
@@ -250,7 +254,7 @@ export const COURSE_WIDGET_DEFINITIONS: Record<CourseWidgetKey, CourseWidgetDefi
     render: () => <FunctionInequalityRefresher />,
     strand: "Calculus"
   },
-  "hyperbolic": {
+  hyperbolic: {
     key: "hyperbolic",
     kind: "bespoke",
     label: "Hyperbolic",
@@ -476,8 +480,8 @@ export function CourseWidgetRenderer({ widgetKey }: { widgetKey: string }) {
   if (!definition) {
     return (
       <div className="rounded-md border border-border bg-background p-3 text-sm text-muted-foreground">
-        No interactive widget is registered for this topic yet. Use the Learn,
-        Worked Examples, and Practice tabs for this leaf.
+        No interactive widget is registered for this topic yet. Use the Learn, Worked
+        Examples, and Practice tabs for this leaf.
       </div>
     );
   }

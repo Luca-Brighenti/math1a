@@ -1,7 +1,7 @@
 "use client";
 
 import { Flame, Trophy } from "lucide-react";
-import { getLevelProgress } from "@/lib/game";
+import { getLevelProgress } from "@/lib/game/xp";
 import { useProgressStore } from "@/lib/state";
 
 export function XPBar() {

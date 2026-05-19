@@ -20,9 +20,9 @@ describe("course widget registry", () => {
   it("maps required exam widgets to bespoke implementations", () => {
     for (const widgetKey of REQUIRED_BESPOKE_WIDGET_KEYS) {
       const definition = COURSE_WIDGET_DEFINITIONS[widgetKey];
-      expect(definition.kind === "bespoke" || definition.kind === "revision-gauntlet").toBe(
-        true
-      );
+      expect(
+        definition.kind === "bespoke" || definition.kind === "revision-gauntlet"
+      ).toBe(true);
     }
   });
 

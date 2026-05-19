@@ -163,7 +163,11 @@ export function transformUnitSquare(matrix: Matrix2x2): Point2D[] {
   ];
 }
 
-export function complexRoots(radius: number, argument: number, degree: number): Point2D[] {
+export function complexRoots(
+  radius: number,
+  argument: number,
+  degree: number
+): Point2D[] {
   const rootRadius = radius ** (1 / degree);
   return Array.from({ length: degree }, (_, index) => {
     const angle = (argument + 2 * Math.PI * index) / degree;

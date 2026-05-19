@@ -2,7 +2,7 @@
 
 import { Award, CheckCircle2, Circle } from "lucide-react";
 import * as React from "react";
-import { achievementCatalog, evaluateAchievements } from "@/lib/game";
+import { achievementCatalog, evaluateAchievements } from "@/lib/game/achievements";
 import { useGameStore, useProgressStore } from "@/lib/state";
 import { nowIso } from "@/lib/state/defaults";
 

@@ -7,8 +7,8 @@ Gamified, local-first study app for UNSW MATH1A algebra and calculus. The app is
 - Stage 0: PDF notes ingested into `content/raw/math1a-course-notes.md`; 357 inventory leaves tagged in `content_inventory.md`.
 - Stage 1: strict TypeScript data model, Dexie schema, Zustand stores, XP rules, and SM-2 SRS.
 - Stage 2: responsive shell, KaTeX math components, step derivations, and question runner.
-- Stage 3: algebra and calculus widgets for complex numbers, vectors, matrices, systems, limits, secants, Riemann sums, implicit differentiation, and related rates.
-- Stage 4: skill tree gating, boss fights, achievements, and daily warmup.
+- Stage 3: algebra and calculus widgets for complex numbers, vectors, matrices, systems, limits, secants, Riemann sums, implicit differentiation, related rates, and bespoke full-course labs registered by `widgetKey`.
+- Stage 4: skill tree gating, polished timed boss fights with post-submit review, achievements, local profiles, progress backup, and SRS-backed daily warmup.
 - Full product catalog: 357 inventory leaves generate chapter lessons, worked examples, practice sets, SRS-eligible mixed questions, widget challenges, and boss fights.
 - Polish gate: an authored-overlay quality manifest marks A0/C0 as reviewed references and all examinable leaves as exam-ready, with non-MCQ practice minimums enforced.
 - Stage 5: tests, coverage audit, README, deployment notes, and Lighthouse verification.
@@ -43,6 +43,7 @@ npm run build
 npm run audit:content
 npm run audit:coverage
 npm run audit:quality
+npm run audit:widgets
 npm run test:e2e
 ```
 
@@ -66,7 +67,7 @@ flowchart TD
   Content --> Questions["QuestionRunner"]
   Content --> Boss["BossFightArena"]
 
-  Widgets["components/widgets"] --> AppShell
+  Widgets["components/widgets: registry + bespoke labs"] --> AppShell
   Math["components/math: KaTeX wrappers"] --> Questions
   Game["lib/game: XP, achievements, boss fights"] --> AppShell
   SRS["lib/srs: SM-2"] --> Warmup["DailyReviewRail"]
@@ -76,7 +77,7 @@ flowchart TD
 
 Key design constraints:
 
-- Single-user, local-first. Progress is stored in IndexedDB through Dexie.
+- Local-first. Progress, SRS cards, profiles, and backups stay on the device.
 - Records are pure JSON with IDs and `updatedAt` timestamps so a backend sync layer can be added later.
 - KaTeX is used for math rendering through `react-katex`; MathJax is not used.
 - Math.js validates numeric and symbolic answers.
@@ -88,7 +89,7 @@ Key design constraints:
 - `app`: Next.js App Router routes.
 - `components/ui`: local shadcn-style primitives.
 - `components/math`: KaTeX wrappers and math error boundaries.
-- `components/widgets`: interactive topic widgets, one folder per widget.
+- `components/widgets`: interactive topic widgets, shared answer inputs, registry-backed bespoke labs, and fallback audits.
 - `components/game`: XP bar, skill tree, achievements, daily review, boss fights, course learning workspace, shell.
 - `lib/content`: typed topics, questions, inventory parser, compact course index, generated full-course catalog, and lazy chapter bundles.
 - `lib/game`: XP formulae, achievements, boss fights, daily warmup planning.
@@ -125,6 +126,7 @@ npm run format:check
 npm run audit:content
 npm run audit:coverage
 npm run audit:quality
+npm run audit:widgets
 npm test
 npm run test:e2e
 ```
@@ -139,9 +141,16 @@ The coverage audit should stay at `357 covered, 0 partial, 0 gaps`, and the qual
 4. Make controls keyboard-accessible. Sliders, buttons, and inputs must have labels and touch-friendly sizing.
 5. Respect reduced motion and avoid making animation required for understanding.
 6. Lazy-load heavy plotting or 3D dependencies.
-7. Add the widget to `components/widgets/interactive-lab.tsx`.
+7. Register the widget in `components/widgets/course-widget-registry.tsx`; required exam widgets must not resolve to the generic fallback.
 8. Add tests for calculations and completion criteria.
-9. Update `coverage_audit.md` through `npm run audit:coverage`.
+9. Run `npm run audit:widgets` and update `coverage_audit.md` through `npm run audit:coverage`.
+
+## Local Profiles And Backups
+
+- Create or rename profiles from the right rail. Each profile is stored in browser local storage with a JSON progress backup.
+- Export downloads a JSON file and also stores the latest backup for the active profile.
+- Import accepts a JSON file or pasted JSON text. The parser validates schema version and recovers older v1 backups that do not yet contain SRS cards.
+- Correct practice answers create local SM-2 SRS cards; Daily Warmup surfaces due cards first and adds one mastered-topic mixed question when available.
 
 ## Vercel Deployment
 

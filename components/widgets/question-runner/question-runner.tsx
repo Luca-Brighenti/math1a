@@ -4,8 +4,14 @@ import { CheckCircle2, Eye, Lightbulb, Send, XCircle } from "lucide-react";
 import * as React from "react";
 import { MathBlock, MathText } from "@/components/math";
 import { Button } from "@/components/ui/button";
-import type { JsonValue, Question, QuestionAttempt, UUID, XPEvent } from "@/lib/content";
-import { calculateQuestionXpAward } from "@/lib/game";
+import type {
+  JsonValue,
+  Question,
+  QuestionAttempt,
+  UUID,
+  XPEvent
+} from "@/lib/content";
+import { calculateQuestionXpAward } from "@/lib/game/xp";
 import { validateQuestionAnswer } from "@/lib/math/validation";
 import { createSRSCardFromAttempt } from "@/lib/srs";
 import { useGameStore, useProgressStore } from "@/lib/state";
@@ -49,7 +55,9 @@ export function QuestionRunner({
   const [feedback, setFeedback] = React.useState("");
   const [awardedXp, setAwardedXp] = React.useState(0);
   const [fieldFeedback, setFieldFeedback] = React.useState<Record<string, string>>({});
-  const [stepMissesById, setStepMissesById] = React.useState<Record<string, number>>({});
+  const [stepMissesById, setStepMissesById] = React.useState<Record<string, number>>(
+    {}
+  );
   const [recentlyIncorrectStepIds, setRecentlyIncorrectStepIds] = React.useState(
     new Set<string>()
   );
@@ -117,7 +125,9 @@ export function QuestionRunner({
 
       addXPEvent(event);
       markQuestionCompleted(question.id);
-      if (!Object.values(srsCardsById).some((card) => card.questionId === question.id)) {
+      if (
+        !Object.values(srsCardsById).some((card) => card.questionId === question.id)
+      ) {
         upsertSrsCard(
           createSRSCardFromAttempt(attempt, {
             id: `srs-${question.id}`,

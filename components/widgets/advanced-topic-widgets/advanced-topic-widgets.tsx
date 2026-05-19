@@ -75,9 +75,8 @@ function LinePlaneExplorer() {
       explain={
         <p>
           A line is <InlineMath latex="p+t d" /> and a plane is{" "}
-          <InlineMath latex="p+s u+t v" />. The parameters are the coordinates
-          inside the span, so membership questions become solving for those
-          parameters.
+          <InlineMath latex="p+s u+t v" />. The parameters are the coordinates inside
+          the span, so membership questions become solving for those parameters.
         </p>
       }
       onAwardXp={xp.award}
@@ -92,9 +91,27 @@ function LinePlaneExplorer() {
           ]}
         />
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
-          <SliderField label="Line parameter t" max={2} min={-1} onChange={setT} value={t} />
-          <SliderField label="Plane parameter s" max={2} min={-1} onChange={setU} value={u} />
-          <SliderField label="Plane parameter r" max={2} min={-1} onChange={setV} value={v} />
+          <SliderField
+            label="Line parameter t"
+            max={2}
+            min={-1}
+            onChange={setT}
+            value={t}
+          />
+          <SliderField
+            label="Plane parameter s"
+            max={2}
+            min={-1}
+            onChange={setU}
+            value={u}
+          />
+          <SliderField
+            label="Plane parameter r"
+            max={2}
+            min={-1}
+            onChange={setV}
+            value={v}
+          />
           <MathBlock latex={`\\ell(t)=(${formatVector(pointOnLine)})`} />
           <MathBlock latex={`\\Pi(s,r)=(${formatVector(pointOnPlane)})`} />
         </div>
@@ -119,9 +136,9 @@ function ScalarTripleProductLab() {
       completed={completed}
       explain={
         <p>
-          The scalar triple product <InlineMath latex="a\\cdot(b\\times c)" /> is
-          signed volume. Its absolute value is the volume of the parallelepiped
-          spanned by the three vectors.
+          The scalar triple product <InlineMath latex="a\\cdot(b\\times c)" /> is signed
+          volume. Its absolute value is the volume of the parallelepiped spanned by the
+          three vectors.
         </p>
       }
       onAwardXp={xp.award}
@@ -169,8 +186,8 @@ function PointPlaneDistanceLab() {
       explain={
         <p>
           For plane <InlineMath latex="n\\cdot(x-a)=0" />, distance is{" "}
-          <InlineMath latex="\\frac{|n\\cdot(p-a)|}{\\|n\\|}" />. The numerator
-          is the normal component of the displacement from the plane.
+          <InlineMath latex="\\frac{|n\\cdot(p-a)|}{\\|n\\|}" />. The numerator is the
+          normal component of the displacement from the plane.
         </p>
       }
       onAwardXp={xp.award}
@@ -180,7 +197,13 @@ function PointPlaneDistanceLab() {
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
         <VectorBoard points={[{ label: "P", point }]} />
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
-          <SliderField label="Point x-coordinate" max={8} min={-1} onChange={setX} value={x} />
+          <SliderField
+            label="Point x-coordinate"
+            max={8}
+            min={-1}
+            onChange={setX}
+            value={x}
+          />
           <MathBlock latex="\\Pi:x+2y-z=4" />
           <MathBlock latex={`d(P,\\Pi)=${roundTo(distance)}`} />
         </div>
@@ -203,10 +226,10 @@ export function ComplexRootsLociLab() {
       completed={completed}
       explain={
         <p>
-          Solving <InlineMath latex="z^n=re^{i\\theta}" /> gives roots with
-          modulus <InlineMath latex="r^{1/n}" /> and arguments{" "}
-          <InlineMath latex="(\\theta+2k\\pi)/n" />. Equal argument gaps create
-          the regular polygon in the Argand plane.
+          Solving <InlineMath latex="z^n=re^{i\\theta}" /> gives roots with modulus{" "}
+          <InlineMath latex="r^{1/n}" /> and arguments{" "}
+          <InlineMath latex="(\\theta+2k\\pi)/n" />. Equal argument gaps create the
+          regular polygon in the Argand plane.
         </p>
       }
       onAwardXp={xp.award}
@@ -216,10 +239,32 @@ export function ComplexRootsLociLab() {
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
         <ArgandBoard points={roots} radius={2.5} />
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
-          <SliderField label="Modulus r" max={16} min={1} onChange={setRadius} step={1} value={radius} />
-          <SliderField label="Argument theta" max={Math.PI * 2} min={0} onChange={setArgument} value={argument} />
-          <SliderField label="Root degree n" max={6} min={2} onChange={(value) => setDegree(Math.round(value))} step={1} value={degree} />
-          <MathBlock latex={`z^${degree}=${roundTo(radius)}e^{${roundTo(argument)}i}`} />
+          <SliderField
+            label="Modulus r"
+            max={16}
+            min={1}
+            onChange={setRadius}
+            step={1}
+            value={radius}
+          />
+          <SliderField
+            label="Argument theta"
+            max={Math.PI * 2}
+            min={0}
+            onChange={setArgument}
+            value={argument}
+          />
+          <SliderField
+            label="Root degree n"
+            max={6}
+            min={2}
+            onChange={(value) => setDegree(Math.round(value))}
+            step={1}
+            value={degree}
+          />
+          <MathBlock
+            latex={`z^${degree}=${roundTo(radius)}e^{${roundTo(argument)}i}`}
+          />
         </div>
       </div>
     </WidgetFrame>
@@ -246,10 +291,9 @@ export function ParameterGaussianTrainer() {
       completed={completed}
       explain={
         <p>
-          Parameter systems are solved by row reduction plus case splitting.
-          Pivots give uniqueness; a zero row with a matching right side gives
-          infinitely many solutions; a zero row with a non-zero right side gives
-          inconsistency.
+          Parameter systems are solved by row reduction plus case splitting. Pivots give
+          uniqueness; a zero row with a matching right side gives infinitely many
+          solutions; a zero row with a non-zero right side gives inconsistency.
         </p>
       }
       onAwardXp={xp.award}
@@ -259,7 +303,9 @@ export function ParameterGaussianTrainer() {
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="rounded-md border border-border bg-white p-4">
           <MathBlock latex="\\begin{cases}x+y=2\\\\kx+y=k+1\\end{cases}" />
-          <MathBlock latex={`\\det\\begin{pmatrix}1&1\\\\${roundTo(parameter)}&1\\end{pmatrix}=${roundTo(determinant)}`} />
+          <MathBlock
+            latex={`\\det\\begin{pmatrix}1&1\\\\${roundTo(parameter)}&1\\end{pmatrix}=${roundTo(determinant)}`}
+          />
           <p className="mt-3 text-sm">
             Classification: <strong>{status}</strong>
           </p>
@@ -280,7 +326,13 @@ export function ParameterGaussianTrainer() {
           </ol>
         </div>
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
-          <SliderField label="Parameter k" max={2} min={-2} onChange={setParameter} value={parameter} />
+          <SliderField
+            label="Parameter k"
+            max={2}
+            min={-2}
+            onChange={setParameter}
+            value={parameter}
+          />
           <Button
             disabled={stepIndex >= steps.length}
             onClick={() => setStepIndex((value) => Math.min(steps.length, value + 1))}
@@ -307,9 +359,10 @@ export function MatrixInverseDeterminantTrainer() {
       completed={completed}
       explain={
         <p>
-          A square matrix is invertible exactly when its determinant is non-zero.
-          For <InlineMath latex="2\\times2" /> matrices,{" "}
-          <InlineMath latex="A^{-1}=\\frac1{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}" />.
+          A square matrix is invertible exactly when its determinant is non-zero. For{" "}
+          <InlineMath latex="2\\times2" /> matrices,{" "}
+          <InlineMath latex="A^{-1}=\\frac1{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}" />
+          .
         </p>
       }
       onAwardXp={xp.award}
@@ -325,7 +378,9 @@ export function MatrixInverseDeterminantTrainer() {
               label={`Matrix entry ${entry}`}
               max={4}
               min={-4}
-              onChange={(value) => setMatrix((previous) => ({ ...previous, [entry]: value }))}
+              onChange={(value) =>
+                setMatrix((previous) => ({ ...previous, [entry]: value }))
+              }
               step={1}
               value={matrix[entry]}
             />
@@ -357,9 +412,9 @@ export function FunctionInequalityRefresher() {
       completed={completed}
       explain={
         <p>
-          Inequalities are controlled by boundary points. Split the real line at
-          zeros or undefined points, test signs on each interval, then write the
-          answer in interval notation.
+          Inequalities are controlled by boundary points. Split the real line at zeros
+          or undefined points, test signs on each interval, then write the answer in
+          interval notation.
         </p>
       }
       onAwardXp={xp.award}
@@ -369,10 +424,26 @@ export function FunctionInequalityRefresher() {
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
         <FunctionPlotPanel fn="(x-1)(x+2)" xDomain={[-4, 4]} yDomain={[-5, 8]} />
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
-          <SliderField label="Test point x" max={4} min={-4} onChange={setTestX} value={testX} />
-          <SliderField label="Absolute-value centre a" max={3} min={-1} onChange={setCenter} value={center} />
-          <MathBlock latex={`(x-1)(x+2)\\big|_{x=${roundTo(testX)}}=${roundTo(polynomialValue)}`} />
-          <MathBlock latex={`|x-${roundTo(center)}|\\le 2\\Rightarrow x\\in[${roundTo(center - 2)},${roundTo(center + 2)}]`} />
+          <SliderField
+            label="Test point x"
+            max={4}
+            min={-4}
+            onChange={setTestX}
+            value={testX}
+          />
+          <SliderField
+            label="Absolute-value centre a"
+            max={3}
+            min={-1}
+            onChange={setCenter}
+            value={center}
+          />
+          <MathBlock
+            latex={`(x-1)(x+2)\\big|_{x=${roundTo(testX)}}=${roundTo(polynomialValue)}`}
+          />
+          <MathBlock
+            latex={`|x-${roundTo(center)}|\\le 2\\Rightarrow x\\in[${roundTo(center - 2)},${roundTo(center + 2)}]`}
+          />
         </div>
       </div>
     </WidgetFrame>
@@ -394,9 +465,9 @@ export function ContinuityIvtVisualiser() {
       completed={completed}
       explain={
         <p>
-          The IVT needs continuity on <InlineMath latex="[a,b]" /> and a target
-          value between <InlineMath latex="f(a)" /> and <InlineMath latex="f(b)" />.
-          Breaks, holes, and jumps invalidate the conclusion.
+          The IVT needs continuity on <InlineMath latex="[a,b]" /> and a target value
+          between <InlineMath latex="f(a)" /> and <InlineMath latex="f(b)" />. Breaks,
+          holes, and jumps invalidate the conclusion.
         </p>
       }
       onAwardXp={xp.award}
@@ -404,7 +475,11 @@ export function ContinuityIvtVisualiser() {
       xp={15}
     >
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <FunctionPlotPanel fn={continuous ? "x^2-1" : "1/(x-0.5)"} xDomain={[-2, 3]} yDomain={[-3, 5]} />
+        <FunctionPlotPanel
+          fn={continuous ? "x^2-1" : "1/(x-0.5)"}
+          xDomain={[-2, 3]}
+          yDomain={[-3, 5]}
+        />
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
           <Button
             onClick={() => setContinuous((value) => !value)}
@@ -413,10 +488,19 @@ export function ContinuityIvtVisualiser() {
           >
             {continuous ? "Continuous graph" : "Broken graph"}
           </Button>
-          <SliderField label="Right endpoint b" max={3} min={0.5} onChange={setRightEndpoint} value={rightEndpoint} />
-          <MathBlock latex={`f(0)=${leftValue},\\quad f(${roundTo(rightEndpoint)})=${roundTo(rightValue)}`} />
+          <SliderField
+            label="Right endpoint b"
+            max={3}
+            min={0.5}
+            onChange={setRightEndpoint}
+            value={rightEndpoint}
+          />
+          <MathBlock
+            latex={`f(0)=${leftValue},\\quad f(${roundTo(rightEndpoint)})=${roundTo(rightValue)}`}
+          />
           <p className="text-sm">
-            IVT conclusion: <strong>{bracketsZero ? "zero guaranteed" : "not guaranteed"}</strong>
+            IVT conclusion:{" "}
+            <strong>{bracketsZero ? "zero guaranteed" : "not guaranteed"}</strong>
           </p>
         </div>
       </div>
@@ -470,10 +554,9 @@ export function InverseFunctionVisualiser() {
       completed={completed}
       explain={
         <p>
-          A one-to-one function has an inverse. The inverse graph is the
-          reflection in <InlineMath latex="y=x" />, and{" "}
-          <InlineMath latex="(f^{-1})'(y)=1/f'(x)" /> when{" "}
-          <InlineMath latex="f'(x)\\ne0" />.
+          A one-to-one function has an inverse. The inverse graph is the reflection in{" "}
+          <InlineMath latex="y=x" />, and <InlineMath latex="(f^{-1})'(y)=1/f'(x)" />{" "}
+          when <InlineMath latex="f'(x)\\ne0" />.
         </p>
       }
       onAwardXp={xp.award}
@@ -481,9 +564,19 @@ export function InverseFunctionVisualiser() {
       xp={15}
     >
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <FunctionPlotPanel fn={`${roundTo(slope)}x+1`} xDomain={[-3, 3]} yDomain={[-4, 6]} />
+        <FunctionPlotPanel
+          fn={`${roundTo(slope)}x+1`}
+          xDomain={[-3, 3]}
+          yDomain={[-4, 6]}
+        />
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
-          <SliderField label="Slope m" max={3} min={0.2} onChange={setSlope} value={slope} />
+          <SliderField
+            label="Slope m"
+            max={3}
+            min={0.2}
+            onChange={setSlope}
+            value={slope}
+          />
           <MathBlock latex={`f(x)=${roundTo(slope)}x+1`} />
           <MathBlock latex={`(f^{-1})'(y)=${roundTo(inverseSlope)}`} />
         </div>
@@ -493,17 +586,15 @@ export function InverseFunctionVisualiser() {
 }
 
 export function CurveSketchingLab() {
-  const [mode, setMode] = React.useState<"cartesian" | "parametric" | "polar">("cartesian");
+  const [mode, setMode] = React.useState<"cartesian" | "parametric" | "polar">(
+    "cartesian"
+  );
   const [parameter, setParameter] = React.useState(1);
   const [visited, setVisited] = React.useState(new Set(["cartesian"]));
   const completed = visited.size === 3 && parameter >= 2;
   const xp = useWidgetXp("curve-sketching", 15);
   const fn =
-    mode === "cartesian"
-      ? "x^3-3x"
-      : mode === "parametric"
-        ? "sin(x)"
-        : "2*cos(x)";
+    mode === "cartesian" ? "x^3-3x" : mode === "parametric" ? "sin(x)" : "2*cos(x)";
 
   function chooseMode(nextMode: "cartesian" | "parametric" | "polar") {
     setMode(nextMode);
@@ -516,8 +607,8 @@ export function CurveSketchingLab() {
       completed={completed}
       explain={
         <p>
-          Curve sketching combines domain, intercepts, asymptotes, stationary
-          points, concavity, and the chosen coordinate description.
+          Curve sketching combines domain, intercepts, asymptotes, stationary points,
+          concavity, and the chosen coordinate description.
         </p>
       }
       onAwardXp={xp.award}
@@ -539,7 +630,13 @@ export function CurveSketchingLab() {
               </Button>
             ))}
           </div>
-          <SliderField label="Curve parameter" max={3} min={0} onChange={setParameter} value={parameter} />
+          <SliderField
+            label="Curve parameter"
+            max={3}
+            min={0}
+            onChange={setParameter}
+            value={parameter}
+          />
           <MathBlock latex={curveLatex(mode, parameter)} />
         </div>
       </div>
@@ -584,9 +681,9 @@ export function IntegrationTechniqueTrainer() {
       completed={completed}
       explain={
         <p>
-          Exam integration starts with technique selection: FTC, substitution,
-          parts, or improper-integral comparison. A correct method choice is
-          usually half the problem.
+          Exam integration starts with technique selection: FTC, substitution, parts, or
+          improper-integral comparison. A correct method choice is usually half the
+          problem.
         </p>
       }
       onAwardXp={xp.award}
@@ -603,7 +700,12 @@ export function IntegrationTechniqueTrainer() {
         </div>
         <div className="grid gap-2 rounded-md border border-border bg-background p-3">
           {["substitution", "parts", "comparison"].map((choice) => (
-            <Button key={choice} onClick={() => answer(choice)} type="button" variant="outline">
+            <Button
+              key={choice}
+              onClick={() => answer(choice)}
+              type="button"
+              variant="outline"
+            >
               {choice}
             </Button>
           ))}
@@ -626,8 +728,8 @@ export function LogExpVisualiser() {
         <p>
           The natural logarithm and exponential functions are inverses:
           <InlineMath latex="\\ln(e^x)=x" /> and <InlineMath latex="e^{\\ln x}=x" />.
-          Logarithmic differentiation turns powers and products into simpler
-          derivative rules.
+          Logarithmic differentiation turns powers and products into simpler derivative
+          rules.
         </p>
       }
       onAwardXp={xp.award}
@@ -668,7 +770,11 @@ export function HyperbolicVisualiser() {
       xp={15}
     >
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <FunctionPlotPanel fn="(exp(x)+exp(-x))/2" xDomain={[-3, 3]} yDomain={[-1, 6]} />
+        <FunctionPlotPanel
+          fn="(exp(x)+exp(-x))/2"
+          xDomain={[-3, 3]}
+          yDomain={[-1, 6]}
+        />
         <div className="space-y-3 rounded-md border border-border bg-background p-3">
           <SliderField label="Input x" max={3} min={0} onChange={setX} value={x} />
           <MathBlock latex={`\\sinh(${roundTo(x)})=${roundTo(sinh(x))}`} />
@@ -716,9 +822,9 @@ export function MapleSandboxWidget() {
       explain={
         <p>
           This sandbox is local and math.js-backed. It supports arithmetic,
-          <InlineMath latex="\\operatorname{simplify}" /> and numeric
-          evaluation. Full Maple packages, plotting commands, assumptions, and
-          symbolic solvers are intentionally unsupported.
+          <InlineMath latex="\\operatorname{simplify}" /> and numeric evaluation. Full
+          Maple packages, plotting commands, assumptions, and symbolic solvers are
+          intentionally unsupported.
         </p>
       }
       onAwardXp={xp.award}
@@ -821,7 +927,11 @@ export function ProofStepFillWidget() {
     >
       <div className="grid gap-3 rounded-md border border-border bg-background p-3">
         <MathBlock latex="\\text{hypothesis}\\Rightarrow\\text{allowed theorem}\\Rightarrow\\text{conclusion}" />
-        <Button disabled={step >= 3} onClick={() => setStep((value) => value + 1)} type="button">
+        <Button
+          disabled={step >= 3}
+          onClick={() => setStep((value) => value + 1)}
+          type="button"
+        >
           Reveal next proof role
         </Button>
       </div>
@@ -840,8 +950,8 @@ export function ActiveRecallCheckpointWidget() {
       completed={completed}
       explain={
         <p>
-          Some reference leaves do not need a visual widget. Active recall is
-          the right interaction: state the condition, result, and common use.
+          Some reference leaves do not need a visual widget. Active recall is the right
+          interaction: state the condition, result, and common use.
         </p>
       }
       onAwardXp={xp.award}
@@ -849,23 +959,36 @@ export function ActiveRecallCheckpointWidget() {
       xp={5}
     >
       <div className="rounded-md border border-border bg-background p-3">
-        <SliderField label="Recall confidence" max={3} min={0} onChange={setConfidence} step={1} value={confidence} />
+        <SliderField
+          label="Recall confidence"
+          max={3}
+          min={0}
+          onChange={setConfidence}
+          step={1}
+          value={confidence}
+        />
       </div>
     </WidgetFrame>
   );
 }
 
-function VectorBoard({
-  points
-}: {
-  points: { label: string; point: Vector3D }[];
-}) {
+function VectorBoard({ points }: { points: { label: string; point: Vector3D }[] }) {
   return (
     <div className="rounded-md border border-border bg-white p-3">
-      <svg aria-label="Vector geometry sketch" className="h-72 w-full" role="img" viewBox="0 0 320 240">
+      <svg
+        aria-label="Vector geometry sketch"
+        className="h-72 w-full"
+        role="img"
+        viewBox="0 0 320 240"
+      >
         <line stroke="#d4d4d8" x1="20" x2="300" y1="200" y2="200" />
         <line stroke="#d4d4d8" x1="80" x2="80" y1="20" y2="220" />
-        <polygon fill="#d9f2ee" points="120,165 245,145 205,75 80,95" stroke="#1d6f69" strokeWidth="2" />
+        <polygon
+          fill="#d9f2ee"
+          points="120,165 245,145 205,75 80,95"
+          stroke="#1d6f69"
+          strokeWidth="2"
+        />
         {points.map(({ label, point }) => {
           const x = 80 + point.x * 32 + point.y * 10;
           const y = 200 - point.z * 34 - point.y * 16;
@@ -888,10 +1011,22 @@ function ArgandBoard({ points, radius }: { points: Point2D[]; radius: number }) 
   const scale = 70 / radius;
   return (
     <div className="rounded-md border border-border bg-white p-3">
-      <svg aria-label="Argand roots sketch" className="h-72 w-full" role="img" viewBox="0 0 260 260">
+      <svg
+        aria-label="Argand roots sketch"
+        className="h-72 w-full"
+        role="img"
+        viewBox="0 0 260 260"
+      >
         <line stroke="#d4d4d8" x1="20" x2="240" y1="130" y2="130" />
         <line stroke="#d4d4d8" x1="130" x2="130" y1="20" y2="240" />
-        <circle cx="130" cy="130" fill="none" r="70" stroke="#1d6f69" strokeDasharray="4 4" />
+        <circle
+          cx="130"
+          cy="130"
+          fill="none"
+          r="70"
+          stroke="#1d6f69"
+          strokeDasharray="4 4"
+        />
         {points.map((point, index) => (
           <circle
             cx={130 + point.x * scale}
@@ -914,12 +1049,20 @@ function MatrixAreaSketch({ matrix }: { matrix: Matrix2x2 }) {
     { x: matrix.b, y: matrix.d }
   ];
   const path = points
-    .map((point, index) => `${index === 0 ? "M" : "L"} ${150 + point.x * 22} ${145 - point.y * 22}`)
+    .map(
+      (point, index) =>
+        `${index === 0 ? "M" : "L"} ${150 + point.x * 22} ${145 - point.y * 22}`
+    )
     .join(" ");
 
   return (
     <div className="rounded-md border border-border bg-white p-3">
-      <svg aria-label="Transformed unit square area" className="h-72 w-full" role="img" viewBox="0 0 300 260">
+      <svg
+        aria-label="Transformed unit square area"
+        className="h-72 w-full"
+        role="img"
+        viewBox="0 0 300 260"
+      >
         <line stroke="#d4d4d8" x1="20" x2="280" y1="145" y2="145" />
         <line stroke="#d4d4d8" x1="150" x2="150" y1="20" y2="240" />
         <path d={`${path} Z`} fill="#d9f2ee" stroke="#1d6f69" strokeWidth="2" />

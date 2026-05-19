@@ -2,7 +2,7 @@
 
 import { CalendarClock, CheckCircle2 } from "lucide-react";
 import type { Question, SRSCard, Topic } from "@/lib/content";
-import { buildDailyWarmupPlan } from "@/lib/game";
+import { buildDailyWarmupPlan } from "@/lib/game/dailyWarmup";
 import { useProgressStore, useSettingsStore } from "@/lib/state";
 
 interface DailyReviewRailProps {

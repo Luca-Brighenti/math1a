@@ -1,24 +1,44 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BossFightArena } from "@/components/game/boss-fight-arena";
 import type { JsonValue, Question } from "@/lib/content";
 import { bossFightQuestions, bossFights } from "@/lib/game";
 import { useGameStore, useProgressStore } from "@/lib/state";
 
-const questionById = new Map(bossFightQuestions.map((question) => [question.id, question]));
+const questionById = new Map(
+  bossFightQuestions.map((question) => [question.id, question])
+);
 
 describe("BossFightArena", () => {
   beforeEach(() => {
     useGameStore.getState().resetGameState();
     useProgressStore.getState().resetProgress();
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (input: RequestInfo | URL) => {
+        const url = String(input);
+        if (url.endsWith("/content/bossFights.json")) {
+          return { ok: true, json: async () => bossFights };
+        }
+        if (url.endsWith("/content/questions.json")) {
+          return { ok: true, json: async () => bossFightQuestions };
+        }
+
+        return { ok: false, status: 404, json: async () => null };
+      })
+    );
+  });
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
   });
 
   it("warns before submitting unanswered questions and then shows review", async () => {
     const user = userEvent.setup();
     render(<BossFightArena />);
 
-    await user.click(screen.getByRole("button", { name: "Start" }));
+    await user.click(await screen.findByRole("button", { name: "Start" }));
     await user.click(screen.getByRole("button", { name: "Submit boss fight" }));
 
     expect(await screen.findByText(/10 questions unanswered/)).toBeInTheDocument();
@@ -60,7 +80,7 @@ async function completeActiveFight(user: ReturnType<typeof userEvent.setup>) {
   });
 
   if (!screen.queryByText("No hints or solutions during boss fights.")) {
-    await user.click(screen.getByRole("button", { name: "Start" }));
+    await user.click(await screen.findByRole("button", { name: "Start" }));
   }
 
   for (const [index, question] of questions.entries()) {

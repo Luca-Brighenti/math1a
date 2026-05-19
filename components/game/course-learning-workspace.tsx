@@ -14,7 +14,6 @@ import * as React from "react";
 import { Math as InlineMath, MathBlock, MathText } from "@/components/math";
 import { CourseWidgetRenderer } from "@/components/widgets/course-widget-registry";
 import type {
-  BossFight,
   ContentQualityStatus,
   LatexInputExample,
   LessonBlock,
@@ -26,8 +25,9 @@ import type {
   WidgetChallenge,
   WorkedExample
 } from "@/lib/content";
-import type { CourseSearchIndexEntry } from "@/lib/content/fullCourseIndex";
-import { buildDailyWarmupPlan } from "@/lib/game";
+import type { BossFightIndexEntry } from "@/lib/content/courseShellIndex";
+import type { CourseSearchIndexEntry } from "@/lib/content/courseSearchIndex";
+import { buildDailyWarmupPlan } from "@/lib/game/dailyWarmup";
 import {
   createProgressBackup,
   makeProfileStorageKey,
@@ -41,7 +41,8 @@ type LessonTab = "learn" | "examples" | "practice" | "widget" | "boss" | "review
 
 interface CourseLearningWorkspaceProps {
   activeTopic: Topic;
-  bossFights: BossFight[];
+  bossFights: BossFightIndexEntry[];
+  contentRequested: boolean;
   error: string;
   examples: WorkedExample[];
   latexInputExamples: LatexInputExample[];
@@ -49,6 +50,7 @@ interface CourseLearningWorkspaceProps {
   loading: boolean;
   onSelectQuestionIndex: (index: number) => void;
   onSelectTopic: (topicId: UUID) => void;
+  onRequestContent: () => void;
   practiceSets: PracticeSet[];
   qualityEntries: {
     leafKey: string;
@@ -60,7 +62,6 @@ interface CourseLearningWorkspaceProps {
   }[];
   questions: Question[];
   searchPool: {
-    entries: CourseSearchIndexEntry[];
     topics: Topic[];
   };
   topics: Topic[];
@@ -79,6 +80,7 @@ const TABS: { id: LessonTab; label: string }[] = [
 export function CourseLearningWorkspace({
   activeTopic,
   bossFights,
+  contentRequested,
   error,
   examples,
   latexInputExamples,
@@ -86,6 +88,7 @@ export function CourseLearningWorkspace({
   loading,
   onSelectQuestionIndex,
   onSelectTopic,
+  onRequestContent,
   practiceSets,
   qualityEntries,
   questions,
@@ -124,6 +127,7 @@ export function CourseLearningWorkspace({
             activeTopic={activeTopic}
             bossFight={bossFights.find((fight) => fight.topicId === activeTopic.id)}
             lessons={lessons}
+            onRequestContent={onRequestContent}
             questions={questions}
             setTab={setTab}
             widgetChallenges={widgetChallenges}
@@ -138,7 +142,10 @@ export function CourseLearningWorkspace({
                 aria-selected={tab === item.id}
                 className="min-h-11 shrink-0 rounded-md border border-border bg-background px-3 py-2 text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-selected:border-primary aria-selected:bg-primary aria-selected:text-primary-foreground"
                 key={item.id}
-                onClick={() => setTab(item.id)}
+                onClick={() => {
+                  setTab(item.id);
+                  onRequestContent();
+                }}
                 role="tab"
                 type="button"
               >
@@ -149,29 +156,34 @@ export function CourseLearningWorkspace({
 
           <div className="mt-4" role="tabpanel">
             {loading ? <LoadingPanel /> : null}
-            {!loading && error ? <ErrorPanel message={error} /> : null}
-            {!loading && !error && tab === "learn" ? (
+            {!contentRequested ? (
+              <ContentLoadPrompt onRequestContent={onRequestContent} />
+            ) : null}
+            {contentRequested && !loading && error ? (
+              <ErrorPanel message={error} />
+            ) : null}
+            {contentRequested && !loading && !error && tab === "learn" ? (
               <LearnPanel lessons={lessons} qualityEntries={qualityEntries} />
             ) : null}
-            {!loading && !error && tab === "examples" ? (
+            {contentRequested && !loading && !error && tab === "examples" ? (
               <ExamplesPanel examples={examples} />
             ) : null}
-            {!loading && !error && tab === "practice" ? (
+            {contentRequested && !loading && !error && tab === "practice" ? (
               <PracticePanel
                 onSelectQuestionIndex={onSelectQuestionIndex}
                 practiceSets={practiceSets}
                 questions={questions}
               />
             ) : null}
-            {!loading && !error && tab === "widget" ? (
+            {contentRequested && !loading && !error && tab === "widget" ? (
               <WidgetPanel key={activeTopic.id} widgetChallenges={widgetChallenges} />
             ) : null}
-            {!loading && !error && tab === "boss" ? (
+            {contentRequested && !loading && !error && tab === "boss" ? (
               <BossSummary
                 bossFight={bossFights.find((fight) => fight.topicId === activeTopic.id)}
               />
             ) : null}
-            {!loading && !error && tab === "review" ? (
+            {contentRequested && !loading && !error && tab === "review" ? (
               <ReviewPanel
                 activeTopic={activeTopic}
                 latexInputExamples={latexInputExamples}
@@ -224,7 +236,27 @@ function CourseSearch({
 }) {
   const [query, setQuery] = React.useState("");
   const [filter, setFilter] = React.useState<SearchFilter>("all");
+  const [entries, setEntries] = React.useState<CourseSearchIndexEntry[]>([]);
+  const [searchStatus, setSearchStatus] = React.useState<
+    "idle" | "loading" | "ready" | "error"
+  >("idle");
   const normalized = query.trim().toLowerCase();
+  const ensureSearchIndex = React.useCallback(() => {
+    if (searchStatus !== "idle") {
+      return;
+    }
+
+    setSearchStatus("loading");
+    import("@/lib/content/courseSearchIndex")
+      .then((module) => {
+        setEntries(module.fullCourseSearchIndex);
+        setSearchStatus("ready");
+      })
+      .catch(() => {
+        setSearchStatus("error");
+      });
+  }, [searchStatus]);
+
   const results = React.useMemo(() => {
     if (normalized.length < 2) {
       return [];
@@ -245,7 +277,7 @@ function CourseSearch({
               type: "Topic"
             }))
         : [];
-    const contentResults = (filter === "topics" ? [] : searchPool.entries)
+    const contentResults = (filter === "topics" ? [] : entries)
       .filter((entry) => entryMatchesSearchFilter(entry, filter))
       .filter((entry) =>
         `${entry.chapterCode} ${entry.code} ${entry.title} ${entry.contentType} ${entry.widgetKey} ${entry.qualityStatus}`
@@ -261,7 +293,7 @@ function CourseSearch({
       }));
 
     return [...topicResults, ...contentResults].slice(0, 12);
-  }, [filter, normalized, searchPool.entries, searchPool.topics]);
+  }, [entries, filter, normalized, searchPool.topics]);
 
   return (
     <div className="rounded-md border border-border bg-background p-3">
@@ -273,7 +305,13 @@ function CourseSearch({
         <input
           aria-label="Search course content"
           className="min-h-11 rounded-md border border-border bg-white px-3 py-2"
-          onChange={(event) => setQuery(event.target.value)}
+          onChange={(event) => {
+            setQuery(event.target.value);
+            if (event.target.value.trim()) {
+              ensureSearchIndex();
+            }
+          }}
+          onFocus={ensureSearchIndex}
           placeholder="Search definitions, theorems, examples, questions..."
           value={query}
         />
@@ -291,8 +329,19 @@ function CourseSearch({
           </button>
         ))}
       </div>
-      {results.length > 0 ? (
+      {normalized.length >= 2 ? (
         <div className="mt-3 grid gap-2">
+          {searchStatus === "loading" ? (
+            <p className="text-sm text-muted-foreground">Loading course index...</p>
+          ) : null}
+          {searchStatus === "error" ? (
+            <p className="text-sm font-medium text-destructive">
+              Search index could not be loaded. Topic search is still available.
+            </p>
+          ) : null}
+          {results.length === 0 && searchStatus !== "loading" ? (
+            <p className="text-sm text-muted-foreground">No matches yet.</p>
+          ) : null}
           {results.map((result) => (
             <button
               className="min-h-11 rounded-md border border-border bg-white px-3 py-2 text-left text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
@@ -312,10 +361,7 @@ function CourseSearch({
   );
 }
 
-function entryMatchesSearchFilter(
-  entry: CourseSearchIndexEntry,
-  filter: SearchFilter
-) {
+function entryMatchesSearchFilter(entry: CourseSearchIndexEntry, filter: SearchFilter) {
   switch (filter) {
     case "all":
       return true;
@@ -332,7 +378,9 @@ function entryMatchesSearchFilter(
     case "questions":
       return entry.title.toLowerCase().includes("practice");
     case "widgets":
-      return entry.widgetKey !== "active-recall" && entry.widgetKey !== "proof-step-fill";
+      return (
+        entry.widgetKey !== "active-recall" && entry.widgetKey !== "proof-step-fill"
+      );
   }
 }
 
@@ -340,13 +388,15 @@ function ChapterActionPanel({
   activeTopic,
   bossFight,
   lessons,
+  onRequestContent,
   questions,
   setTab,
   widgetChallenges
 }: {
   activeTopic: Topic;
-  bossFight?: BossFight;
+  bossFight?: BossFightIndexEntry;
   lessons: LessonBlock[];
+  onRequestContent: () => void;
   questions: Question[];
   setTab: (tab: LessonTab) => void;
   widgetChallenges: WidgetChallenge[];
@@ -357,7 +407,13 @@ function ChapterActionPanel({
     progress.completedQuestionIds.includes(question.id)
   ).length;
   const nextAction: LessonTab =
-    mastery < 40 ? "learn" : completedQuestions < 3 ? "practice" : bossFight ? "boss" : "review";
+    mastery < 40
+      ? "learn"
+      : completedQuestions < 3
+        ? "practice"
+        : bossFight
+          ? "boss"
+          : "review";
 
   return (
     <section className="mt-4 rounded-md border border-border bg-background p-3">
@@ -371,19 +427,28 @@ function ChapterActionPanel({
         </div>
         <button
           className="min-h-11 rounded-md border border-primary bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
-          onClick={() => setTab(nextAction)}
+          onClick={() => {
+            setTab(nextAction);
+            onRequestContent();
+          }}
           type="button"
         >
           Next: {TABS.find((item) => item.id === nextAction)?.label}
         </button>
       </div>
-      <div className="mt-3 flex gap-2 overflow-x-auto" aria-label="Lesson leaf navigation">
+      <div
+        className="mt-3 flex gap-2 overflow-x-auto"
+        aria-label="Lesson leaf navigation"
+      >
         {lessons.map((lesson) => (
           <a
             className="min-h-11 shrink-0 rounded-md border border-border bg-white px-3 py-2 text-xs font-medium text-foreground"
             href={`#lesson-${lesson.id}`}
             key={lesson.id}
-            onClick={() => setTab("learn")}
+            onClick={() => {
+              setTab("learn");
+              onRequestContent();
+            }}
           >
             {lesson.inventoryCode}
           </a>
@@ -413,9 +478,8 @@ function OnboardingPanel({
             First run setup
           </p>
           <p className="mt-1 text-sm leading-6 text-muted-foreground">
-            Create a local profile in the right rail, export progress for backups,
-            and type answers with ordinary LaTeX syntax. Progress stays on this
-            device.
+            Create a local profile in the right rail, export progress for backups, and
+            type answers with ordinary LaTeX syntax. Progress stays on this device.
           </p>
         </div>
         <button
@@ -489,6 +553,25 @@ function ErrorPanel({ message }: { message: string }) {
         content bundles with <code className="font-mono">npm run generate:content</code>
         .
       </p>
+    </div>
+  );
+}
+
+function ContentLoadPrompt({ onRequestContent }: { onRequestContent: () => void }) {
+  return (
+    <div className="rounded-md border border-border bg-background p-4 text-sm">
+      <p className="font-medium">Open the chapter pack when you are ready.</p>
+      <p className="mt-2 leading-6 text-muted-foreground">
+        Lessons, worked examples, practice, widgets, and review queues load locally on
+        demand so the first screen stays fast.
+      </p>
+      <button
+        className="mt-3 min-h-11 rounded-md border border-primary bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
+        onClick={onRequestContent}
+        type="button"
+      >
+        Load chapter content
+      </button>
     </div>
   );
 }
@@ -735,7 +818,7 @@ function WidgetPanel({ widgetChallenges }: { widgetChallenges: WidgetChallenge[]
   );
 }
 
-function BossSummary({ bossFight }: { bossFight?: BossFight }) {
+function BossSummary({ bossFight }: { bossFight?: BossFightIndexEntry }) {
   if (!bossFight) {
     return (
       <div className="rounded-md border border-border bg-background p-3 text-sm">
@@ -748,8 +831,8 @@ function BossSummary({ bossFight }: { bossFight?: BossFight }) {
     <div className="rounded-md border border-border bg-background p-3">
       <p className="font-semibold">{bossFight.title}</p>
       <p className="mt-2 text-sm leading-6 text-muted-foreground">
-        {bossFight.description} The fight has {bossFight.questionIds.length} questions,
-        no hints, a 10 minute timer, and a {bossFight.passingScorePercent}% pass mark.
+        {bossFight.description} The fight has {bossFight.questionCount} questions, no
+        hints, a 10 minute timer, and a {bossFight.passingScorePercent}% pass mark.
       </p>
     </div>
   );
@@ -778,7 +861,10 @@ function DailyWarmupPanel({
       <h3 className="text-sm font-semibold">Daily Warmup</h3>
       <p className="mt-2 text-sm leading-6 text-muted-foreground">
         {plan.dueCards.length} due SRS cards, {cards.length} total cards,{" "}
-        {plan.randomQuestion ? "1 mastered-topic question ready" : "no mastered-topic question yet"}.
+        {plan.randomQuestion
+          ? "1 mastered-topic question ready"
+          : "no mastered-topic question yet"}
+        .
       </p>
       <div className="mt-3 grid gap-2 text-xs">
         {plan.dueCards.slice(0, 3).map((card) => (
@@ -798,8 +884,8 @@ function DailyWarmupPanel({
         </button>
       ) : (
         <p className="mt-3 rounded border border-border bg-white px-3 py-2 text-xs text-muted-foreground">
-          Complete a few questions correctly to create SRS cards and unlock mastered-topic
-          warmups.
+          Complete a few questions correctly to create SRS cards and unlock
+          mastered-topic warmups.
         </p>
       )}
     </section>
@@ -944,9 +1030,7 @@ function ProfileBackupPanel() {
     () => Object.values(bossFightAttemptsById),
     [bossFightAttemptsById]
   );
-  const [profiles, setProfiles] = React.useState<LocalProfile[]>(() =>
-    readProfiles()
-  );
+  const [profiles, setProfiles] = React.useState<LocalProfile[]>(() => readProfiles());
   const [profileId, setProfileId] = React.useState(() => {
     if (typeof window === "undefined") {
       return "default";
@@ -1094,7 +1178,9 @@ function ProfileBackupPanel() {
       applySrsCards([]);
       useGameStore.getState().resetGameState();
       setBackupText("");
-      setMessage(`Started empty local profile ${profileName(profiles, nextProfileId)}.`);
+      setMessage(
+        `Started empty local profile ${profileName(profiles, nextProfileId)}.`
+      );
     }
   }
 
@@ -1209,8 +1295,7 @@ function readProfiles(): LocalProfile[] {
     if (
       Array.isArray(parsed) &&
       parsed.every(
-        (profile) =>
-          typeof profile.id === "string" && typeof profile.name === "string"
+        (profile) => typeof profile.id === "string" && typeof profile.name === "string"
       ) &&
       parsed.length > 0
     ) {

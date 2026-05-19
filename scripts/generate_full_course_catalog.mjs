@@ -23,7 +23,11 @@ const root = process.cwd();
 const inventoryPath = join(root, "content_inventory.md");
 const outputPath = join(root, "lib/content/fullCourseCatalog.ts");
 const indexOutputPath = join(root, "lib/content/fullCourseIndex.ts");
+const shellIndexOutputPath = join(root, "lib/content/courseShellIndex.ts");
+const searchIndexOutputPath = join(root, "lib/content/courseSearchIndex.ts");
 const bundleDir = join(root, "lib/content/chapterBundles");
+const publicContentDir = join(root, "public/content");
+const publicBundleDir = join(root, "public/content/chapterBundles");
 const qualityManifestPath = join(root, "lib/content/fullCourseQualityManifest.json");
 const leafPattern =
   /^- \[ \]\s+([^:]+):\s+(.+?)\s+\{\s*contentType:\s*"([^"]+)",\s*interactivityCandidate:\s*"([^"]+)",\s*priority:\s*([123])\s*\}$/;
@@ -4711,6 +4715,16 @@ await writeFormattedTypescript(
   renderCourseIndex(records),
   prettierConfig
 );
+await writeFormattedTypescript(
+  shellIndexOutputPath,
+  renderCourseShellIndex(records),
+  prettierConfig
+);
+await writeFormattedTypescript(
+  searchIndexOutputPath,
+  renderCourseSearchIndex(records),
+  prettierConfig
+);
 writeFileSync(
   qualityManifestPath,
   await format(`${JSON.stringify(records.qualityManifest, null, 2)}\n`, {
@@ -4721,13 +4735,40 @@ writeFileSync(
 );
 rmSync(bundleDir, { force: true, recursive: true });
 mkdirSync(bundleDir, { recursive: true });
+rmSync(publicBundleDir, { force: true, recursive: true });
+mkdirSync(publicBundleDir, { recursive: true });
+mkdirSync(publicContentDir, { recursive: true });
 for (const bundle of records.chapterBundles) {
   await writeFormattedTypescript(
     join(bundleDir, `${bundle.chapter.code}.ts`),
     renderChapterBundle(bundle),
     prettierConfig
   );
+  writeFileSync(
+    join(publicBundleDir, `${bundle.chapter.code}.json`),
+    await format(`${JSON.stringify(bundle, null, 2)}\n`, {
+      ...prettierConfig,
+      parser: "json"
+    }),
+    "utf8"
+  );
 }
+writeFileSync(
+  join(publicContentDir, "bossFights.json"),
+  await format(`${JSON.stringify(records.bossFights, null, 2)}\n`, {
+    ...prettierConfig,
+    parser: "json"
+  }),
+  "utf8"
+);
+writeFileSync(
+  join(publicContentDir, "questions.json"),
+  await format(`${JSON.stringify(records.questions, null, 2)}\n`, {
+    ...prettierConfig,
+    parser: "json"
+  }),
+  "utf8"
+);
 await writeFormattedTypescript(
   join(bundleDir, "index.ts"),
   renderChapterBundleIndex(records.chapterBundles),
@@ -8447,6 +8488,70 @@ export const fullCourseSearchIndex: CourseSearchIndexEntry[] = ${json(searchInde
 export const fullCourseBossFightIndex: BossFightIndexEntry[] = ${json(bossFightIndex)};
 
 export const fullCourseBossFights: BossFight[] = ${json(records.bossFights)};
+`;
+}
+
+function renderCourseShellIndex(records) {
+  const bossFightIndex = records.bossFights.map((fight) => ({
+    id: fight.id,
+    key: fight.key,
+    topicId: fight.topicId,
+    title: fight.title,
+    description: fight.description,
+    questionCount: fight.questionIds.length,
+    timeLimitSeconds: fight.timeLimitSeconds,
+    passingScorePercent: fight.passingScorePercent
+  }));
+
+  return `import type { Chapter, Topic } from "./types";
+
+export interface BossFightIndexEntry {
+  id: string;
+  key: string;
+  topicId: string;
+  title: string;
+  description: string;
+  questionCount: number;
+  timeLimitSeconds: number;
+  passingScorePercent: number;
+}
+
+export const fullCourseChapters: Chapter[] = ${json(records.chapters)};
+
+export const fullCourseTopics: Topic[] = ${json(records.topics)};
+
+export const fullCourseBossFightIndex: BossFightIndexEntry[] = ${json(bossFightIndex)};
+`;
+}
+
+function renderCourseSearchIndex(records) {
+  const searchIndex = records.inventoryEntries.map((entry) => ({
+    id: entry.leafKey,
+    leafKey: entry.leafKey,
+    topicId: entry.topicId,
+    chapterCode: entry.chapterCode,
+    code: entry.code,
+    title: entry.title,
+    contentType: entry.contentType,
+    widgetKey: entry.widgetKey,
+    qualityStatus: entry.qualityStatus
+  }));
+
+  return `import type { ContentQualityStatus } from "./types";
+
+export interface CourseSearchIndexEntry {
+  id: string;
+  leafKey: string;
+  topicId: string;
+  chapterCode: string;
+  code: string;
+  title: string;
+  contentType: string;
+  widgetKey: string;
+  qualityStatus: ContentQualityStatus;
+}
+
+export const fullCourseSearchIndex: CourseSearchIndexEntry[] = ${json(searchIndex)};
 `;
 }
 

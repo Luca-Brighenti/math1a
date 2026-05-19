@@ -8,7 +8,7 @@ import type {
   UserProgress,
   UUID
 } from "@/lib/content";
-import { calculateLevelFromTotalXp } from "@/lib/game";
+import { calculateLevelFromTotalXp } from "@/lib/game/xp";
 import { createDefaultUserProgress, nowIso } from "./defaults";
 
 export interface ProgressStoreState {

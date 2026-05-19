@@ -5,14 +5,20 @@ import * as React from "react";
 import { MathBlock, MathText } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import { AnswerInput } from "@/components/widgets/question-runner";
-import type { JsonObject, JsonValue, Question, UUID, XPEvent } from "@/lib/content";
-import { bossFightQuestions, bossFights, scoreBossFight } from "@/lib/game";
+import type {
+  BossFight,
+  JsonObject,
+  JsonValue,
+  Question,
+  UUID,
+  XPEvent
+} from "@/lib/content";
+import { scoreBossFight } from "@/lib/game/bossFights";
 import { validateQuestionAnswer } from "@/lib/math/validation";
 import { useGameStore, useProgressStore } from "@/lib/state";
 import { nowIso } from "@/lib/state/defaults";
 import { cn } from "@/lib/utils";
 
-const allBossQuestions: Question[] = bossFightQuestions;
 const BOSS_PASS_XP = 50;
 
 interface BossQuestionReview {
@@ -29,8 +35,15 @@ interface BossFightResult {
   scorePercent: number;
 }
 
+interface BossFightData {
+  bossFights: BossFight[];
+  questions: Question[];
+}
+
 export function BossFightArena() {
-  const [activeFightId, setActiveFightId] = React.useState(bossFights[0]?.id ?? "");
+  const [bossData, setBossData] = React.useState<BossFightData | null>(null);
+  const [dataError, setDataError] = React.useState("");
+  const [activeFightId, setActiveFightId] = React.useState("");
   const [startedAt, setStartedAt] = React.useState<string | null>(null);
   const [answers, setAnswers] = React.useState<Record<UUID, JsonValue>>({});
   const [remainingSeconds, setRemainingSeconds] = React.useState(600);
@@ -44,11 +57,13 @@ export function BossFightArena() {
     (state) => state.completeBossFightAttempt
   );
   const setTopicMastery = useProgressStore((state) => state.setTopicMastery);
+  const bossFights = React.useMemo(() => bossData?.bossFights ?? [], [bossData]);
+  const allBossQuestions = React.useMemo(() => bossData?.questions ?? [], [bossData]);
   const activeFight =
     bossFights.find((fight) => fight.id === activeFightId) ?? bossFights[0];
   const questionById = React.useMemo(
     () => new Map(allBossQuestions.map((question) => [question.id, question])),
-    []
+    [allBossQuestions]
   );
   const questions = React.useMemo(
     () =>
@@ -59,6 +74,44 @@ export function BossFightArena() {
         : [],
     [activeFight, questionById]
   );
+
+  React.useEffect(() => {
+    let cancelled = false;
+
+    Promise.all([
+      fetch("/content/bossFights.json").then((response) => {
+        if (!response.ok) {
+          throw new Error(`Boss fight request failed: ${response.status}`);
+        }
+
+        return response.json() as Promise<BossFight[]>;
+      }),
+      fetch("/content/questions.json").then((response) => {
+        if (!response.ok) {
+          throw new Error(`Question bank request failed: ${response.status}`);
+        }
+
+        return response.json() as Promise<Question[]>;
+      })
+    ])
+      .then(([loadedBossFights, loadedQuestions]) => {
+        if (!cancelled) {
+          setBossData({ bossFights: loadedBossFights, questions: loadedQuestions });
+          setActiveFightId((current) => current || loadedBossFights[0]?.id || "");
+        }
+      })
+      .catch((error: unknown) => {
+        if (!cancelled) {
+          setDataError(
+            error instanceof Error ? error.message : "Could not load boss fights."
+          );
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const submitBossFight = React.useCallback(
     async ({ force = false }: { force?: boolean } = {}) => {
@@ -197,7 +250,22 @@ export function BossFightArena() {
   }, [activeFight, result, startedAt, submitBossFight]);
 
   if (!activeFight) {
-    return null;
+    return (
+      <section
+        aria-labelledby="boss-fight-title"
+        className="rounded-lg border border-border bg-white/82 p-4 shadow-sm"
+      >
+        <p className="font-mono text-xs uppercase tracking-normal text-primary">
+          Stage 4
+        </p>
+        <h2 id="boss-fight-title" className="text-2xl font-semibold">
+          Boss Fights
+        </h2>
+        <p className="mt-2 text-sm text-muted-foreground">
+          {dataError || "Loading boss fights from the local content bank..."}
+        </p>
+      </section>
+    );
   }
 
   return (
@@ -340,9 +408,7 @@ function QuestionReview({
     <div
       className={cn(
         "mt-2 rounded-md border px-3 py-3",
-        review.correct
-          ? "border-primary/40 bg-primary/5"
-          : "border-red-200 bg-red-50"
+        review.correct ? "border-primary/40 bg-primary/5" : "border-red-200 bg-red-50"
       )}
     >
       <p className="flex items-center gap-2 text-sm font-medium">
@@ -374,15 +440,21 @@ function QuestionReview({
       </div>
       {!review.correct ? (
         <p className="mt-2 text-xs text-muted-foreground">
-          Weak-topic route: revisit {review.question.tags[0] ?? "this topic"} in
-          Learn, then retry the boss fight.
+          Weak-topic route: revisit {review.question.tags[0] ?? "this topic"} in Learn,
+          then retry the boss fight.
         </p>
       ) : null}
     </div>
   );
 }
 
-function RenderedAnswer({ answer, question }: { answer: JsonValue; question: Question }) {
+function RenderedAnswer({
+  answer,
+  question
+}: {
+  answer: JsonValue;
+  question: Question;
+}) {
   const latex = answerToLatex(answer, question);
   if (latex) {
     return <MathBlock className="mt-1" latex={latex} />;

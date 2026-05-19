@@ -14,7 +14,7 @@ interface InternalChapterContentState extends ChapterContentState {
   chapterCode: string;
 }
 
-export function useChapterContent(chapterCode: string): ChapterContentState {
+export function useChapterContent(chapterCode: string | null): ChapterContentState {
   const [state, setState] = React.useState<InternalChapterContentState>({
     bundle: null,
     chapterCode: "",
@@ -24,6 +24,12 @@ export function useChapterContent(chapterCode: string): ChapterContentState {
 
   React.useEffect(() => {
     let cancelled = false;
+
+    if (!chapterCode) {
+      return () => {
+        cancelled = true;
+      };
+    }
 
     loadChapterContentBundle(chapterCode)
       .then((bundle) => {
@@ -46,6 +52,10 @@ export function useChapterContent(chapterCode: string): ChapterContentState {
       cancelled = true;
     };
   }, [chapterCode]);
+
+  if (!chapterCode) {
+    return { bundle: null, error: "", loading: false };
+  }
 
   if (state.chapterCode !== chapterCode) {
     return { bundle: null, error: "", loading: true };

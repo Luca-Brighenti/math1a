@@ -52,13 +52,7 @@ describe("Stage 3 widget calculations", () => {
       z: -2
     });
     expect(
-      planePoint(
-        { x: 0, y: 0, z: 1 },
-        { x: 1, y: 0, z: 0 },
-        { x: 0, y: 1, z: 0 },
-        2,
-        3
-      )
+      planePoint({ x: 0, y: 0, z: 1 }, { x: 1, y: 0, z: 0 }, { x: 0, y: 1, z: 0 }, 2, 3)
     ).toEqual({ x: 2, y: 3, z: 1 });
     expect(
       scalarTripleProduct(

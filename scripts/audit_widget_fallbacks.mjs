@@ -36,19 +36,35 @@ const contentWidgetKeys = new Set(
 
 const failures = [];
 
+function escapeRegex(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function objectKeyPattern(widgetKey) {
+  const escaped = escapeRegex(widgetKey);
+  const canBeBareProperty = /^[A-Za-z_$][\w$]*$/.test(widgetKey);
+
+  return canBeBareProperty ? `(?:"${escaped}"|${escaped})` : `"${escaped}"`;
+}
+
 for (const widgetKey of contentWidgetKeys) {
-  if (!registrySource.includes(`"${widgetKey}"`) && !registrySource.includes(`${widgetKey}:`)) {
+  if (
+    !registrySource.includes(`"${widgetKey}"`) &&
+    !registrySource.includes(`${widgetKey}:`)
+  ) {
     failures.push(`Content widget key is not registered: ${widgetKey}`);
   }
 }
 
 for (const widgetKey of requiredBespokeKeys) {
   const definitionPattern = new RegExp(
-    `"${widgetKey}"\\s*:\\s*\\{[\\s\\S]*?kind:\\s*"(bespoke|revision-gauntlet)"`,
+    `${objectKeyPattern(widgetKey)}\\s*:\\s*\\{[\\s\\S]*?kind:\\s*"(bespoke|revision-gauntlet)"`,
     "m"
   );
   if (!definitionPattern.test(registrySource)) {
-    failures.push(`Required exam widget is not mapped to a bespoke implementation: ${widgetKey}`);
+    failures.push(
+      `Required exam widget is not mapped to a bespoke implementation: ${widgetKey}`
+    );
   }
 }
 
@@ -57,7 +73,9 @@ if (interactiveLabSource.includes("FullCourseTopicWidget")) {
 }
 
 if (workspaceSource.includes("FullCourseTopicWidget")) {
-  failures.push("CourseLearningWorkspace still imports or renders FullCourseTopicWidget.");
+  failures.push(
+    "CourseLearningWorkspace still imports or renders FullCourseTopicWidget."
+  );
 }
 
 if (failures.length > 0) {

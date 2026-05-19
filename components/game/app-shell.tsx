@@ -1,72 +1,81 @@
 "use client";
 
 import { BookOpen, Brain, Settings } from "lucide-react";
-import dynamic from "next/dynamic";
 import * as React from "react";
-import { Math, MathBlock } from "@/components/math";
+import { Math } from "@/components/math";
 import { Button } from "@/components/ui/button";
 import {
-  fullCourseBossFights,
-  fullCourseSearchIndex,
+  fullCourseBossFightIndex,
   fullCourseTopics
-} from "@/lib/content/fullCourseIndex";
+} from "@/lib/content/courseShellIndex";
 import { derivativeDerivationSteps } from "@/lib/content/stage2Demo";
-import type { UUID } from "@/lib/content";
-import { useChapterContent } from "@/lib/content/useChapterContent";
+import type { ChapterContentBundle, UUID } from "@/lib/content";
 import { useProgressStore, useSettingsStore } from "@/lib/state";
 import { CourseLearningWorkspace } from "./course-learning-workspace";
 import { SkillTree } from "./skill-tree";
 import { XPBar } from "./xp-bar";
 
-const AchievementPanel = dynamic(
-  () => import("./achievement-panel").then((module) => module.AchievementPanel),
-  { loading: RailSkeleton, ssr: false }
+const AchievementPanel = React.lazy(() =>
+  import("./achievement-panel").then((module) => ({
+    default: module.AchievementPanel
+  }))
 );
-const BossFightArena = dynamic(
-  () => import("./boss-fight-arena").then((module) => module.BossFightArena),
-  { loading: SectionSkeleton, ssr: false }
+const BossFightArena = React.lazy(() =>
+  import("./boss-fight-arena").then((module) => ({
+    default: module.BossFightArena
+  }))
 );
-const DailyReviewRail = dynamic(
-  () => import("./daily-review-rail").then((module) => module.DailyReviewRail),
-  { loading: RailSkeleton, ssr: false }
+const DailyReviewRail = React.lazy(() =>
+  import("./daily-review-rail").then((module) => ({
+    default: module.DailyReviewRail
+  }))
 );
-const InteractiveLab = dynamic(
-  () =>
-    import("@/components/widgets/interactive-lab").then(
-      (module) => module.InteractiveLab
-    ),
-  { loading: SectionSkeleton, ssr: false }
+const InteractiveLab = React.lazy(() =>
+  import("@/components/widgets/interactive-lab").then((module) => ({
+    default: module.InteractiveLab
+  }))
 );
-const QuestionRunner = dynamic(
-  () =>
-    import("@/components/widgets/question-runner").then(
-      (module) => module.QuestionRunner
-    ),
-  { loading: SectionSkeleton, ssr: false }
+const QuestionRunner = React.lazy(() =>
+  import("@/components/widgets/question-runner").then((module) => ({
+    default: module.QuestionRunner
+  }))
 );
-const StepDerivation = dynamic(
-  () =>
-    import("@/components/widgets/step-derivation").then(
-      (module) => module.StepDerivation
-    ),
-  { loading: SectionSkeleton, ssr: false }
+const StepDerivation = React.lazy(() =>
+  import("@/components/widgets/step-derivation").then((module) => ({
+    default: module.StepDerivation
+  }))
 );
 
 const DEFAULT_TOPIC_ID =
-  fullCourseTopics.find((topic) => topic.code === "C4")?.id ??
+  fullCourseTopics.find((topic) => topic.code === "A0")?.id ??
   fullCourseTopics.find((topic) => topic.code === "A1")?.id ??
   fullCourseTopics[0]?.id ??
   "";
 
+interface ChapterContentState {
+  bundle: ChapterContentBundle | null;
+  chapterCode: string;
+  error: string;
+  loading: boolean;
+}
+
 export function AppShell() {
   const [activeTopicId, setActiveTopicId] = React.useState<UUID>(DEFAULT_TOPIC_ID);
   const [activeQuestionIndex, setActiveQuestionIndex] = React.useState(0);
+  const [contentRequested, setContentRequested] = React.useState(false);
+  const [chapterContent, setChapterContent] = React.useState<ChapterContentState>({
+    bundle: null,
+    chapterCode: "",
+    error: "",
+    loading: false
+  });
   const hydrateSettings = useSettingsStore((state) => state.hydrateSettings);
   const settings = useSettingsStore((state) => state.settings);
+  const srsCardsById = useProgressStore((state) => state.srsCardsById);
   const setTopicMastery = useProgressStore((state) => state.setTopicMastery);
   const activeTopic =
-    fullCourseTopics.find((topic) => topic.id === activeTopicId) ?? fullCourseTopics[0];
-  const chapterContent = useChapterContent(activeTopic?.code ?? "A1");
+    fullCourseTopics.find((topic) => topic.id === activeTopicId) ??
+    fullCourseTopics[0]!;
   const activeTopicQuestions = chapterContent.bundle?.questions ?? [];
   const activeQuestion =
     activeTopicQuestions[activeQuestionIndex] ?? activeTopicQuestions[0] ?? null;
@@ -77,6 +86,73 @@ export function AppShell() {
   React.useEffect(() => {
     void hydrateSettings();
   }, [hydrateSettings]);
+
+  React.useEffect(() => {
+    if (!contentRequested || chapterContent.chapterCode !== activeTopic.code) {
+      return;
+    }
+
+    let cancelled = false;
+
+    fetch(`/content/chapterBundles/${activeTopic.code}.json`)
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`Chapter bundle request failed: ${response.status}`);
+        }
+
+        return response.json() as Promise<ChapterContentBundle>;
+      })
+      .then((bundle) => {
+        if (!cancelled) {
+          setChapterContent({
+            bundle,
+            chapterCode: activeTopic.code,
+            error: "",
+            loading: false
+          });
+        }
+      })
+      .catch((error: unknown) => {
+        if (!cancelled) {
+          setChapterContent({
+            bundle: null,
+            chapterCode: activeTopic.code,
+            error: error instanceof Error ? error.message : "Could not load chapter.",
+            loading: false
+          });
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [activeTopic.code, chapterContent.chapterCode, contentRequested]);
+
+  function requestChapterContent() {
+    setContentRequested(true);
+    setChapterContent((current) => {
+      if (
+        current.chapterCode === activeTopic.code &&
+        (current.loading || current.bundle || current.error)
+      ) {
+        return current;
+      }
+
+      return {
+        bundle: null,
+        chapterCode: activeTopic.code,
+        error: "",
+        loading: true
+      };
+    });
+  }
+
+  function resetChapterContent(topicId: UUID) {
+    setActiveTopicId(topicId);
+    setActiveQuestionIndex(0);
+    setContentRequested(false);
+    setChapterContent({ bundle: null, chapterCode: "", error: "", loading: false });
+  }
 
   function markDerivationComplete() {
     if (activeTopic) {
@@ -114,10 +190,7 @@ export function AppShell() {
         <aside className="order-2 min-w-0 rounded-lg border border-border bg-white/72 p-3 shadow-sm lg:sticky lg:top-24 lg:order-none lg:max-h-[calc(100vh-7rem)] lg:overflow-auto">
           <SkillTree
             activeTopicId={activeTopic.id}
-            onSelectTopic={(topicId) => {
-              setActiveTopicId(topicId);
-              setActiveQuestionIndex(0);
-            }}
+            onSelectTopic={resetChapterContent}
             topics={fullCourseTopics}
           />
         </aside>
@@ -129,9 +202,12 @@ export function AppShell() {
                 <p className="font-mono text-xs uppercase tracking-normal text-primary">
                   {activeTopic.code}
                 </p>
-                <h2 className="text-2xl font-semibold">{activeTopic.title}</h2>
-                <p className="max-w-3xl text-sm leading-6 text-muted-foreground">
-                  {activeTopic.summary}
+                <h2 className="text-xl font-semibold md:text-2xl">
+                  {activeTopic.code === "A0" ? "Start Here" : activeTopic.title}
+                </h2>
+                <p className="max-w-2xl text-sm leading-6 text-muted-foreground">
+                  Local-first chapter workspace with rendered equations, LaTeX input,
+                  offline progress, and exam-style practice.
                 </p>
               </div>
               <span className="w-fit rounded-md border border-border bg-background px-2 py-1 font-mono text-xs">
@@ -141,17 +217,17 @@ export function AppShell() {
 
             <div className="mt-4 grid gap-3 md:grid-cols-2">
               <div className="rounded-md border border-border bg-background p-3">
-                <p className="text-sm font-medium">Core definition</p>
-                <MathBlock
-                  className="mt-2"
-                  latex={String.raw`f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}`}
-                />
+                <p className="text-sm font-medium">Current chapter</p>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">
+                  Start with the chapter pack, then move through Learn, Examples,
+                  Practice, Widget, Boss, and Review.
+                </p>
               </div>
               <div className="rounded-md border border-border bg-background p-3">
-                <p className="text-sm font-medium">Working target</p>
+                <p className="text-sm font-medium">Answer workflow</p>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                  Connect the formal limit to a typed LaTeX answer such as{" "}
-                  <Math latex="2x" />.
+                  Student answers are typed as LaTeX, then checked against rendered
+                  feedback and worked solutions.
                 </p>
               </div>
             </div>
@@ -159,22 +235,20 @@ export function AppShell() {
 
           <CourseLearningWorkspace
             activeTopic={activeTopic}
-            bossFights={fullCourseBossFights}
+            bossFights={fullCourseBossFightIndex}
+            contentRequested={contentRequested}
             error={chapterContent.error}
             examples={examples}
             latexInputExamples={chapterContent.bundle?.latexInputExamples ?? []}
             lessons={lessons}
             loading={chapterContent.loading}
             onSelectQuestionIndex={setActiveQuestionIndex}
-            onSelectTopic={(topicId) => {
-              setActiveTopicId(topicId);
-              setActiveQuestionIndex(0);
-            }}
+            onSelectTopic={resetChapterContent}
+            onRequestContent={requestChapterContent}
             practiceSets={practiceSets}
             qualityEntries={chapterContent.bundle?.qualityEntries ?? []}
             questions={activeTopicQuestions}
             searchPool={{
-              entries: fullCourseSearchIndex,
               topics: fullCourseTopics
             }}
             topics={fullCourseTopics}
@@ -239,7 +313,7 @@ export function AppShell() {
         <aside className="order-3 min-w-0 rounded-lg border border-border bg-white/72 p-3 shadow-sm lg:sticky lg:top-24 lg:order-none lg:max-h-[calc(100vh-7rem)] lg:overflow-auto">
           <DeferredMount fallback={<RailSkeleton />}>
             <DailyReviewRail
-              cards={[]}
+              cards={Object.values(srsCardsById)}
               questions={activeTopicQuestions}
               topics={fullCourseTopics}
             />
@@ -328,7 +402,11 @@ function DeferredMount({
 
   return (
     <div onPointerEnter={() => setShouldMount(true)} ref={ref}>
-      {shouldMount ? children : fallback}
+      {shouldMount ? (
+        <React.Suspense fallback={fallback}>{children}</React.Suspense>
+      ) : (
+        fallback
+      )}
     </div>
   );
 }
