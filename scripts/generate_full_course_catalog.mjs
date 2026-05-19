@@ -10,6 +10,7 @@ import { C1_AUTHORED_OVERLAYS } from "./content_overlays/c1.mjs";
 import { C2_AUTHORED_OVERLAYS } from "./content_overlays/c2.mjs";
 import { C3_AUTHORED_OVERLAYS } from "./content_overlays/c3.mjs";
 import { C4_AUTHORED_OVERLAYS } from "./content_overlays/c4.mjs";
+import { C5_AUTHORED_OVERLAYS, c5QuestionScenario } from "./content_overlays/c5.mjs";
 
 const CREATED_AT = "2026-05-19T00:00:00.000Z";
 const root = process.cwd();
@@ -5122,6 +5123,10 @@ function buildQuestion(entry, id, entryIndex, questionIndex) {
     return buildC4Question(entry, id, entryIndex, questionIndex);
   }
 
+  if (entry.chapterCode === "C5") {
+    return buildC5Question(entry, id, entryIndex, questionIndex);
+  }
+
   const optionBase = id.replace(/^70000000/, "71000000");
   const correctOptionId = `${optionBase}-${questionIndex + 1}`;
   const distractorOneId = `${optionBase}-${questionIndex + 2}`;
@@ -5322,6 +5327,24 @@ function buildC4Question(entry, id, entryIndex, questionIndex) {
     scenario,
     tag: "authored-c4-practice",
     titleSuffix: "C4 answer help"
+  });
+}
+
+function buildC5Question(entry, id, entryIndex, questionIndex) {
+  const scenario = c5QuestionScenario(entry, id, questionIndex, {
+    latex: c5Latex,
+    mcq: c5Mcq,
+    numeric: c5Numeric,
+    step: c5Step
+  });
+  return buildAuthoredChapterQuestion({
+    entry,
+    id,
+    entryIndex,
+    questionIndex,
+    scenario,
+    tag: "authored-c5-practice",
+    titleSuffix: "C5 answer help"
   });
 }
 
@@ -6593,6 +6616,125 @@ function c4Step({
   };
 }
 
+function c5Latex({
+  acceptedLatex,
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "free-form-latex",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "latex",
+      acceptedLatex,
+      requireEquivalentExpression: false
+    },
+    hints: c5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c5Numeric({
+  entry,
+  expected,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  return {
+    kind: "numeric",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "numeric",
+      expected,
+      tolerance: 0.001
+    },
+    hints: c5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c5Mcq({
+  correctMarkdown,
+  distractors,
+  entry,
+  id,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown
+}) {
+  const optionBase = id.replace(/^70000000/, "71000000");
+  const correctOptionId = `${optionBase}-a`;
+  return {
+    kind: "mcq",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    options: [
+      {
+        id: correctOptionId,
+        label: "A",
+        bodyMarkdown: correctMarkdown
+      },
+      {
+        id: `${optionBase}-b`,
+        label: "B",
+        bodyMarkdown: distractors[0]
+      },
+      {
+        id: `${optionBase}-c`,
+        label: "C",
+        bodyMarkdown: distractors[1]
+      }
+    ],
+    validation: {
+      kind: "mcq",
+      correctOptionIds: [correctOptionId]
+    },
+    hints: c5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
+function c5Step({
+  entry,
+  promptLatex,
+  promptMarkdown,
+  solutionLatex,
+  solutionMarkdown,
+  steps
+}) {
+  return {
+    kind: "step-derivation",
+    promptMarkdown: withLeafContext(entry, promptMarkdown),
+    promptLatex,
+    validation: {
+      kind: "step-derivation",
+      steps: steps.map((step, index) => ({
+        id: uuid(
+          12,
+          leafNumber(entry) * 100 + sectionOrder(entry.sectionCode) * 10 + index + 1
+        ),
+        promptMarkdown: step.promptMarkdown,
+        acceptedLatex: step.acceptedLatex,
+        hintMarkdown: step.hintMarkdown
+      }))
+    },
+    hints: c5Hints(entry),
+    solutionMarkdown,
+    solutionLatex
+  };
+}
+
 function withLeafContext(entry, promptMarkdown) {
   return `${entry.code}: ${promptMarkdown}`;
 }
@@ -6657,6 +6799,13 @@ function c4Hints(entry) {
   return [
     `Use the C4 method from ${entry.section}: decide whether the problem asks for first principles, a derivative rule, implicit differentiation, a rate, or an interpretation.`,
     "Typed answers should be LaTeX for derivative formulae and tangent equations; use the rendered preview to check fractions, exponents, and dy/dx notation."
+  ];
+}
+
+function c5Hints(entry) {
+  return [
+    `Use the C5 method from ${entry.section}: check the theorem hypotheses before using derivative information.`,
+    "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
   ];
 }
 
@@ -7196,6 +7345,14 @@ function qualityTotals(qualityEntries, bossFights, questions) {
         entry.chapterCode === "C4" &&
         entry.authoredQuestionCount === entry.questionCount
     ).length,
+    c5AuthoredLeaves: qualityEntries.filter(
+      (entry) => entry.chapterCode === "C5" && entry.authoredOverlay
+    ).length,
+    c5AuthoredQuestionLeaves: qualityEntries.filter(
+      (entry) =>
+        entry.chapterCode === "C5" &&
+        entry.authoredQuestionCount === entry.questionCount
+    ).length,
     generatedBossQuestions,
     insufficientNonMcqLeaves: qualityEntries.filter(
       (entry) => entry.nonMcqCount < entry.requiredNonMcqCount
@@ -7373,7 +7530,8 @@ function authoredOverlayFor(entry) {
     C1_AUTHORED_OVERLAYS[entry.leafKey] ??
     C2_AUTHORED_OVERLAYS[entry.leafKey] ??
     C3_AUTHORED_OVERLAYS[entry.leafKey] ??
-    C4_AUTHORED_OVERLAYS[entry.leafKey]
+    C4_AUTHORED_OVERLAYS[entry.leafKey] ??
+    C5_AUTHORED_OVERLAYS[entry.leafKey]
   );
 }
 

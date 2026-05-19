@@ -97,7 +97,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002225"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. mean value theorem with continuity/differentiability hypotheses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "The mean value theorem links an average rate of change to an instantaneous rate of change. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there is at least one point $c\\in(a,b)$ such that\n\n$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\nThe hypotheses are part of the theorem. The function must not have a break on the closed interval and must not have a corner, cusp, vertical tangent, or undefined derivative inside the open interval."
     },
     {
       id: "00000003-0000-4000-8000-000000000224",
@@ -126,7 +126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002235"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. verify hypotheses and find/interpret MVT points. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "To find an MVT point, compute the secant slope first, then solve $f'(c)$ equal to that slope. The answer must lie inside the open interval. If the solved value is outside the interval, it does not satisfy the theorem for that interval."
     },
     {
       id: "00000003-0000-4000-8000-000000000225",
@@ -153,7 +153,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002243"
       ],
       lessonMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. Rolle-style auxiliary function proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "The proof subtracts the chord joining $(a,f(a))$ and $(b,f(b))$. Define\n\n$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\nThis new function is continuous on $[a,b]$, differentiable on $(a,b)$, and satisfies $g(a)=g(b)=0$. Rolle's theorem then gives $g'(c)=0$, which rearranges to the mean value theorem conclusion."
     },
     {
       id: "00000003-0000-4000-8000-000000000226",
@@ -180,7 +180,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002253"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Rolle's theorem as the proof engine where used. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Rolle's theorem is the zero-slope version of the mean value theorem. If $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)$, then there exists $c\\in(a,b)$ such that\n\n$$g'(c)=0.$$\n\nIn the course proof, Rolle's theorem is applied to the chord-subtracted function."
     },
     {
       id: "00000003-0000-4000-8000-000000000227",
@@ -207,7 +207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002263"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. proving inequalities by bounding derivatives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "For $x>a$, the mean value theorem gives\n\n$$f(x)-f(a)=f'(c)(x-a)$$\n\nfor some $c\\in(a,x)$. If $f'(t)<M$ on the interval, then\n\n$$f(x)<f(a)+M(x-a).$$\n\nIf $f'(t)>m$, the inequality reverses in the lower-bound direction. The exam skill is choosing a function whose derivative has a simple bound."
     },
     {
       id: "00000003-0000-4000-8000-000000000228",
@@ -236,7 +236,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002275"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose functions and intervals to prove inequalities. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "For inequalities, rewrite the target until it looks like a value of a function compared with a tangent-style line. For $x>0$, apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$:\n\n$$\\frac{\\ln(1+x)-\\ln1}{x}=\\frac1c$$\n\nfor some $c\\in(1,1+x)$. Since $c>1$, $1/c<1$, so $\\ln(1+x)<x$."
     },
     {
       id: "00000003-0000-4000-8000-000000000229",
@@ -263,7 +263,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002283"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derivative-based approximation error bounds. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "The MVT gives a practical error estimate. If $|f'(t)|\\le M$ between $a$ and $x$, then\n\n$$|f(x)-f(a)|\\le M|x-a|.$$\n\nThis is why nearby easy values can be used safely: the derivative tells you how much error the input change can produce."
     },
     {
       id: "00000003-0000-4000-8000-000000000230",
@@ -292,7 +292,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002295"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. bound approximation errors. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "For $f(x)=\\sqrt{x}$, $f'(x)=\\frac1{2\\sqrt{x}}$. On $[16,17]$ the derivative is at most $\\frac18$. Therefore\n\n$$|\\sqrt{17}-4|\\le\\frac18|17-16|=\\frac18.$$\n\nThe notes use this same MVT logic for square roots, trigonometric approximations, and rational approximations."
     },
     {
       id: "00000003-0000-4000-8000-000000000231",
@@ -321,7 +321,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002305"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "The sign of the derivative controls monotonicity on an interval. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then\n\n$$f'(x)>0\\text{ on }(a,b)\\Rightarrow f\\text{ is increasing on }[a,b],$$\n\n$$f'(x)<0\\text{ on }(a,b)\\Rightarrow f\\text{ is decreasing on }[a,b],$$\n\nand $f'(x)=0$ on $(a,b)$ implies $f$ is constant on $[a,b]$."
     },
     {
       id: "00000003-0000-4000-8000-000000000232",
@@ -350,7 +350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002315"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine monotonicity from f'. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "To classify stationary points by first derivatives, solve $f'(x)=0$ and inspect the sign of $f'$ on the intervals between roots. A sign change from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change gives neither."
     },
     {
       id: "00000003-0000-4000-8000-000000000233",
@@ -379,7 +379,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002325"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. concavity and inflection behaviour where introduced. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "The second derivative measures how the first derivative is changing. On intervals where\n\n$$f''(x)>0,$$\n\nslopes increase and the graph is concave up. Where\n\n$$f''(x)<0,$$\n\nslopes decrease and the graph is concave down. A horizontal point of inflexion can occur when the tangent is horizontal and the concavity changes."
     },
     {
       id: "00000003-0000-4000-8000-000000000234",
@@ -408,7 +408,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002335"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "The second derivative test classifies many stationary points quickly. If $f'(c)=0$ and $f''(c)>0$, then $c$ is a local minimum. If $f'(c)=0$ and $f''(c)<0$, then $c$ is a local maximum. If $f''(c)=0$, the test is inconclusive and a first-derivative sign chart is safer."
     },
     {
       id: "00000003-0000-4000-8000-000000000235",
@@ -437,7 +437,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002345"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify stationary points; use concavity. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "A classification computation should show the derivative, the stationary points, and the classification test. For $f(x)=x^3-3x$,\n\n$$f'(x)=3x^2-3=3(x-1)(x+1),\\qquad f''(x)=6x.$$\n\nThus $x=-1$ gives $f''(-1)<0$ and $x=1$ gives $f''(1)>0$."
     },
     {
       id: "00000003-0000-4000-8000-000000000236",
@@ -466,7 +466,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002355"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. global maximum/minimum; local extrema; critical point. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "For a continuous function on $[a,b]$, critical points include the endpoints, interior points where $f'(x)=0$, and interior points where $f$ is not differentiable. Global maximum and minimum values on a closed interval must occur at critical points in this closed-interval sense."
     },
     {
       id: "00000003-0000-4000-8000-000000000237",
@@ -496,7 +496,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002365"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "The max-min theorem guarantees that a continuous function on $[a,b]$ attains a global maximum and a global minimum. C5.7 adds the practical location rule: these extrema occur at critical points. The exam algorithm is: list endpoints, solve $f'(x)=0$, add nondifferentiable interior points, evaluate $f$ at every candidate, then compare values."
     },
     {
       id: "00000003-0000-4000-8000-000000000238",
@@ -525,7 +525,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002375"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. optimization on closed intervals and open domains. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Closed-interval optimization is a table problem after the calculus is done. For $f(x)=x^2-4x+1$ on $[0,5]$,\n\n$$f'(x)=2x-4,$$\n\nso the interior critical point is $x=2$. Compare $f(0)=1$, $f(2)=-3$, and $f(5)=6$."
     },
     {
       id: "00000003-0000-4000-8000-000000000239",
@@ -552,7 +552,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002383"
       ],
       lessonMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. use derivative/MVT reasoning to bound the number of roots. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Counting zeros combines the intermediate value theorem with monotonicity. If $f$ is strictly increasing or strictly decreasing on an interval, then it has at most one zero there. If the function also changes sign over that interval, the IVT gives at least one zero, so together the result is exactly one zero."
     },
     {
       id: "00000003-0000-4000-8000-000000000240",
@@ -581,7 +581,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002395"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove functions have at most/exactly a number of zeros. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "For a polynomial zero-counting problem, differentiate and split the real line into monotone intervals. In the notes' model example,\n\n$$f'(x)=3(x-5)(x+1).$$\n\nThe function is increasing on $(-\\infty,-1]$ and $[5,\\infty)$, and decreasing on $[-1,5]$. Sign changes on each interval then locate exactly one root in each."
     },
     {
       id: "00000003-0000-4000-8000-000000000241",
@@ -610,7 +610,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002405"
       ],
       lessonMarkdown:
-        "Know the precise meaning and the conditions under which it applies. antiderivative and family of primitives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "An antiderivative, or primitive, reverses differentiation. If $f$ is continuous on an open interval $I$, then $F$ is an antiderivative of $f$ on $I$ when\n\n$$F'(x)=f(x)\\quad\\text{for all }x\\in I.$$\n\nAntiderivatives come in families because adding a constant does not change the derivative."
     },
     {
       id: "00000003-0000-4000-8000-000000000242",
@@ -640,7 +640,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002415"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. any two antiderivatives of a continuous function on an interval differ by a constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "If $F$ and $G$ are antiderivatives of the same continuous function on an interval, then $H=G-F$ has derivative $0$ everywhere on that interval. By the derivative-sign theorem, $H$ is constant. Therefore\n\n$$G(x)=F(x)+C.$$\n\nThe interval condition matters: constants can differ on disconnected domains."
     },
     {
       id: "00000003-0000-4000-8000-000000000243",
@@ -669,7 +669,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002425"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find basic antiderivatives before formal integration. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "Before formal integration, antidifferentiation is checked by differentiating your answer. For\n\n$$f(x)=3x^2+2\\cos x,$$\n\none antiderivative is\n\n$$F(x)=x^3+2\\sin x+C,$$\n\nbecause $F'(x)=3x^2+2\\cos x$."
     },
     {
       id: "00000003-0000-4000-8000-000000000244",
@@ -699,7 +699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002435"
       ],
       lessonMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "L'Hopital's rule applies only after checking an indeterminate quotient form. If $f(x)$ and $g(x)$ both tend to $0$, or both tend to infinity, and the derivative quotient has a limit, then\n\n$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\nThe rule also has one-sided and infinite-limit versions. It is not a licence to differentiate any numerator and denominator."
     },
     {
       id: "00000003-0000-4000-8000-000000000245",
@@ -729,7 +729,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002445"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate limits using L'Hopital and identify invalid uses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "For\n\n$$\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2},$$\n\nboth numerator and denominator tend to $0$. Differentiate numerator and denominator to get\n\n$$\\lim_{x\\to0}\\frac{e^x}{5+2x}=\\frac15.$$\n\nFor invalid uses, first ask whether the quotient is actually indeterminate. If not, use ordinary limit algebra."
     },
     {
       id: "00000003-0000-4000-8000-000000000246",
@@ -759,7 +759,7 @@ export const chapterContentBundle: ChapterContentBundle = {
         "00000007-0000-4000-8000-000000002455"
       ],
       lessonMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.P Problems for Chapter 5 and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications."
+        "C5 problems are theorem-selection problems. Start by checking hypotheses, then decide whether the derivative information gives an MVT point, an inequality, an error bound, monotonicity, extrema, root counts, antiderivatives, or a L'Hopital limit. The most common exam error is using the right theorem before proving its conditions."
     }
   ],
   lessonBlocks: [
@@ -772,10 +772,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000223",
       inventoryCode: "C5.1-H",
       kind: "theorem",
-      title: "C5.1-H Theorem",
+      title: "C5.1 Mean Value Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. mean value theorem with continuity/differentiability hypotheses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The mean value theorem links an average rate of change to an instantaneous rate of change. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then there is at least one point $c\\in(a,b)$ such that\n\n$$f'(c)=\\frac{f(b)-f(a)}{b-a}.$$\n\nThe hypotheses are part of the theorem. The function must not have a break on the closed interval and must not have a corner, cusp, vertical tangent, or undefined derivative inside the open interval.",
+      bodyLatex: "f'(c)=\\frac{f(b)-f(a)}{b-a}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -803,10 +803,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000224",
       inventoryCode: "C5.1-C",
       kind: "computation",
-      title: "C5.1-C Worked examples",
+      title: "C5.1 Finding the MVT Point",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. verify hypotheses and find/interpret MVT points. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.1 Mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "To find an MVT point, compute the secant slope first, then solve $f'(c)$ equal to that slope. The answer must lie inside the open interval. If the solved value is outside the interval, it does not satisfy the theorem for that interval.",
+      bodyLatex: "\\frac{f(b)-f(a)}{b-a}=f'(c)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -834,10 +834,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000225",
       inventoryCode: "C5.2-P",
       kind: "proof",
-      title: "C5.2-P Proof topic",
+      title: "C5.2 Proof of the Mean Value Theorem",
       bodyMarkdown:
-        "Track the logical structure: assumption, transformation, and conclusion. Rolle-style auxiliary function proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "\\therefore Q",
+        "The proof subtracts the chord joining $(a,f(a))$ and $(b,f(b))$. Define\n\n$$g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right).$$\n\nThis new function is continuous on $[a,b]$, differentiable on $(a,b)$, and satisfies $g(a)=g(b)=0$. Rolle's theorem then gives $g'(c)=0$, which rearranges to the mean value theorem conclusion.",
+      bodyLatex: "g(x)=f(x)-\\left(\\frac{f(b)-f(a)}{b-a}(x-a)+f(a)\\right)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -863,10 +863,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000226",
       inventoryCode: "C5.2-H",
       kind: "theorem",
-      title: "C5.2-H Theorem",
+      title: "C5.2 Rolle's Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. Rolle's theorem as the proof engine where used. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.2 Proof of the mean value theorem and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "P\\Rightarrow Q",
+        "Rolle's theorem is the zero-slope version of the mean value theorem. If $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $g(a)=g(b)$, then there exists $c\\in(a,b)$ such that\n\n$$g'(c)=0.$$\n\nIn the course proof, Rolle's theorem is applied to the chord-subtracted function.",
+      bodyLatex: "g(a)=g(b)\\Rightarrow \\exists c\\in(a,b):g'(c)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -892,10 +892,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000227",
       inventoryCode: "C5.3-A",
       kind: "application",
-      title: "C5.3-A Application",
+      title: "C5.3 Inequalities from Derivative Bounds",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. proving inequalities by bounding derivatives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "model\\to result",
+        "For $x>a$, the mean value theorem gives\n\n$$f(x)-f(a)=f'(c)(x-a)$$\n\nfor some $c\\in(a,x)$. If $f'(t)<M$ on the interval, then\n\n$$f(x)<f(a)+M(x-a).$$\n\nIf $f'(t)>m$, the inequality reverses in the lower-bound direction. The exam skill is choosing a function whose derivative has a simple bound.",
+      bodyLatex: "f(x)-f(a)=f'(c)(x-a)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -921,10 +921,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000228",
       inventoryCode: "C5.3-C",
       kind: "computation",
-      title: "C5.3-C Worked examples",
+      title: "C5.3 Choosing the Function and Interval",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. choose functions and intervals to prove inequalities. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.3 Inequalities using MVT and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "For inequalities, rewrite the target until it looks like a value of a function compared with a tangent-style line. For $x>0$, apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$:\n\n$$\\frac{\\ln(1+x)-\\ln1}{x}=\\frac1c$$\n\nfor some $c\\in(1,1+x)$. Since $c>1$, $1/c<1$, so $\\ln(1+x)<x$.",
+      bodyLatex: "\\ln(1+x)<x\\quad(x>0)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -952,10 +952,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000229",
       inventoryCode: "C5.4-A",
       kind: "application",
-      title: "C5.4-A Application",
+      title: "C5.4 Error Bounds from the MVT",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. derivative-based approximation error bounds. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "model\\to result",
+        "The MVT gives a practical error estimate. If $|f'(t)|\\le M$ between $a$ and $x$, then\n\n$$|f(x)-f(a)|\\le M|x-a|.$$\n\nThis is why nearby easy values can be used safely: the derivative tells you how much error the input change can produce.",
+      bodyLatex: "|f(x)-f(a)|\\le M|x-a|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -981,10 +981,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000230",
       inventoryCode: "C5.4-C",
       kind: "computation",
-      title: "C5.4-C Worked examples",
+      title: "C5.4 Bounding Approximation Errors",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. bound approximation errors. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.4 Error bounds and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "For $f(x)=\\sqrt{x}$, $f'(x)=\\frac1{2\\sqrt{x}}$. On $[16,17]$ the derivative is at most $\\frac18$. Therefore\n\n$$|\\sqrt{17}-4|\\le\\frac18|17-16|=\\frac18.$$\n\nThe notes use this same MVT logic for square roots, trigonometric approximations, and rational approximations.",
+      bodyLatex: "\\sqrt{17}\\approx\\sqrt{16}=4",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1012,10 +1012,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000231",
       inventoryCode: "C5.5-H",
       kind: "theorem",
-      title: "C5.5-H Theorem/formula family",
+      title: "C5.5 The Sign of a Derivative",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The sign of the derivative controls monotonicity on an interval. If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, then\n\n$$f'(x)>0\\text{ on }(a,b)\\Rightarrow f\\text{ is increasing on }[a,b],$$\n\n$$f'(x)<0\\text{ on }(a,b)\\Rightarrow f\\text{ is decreasing on }[a,b],$$\n\nand $f'(x)=0$ on $(a,b)$ implies $f$ is constant on $[a,b]$.",
+      bodyLatex:
+        "f'(x)>0\\Rightarrow f\\text{ increasing},\\quad f'(x)<0\\Rightarrow f\\text{ decreasing}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1043,10 +1044,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000232",
       inventoryCode: "C5.5-C",
       kind: "computation",
-      title: "C5.5-C Worked examples",
+      title: "C5.5 Monotonicity from a Sign Chart",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. determine monotonicity from f'. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.5 Sign of a derivative and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "To classify stationary points by first derivatives, solve $f'(x)=0$ and inspect the sign of $f'$ on the intervals between roots. A sign change from positive to negative gives a local maximum; negative to positive gives a local minimum; no sign change gives neither.",
+      bodyLatex: "f'(x)=(x-4)(x-1)(x+5)^2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1074,10 +1075,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000233",
       inventoryCode: "C5.6-D",
       kind: "definition",
-      title: "C5.6-D Definitions",
+      title: "C5.6 Concavity and Inflection Behaviour",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. concavity and inflection behaviour where introduced. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "The second derivative measures how the first derivative is changing. On intervals where\n\n$$f''(x)>0,$$\n\nslopes increase and the graph is concave up. Where\n\n$$f''(x)<0,$$\n\nslopes decrease and the graph is concave down. A horizontal point of inflexion can occur when the tangent is horizontal and the concavity changes.",
+      bodyLatex:
+        "f''(x)>0\\Rightarrow\\text{concave up},\\quad f''(x)<0\\Rightarrow\\text{concave down}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1105,10 +1107,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000234",
       inventoryCode: "C5.6-H",
       kind: "theorem",
-      title: "C5.6-H Theorem/lemma family",
+      title: "C5.6 Second Derivative Test",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The second derivative test classifies many stationary points quickly. If $f'(c)=0$ and $f''(c)>0$, then $c$ is a local minimum. If $f'(c)=0$ and $f''(c)<0$, then $c$ is a local maximum. If $f''(c)=0$, the test is inconclusive and a first-derivative sign chart is safer.",
+      bodyLatex:
+        "f'(c)=0,\\ f''(c)>0\\Rightarrow\\text{local min};\\quad f''(c)<0\\Rightarrow\\text{local max}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1136,10 +1139,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000235",
       inventoryCode: "C5.6-C",
       kind: "computation",
-      title: "C5.6-C Worked examples",
+      title: "C5.6 Classifying Stationary Points",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. classify stationary points; use concavity. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.6 Second derivative and applications and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "A classification computation should show the derivative, the stationary points, and the classification test. For $f(x)=x^3-3x$,\n\n$$f'(x)=3x^2-3=3(x-1)(x+1),\\qquad f''(x)=6x.$$\n\nThus $x=-1$ gives $f''(-1)<0$ and $x=1$ gives $f''(1)>0$.",
+      bodyLatex: "f(x)=x^3-3x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1167,10 +1170,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000236",
       inventoryCode: "C5.7-D",
       kind: "definition",
-      title: "C5.7-D Definitions",
+      title: "C5.7 Critical Points and Extrema",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. global maximum/minimum; local extrema; critical point. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "For a continuous function on $[a,b]$, critical points include the endpoints, interior points where $f'(x)=0$, and interior points where $f$ is not differentiable. Global maximum and minimum values on a closed interval must occur at critical points in this closed-interval sense.",
+      bodyLatex:
+        "\\text{critical points}=\\text{endpoints}\\cup\\{f'=0\\}\\cup\\{f'\\text{ undefined}\\}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1198,10 +1202,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000237",
       inventoryCode: "C5.7-H",
       kind: "theorem",
-      title: "C5.7-H Theorem",
+      title: "C5.7 Closed-Interval Extrema Theorem",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "P\\Rightarrow Q",
+        "The max-min theorem guarantees that a continuous function on $[a,b]$ attains a global maximum and a global minimum. C5.7 adds the practical location rule: these extrema occur at critical points. The exam algorithm is: list endpoints, solve $f'(x)=0$, add nondifferentiable interior points, evaluate $f$ at every candidate, then compare values.",
+      bodyLatex:
+        "f\\text{ continuous on }[a,b]\\Rightarrow\\max\\text{ and }\\min\\text{ occur at critical points}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1229,10 +1234,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000238",
       inventoryCode: "C5.7-C",
       kind: "computation",
-      title: "C5.7-C Worked examples",
+      title: "C5.7 Optimization Computations",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. optimization on closed intervals and open domains. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.7 Critical points, maxima and minima and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "Closed-interval optimization is a table problem after the calculus is done. For $f(x)=x^2-4x+1$ on $[0,5]$,\n\n$$f'(x)=2x-4,$$\n\nso the interior critical point is $x=2$. Compare $f(0)=1$, $f(2)=-3$, and $f(5)=6$.",
+      bodyLatex: "f(x)=x^2-4x+1\\quad 0\\le x\\le5",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1260,10 +1265,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000239",
       inventoryCode: "C5.8-A",
       kind: "application",
-      title: "C5.8-A Application",
+      title: "C5.8 Counting Zeros",
       bodyMarkdown:
-        "Translate the situation into mathematical objects before applying the rule. use derivative/MVT reasoning to bound the number of roots. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "model\\to result",
+        "Counting zeros combines the intermediate value theorem with monotonicity. If $f$ is strictly increasing or strictly decreasing on an interval, then it has at most one zero there. If the function also changes sign over that interval, the IVT gives at least one zero, so together the result is exactly one zero.",
+      bodyLatex:
+        "f'\\text{ fixed sign}\\Rightarrow\\text{at most one zero on the interval}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1289,10 +1295,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000240",
       inventoryCode: "C5.8-C",
       kind: "computation",
-      title: "C5.8-C Worked examples",
+      title: "C5.8 Zero-Counting Examples",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. prove functions have at most/exactly a number of zeros. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.8 Counting zeros and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "For a polynomial zero-counting problem, differentiate and split the real line into monotone intervals. In the notes' model example,\n\n$$f'(x)=3(x-5)(x+1).$$\n\nThe function is increasing on $(-\\infty,-1]$ and $[5,\\infty)$, and decreasing on $[-1,5]$. Sign changes on each interval then locate exactly one root in each.",
+      bodyLatex: "f(x)=x^3-6x^2-15x+8",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1320,10 +1326,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000241",
       inventoryCode: "C5.9-D",
       kind: "definition",
-      title: "C5.9-D Definitions",
+      title: "C5.9 Antiderivatives and Primitives",
       bodyMarkdown:
-        "Know the precise meaning and the conditions under which it applies. antiderivative and family of primitives. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "x\\in\\mathbb{R}",
+        "An antiderivative, or primitive, reverses differentiation. If $f$ is continuous on an open interval $I$, then $F$ is an antiderivative of $f$ on $I$ when\n\n$$F'(x)=f(x)\\quad\\text{for all }x\\in I.$$\n\nAntiderivatives come in families because adding a constant does not change the derivative.",
+      bodyLatex: "F'(x)=f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1351,10 +1357,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000242",
       inventoryCode: "C5.9-H",
       kind: "theorem",
-      title: "C5.9-H Theorem",
+      title: "C5.9 Antiderivatives Differ by a Constant",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. any two antiderivatives of a continuous function on an interval differ by a constant. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "P\\Rightarrow Q",
+        "If $F$ and $G$ are antiderivatives of the same continuous function on an interval, then $H=G-F$ has derivative $0$ everywhere on that interval. By the derivative-sign theorem, $H$ is constant. Therefore\n\n$$G(x)=F(x)+C.$$\n\nThe interval condition matters: constants can differ on disconnected domains.",
+      bodyLatex: "G'(x)=F'(x)=f(x)\\Rightarrow G(x)=F(x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1382,10 +1388,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000243",
       inventoryCode: "C5.9-C",
       kind: "computation",
-      title: "C5.9-C Worked examples",
+      title: "C5.9 Basic Antidifferentiation",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. find basic antiderivatives before formal integration. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.9 Antiderivatives and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "Before formal integration, antidifferentiation is checked by differentiating your answer. For\n\n$$f(x)=3x^2+2\\cos x,$$\n\none antiderivative is\n\n$$F(x)=x^3+2\\sin x+C,$$\n\nbecause $F'(x)=3x^2+2\\cos x$.",
+      bodyLatex: "3x^2+2\\cos x\\mapsto x^3+2\\sin x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1413,10 +1419,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000244",
       inventoryCode: "C5.10-H",
       kind: "theorem",
-      title: "C5.10-H Theorem",
+      title: "C5.10 L'Hopital's Rule",
       bodyMarkdown:
-        "Know the hypotheses, conclusion, and how it is used in computations or proofs. L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "P\\Rightarrow Q",
+        "L'Hopital's rule applies only after checking an indeterminate quotient form. If $f(x)$ and $g(x)$ both tend to $0$, or both tend to infinity, and the derivative quotient has a limit, then\n\n$$\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}.$$\n\nThe rule also has one-sided and infinite-limit versions. It is not a licence to differentiate any numerator and denominator.",
+      bodyLatex: "\\lim\\frac{f(x)}{g(x)}=\\lim\\frac{f'(x)}{g'(x)}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1444,10 +1450,10 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000245",
       inventoryCode: "C5.10-C",
       kind: "computation",
-      title: "C5.10-C Worked examples",
+      title: "C5.10 Evaluating L'Hopital Limits",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. evaluate limits using L'Hopital and identify invalid uses. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.10 L'Hopital's rule and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "For\n\n$$\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2},$$\n\nboth numerator and denominator tend to $0$. Differentiate numerator and denominator to get\n\n$$\\lim_{x\\to0}\\frac{e^x}{5+2x}=\\frac15.$$\n\nFor invalid uses, first ask whether the quotient is actually indeterminate. If not, use ordinary limit algebra.",
+      bodyLatex: "\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}=\\frac15",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1475,10 +1481,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000246",
       inventoryCode: "C5.P-Q",
       kind: "computation",
-      title: "C5.P-Q Practice categories",
+      title: "C5 Practice Strategy",
       bodyMarkdown:
-        "Set up the calculation cleanly, execute each algebraic step, and check the result. MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Core method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions. Formal anchor: $f'(c)=\\frac{f(b)-f(a)}{b-a}$. Common trap: Using Rolle or MVT when differentiability fails. Exam move: Check endpoints, critical points, and theorem conditions explicitly. This lesson is tied to C5.P Problems for Chapter 5 and is included as an exam-ready study unit for C5. Mean Value Theorem and Applications.",
-      bodyLatex: "answer",
+        "C5 problems are theorem-selection problems. Start by checking hypotheses, then decide whether the derivative information gives an MVT point, an inequality, an error bound, monotonicity, extrema, root counts, antiderivatives, or a L'Hopital limit. The most common exam error is using the right theorem before proving its conditions.",
+      bodyLatex:
+        "\\text{hypotheses}\\to\\text{derivative information}\\to\\text{conclusion}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1507,18 +1514,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000223",
       inventoryCode: "C5.1-H",
-      title: "Worked example for C5.1-H",
+      title: "State the MVT conclusion with hypotheses",
       promptMarkdown:
-        "Use the notes' theorem material to handle: mean value theorem with continuity/differentiability hypotheses.",
+        "State the conclusion of the mean value theorem for a function satisfying the required hypotheses on $[a,b]$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C5.1 Mean value theorem.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Check continuity on the closed interval $[a,b]$.",
+        "Check differentiability on the open interval $(a,b)$.",
+        "Equate the tangent gradient at some interior point to the secant gradient."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "There exists $c\\in(a,b)$ such that $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1536,18 +1541,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000224",
       inventoryCode: "C5.1-C",
-      title: "Worked example for C5.1-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: verify hypotheses and find/interpret MVT points.",
+      title: "Find the MVT point for a polynomial",
+      promptMarkdown: "Find $c$ for $f(x)=x^2$ on $[1,3]$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.1 Mean value theorem.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "The hypotheses hold because $x^2$ is continuous and differentiable everywhere.",
+        "The secant slope is $\\frac{f(3)-f(1)}{3-1}=\\frac{9-1}{2}=4$.",
+        "Solve $f'(c)=2c=4$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The required point is $c=2$, and $2\\in(1,3)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1565,18 +1566,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000225",
       inventoryCode: "C5.2-P",
-      title: "Worked example for C5.2-P",
-      promptMarkdown:
-        "Use the notes' proof topic material to handle: Rolle-style auxiliary function proof.",
+      title: "Use the auxiliary function",
+      promptMarkdown: "Explain why subtracting the chord helps prove the MVT.",
       stepsMarkdown: [
-        "Identify the item as a proof task from C5.2 Proof of the mean value theorem.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "The chord has slope $\\frac{f(b)-f(a)}{b-a}$.",
+        "Subtracting the chord produces a function with equal endpoint values.",
+        "Rolle's theorem supplies a horizontal tangent for the adjusted function."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant proof, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "From $g'(c)=0$, we obtain $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1594,18 +1591,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000226",
       inventoryCode: "C5.2-H",
-      title: "Worked example for C5.2-H",
-      promptMarkdown:
-        "Use the notes' theorem material to handle: Rolle's theorem as the proof engine where used.",
+      title: "Apply Rolle's theorem directly",
+      promptMarkdown: "Find the Rolle point for $g(x)=(x-2)^2$ on $[1,3]$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C5.2 Proof of the mean value theorem.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "The endpoint values match: $g(1)=g(3)=1$.",
+        "Compute $g'(x)=2(x-2)$.",
+        "Solve $g'(c)=0$ inside $(1,3)$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The Rolle point is $c=2$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1623,18 +1616,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000227",
       inventoryCode: "C5.3-A",
-      title: "Worked example for C5.3-A",
+      title: "Turn a derivative bound into an inequality",
       promptMarkdown:
-        "Use the notes' application material to handle: proving inequalities by bounding derivatives.",
+        "Use the MVT form to explain why derivative bounds control function values.",
       stepsMarkdown: [
-        "Identify the item as a application task from C5.3 Inequalities using MVT.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Apply MVT on $[a,x]$.",
+        "Replace $f'(c)$ by the upper or lower derivative bound.",
+        "Rearrange to the requested inequality."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Derivative bounds become value bounds because $x-a$ has a known sign.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1652,18 +1643,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000228",
       inventoryCode: "C5.3-C",
-      title: "Worked example for C5.3-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: choose functions and intervals to prove inequalities.",
+      title: "Prove a logarithm inequality",
+      promptMarkdown: "Prove $\\ln(1+x)<x$ for $x>0$ using the MVT.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.3 Inequalities using MVT.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Use $f(t)=\\ln t$ on $[1,1+x]$.",
+        "MVT gives $\\frac{\\ln(1+x)}{x}=\\frac1c$ for some $c>1$.",
+        "Since $1/c<1$, multiply by $x>0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Therefore $\\ln(1+x)<x$ for $x>0$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1681,18 +1668,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000229",
       inventoryCode: "C5.4-A",
-      title: "Worked example for C5.4-A",
+      title: "Set up an approximation bound",
       promptMarkdown:
-        "Use the notes' application material to handle: derivative-based approximation error bounds.",
+        "State the error bound when $|f'(t)|\\le M$ on the interval between $a$ and $x$.",
       stepsMarkdown: [
-        "Identify the item as a application task from C5.4 Error bounds.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Apply the MVT between $a$ and $x$.",
+        "Take absolute values.",
+        "Replace $|f'(c)|$ by its upper bound $M$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The error is bounded by $M|x-a|$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1710,18 +1694,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000230",
       inventoryCode: "C5.4-C",
-      title: "Worked example for C5.4-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: bound approximation errors.",
+      title: "Bound the error in a square-root estimate",
+      promptMarkdown: "Bound the error when $\\sqrt{17}$ is approximated by $4$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.4 Error bounds.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Use $f(x)=\\sqrt{x}$ on $[16,17]$.",
+        "On this interval, $|f'(x)|=\\frac1{2\\sqrt{x}}\\le\\frac18$.",
+        "Multiply the derivative bound by the input distance $1$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The absolute error is at most $\\frac18$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1739,18 +1719,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000231",
       inventoryCode: "C5.5-H",
-      title: "Worked example for C5.5-H",
+      title: "Use derivative sign to prove increasing",
       promptMarkdown:
-        "Use the notes' theorem/formula family material to handle: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant.",
+        "Explain why $f'(x)>0$ on an interval implies $f$ is increasing there.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C5.5 Sign of a derivative.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Take $x_1<x_2$ in the interval.",
+        "Apply the MVT on $[x_1,x_2]$.",
+        "The quotient $\\frac{f(x_2)-f(x_1)}{x_2-x_1}$ equals a positive derivative value."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Since $x_2-x_1>0$, we get $f(x_2)>f(x_1)$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1768,18 +1745,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000232",
       inventoryCode: "C5.5-C",
-      title: "Worked example for C5.5-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: determine monotonicity from f'.",
+      title: "Classify stationary points from $f'$",
+      promptMarkdown: "Classify the stationary points when $f'(x)=(x-4)(x-1)(x+5)^2$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.5 Sign of a derivative.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "The stationary points are $x=-5,1,4$.",
+        "The squared factor $(x+5)^2$ does not change sign at $-5$.",
+        "The sign changes from positive to negative at $1$, and from negative to positive at $4$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "$x=1$ is a local maximum, $x=4$ is a local minimum, and $x=-5$ is neither.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1797,18 +1771,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000233",
       inventoryCode: "C5.6-D",
-      title: "Worked example for C5.6-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: concavity and inflection behaviour where introduced.",
+      title: "Read concavity from the second derivative",
+      promptMarkdown: "Determine concavity for $f''(x)=6x$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C5.6 Second derivative and applications.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "For $x<0$, $f''(x)<0$.",
+        "For $x>0$, $f''(x)>0$.",
+        "The sign of $f''$ changes at $0$."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The graph is concave down for $x<0$, concave up for $x>0$, and has inflection behaviour at $0$ if the original function is sufficiently smooth.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1826,18 +1797,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000234",
       inventoryCode: "C5.6-H",
-      title: "Worked example for C5.6-H",
-      promptMarkdown:
-        "Use the notes' theorem/lemma family material to handle: second derivative and applications; second derivative test; derivative-sign lemma used in the proof.",
+      title: "Apply the second derivative test",
+      promptMarkdown: "Classify the stationary points of $f(x)=x^3-6x^2+9x-5$.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C5.6 Second derivative and applications.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "$f'(x)=3(x-1)(x-3)$, so the stationary points are $1$ and $3$.",
+        "$f''(x)=6x-12$.",
+        "$f''(1)<0$ and $f''(3)>0$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$x=1$ is a local maximum and $x=3$ is a local minimum.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1855,18 +1822,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000235",
       inventoryCode: "C5.6-C",
-      title: "Worked example for C5.6-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: classify stationary points; use concavity.",
+      title: "Classify with $f''$",
+      promptMarkdown: "Classify the stationary points of $f(x)=x^3-3x$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.6 Second derivative and applications.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Solve $3x^2-3=0$ to get $x=-1$ and $x=1$.",
+        "Use $f''(x)=6x$.",
+        "Evaluate the sign of $f''$ at each stationary point."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "$x=-1$ is a local maximum and $x=1$ is a local minimum.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1884,18 +1847,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000236",
       inventoryCode: "C5.7-D",
-      title: "Worked example for C5.7-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: global maximum/minimum; local extrema; critical point.",
+      title: "List critical points",
+      promptMarkdown: "Find the critical points of $f(x)=3(x-1)^{2/3}$ on $[0,2]$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C5.7 Critical points, maxima and minima.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "The endpoints $0$ and $2$ are critical points.",
+        "$f$ is not differentiable at $x=1$.",
+        "The derivative is never zero away from $1$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The critical points on $[0,2]$ are $0,1,2$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1913,18 +1872,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000237",
       inventoryCode: "C5.7-H",
-      title: "Worked example for C5.7-H",
+      title: "Use the closed-interval algorithm",
       promptMarkdown:
-        "Use the notes' theorem material to handle: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense.",
+        "Describe the candidate set for finding global extrema on a closed interval.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C5.7 Critical points, maxima and minima.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Include both endpoints.",
+        "Include interior points where $f'(x)=0$.",
+        "Include interior points where $f$ is not differentiable."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Evaluate $f$ at all candidates and compare.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1942,18 +1898,16 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000238",
       inventoryCode: "C5.7-C",
-      title: "Worked example for C5.7-C",
+      title: "Find global extrema on $[0,5]$",
       promptMarkdown:
-        "Use the notes' worked examples material to handle: optimization on closed intervals and open domains.",
+        "Find the global minimum and maximum values of $x^2-4x+1$ on $[0,5]$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.7 Critical points, maxima and minima.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "List candidates $x=0,2,5$.",
+        "Evaluate: $f(0)=1$, $f(2)=-3$, $f(5)=6$.",
+        "Compare the values, not just the $x$-coordinates."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "The global minimum value is $-3$ and the maximum value is $6$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -1971,18 +1925,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000239",
       inventoryCode: "C5.8-A",
-      title: "Worked example for C5.8-A",
+      title: "Use monotonicity plus IVT",
       promptMarkdown:
-        "Use the notes' application material to handle: use derivative/MVT reasoning to bound the number of roots.",
+        "Explain the two ingredients needed to prove exactly one zero on an interval.",
       stepsMarkdown: [
-        "Identify the item as a application task from C5.8 Counting zeros.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Use derivative sign to prove monotonicity, giving at most one zero.",
+        "Find two input values with opposite signs.",
+        "Apply the IVT to prove at least one zero."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant application, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "At most one plus at least one means exactly one zero.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2000,18 +1951,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000240",
       inventoryCode: "C5.8-C",
-      title: "Worked example for C5.8-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: prove functions have at most/exactly a number of zeros.",
+      title: "Count roots of a cubic",
+      promptMarkdown: "Explain why $x^3-6x^2-15x+8=0$ has exactly three real roots.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.8 Counting zeros.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Use $f'(x)=3(x-5)(x+1)$ to get three monotone intervals.",
+        "Check signs: $f(-5)<0<f(-1)$, $f(-1)>0>f(5)$, and $f(5)<0<f(10)$.",
+        "Each interval has one sign change and is monotone."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "There is exactly one root in each interval, so the cubic has exactly three real roots.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2029,18 +1977,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000241",
       inventoryCode: "C5.9-D",
-      title: "Worked example for C5.9-D",
-      promptMarkdown:
-        "Use the notes' definitions material to handle: antiderivative and family of primitives.",
+      title: "Recognise an antiderivative",
+      promptMarkdown: "Give a family of antiderivatives for $f(x)=x^3$.",
       stepsMarkdown: [
-        "Identify the item as a definition task from C5.9 Antiderivatives.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Increase the power by one.",
+        "Divide by the new power.",
+        "Add the arbitrary constant."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant definition, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "A family is $F(x)=\\frac{x^4}{4}+C$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2058,18 +2002,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000242",
       inventoryCode: "C5.9-H",
-      title: "Worked example for C5.9-H",
-      promptMarkdown:
-        "Use the notes' theorem material to handle: any two antiderivatives of a continuous function on an interval differ by a constant.",
+      title: "Prove the constant difference theorem",
+      promptMarkdown: "Prove that two antiderivatives differ by a constant.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C5.9 Antiderivatives.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Let $H(x)=G(x)-F(x)$.",
+        "Differentiate to get $H'(x)=G'(x)-F'(x)=0$.",
+        "Use the theorem that zero derivative on an interval implies constant."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "Thus $G(x)=F(x)+C$ on the interval.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2087,18 +2027,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000243",
       inventoryCode: "C5.9-C",
-      title: "Worked example for C5.9-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: find basic antiderivatives before formal integration.",
+      title: "Find and check a primitive",
+      promptMarkdown: "Find an antiderivative of $3x^2+2\\cos x$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.9 Antiderivatives.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "An antiderivative of $3x^2$ is $x^3$.",
+        "An antiderivative of $2\\cos x$ is $2\\sin x$.",
+        "Add the constant $C$."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The family is $x^3+2\\sin x+C$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2116,18 +2052,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000244",
       inventoryCode: "C5.10-H",
-      title: "Worked example for C5.10-H",
-      promptMarkdown:
-        "Use the notes' theorem material to handle: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions.",
+      title: "Check the conditions before applying the rule",
+      promptMarkdown: "State the valid setup for L'Hopital's rule.",
       stepsMarkdown: [
-        "Identify the item as a theorem task from C5.10 L'Hopital's rule.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Check the quotient is $0/0$ or infinity/infinity.",
+        "Differentiate numerator and denominator separately.",
+        "Use the derivative quotient only if its limit exists."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant theorem, state the condition, then carry out the computation or argument without skipping the justification.",
+        "Under those hypotheses, the original quotient limit equals the derivative quotient limit.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2145,18 +2078,14 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000245",
       inventoryCode: "C5.10-C",
-      title: "Worked example for C5.10-C",
-      promptMarkdown:
-        "Use the notes' worked examples material to handle: evaluate limits using L'Hopital and identify invalid uses.",
+      title: "Apply L'Hopital once",
+      promptMarkdown: "Evaluate $\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}$.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.10 L'Hopital's rule.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Check the form is $0/0$.",
+        "Differentiate numerator and denominator separately.",
+        "Evaluate the simpler derivative quotient."
       ],
-      conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+      conclusionMarkdown: "The limit is $\\frac15$.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2174,18 +2103,15 @@ export const chapterContentBundle: ChapterContentBundle = {
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000246",
       inventoryCode: "C5.P-Q",
-      title: "Worked example for C5.P-Q",
-      promptMarkdown:
-        "Use the notes' practice categories material to handle: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital.",
+      title: "Choose the correct C5 method",
+      promptMarkdown: "Build a checklist for C5 exam questions.",
       stepsMarkdown: [
-        "Identify the item as a computation task from C5.P Problems for Chapter 5.",
-        "Write the formal anchor first: $f'(c)=\\frac{f(b)-f(a)}{b-a}$.",
-        "Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.",
-        "Carry out the algebra or reasoning one line at a time, checking every condition from the notes.",
-        "Exam check: Check endpoints, critical points, and theorem conditions explicitly."
+        "Identify the theorem or application family.",
+        "Check continuity, differentiability, interval, and indeterminate-form conditions as relevant.",
+        "Carry out the derivative computation and state the conclusion in words."
       ],
       conclusionMarkdown:
-        "The reliable exam move is to name the relevant computation, state the condition, then carry out the computation or argument without skipping the justification.",
+        "A reliable C5 answer reads as: hypotheses checked, derivative work shown, theorem conclusion stated.",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2822,20 +2748,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.1-H: mean value theorem with continuity/differentiability hypotheses. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.1-H: Type the mean value theorem conclusion for $f$ on $[a,b]$.",
+      promptLatex: "\\text{MVT conclusion}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f'(c)=\\frac{f(b)-f(a)}{b-a}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "After checking continuity on $[a,b]$ and differentiability on $(a,b)$, the tangent slope equals the secant slope at some $c\\in(a,b)$.",
+      solutionLatex: "f'(c)=\\frac{f(b)-f(a)}{b-a}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2844,7 +2770,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-H"
         }
       ],
-      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style"],
+      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -2855,21 +2781,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000223",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C5.1-H: mean value theorem with continuity/differentiability hypotheses. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+      promptMarkdown: "C5.1-H: For $f(x)=x^2$ on $[1,3]$, enter the MVT point $c$.",
+      promptLatex: "f(x)=x^2,\\quad [1,3]",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "The secant slope is $4$, and $f'(c)=2c$, so $c=2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2878,7 +2802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-H"
         }
       ],
-      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style"],
+      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -2889,40 +2813,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000223",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.1-H: mean value theorem with continuity/differentiability hypotheses. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.1-H: Choose the required hypotheses for the MVT.",
+      promptLatex: "[a,b],\\ (a,b)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002223-3",
+          id: "00000007-0000-4000-8000-000000002223-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "The function is continuous on the closed interval and differentiable on the open interval."
         },
         {
-          id: "00000007-0000-4000-8000-000000002223-4",
+          id: "00000007-0000-4000-8000-000000002223-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The function only needs to be defined at the endpoints."
         },
         {
-          id: "00000007-0000-4000-8000-000000002223-5",
+          id: "00000007-0000-4000-8000-000000002223-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The derivative must be positive everywhere on the interval."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002223-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002223-a"]
       },
       hints: [
-        "Use the theorem role and the section C5.1 Mean value theorem.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The endpoint condition is continuity; differentiability is only required inside.",
+      solutionLatex: "\\text{continuous on }[a,b],\\ \\text{differentiable on }(a,b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2931,7 +2852,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-H"
         }
       ],
-      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style"],
+      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -2942,33 +2863,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000223",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.1-H: mean value theorem with continuity/differentiability hypotheses. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.1-H: Fill the MVT computation for $f(x)=x^2$ on $[1,3]$.",
+      promptLatex: "f(x)=x^2,\\quad [1,3]",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000022391",
+            promptMarkdown: "Secant slope.",
+            acceptedLatex: ["4"],
+            hintMarkdown: "Compute $\\frac{f(3)-f(1)}{3-1}$."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000022392",
+            promptMarkdown: "Expression for $f'(c)$.",
+            acceptedLatex: ["2c"],
+            hintMarkdown: "Differentiate $f(x)=x^2$ and substitute $x=c$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000022393",
+            promptMarkdown: "MVT point $c$.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Solve $2c=4$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The required point is inside $(1,3)$.",
+      solutionLatex: "c=2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -2977,7 +2902,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-H"
         }
       ],
-      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style"],
+      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -2986,35 +2911,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000223",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.1-H: mean value theorem with continuity/differentiability hypotheses. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.1-H: Type the interval where the MVT point $c$ must lie.",
+      promptLatex: "c",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["c\\in(a,b)", "c\\in (a,b)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.1-H as a theorem study unit: mean value theorem with continuity/differentiability hypotheses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The tangent point is strictly inside the interval.",
+      solutionLatex: "c\\in(a,b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3023,7 +2934,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-H"
         }
       ],
-      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style"],
+      tags: ["C5", "C5.1", "theorem", "C5.1-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -3035,20 +2946,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.1-C: verify hypotheses and find/interpret MVT points. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.1-C: Type the mean value theorem conclusion for $f$ on $[a,b]$.",
+      promptLatex: "\\text{MVT conclusion}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f'(c)=\\frac{f(b)-f(a)}{b-a}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "After checking continuity on $[a,b]$ and differentiability on $(a,b)$, the tangent slope equals the secant slope at some $c\\in(a,b)$.",
+      solutionLatex: "f'(c)=\\frac{f(b)-f(a)}{b-a}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3057,7 +2968,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-C"
         }
       ],
-      tags: ["C5", "C5.1", "computation", "C5.1-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.1",
+        "computation",
+        "C5.1-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3068,21 +2986,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000224",
       kind: "numeric",
       difficulty: 1,
-      promptMarkdown:
-        "Exam-style computation. C5.1-C: verify hypotheses and find/interpret MVT points. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+      promptMarkdown: "C5.1-C: For $f(x)=x^2$ on $[1,3]$, enter the MVT point $c$.",
+      promptLatex: "f(x)=x^2,\\quad [1,3]",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "The secant slope is $4$, and $f'(c)=2c$, so $c=2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3091,7 +3007,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-C"
         }
       ],
-      tags: ["C5", "C5.1", "computation", "C5.1-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.1",
+        "computation",
+        "C5.1-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3102,40 +3025,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000224",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.1-C: verify hypotheses and find/interpret MVT points. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.1-C: Choose the required hypotheses for the MVT.",
+      promptLatex: "[a,b],\\ (a,b)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002233-3",
+          id: "00000007-0000-4000-8000-000000002233-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "The function is continuous on the closed interval and differentiable on the open interval."
         },
         {
-          id: "00000007-0000-4000-8000-000000002233-4",
+          id: "00000007-0000-4000-8000-000000002233-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "The function only needs to be defined at the endpoints."
         },
         {
-          id: "00000007-0000-4000-8000-000000002233-5",
+          id: "00000007-0000-4000-8000-000000002233-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "The derivative must be positive everywhere on the interval."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002233-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002233-a"]
       },
       hints: [
-        "Use the computation role and the section C5.1 Mean value theorem.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The endpoint condition is continuity; differentiability is only required inside.",
+      solutionLatex: "\\text{continuous on }[a,b],\\ \\text{differentiable on }(a,b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3144,7 +3064,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-C"
         }
       ],
-      tags: ["C5", "C5.1", "computation", "C5.1-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.1",
+        "computation",
+        "C5.1-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3155,33 +3082,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000224",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.1-C: verify hypotheses and find/interpret MVT points. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.1-C: Fill the MVT computation for $f(x)=x^2$ on $[1,3]$.",
+      promptLatex: "f(x)=x^2,\\quad [1,3]",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000022491",
+            promptMarkdown: "Secant slope.",
+            acceptedLatex: ["4"],
+            hintMarkdown: "Compute $\\frac{f(3)-f(1)}{3-1}$."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000022492",
+            promptMarkdown: "Expression for $f'(c)$.",
+            acceptedLatex: ["2c"],
+            hintMarkdown: "Differentiate $f(x)=x^2$ and substitute $x=c$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000022493",
+            promptMarkdown: "MVT point $c$.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Solve $2c=4$."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The required point is inside $(1,3)$.",
+      solutionLatex: "c=2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3190,7 +3121,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-C"
         }
       ],
-      tags: ["C5", "C5.1", "computation", "C5.1-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.1",
+        "computation",
+        "C5.1-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3199,35 +3137,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000224",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.1-C: verify hypotheses and find/interpret MVT points. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.1-C: Type the interval where the MVT point $c$ must lie.",
+      promptLatex: "c",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["c\\in(a,b)", "c\\in (a,b)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.1 Mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.1 Mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.1-C as a computation study unit: verify hypotheses and find/interpret MVT points. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The tangent point is strictly inside the interval.",
+      solutionLatex: "c\\in(a,b)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3236,7 +3160,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.1-C"
         }
       ],
-      tags: ["C5", "C5.1", "computation", "C5.1-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.1",
+        "computation",
+        "C5.1-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3247,21 +3178,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000225",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.2-P: Rolle-style auxiliary function proof. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.2-P: Type Rolle's theorem conclusion.",
+      promptLatex: "\\text{Rolle conclusion}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["g'(c)=0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the proof role and the section C5.2 Proof of the mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Equal endpoint values force a horizontal tangent somewhere inside.",
+      solutionLatex: "g'(c)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3270,7 +3200,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.2-P"
         }
       ],
-      tags: ["C5", "C5.2", "proof", "C5.2-P", "exam-style"],
+      tags: ["C5", "C5.2", "proof", "C5.2-P", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -3282,20 +3212,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C5.2-P: Rolle-style auxiliary function proof. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "15",
+        "C5.2-P: For $g(x)=(x-2)^2$ on $[1,3]$, enter the Rolle point $c$.",
+      promptLatex: "g(x)=(x-2)^2,\\quad [1,3]",
       validation: {
         kind: "numeric",
-        expected: 15,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the proof role and the section C5.2 Proof of the mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "15",
+      solutionMarkdown: "$g'(x)=2(x-2)$, so $g'(c)=0$ gives $c=2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3304,7 +3233,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.2-P"
         }
       ],
-      tags: ["C5", "C5.2", "proof", "C5.2-P", "exam-style"],
+      tags: ["C5", "C5.2", "proof", "C5.2-P", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -3316,39 +3245,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. C5.2-P: Rolle-style auxiliary function proof. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "\\therefore Q",
+        "C5.2-P: Choose the proof move that turns the MVT into Rolle's theorem.",
+      promptLatex: "g(x)=f(x)-\\ell(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002243-3",
+          id: "00000007-0000-4000-8000-000000002243-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Subtract the chord so the adjusted function has equal endpoint values."
         },
         {
-          id: "00000007-0000-4000-8000-000000002243-4",
+          id: "00000007-0000-4000-8000-000000002243-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Square the function so every value becomes non-negative."
         },
         {
-          id: "00000007-0000-4000-8000-000000002243-5",
+          id: "00000007-0000-4000-8000-000000002243-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Differentiate first and then choose endpoints."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002243-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002243-a"]
       },
       hints: [
-        "Use the proof role and the section C5.2 Proof of the mean value theorem.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.2-P as a proof study unit: Rolle-style auxiliary function proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The chord-subtracted function satisfies the hypotheses of Rolle's theorem.",
+      solutionLatex: "g(x)=f(x)-\\ell(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3357,7 +3284,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.2-P"
         }
       ],
-      tags: ["C5", "C5.2", "proof", "C5.2-P", "exam-style"],
+      tags: ["C5", "C5.2", "proof", "C5.2-P", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -3368,21 +3295,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000226",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.2-H: Rolle's theorem as the proof engine where used. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.2-H: Type Rolle's theorem conclusion.",
+      promptLatex: "\\text{Rolle conclusion}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["g'(c)=0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.2 Proof of the mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Equal endpoint values force a horizontal tangent somewhere inside.",
+      solutionLatex: "g'(c)=0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3391,7 +3317,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.2-H"
         }
       ],
-      tags: ["C5", "C5.2", "theorem", "C5.2-H", "exam-style"],
+      tags: ["C5", "C5.2", "theorem", "C5.2-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -3403,20 +3329,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C5.2-H: Rolle's theorem as the proof engine where used. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "15",
+        "C5.2-H: For $g(x)=(x-2)^2$ on $[1,3]$, enter the Rolle point $c$.",
+      promptLatex: "g(x)=(x-2)^2,\\quad [1,3]",
       validation: {
         kind: "numeric",
-        expected: 15,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.2 Proof of the mean value theorem.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "15",
+      solutionMarkdown: "$g'(x)=2(x-2)$, so $g'(c)=0$ gives $c=2$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3425,7 +3350,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.2-H"
         }
       ],
-      tags: ["C5", "C5.2", "theorem", "C5.2-H", "exam-style"],
+      tags: ["C5", "C5.2", "theorem", "C5.2-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -3437,39 +3362,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "mcq",
       difficulty: 2,
       promptMarkdown:
-        "Concept discrimination. C5.2-H: Rolle's theorem as the proof engine where used. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+        "C5.2-H: Choose the proof move that turns the MVT into Rolle's theorem.",
+      promptLatex: "g(x)=f(x)-\\ell(x)",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002253-3",
+          id: "00000007-0000-4000-8000-000000002253-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Subtract the chord so the adjusted function has equal endpoint values."
         },
         {
-          id: "00000007-0000-4000-8000-000000002253-4",
+          id: "00000007-0000-4000-8000-000000002253-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Square the function so every value becomes non-negative."
         },
         {
-          id: "00000007-0000-4000-8000-000000002253-5",
+          id: "00000007-0000-4000-8000-000000002253-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Differentiate first and then choose endpoints."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002253-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002253-a"]
       },
       hints: [
-        "Use the theorem role and the section C5.2 Proof of the mean value theorem.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.2 Proof of the mean value theorem: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.2-H as a theorem study unit: Rolle's theorem as the proof engine where used. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The chord-subtracted function satisfies the hypotheses of Rolle's theorem.",
+      solutionLatex: "g(x)=f(x)-\\ell(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3478,7 +3401,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.2-H"
         }
       ],
-      tags: ["C5", "C5.2", "theorem", "C5.2-H", "exam-style"],
+      tags: ["C5", "C5.2", "theorem", "C5.2-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -3490,20 +3413,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. C5.3-A: proving inequalities by bounding derivatives. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.3-A: Type the MVT inequality that follows from $|f'(x)|\\le M$ on $[a,b]$.",
+      promptLatex: "|f'(x)|\\le M",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|f(b)-f(a)|\\le M|b-a|"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C5.3 Inequalities using MVT.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Apply the MVT, take absolute values, then use the derivative bound.",
+      solutionLatex: "|f(b)-f(a)|\\le M|b-a|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3512,7 +3435,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-A"
         }
       ],
-      tags: ["C5", "C5.3", "application", "C5.3-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "application",
+        "C5.3-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3524,20 +3454,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C5.3-A: proving inequalities by bounding derivatives. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "15",
+        "C5.3-A: If $0<f'(x)<1$ on an interval of length $3$, enter the largest simple MVT upper bound for $f(b)-f(a)$.",
+      promptLatex: "0<f'(x)<1,\\quad b-a=3",
       validation: {
         kind: "numeric",
-        expected: 15,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C5.3 Inequalities using MVT.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "15",
+      solutionMarkdown: "The increase is less than $1\\cdot3=3$.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3546,7 +3475,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-A"
         }
       ],
-      tags: ["C5", "C5.3", "application", "C5.3-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "application",
+        "C5.3-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3557,40 +3493,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000227",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C5.3-A: proving inequalities by bounding derivatives. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C5.3-A: Choose the right MVT setup for proving $\\ln(1+x)<x$.",
+      promptLatex: "\\ln(1+x)<x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002263-3",
+          id: "00000007-0000-4000-8000-000000002263-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+          bodyMarkdown: "Apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$ and use $1/c<1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002263-4",
+          id: "00000007-0000-4000-8000-000000002263-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Apply the MVT to $f(t)=t^2$ on $[0,x]$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002263-5",
+          id: "00000007-0000-4000-8000-000000002263-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Assume $\\ln(1+x)=x$ for small $x$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002263-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002263-a"]
       },
       hints: [
-        "Use the application role and the section C5.3 Inequalities using MVT.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.3-A as a application study unit: proving inequalities by bounding derivatives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The derivative $1/t$ is less than $1$ after the left endpoint.",
+      solutionLatex: "f(t)=\\ln t\\text{ on }[1,1+x]",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3599,7 +3531,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-A"
         }
       ],
-      tags: ["C5", "C5.3", "application", "C5.3-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "application",
+        "C5.3-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3611,20 +3550,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.3-C: choose functions and intervals to prove inequalities. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.3-C: Type the MVT inequality that follows from $|f'(x)|\\le M$ on $[a,b]$.",
+      promptLatex: "|f'(x)|\\le M",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|f(b)-f(a)|\\le M|b-a|"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.3 Inequalities using MVT.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Apply the MVT, take absolute values, then use the derivative bound.",
+      solutionLatex: "|f(b)-f(a)|\\le M|b-a|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3633,7 +3572,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-C"
         }
       ],
-      tags: ["C5", "C5.3", "computation", "C5.3-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "computation",
+        "C5.3-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3645,20 +3591,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.3-C: choose functions and intervals to prove inequalities. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.3-C: If $0<f'(x)<1$ on an interval of length $3$, enter the largest simple MVT upper bound for $f(b)-f(a)$.",
+      promptLatex: "0<f'(x)<1,\\quad b-a=3",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.3 Inequalities using MVT.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "The increase is less than $1\\cdot3=3$.",
+      solutionLatex: "3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3667,7 +3612,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-C"
         }
       ],
-      tags: ["C5", "C5.3", "computation", "C5.3-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "computation",
+        "C5.3-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3678,40 +3630,36 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000228",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.3-C: choose functions and intervals to prove inequalities. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.3-C: Choose the right MVT setup for proving $\\ln(1+x)<x$.",
+      promptLatex: "\\ln(1+x)<x",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002273-3",
+          id: "00000007-0000-4000-8000-000000002273-a",
           label: "A",
-          bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+          bodyMarkdown: "Apply the MVT to $f(t)=\\ln t$ on $[1,1+x]$ and use $1/c<1$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002273-4",
+          id: "00000007-0000-4000-8000-000000002273-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Apply the MVT to $f(t)=t^2$ on $[0,x]$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002273-5",
+          id: "00000007-0000-4000-8000-000000002273-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Assume $\\ln(1+x)=x$ for small $x$."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002273-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002273-a"]
       },
       hints: [
-        "Use the computation role and the section C5.3 Inequalities using MVT.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The derivative $1/t$ is less than $1$ after the left endpoint.",
+      solutionLatex: "f(t)=\\ln t\\text{ on }[1,1+x]",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3720,7 +3668,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-C"
         }
       ],
-      tags: ["C5", "C5.3", "computation", "C5.3-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "computation",
+        "C5.3-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3731,33 +3686,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000228",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.3-C: choose functions and intervals to prove inequalities. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.3-C: Fill the MVT proof of $\\ln(1+x)<x$ for $x>0$.",
+      promptLatex: "\\ln(1+x)<x",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000022891",
+            promptMarkdown: "Function to use.",
+            acceptedLatex: ["f(t)=\\ln t"],
+            hintMarkdown: "Choose a function whose value difference is $\\ln(1+x)$."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000022892",
+            promptMarkdown: "Interval.",
+            acceptedLatex: ["[1,1+x]"],
+            hintMarkdown: "The endpoints should give $\\ln1$ and $\\ln(1+x)$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000022893",
+            promptMarkdown: "Derivative bound.",
+            acceptedLatex: ["\\frac{1}{c}<1", "1/c<1"],
+            hintMarkdown: "The MVT point satisfies $c>1$."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C5.3 Inequalities using MVT.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Multiplying by $x>0$ preserves the inequality.",
+      solutionLatex: "\\ln(1+x)<x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3766,7 +3725,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-C"
         }
       ],
-      tags: ["C5", "C5.3", "computation", "C5.3-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "computation",
+        "C5.3-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3775,35 +3741,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000228",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C5.3-C: choose functions and intervals to prove inequalities. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C5.3-C: Type the standard exponential inequality proved by MVT for $x>0$.",
+      promptLatex: "x>0",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["1+x<e^x"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.3 Inequalities using MVT.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.3 Inequalities using MVT: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.3-C as a computation study unit: choose functions and intervals to prove inequalities. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Apply the MVT to $e^t$ on $[0,x]$; the derivative value is greater than $1$.",
+      solutionLatex: "1+x<e^x",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3812,7 +3766,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.3-C"
         }
       ],
-      tags: ["C5", "C5.3", "computation", "C5.3-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.3",
+        "computation",
+        "C5.3-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3823,21 +3784,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000229",
       kind: "free-form-latex",
       difficulty: 2,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.4-A: derivative-based approximation error bounds. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.4-A: Type the derivative-based error bound.",
+      promptLatex: "|f'(t)|\\le M",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|f(x)-f(a)|\\le M|x-a|"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C5.4 Error bounds.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The derivative bound multiplied by the input error bounds the output error.",
+      solutionLatex: "|f(x)-f(a)|\\le M|x-a|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3846,7 +3806,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-A"
         }
       ],
-      tags: ["C5", "C5.4", "application", "C5.4-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "application",
+        "C5.4-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3858,20 +3825,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C5.4-A: derivative-based approximation error bounds. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "15",
+        "C5.4-A: Enter the MVT upper bound for the error in approximating $\\sqrt{17}$ by $4$.",
+      promptLatex: "\\sqrt{17}\\approx4",
       validation: {
         kind: "numeric",
-        expected: 15,
+        expected: 0.125,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C5.4 Error bounds.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "15",
+        "On $[16,17]$, $|f'(x)|=1/(2\\sqrt{x})\\le1/8$, so the bound is $1/8=0.125$.",
+      solutionLatex: "\\frac18",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3880,7 +3847,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-A"
         }
       ],
-      tags: ["C5", "C5.4", "application", "C5.4-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "application",
+        "C5.4-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3891,40 +3865,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000229",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C5.4-A: derivative-based approximation error bounds. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C5.4-A: Choose the safe error-bound setup.",
+      promptLatex: "|f(x)-f(a)|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002283-3",
+          id: "00000007-0000-4000-8000-000000002283-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Bound the derivative on the whole interval between the exact input and the convenient input."
         },
         {
-          id: "00000007-0000-4000-8000-000000002283-4",
+          id: "00000007-0000-4000-8000-000000002283-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Use only the derivative at the endpoint where the function is harder to evaluate."
         },
         {
-          id: "00000007-0000-4000-8000-000000002283-5",
+          id: "00000007-0000-4000-8000-000000002283-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Ignore the distance between the two input values."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002283-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002283-a"]
       },
       hints: [
-        "Use the application role and the section C5.4 Error bounds.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.4-A as a application study unit: derivative-based approximation error bounds. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The MVT point is unknown, so use a bound over the interval.",
+      solutionLatex: "\\max |f'|\\cdot |x-a|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3933,7 +3904,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-A"
         }
       ],
-      tags: ["C5", "C5.4", "application", "C5.4-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "application",
+        "C5.4-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3944,21 +3922,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000230",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.4-C: bound approximation errors. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.4-C: Type the derivative-based error bound.",
+      promptLatex: "|f'(t)|\\le M",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["|f(x)-f(a)|\\le M|x-a|"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.4 Error bounds.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The derivative bound multiplied by the input error bounds the output error.",
+      solutionLatex: "|f(x)-f(a)|\\le M|x-a|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -3967,7 +3944,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-C"
         }
       ],
-      tags: ["C5", "C5.4", "computation", "C5.4-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "computation",
+        "C5.4-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -3979,20 +3963,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.4-C: bound approximation errors. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.4-C: Enter the MVT upper bound for the error in approximating $\\sqrt{17}$ by $4$.",
+      promptLatex: "\\sqrt{17}\\approx4",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 0.125,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.4 Error bounds.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+        "On $[16,17]$, $|f'(x)|=1/(2\\sqrt{x})\\le1/8$, so the bound is $1/8=0.125$.",
+      solutionLatex: "\\frac18",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4001,7 +3985,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-C"
         }
       ],
-      tags: ["C5", "C5.4", "computation", "C5.4-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "computation",
+        "C5.4-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4012,40 +4003,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000230",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.4-C: bound approximation errors. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.4-C: Choose the safe error-bound setup.",
+      promptLatex: "|f(x)-f(a)|",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002293-3",
+          id: "00000007-0000-4000-8000-000000002293-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Bound the derivative on the whole interval between the exact input and the convenient input."
         },
         {
-          id: "00000007-0000-4000-8000-000000002293-4",
+          id: "00000007-0000-4000-8000-000000002293-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Use only the derivative at the endpoint where the function is harder to evaluate."
         },
         {
-          id: "00000007-0000-4000-8000-000000002293-5",
+          id: "00000007-0000-4000-8000-000000002293-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Ignore the distance between the two input values."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002293-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002293-a"]
       },
       hints: [
-        "Use the computation role and the section C5.4 Error bounds.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The MVT point is unknown, so use a bound over the interval.",
+      solutionLatex: "\\max |f'|\\cdot |x-a|",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4054,7 +4042,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-C"
         }
       ],
-      tags: ["C5", "C5.4", "computation", "C5.4-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "computation",
+        "C5.4-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4063,23 +4058,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000230",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.4-C: bound approximation errors. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.4-C: Fill the error-bound calculation for $\\sqrt{17}\\approx4$.",
+      promptLatex: "\\sqrt{17}\\approx4",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000023091",
+            promptMarkdown: "Derivative.",
+            acceptedLatex: ["\\frac{1}{2\\sqrt{x}}"],
+            hintMarkdown: "Differentiate $f(x)=\\sqrt{x}$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023092",
+            promptMarkdown: "Derivative bound.",
+            acceptedLatex: ["\\frac18", "1/8"],
+            hintMarkdown: "The derivative is largest at $x=16$ on $[16,17]$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023093",
+            promptMarkdown: "Error bound.",
+            acceptedLatex: ["\\frac18", "1/8"],
+            hintMarkdown: "Multiply the derivative bound by $17-16$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C5.4 Error bounds.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The approximation is within $0.125$.",
+      solutionLatex: "|\\sqrt{17}-4|\\le\\frac18",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4088,7 +4100,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-C"
         }
       ],
-      tags: ["C5", "C5.4", "computation", "C5.4-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "computation",
+        "C5.4-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4100,20 +4119,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.4-C: bound approximation errors. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.4-C: Type the error bound when $|f'(x)|\\le0.02$ and $|x-a|\\le5$.",
+      promptLatex: "|f'(x)|\\le0.02,\\quad |x-a|\\le5",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["0.1", "\\frac{1}{10}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.4 Error bounds.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.4 Error bounds: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.4-C as a computation study unit: bound approximation errors. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "Multiply $0.02$ by $5$.",
+      solutionLatex: "0.1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4122,7 +4140,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.4-C"
         }
       ],
-      tags: ["C5", "C5.4", "computation", "C5.4-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.4",
+        "computation",
+        "C5.4-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4134,20 +4159,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.5-H: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.5-H: Type the derivative-sign implication for an increasing function.",
+      promptLatex: "f'(x)>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f'(x)>0\\Rightarrow f\\text{ increasing}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "A positive derivative on an interval makes every secant slope positive.",
+      solutionLatex: "f'(x)>0\\Rightarrow f\\text{ increasing}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4156,7 +4181,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-H"
         }
       ],
-      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style"],
+      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4168,20 +4193,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.5-H: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.5-H: Enter $1$ for increasing and $-1$ for decreasing when $f'(x)=-2$ on an interval.",
+      promptLatex: "f'(x)=-2",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: -1,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "A negative derivative means the function is decreasing.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4190,7 +4214,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-H"
         }
       ],
-      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style"],
+      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4201,40 +4225,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000231",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.5-H: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.5-H: Choose the correct zero-derivative theorem.",
+      promptLatex: "f'(x)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002303-3",
+          id: "00000007-0000-4000-8000-000000002303-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "If $f'(x)=0$ throughout an interval, then $f$ is constant on that interval."
         },
         {
-          id: "00000007-0000-4000-8000-000000002303-4",
+          id: "00000007-0000-4000-8000-000000002303-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "If $f'(x)=0$ at one point, then $f$ is constant everywhere."
         },
         {
-          id: "00000007-0000-4000-8000-000000002303-5",
+          id: "00000007-0000-4000-8000-000000002303-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "If $f'(x)=0$ throughout an interval, then $f$ must be undefined there."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002303-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002303-a"]
       },
       hints: [
-        "Use the theorem role and the section C5.5 Sign of a derivative.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The condition must hold throughout the interval, not just at one point.",
+      solutionLatex: "f\\text{ constant on the interval}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4243,7 +4265,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-H"
         }
       ],
-      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style"],
+      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4254,33 +4276,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000231",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.5-H: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.5-H: Fill the sign chart conclusions for $f'(x)=(x-1)(x+2)$.",
+      promptLatex: "f'(x)=(x-1)(x+2)",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000023191",
+            promptMarkdown: "Zeros of $f'$.",
+            acceptedLatex: ["x=-2,1", "-2,1"],
+            hintMarkdown: "Stationary points come from zeros of $f'$."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000023192",
+            promptMarkdown: "Sign of $f'$ on $(-\\infty,-2)$.",
+            acceptedLatex: ["\\text{positive}", "+", ">0"],
+            hintMarkdown: "Test $x=-3$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023193",
+            promptMarkdown: "Sign of $f'$ on $(-2,1)$.",
+            acceptedLatex: ["\\text{negative}", "-", "<0"],
+            hintMarkdown: "Test $x=0$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "The function increases on $(-\\infty,-2)$, decreases on $(-2,1)$, and increases on $(1,\\infty)$.",
+      solutionLatex: "\\text{increasing, decreasing, increasing}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4289,7 +4316,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-H"
         }
       ],
-      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style"],
+      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4298,35 +4325,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000231",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C5.5-H: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C5.5-H: If $x_1<x_2$ and $f'>0$ on the interval, type the resulting inequality between function values.",
+      promptLatex: "x_1<x_2,\\quad f'>0",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["f(x_1)<f(x_2)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.5-H as a theorem study unit: sign of a derivative; positive derivative implies increasing; negative derivative implies decreasing; zero derivative on interval implies constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "This is the definition of increasing applied after the MVT.",
+      solutionLatex: "f(x_1)<f(x_2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4335,7 +4349,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-H"
         }
       ],
-      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style"],
+      tags: ["C5", "C5.5", "theorem", "C5.5-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4347,20 +4361,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.5-C: determine monotonicity from f'. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.5-C: Type the derivative-sign implication for an increasing function.",
+      promptLatex: "f'(x)>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f'(x)>0\\Rightarrow f\\text{ increasing}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "A positive derivative on an interval makes every secant slope positive.",
+      solutionLatex: "f'(x)>0\\Rightarrow f\\text{ increasing}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4369,7 +4383,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-C"
         }
       ],
-      tags: ["C5", "C5.5", "computation", "C5.5-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.5",
+        "computation",
+        "C5.5-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4381,20 +4402,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.5-C: determine monotonicity from f'. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.5-C: Enter $1$ for increasing and $-1$ for decreasing when $f'(x)=-2$ on an interval.",
+      promptLatex: "f'(x)=-2",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: -1,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "A negative derivative means the function is decreasing.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4403,7 +4423,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-C"
         }
       ],
-      tags: ["C5", "C5.5", "computation", "C5.5-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.5",
+        "computation",
+        "C5.5-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4414,40 +4441,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000232",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.5-C: determine monotonicity from f'. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.5-C: Choose the correct zero-derivative theorem.",
+      promptLatex: "f'(x)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002313-3",
+          id: "00000007-0000-4000-8000-000000002313-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "If $f'(x)=0$ throughout an interval, then $f$ is constant on that interval."
         },
         {
-          id: "00000007-0000-4000-8000-000000002313-4",
+          id: "00000007-0000-4000-8000-000000002313-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "If $f'(x)=0$ at one point, then $f$ is constant everywhere."
         },
         {
-          id: "00000007-0000-4000-8000-000000002313-5",
+          id: "00000007-0000-4000-8000-000000002313-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "If $f'(x)=0$ throughout an interval, then $f$ must be undefined there."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002313-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002313-a"]
       },
       hints: [
-        "Use the computation role and the section C5.5 Sign of a derivative.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The condition must hold throughout the interval, not just at one point.",
+      solutionLatex: "f\\text{ constant on the interval}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4456,7 +4481,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-C"
         }
       ],
-      tags: ["C5", "C5.5", "computation", "C5.5-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.5",
+        "computation",
+        "C5.5-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4465,23 +4497,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000232",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.5-C: determine monotonicity from f'. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.5-C: Fill the sign chart conclusions for $f'(x)=(x-1)(x+2)$.",
+      promptLatex: "f'(x)=(x-1)(x+2)",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000023291",
+            promptMarkdown: "Zeros of $f'$.",
+            acceptedLatex: ["x=-2,1", "-2,1"],
+            hintMarkdown: "Stationary points come from zeros of $f'$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023292",
+            promptMarkdown: "Sign of $f'$ on $(-\\infty,-2)$.",
+            acceptedLatex: ["\\text{positive}", "+", ">0"],
+            hintMarkdown: "Test $x=-3$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023293",
+            promptMarkdown: "Sign of $f'$ on $(-2,1)$.",
+            acceptedLatex: ["\\text{negative}", "-", "<0"],
+            hintMarkdown: "Test $x=0$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The function increases on $(-\\infty,-2)$, decreases on $(-2,1)$, and increases on $(1,\\infty)$.",
+      solutionLatex: "\\text{increasing, decreasing, increasing}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4490,7 +4539,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-C"
         }
       ],
-      tags: ["C5", "C5.5", "computation", "C5.5-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.5",
+        "computation",
+        "C5.5-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4502,20 +4558,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.5-C: determine monotonicity from f'. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.5-C: If $x_1<x_2$ and $f'>0$ on the interval, type the resulting inequality between function values.",
+      promptLatex: "x_1<x_2,\\quad f'>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f(x_1)<f(x_2)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.5 Sign of a derivative.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.5 Sign of a derivative: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.5-C as a computation study unit: determine monotonicity from f'. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "This is the definition of increasing applied after the MVT.",
+      solutionLatex: "f(x_1)<f(x_2)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4524,7 +4579,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.5-C"
         }
       ],
-      tags: ["C5", "C5.5", "computation", "C5.5-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.5",
+        "computation",
+        "C5.5-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4535,21 +4597,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000233",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.6-D: concavity and inflection behaviour where introduced. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.6-D: Type the classification when $f'(c)=0$ and $f''(c)>0$.",
+      promptLatex: "f'(c)=0,\\quad f''(c)>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\text{local minimum}", "\\text{local min}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Positive second derivative means the slope is increasing through zero.",
+      solutionLatex: "\\text{local minimum}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4558,7 +4619,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-D"
         }
       ],
-      tags: ["C5", "C5.6", "definition", "C5.6-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "definition",
+        "C5.6-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4570,20 +4638,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.6-D: concavity and inflection behaviour where introduced. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.6-D: Enter $1$ if $x=1$ is a local minimum for $f(x)=x^3-3x$, and $0$ otherwise.",
+      promptLatex: "f(x)=x^3-3x,\\quad c=1",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "$f''(x)=6x$, so $f''(1)>0$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4592,7 +4659,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-D"
         }
       ],
-      tags: ["C5", "C5.6", "definition", "C5.6-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "definition",
+        "C5.6-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4603,40 +4677,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000233",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.6-D: concavity and inflection behaviour where introduced. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C5.6-D: Choose the correct second-derivative-test warning.",
+      promptLatex: "f'(c)=0,\\ f''(c)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002323-3",
+          id: "00000007-0000-4000-8000-000000002323-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "If $f'(c)=0$ and $f''(c)=0$, the second derivative test is inconclusive."
         },
         {
-          id: "00000007-0000-4000-8000-000000002323-4",
+          id: "00000007-0000-4000-8000-000000002323-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "If $f''(c)=0$, then $c$ is always a local maximum."
         },
         {
-          id: "00000007-0000-4000-8000-000000002323-5",
+          id: "00000007-0000-4000-8000-000000002323-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "If $f''(c)=0$, then $c$ is always a local minimum."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002323-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002323-a"]
       },
       hints: [
-        "Use the definition role and the section C5.6 Second derivative and applications.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Use a first-derivative sign chart or other analysis when $f''(c)=0$.",
+      solutionLatex: "\\text{inconclusive}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4645,7 +4716,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-D"
         }
       ],
-      tags: ["C5", "C5.6", "definition", "C5.6-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "definition",
+        "C5.6-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4654,23 +4732,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000233",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.6-D: concavity and inflection behaviour where introduced. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.6-D: Fill the classification of $f(x)=x^3-3x$.",
+      promptLatex: "f(x)=x^3-3x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000023391",
+            promptMarkdown: "First derivative.",
+            acceptedLatex: ["3x^2-3", "3(x^2-1)"],
+            hintMarkdown: "Differentiate $x^3-3x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023392",
+            promptMarkdown: "Stationary $x$-values.",
+            acceptedLatex: ["-1,1", "1,-1"],
+            hintMarkdown: "Solve $3x^2-3=0$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023393",
+            promptMarkdown: "Classification.",
+            acceptedLatex: ["x=-1\\text{ max},\\ x=1\\text{ min}"],
+            hintMarkdown: "Use $f''(x)=6x$."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The second derivative is negative at $-1$ and positive at $1$.",
+      solutionLatex: "x=-1\\text{ local max},\\quad x=1\\text{ local min}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4679,7 +4774,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-D"
         }
       ],
-      tags: ["C5", "C5.6", "definition", "C5.6-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "definition",
+        "C5.6-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4690,21 +4792,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000233",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.6-D: concavity and inflection behaviour where introduced. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.6-D: Type the second-derivative condition for concave up.",
+      promptLatex: "\\text{concave up}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f''(x)>0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.6-D as a definition study unit: concavity and inflection behaviour where introduced. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "Positive second derivative means increasing slopes.",
+      solutionLatex: "f''(x)>0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4713,7 +4813,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-D"
         }
       ],
-      tags: ["C5", "C5.6", "definition", "C5.6-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "definition",
+        "C5.6-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4724,21 +4831,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000234",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.6-H: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.6-H: Type the classification when $f'(c)=0$ and $f''(c)>0$.",
+      promptLatex: "f'(c)=0,\\quad f''(c)>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\text{local minimum}", "\\text{local min}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Positive second derivative means the slope is increasing through zero.",
+      solutionLatex: "\\text{local minimum}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4747,7 +4853,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-H"
         }
       ],
-      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style"],
+      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4759,20 +4865,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.6-H: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.6-H: Enter $1$ if $x=1$ is a local minimum for $f(x)=x^3-3x$, and $0$ otherwise.",
+      promptLatex: "f(x)=x^3-3x,\\quad c=1",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "$f''(x)=6x$, so $f''(1)>0$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4781,7 +4886,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-H"
         }
       ],
-      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style"],
+      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4792,40 +4897,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000234",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.6-H: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.6-H: Choose the correct second-derivative-test warning.",
+      promptLatex: "f'(c)=0,\\ f''(c)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002333-3",
+          id: "00000007-0000-4000-8000-000000002333-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "If $f'(c)=0$ and $f''(c)=0$, the second derivative test is inconclusive."
         },
         {
-          id: "00000007-0000-4000-8000-000000002333-4",
+          id: "00000007-0000-4000-8000-000000002333-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "If $f''(c)=0$, then $c$ is always a local maximum."
         },
         {
-          id: "00000007-0000-4000-8000-000000002333-5",
+          id: "00000007-0000-4000-8000-000000002333-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "If $f''(c)=0$, then $c$ is always a local minimum."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002333-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002333-a"]
       },
       hints: [
-        "Use the theorem role and the section C5.6 Second derivative and applications.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Use a first-derivative sign chart or other analysis when $f''(c)=0$.",
+      solutionLatex: "\\text{inconclusive}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4834,7 +4936,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-H"
         }
       ],
-      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style"],
+      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4845,33 +4947,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000234",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.6-H: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.6-H: Fill the classification of $f(x)=x^3-3x$.",
+      promptLatex: "f(x)=x^3-3x",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000023491",
+            promptMarkdown: "First derivative.",
+            acceptedLatex: ["3x^2-3", "3(x^2-1)"],
+            hintMarkdown: "Differentiate $x^3-3x$."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000023492",
+            promptMarkdown: "Stationary $x$-values.",
+            acceptedLatex: ["-1,1", "1,-1"],
+            hintMarkdown: "Solve $3x^2-3=0$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023493",
+            promptMarkdown: "Classification.",
+            acceptedLatex: ["x=-1\\text{ max},\\ x=1\\text{ min}"],
+            hintMarkdown: "Use $f''(x)=6x$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "The second derivative is negative at $-1$ and positive at $1$.",
+      solutionLatex: "x=-1\\text{ local max},\\quad x=1\\text{ local min}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4880,7 +4987,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-H"
         }
       ],
-      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style"],
+      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4889,35 +4996,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000234",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.6-H: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.6-H: Type the second-derivative condition for concave up.",
+      promptLatex: "\\text{concave up}",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["f''(x)>0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.6-H as a theorem study unit: second derivative and applications; second derivative test; derivative-sign lemma used in the proof. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Positive second derivative means increasing slopes.",
+      solutionLatex: "f''(x)>0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4926,7 +5019,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-H"
         }
       ],
-      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style"],
+      tags: ["C5", "C5.6", "theorem", "C5.6-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -4937,21 +5030,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000235",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.6-C: classify stationary points; use concavity. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.6-C: Type the classification when $f'(c)=0$ and $f''(c)>0$.",
+      promptLatex: "f'(c)=0,\\quad f''(c)>0",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\text{local minimum}", "\\text{local min}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Positive second derivative means the slope is increasing through zero.",
+      solutionLatex: "\\text{local minimum}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4960,7 +5052,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-C"
         }
       ],
-      tags: ["C5", "C5.6", "computation", "C5.6-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "computation",
+        "C5.6-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -4972,20 +5071,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.6-C: classify stationary points; use concavity. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.6-C: Enter $1$ if $x=1$ is a local minimum for $f(x)=x^3-3x$, and $0$ otherwise.",
+      promptLatex: "f(x)=x^3-3x,\\quad c=1",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "$f''(x)=6x$, so $f''(1)>0$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -4994,7 +5092,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-C"
         }
       ],
-      tags: ["C5", "C5.6", "computation", "C5.6-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "computation",
+        "C5.6-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5005,40 +5110,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000235",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.6-C: classify stationary points; use concavity. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.6-C: Choose the correct second-derivative-test warning.",
+      promptLatex: "f'(c)=0,\\ f''(c)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002343-3",
+          id: "00000007-0000-4000-8000-000000002343-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "If $f'(c)=0$ and $f''(c)=0$, the second derivative test is inconclusive."
         },
         {
-          id: "00000007-0000-4000-8000-000000002343-4",
+          id: "00000007-0000-4000-8000-000000002343-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "If $f''(c)=0$, then $c$ is always a local maximum."
         },
         {
-          id: "00000007-0000-4000-8000-000000002343-5",
+          id: "00000007-0000-4000-8000-000000002343-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "If $f''(c)=0$, then $c$ is always a local minimum."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002343-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002343-a"]
       },
       hints: [
-        "Use the computation role and the section C5.6 Second derivative and applications.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Use a first-derivative sign chart or other analysis when $f''(c)=0$.",
+      solutionLatex: "\\text{inconclusive}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5047,7 +5149,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-C"
         }
       ],
-      tags: ["C5", "C5.6", "computation", "C5.6-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "computation",
+        "C5.6-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5056,23 +5165,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000235",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.6-C: classify stationary points; use concavity. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.6-C: Fill the classification of $f(x)=x^3-3x$.",
+      promptLatex: "f(x)=x^3-3x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000023591",
+            promptMarkdown: "First derivative.",
+            acceptedLatex: ["3x^2-3", "3(x^2-1)"],
+            hintMarkdown: "Differentiate $x^3-3x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023592",
+            promptMarkdown: "Stationary $x$-values.",
+            acceptedLatex: ["-1,1", "1,-1"],
+            hintMarkdown: "Solve $3x^2-3=0$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023593",
+            promptMarkdown: "Classification.",
+            acceptedLatex: ["x=-1\\text{ max},\\ x=1\\text{ min}"],
+            hintMarkdown: "Use $f''(x)=6x$."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The second derivative is negative at $-1$ and positive at $1$.",
+      solutionLatex: "x=-1\\text{ local max},\\quad x=1\\text{ local min}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5081,7 +5207,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-C"
         }
       ],
-      tags: ["C5", "C5.6", "computation", "C5.6-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "computation",
+        "C5.6-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5092,21 +5225,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000235",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.6-C: classify stationary points; use concavity. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.6-C: Type the second-derivative condition for concave up.",
+      promptLatex: "\\text{concave up}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["f''(x)>0"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.6 Second derivative and applications.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.6 Second derivative and applications: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.6-C as a computation study unit: classify stationary points; use concavity. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "Positive second derivative means increasing slopes.",
+      solutionLatex: "f''(x)>0",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5115,7 +5246,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.6-C"
         }
       ],
-      tags: ["C5", "C5.6", "computation", "C5.6-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.6",
+        "computation",
+        "C5.6-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5127,20 +5265,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.7-D: global maximum/minimum; local extrema; critical point. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.7-D: Type the candidate set for global extrema on a closed interval.",
+      promptLatex: "\\max,\\min\\text{ on }[a,b]",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\text{endpoints and critical points}",
+          "\\text{critical points and endpoints}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Closed-interval candidates include endpoints, stationary points, and nondifferentiable points.",
+      solutionLatex: "\\text{endpoints and critical points}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5149,7 +5290,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-D"
         }
       ],
-      tags: ["C5", "C5.7", "definition", "C5.7-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "definition",
+        "C5.7-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5161,20 +5309,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.7-D: global maximum/minimum; local extrema; critical point. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.7-D: Enter the global minimum value of $f(x)=x^2-4x+1$ on $[0,5]$.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: -3,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "The candidates $0,2,5$ give values $1,-3,6$.",
+      solutionLatex: "-3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5183,7 +5330,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-D"
         }
       ],
-      tags: ["C5", "C5.7", "definition", "C5.7-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "definition",
+        "C5.7-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5194,40 +5348,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000236",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.7-D: global maximum/minimum; local extrema; critical point. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C5.7-D: Choose the closed-interval optimization checklist.",
+      promptLatex: "[a,b]",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002353-3",
+          id: "00000007-0000-4000-8000-000000002353-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Evaluate endpoints, points where $f'=0$, and points where $f$ is not differentiable."
         },
         {
-          id: "00000007-0000-4000-8000-000000002353-4",
+          id: "00000007-0000-4000-8000-000000002353-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Evaluate only points where $f'=0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002353-5",
+          id: "00000007-0000-4000-8000-000000002353-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Evaluate only the endpoints."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002353-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002353-a"]
       },
       hints: [
-        "Use the definition role and the section C5.7 Critical points, maxima and minima.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The theorem says global extrema on a closed interval occur at critical points.",
+      solutionLatex: "\\text{endpoints, }f'=0,\\text{ and nondifferentiable points}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5236,7 +5387,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-D"
         }
       ],
-      tags: ["C5", "C5.7", "definition", "C5.7-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "definition",
+        "C5.7-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5245,23 +5403,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000236",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.7-D: global maximum/minimum; local extrema; critical point. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.7-D: Fill the closed-interval optimization table.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000023691",
+            promptMarkdown: "Interior critical point.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Solve $2x-4=0$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023692",
+            promptMarkdown: "Candidate values.",
+            acceptedLatex: ["1,-3,6", "1, -3, 6"],
+            hintMarkdown: "Evaluate $f(0)$, $f(2)$, and $f(5)$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023693",
+            promptMarkdown: "Maximum value.",
+            acceptedLatex: ["6"],
+            hintMarkdown: "Take the largest candidate value."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The minimum occurs at $x=2$ and the maximum occurs at $x=5$.",
+      solutionLatex: "\\min=-3,\\quad \\max=6",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5270,7 +5444,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-D"
         }
       ],
-      tags: ["C5", "C5.7", "definition", "C5.7-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "definition",
+        "C5.7-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5279,23 +5460,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000236",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.7-D: global maximum/minimum; local extrema; critical point. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.7-D: Enter the global maximum value of $f(x)=x^2-4x+1$ on $[0,5]$.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 6,
+        tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-D as a definition study unit: global maximum/minimum; local extrema; critical point. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The largest candidate value is $f(5)=6$.",
+      solutionLatex: "6",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5304,7 +5484,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-D"
         }
       ],
-      tags: ["C5", "C5.7", "definition", "C5.7-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "definition",
+        "C5.7-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5316,20 +5503,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.7-H: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.7-H: Type the candidate set for global extrema on a closed interval.",
+      promptLatex: "\\max,\\min\\text{ on }[a,b]",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\text{endpoints and critical points}",
+          "\\text{critical points and endpoints}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Closed-interval candidates include endpoints, stationary points, and nondifferentiable points.",
+      solutionLatex: "\\text{endpoints and critical points}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5338,7 +5528,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-H"
         }
       ],
-      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style"],
+      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -5350,20 +5540,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.7-H: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.7-H: Enter the global minimum value of $f(x)=x^2-4x+1$ on $[0,5]$.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: -3,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "The candidates $0,2,5$ give values $1,-3,6$.",
+      solutionLatex: "-3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5372,7 +5561,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-H"
         }
       ],
-      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style"],
+      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -5383,40 +5572,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000237",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.7-H: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.7-H: Choose the closed-interval optimization checklist.",
+      promptLatex: "[a,b]",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002363-3",
+          id: "00000007-0000-4000-8000-000000002363-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Evaluate endpoints, points where $f'=0$, and points where $f$ is not differentiable."
         },
         {
-          id: "00000007-0000-4000-8000-000000002363-4",
+          id: "00000007-0000-4000-8000-000000002363-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Evaluate only points where $f'=0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002363-5",
+          id: "00000007-0000-4000-8000-000000002363-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Evaluate only the endpoints."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002363-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002363-a"]
       },
       hints: [
-        "Use the theorem role and the section C5.7 Critical points, maxima and minima.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The theorem says global extrema on a closed interval occur at critical points.",
+      solutionLatex: "\\text{endpoints, }f'=0,\\text{ and nondifferentiable points}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5425,7 +5611,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-H"
         }
       ],
-      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style"],
+      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -5436,33 +5622,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000237",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.7-H: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.7-H: Fill the closed-interval optimization table.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000023791",
+            promptMarkdown: "Interior critical point.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Solve $2x-4=0$."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000023792",
+            promptMarkdown: "Candidate values.",
+            acceptedLatex: ["1,-3,6", "1, -3, 6"],
+            hintMarkdown: "Evaluate $f(0)$, $f(2)$, and $f(5)$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023793",
+            promptMarkdown: "Maximum value.",
+            acceptedLatex: ["6"],
+            hintMarkdown: "Take the largest candidate value."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The minimum occurs at $x=2$ and the maximum occurs at $x=5$.",
+      solutionLatex: "\\min=-3,\\quad \\max=6",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5471,7 +5661,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-H"
         }
       ],
-      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style"],
+      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -5480,35 +5670,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000237",
-      kind: "step-derivation",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C5.7-H: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C5.7-H: Enter the global maximum value of $f(x)=x^2-4x+1$ on $[0,5]$.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "numeric",
+        expected: 6,
+        tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-H as a theorem study unit: global extrema of continuous functions on closed intervals occur at critical points in the closed-interval sense. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The largest candidate value is $f(5)=6$.",
+      solutionLatex: "6",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5517,7 +5694,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-H"
         }
       ],
-      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style"],
+      tags: ["C5", "C5.7", "theorem", "C5.7-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -5529,20 +5706,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.7-C: optimization on closed intervals and open domains. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.7-C: Type the candidate set for global extrema on a closed interval.",
+      promptLatex: "\\max,\\min\\text{ on }[a,b]",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\text{endpoints and critical points}",
+          "\\text{critical points and endpoints}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Closed-interval candidates include endpoints, stationary points, and nondifferentiable points.",
+      solutionLatex: "\\text{endpoints and critical points}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5551,7 +5731,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-C"
         }
       ],
-      tags: ["C5", "C5.7", "computation", "C5.7-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "computation",
+        "C5.7-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5563,20 +5750,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.7-C: optimization on closed intervals and open domains. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.7-C: Enter the global minimum value of $f(x)=x^2-4x+1$ on $[0,5]$.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: -3,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "The candidates $0,2,5$ give values $1,-3,6$.",
+      solutionLatex: "-3",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5585,7 +5771,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-C"
         }
       ],
-      tags: ["C5", "C5.7", "computation", "C5.7-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "computation",
+        "C5.7-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5596,40 +5789,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000238",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.7-C: optimization on closed intervals and open domains. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.7-C: Choose the closed-interval optimization checklist.",
+      promptLatex: "[a,b]",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002373-3",
+          id: "00000007-0000-4000-8000-000000002373-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Evaluate endpoints, points where $f'=0$, and points where $f$ is not differentiable."
         },
         {
-          id: "00000007-0000-4000-8000-000000002373-4",
+          id: "00000007-0000-4000-8000-000000002373-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Evaluate only points where $f'=0$."
         },
         {
-          id: "00000007-0000-4000-8000-000000002373-5",
+          id: "00000007-0000-4000-8000-000000002373-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Evaluate only the endpoints."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002373-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002373-a"]
       },
       hints: [
-        "Use the computation role and the section C5.7 Critical points, maxima and minima.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The theorem says global extrema on a closed interval occur at critical points.",
+      solutionLatex: "\\text{endpoints, }f'=0,\\text{ and nondifferentiable points}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5638,7 +5828,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-C"
         }
       ],
-      tags: ["C5", "C5.7", "computation", "C5.7-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "computation",
+        "C5.7-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5647,23 +5844,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000238",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.7-C: optimization on closed intervals and open domains. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.7-C: Fill the closed-interval optimization table.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000023891",
+            promptMarkdown: "Interior critical point.",
+            acceptedLatex: ["2"],
+            hintMarkdown: "Solve $2x-4=0$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023892",
+            promptMarkdown: "Candidate values.",
+            acceptedLatex: ["1,-3,6", "1, -3, 6"],
+            hintMarkdown: "Evaluate $f(0)$, $f(2)$, and $f(5)$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000023893",
+            promptMarkdown: "Maximum value.",
+            acceptedLatex: ["6"],
+            hintMarkdown: "Take the largest candidate value."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The minimum occurs at $x=2$ and the maximum occurs at $x=5$.",
+      solutionLatex: "\\min=-3,\\quad \\max=6",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5672,7 +5885,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-C"
         }
       ],
-      tags: ["C5", "C5.7", "computation", "C5.7-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "computation",
+        "C5.7-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5681,23 +5901,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000238",
-      kind: "free-form-latex",
+      kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.7-C: optimization on closed intervals and open domains. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.7-C: Enter the global maximum value of $f(x)=x^2-4x+1$ on $[0,5]$.",
+      promptLatex: "f(x)=x^2-4x+1,\\quad [0,5]",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "numeric",
+        expected: 6,
+        tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.7 Critical points, maxima and minima.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.7 Critical points, maxima and minima: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.7-C as a computation study unit: optimization on closed intervals and open domains. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The largest candidate value is $f(5)=6$.",
+      solutionLatex: "6",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5706,7 +5925,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.7-C"
         }
       ],
-      tags: ["C5", "C5.7", "computation", "C5.7-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.7",
+        "computation",
+        "C5.7-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5718,20 +5944,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 2,
       promptMarkdown:
-        "Typed LaTeX answer. C5.8-A: use derivative/MVT reasoning to bound the number of roots. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.8-A: If $f$ is strictly monotone on an interval, type what this implies about zeros on that interval.",
+      promptLatex: "f'\\text{ has fixed sign}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\text{at most one zero}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the application role and the section C5.8 Counting zeros.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "A strictly monotone function cannot cross the axis twice on the same interval.",
+      solutionLatex: "\\text{at most one zero}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5740,7 +5966,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-A"
         }
       ],
-      tags: ["C5", "C5.8", "application", "C5.8-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "application",
+        "C5.8-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5752,20 +5985,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 2,
       promptMarkdown:
-        "Exam-style computation. C5.8-A: use derivative/MVT reasoning to bound the number of roots. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "15",
+        "C5.8-A: Enter the maximum number of zeros a strictly increasing function can have on one interval.",
+      promptLatex: "f\\text{ strictly increasing}",
       validation: {
         kind: "numeric",
-        expected: 15,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the application role and the section C5.8 Counting zeros.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "15",
+      solutionMarkdown: "Strict monotonicity allows at most one crossing.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5774,7 +6006,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-A"
         }
       ],
-      tags: ["C5", "C5.8", "application", "C5.8-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "application",
+        "C5.8-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5785,40 +6024,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000239",
       kind: "mcq",
       difficulty: 2,
-      promptMarkdown:
-        "Concept discrimination. C5.8-A: use derivative/MVT reasoning to bound the number of roots. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "model\\to result",
+      promptMarkdown: "C5.8-A: Choose the correct zero-counting strategy.",
+      promptLatex: "f(x)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002383-3",
+          id: "00000007-0000-4000-8000-000000002383-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Use monotonicity for uniqueness and IVT sign changes for existence."
         },
         {
-          id: "00000007-0000-4000-8000-000000002383-4",
+          id: "00000007-0000-4000-8000-000000002383-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Use IVT alone to prove uniqueness."
         },
         {
-          id: "00000007-0000-4000-8000-000000002383-5",
+          id: "00000007-0000-4000-8000-000000002383-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Use derivative sign alone to prove existence."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002383-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002383-a"]
       },
       hints: [
-        "Use the application role and the section C5.8 Counting zeros.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.8-A as a application study unit: use derivative/MVT reasoning to bound the number of roots. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "IVT gives at least one root; monotonicity gives at most one root.",
+      solutionLatex: "\\text{IVT plus monotonicity}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5827,7 +6063,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-A"
         }
       ],
-      tags: ["C5", "C5.8", "application", "C5.8-A", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "application",
+        "C5.8-A",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5839,20 +6082,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.8-C: prove functions have at most/exactly a number of zeros. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.8-C: If $f$ is strictly monotone on an interval, type what this implies about zeros on that interval.",
+      promptLatex: "f'\\text{ has fixed sign}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\text{at most one zero}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.8 Counting zeros.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "A strictly monotone function cannot cross the axis twice on the same interval.",
+      solutionLatex: "\\text{at most one zero}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5861,7 +6104,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-C"
         }
       ],
-      tags: ["C5", "C5.8", "computation", "C5.8-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "computation",
+        "C5.8-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5873,20 +6123,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.8-C: prove functions have at most/exactly a number of zeros. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.8-C: Enter the maximum number of zeros a strictly increasing function can have on one interval.",
+      promptLatex: "f\\text{ strictly increasing}",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.8 Counting zeros.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "Strict monotonicity allows at most one crossing.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5895,7 +6144,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-C"
         }
       ],
-      tags: ["C5", "C5.8", "computation", "C5.8-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "computation",
+        "C5.8-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5906,40 +6162,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000240",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.8-C: prove functions have at most/exactly a number of zeros. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.8-C: Choose the correct zero-counting strategy.",
+      promptLatex: "f(x)=0",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002393-3",
+          id: "00000007-0000-4000-8000-000000002393-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Use monotonicity for uniqueness and IVT sign changes for existence."
         },
         {
-          id: "00000007-0000-4000-8000-000000002393-4",
+          id: "00000007-0000-4000-8000-000000002393-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Use IVT alone to prove uniqueness."
         },
         {
-          id: "00000007-0000-4000-8000-000000002393-5",
+          id: "00000007-0000-4000-8000-000000002393-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Use derivative sign alone to prove existence."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002393-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002393-a"]
       },
       hints: [
-        "Use the computation role and the section C5.8 Counting zeros.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "IVT gives at least one root; monotonicity gives at most one root.",
+      solutionLatex: "\\text{IVT plus monotonicity}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5948,7 +6201,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-C"
         }
       ],
-      tags: ["C5", "C5.8", "computation", "C5.8-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "computation",
+        "C5.8-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -5960,32 +6220,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "step-derivation",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C5.8-C: prove functions have at most/exactly a number of zeros. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C5.8-C: Fill the proof that there is exactly one zero on $[0,1]$.",
+      promptLatex: "f(0)<0,\\ f(1)>0,\\ f'(x)>0\\text{ on }[0,1]",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000024091",
+            promptMarkdown: "IVT conclusion.",
+            acceptedLatex: ["\\text{at least one zero}"],
+            hintMarkdown: "Use the sign change and continuity."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000024092",
+            promptMarkdown: "Monotonicity conclusion.",
+            acceptedLatex: ["\\text{at most one zero}"],
+            hintMarkdown: "Use $f'(x)>0$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024093",
+            promptMarkdown: "Final conclusion.",
+            acceptedLatex: ["\\text{exactly one zero}"],
+            hintMarkdown: "Combine the previous two conclusions."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C5.8 Counting zeros.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "Existence and uniqueness together prove exactly one zero.",
+      solutionLatex: "\\text{exactly one zero}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -5994,7 +6259,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-C"
         }
       ],
-      tags: ["C5", "C5.8", "computation", "C5.8-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "computation",
+        "C5.8-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6003,35 +6275,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000240",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.8-C: prove functions have at most/exactly a number of zeros. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.8-C: Type the two tools used for C5 zero-counting.",
+      promptLatex: "f(x)=0",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["\\text{IVT plus monotonicity}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.8 Counting zeros.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.8 Counting zeros: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.8-C as a computation study unit: prove functions have at most/exactly a number of zeros. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "This is the standard C5.8 proof pattern.",
+      solutionLatex: "\\text{IVT plus monotonicity}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6040,7 +6298,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.8-C"
         }
       ],
-      tags: ["C5", "C5.8", "computation", "C5.8-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.8",
+        "computation",
+        "C5.8-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6051,21 +6316,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000241",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.9-D: antiderivative and family of primitives. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.9-D: Type the defining equation for an antiderivative.",
+      promptLatex: "\\text{antiderivative}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["F'(x)=f(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "An antiderivative is a function whose derivative is the original function.",
+      solutionLatex: "F'(x)=f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6074,7 +6338,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-D"
         }
       ],
-      tags: ["C5", "C5.9", "definition", "C5.9-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "definition",
+        "C5.9-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6086,20 +6357,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.9-D: antiderivative and family of primitives. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.9-D: Enter $1$ if $F(x)=x^3$ is an antiderivative of $3x^2$, and $0$ otherwise.",
+      promptLatex: "F(x)=x^3,\\quad f(x)=3x^2",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the definition role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "Differentiating $x^3$ gives $3x^2$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6108,7 +6378,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-D"
         }
       ],
-      tags: ["C5", "C5.9", "definition", "C5.9-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "definition",
+        "C5.9-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6119,40 +6396,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000241",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.9-D: antiderivative and family of primitives. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "x\\in\\mathbb{R}",
+      promptMarkdown: "C5.9-D: Choose the correct antiderivative theorem.",
+      promptLatex: "F'=G'=f",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002403-3",
+          id: "00000007-0000-4000-8000-000000002403-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "On an interval, any two antiderivatives of the same continuous function differ by a constant."
         },
         {
-          id: "00000007-0000-4000-8000-000000002403-4",
+          id: "00000007-0000-4000-8000-000000002403-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two antiderivatives must be identical."
         },
         {
-          id: "00000007-0000-4000-8000-000000002403-5",
+          id: "00000007-0000-4000-8000-000000002403-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Any two antiderivatives can differ by any differentiable function."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002403-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002403-a"]
       },
       hints: [
-        "Use the definition role and the section C5.9 Antiderivatives.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The derivative of $G-F$ is zero, so $G-F$ is constant on the interval.",
+      solutionLatex: "G(x)=F(x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6161,7 +6436,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-D"
         }
       ],
-      tags: ["C5", "C5.9", "definition", "C5.9-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "definition",
+        "C5.9-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6170,23 +6452,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000241",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.9-D: antiderivative and family of primitives. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.9-D: Fill an antiderivative of $3x^2+2\\cos x$.",
+      promptLatex: "3x^2+2\\cos x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000024191",
+            promptMarkdown: "Antiderivative of $3x^2$.",
+            acceptedLatex: ["x^3"],
+            hintMarkdown: "Differentiate $x^3$ to get $3x^2$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024192",
+            promptMarkdown: "Antiderivative of $2\\cos x$.",
+            acceptedLatex: ["2\\sin x"],
+            hintMarkdown: "Differentiate $\\sin x$ to get $\\cos x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024193",
+            promptMarkdown: "Constant term.",
+            acceptedLatex: ["C", "+C"],
+            hintMarkdown: "Every family of primitives includes an arbitrary constant."
+          }
+        ]
       },
       hints: [
-        "Use the definition role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "Differentiate the final expression to check it.",
+      solutionLatex: "x^3+2\\sin x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6195,7 +6493,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-D"
         }
       ],
-      tags: ["C5", "C5.9", "definition", "C5.9-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "definition",
+        "C5.9-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6206,21 +6511,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000241",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.9-D: antiderivative and family of primitives. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.9-D: Type a family of antiderivatives for $3x^2+2\\cos x$.",
+      promptLatex: "3x^2+2\\cos x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x^3+2\\sin x+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the definition role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-D as a definition study unit: antiderivative and family of primitives. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The derivative of $x^3+2\\sin x+C$ is $3x^2+2\\cos x$.",
+      solutionLatex: "x^3+2\\sin x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6229,7 +6532,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-D"
         }
       ],
-      tags: ["C5", "C5.9", "definition", "C5.9-D", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "definition",
+        "C5.9-D",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6240,21 +6550,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000242",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.9-H: any two antiderivatives of a continuous function on an interval differ by a constant. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.9-H: Type the defining equation for an antiderivative.",
+      promptLatex: "\\text{antiderivative}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["F'(x)=f(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "An antiderivative is a function whose derivative is the original function.",
+      solutionLatex: "F'(x)=f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6263,7 +6572,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-H"
         }
       ],
-      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style"],
+      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6275,20 +6584,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.9-H: any two antiderivatives of a continuous function on an interval differ by a constant. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.9-H: Enter $1$ if $F(x)=x^3$ is an antiderivative of $3x^2$, and $0$ otherwise.",
+      promptLatex: "F(x)=x^3,\\quad f(x)=3x^2",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "Differentiating $x^3$ gives $3x^2$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6297,7 +6605,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-H"
         }
       ],
-      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style"],
+      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6308,40 +6616,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000242",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.9-H: any two antiderivatives of a continuous function on an interval differ by a constant. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.9-H: Choose the correct antiderivative theorem.",
+      promptLatex: "F'=G'=f",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002413-3",
+          id: "00000007-0000-4000-8000-000000002413-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "On an interval, any two antiderivatives of the same continuous function differ by a constant."
         },
         {
-          id: "00000007-0000-4000-8000-000000002413-4",
+          id: "00000007-0000-4000-8000-000000002413-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two antiderivatives must be identical."
         },
         {
-          id: "00000007-0000-4000-8000-000000002413-5",
+          id: "00000007-0000-4000-8000-000000002413-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Any two antiderivatives can differ by any differentiable function."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002413-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002413-a"]
       },
       hints: [
-        "Use the theorem role and the section C5.9 Antiderivatives.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The derivative of $G-F$ is zero, so $G-F$ is constant on the interval.",
+      solutionLatex: "G(x)=F(x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6350,7 +6656,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-H"
         }
       ],
-      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style"],
+      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6361,33 +6667,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000242",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.9-H: any two antiderivatives of a continuous function on an interval differ by a constant. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.9-H: Fill an antiderivative of $3x^2+2\\cos x$.",
+      promptLatex: "3x^2+2\\cos x",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000024291",
+            promptMarkdown: "Antiderivative of $3x^2$.",
+            acceptedLatex: ["x^3"],
+            hintMarkdown: "Differentiate $x^3$ to get $3x^2$."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000024292",
+            promptMarkdown: "Antiderivative of $2\\cos x$.",
+            acceptedLatex: ["2\\sin x"],
+            hintMarkdown: "Differentiate $\\sin x$ to get $\\cos x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024293",
+            promptMarkdown: "Constant term.",
+            acceptedLatex: ["C", "+C"],
+            hintMarkdown: "Every family of primitives includes an arbitrary constant."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "Differentiate the final expression to check it.",
+      solutionLatex: "x^3+2\\sin x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6396,7 +6706,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-H"
         }
       ],
-      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style"],
+      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6405,35 +6715,21 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000242",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.9-H: any two antiderivatives of a continuous function on an interval differ by a constant. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.9-H: Type a family of antiderivatives for $3x^2+2\\cos x$.",
+      promptLatex: "3x^2+2\\cos x",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["x^3+2\\sin x+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-H as a theorem study unit: any two antiderivatives of a continuous function on an interval differ by a constant. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The derivative of $x^3+2\\sin x+C$ is $3x^2+2\\cos x$.",
+      solutionLatex: "x^3+2\\sin x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6442,7 +6738,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-H"
         }
       ],
-      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style"],
+      tags: ["C5", "C5.9", "theorem", "C5.9-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6453,21 +6749,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000243",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.9-C: find basic antiderivatives before formal integration. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.9-C: Type the defining equation for an antiderivative.",
+      promptLatex: "\\text{antiderivative}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["F'(x)=f(x)"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "An antiderivative is a function whose derivative is the original function.",
+      solutionLatex: "F'(x)=f(x)",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6476,7 +6771,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-C"
         }
       ],
-      tags: ["C5", "C5.9", "computation", "C5.9-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "computation",
+        "C5.9-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6488,20 +6790,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.9-C: find basic antiderivatives before formal integration. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.9-C: Enter $1$ if $F(x)=x^3$ is an antiderivative of $3x^2$, and $0$ otherwise.",
+      promptLatex: "F(x)=x^3,\\quad f(x)=3x^2",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 1,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "Differentiating $x^3$ gives $3x^2$.",
+      solutionLatex: "1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6510,7 +6811,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-C"
         }
       ],
-      tags: ["C5", "C5.9", "computation", "C5.9-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "computation",
+        "C5.9-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6521,40 +6829,38 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000243",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.9-C: find basic antiderivatives before formal integration. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.9-C: Choose the correct antiderivative theorem.",
+      promptLatex: "F'=G'=f",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002423-3",
+          id: "00000007-0000-4000-8000-000000002423-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "On an interval, any two antiderivatives of the same continuous function differ by a constant."
         },
         {
-          id: "00000007-0000-4000-8000-000000002423-4",
+          id: "00000007-0000-4000-8000-000000002423-b",
           label: "B",
-          bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+          bodyMarkdown: "Any two antiderivatives must be identical."
         },
         {
-          id: "00000007-0000-4000-8000-000000002423-5",
+          id: "00000007-0000-4000-8000-000000002423-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Any two antiderivatives can differ by any differentiable function."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002423-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002423-a"]
       },
       hints: [
-        "Use the computation role and the section C5.9 Antiderivatives.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The derivative of $G-F$ is zero, so $G-F$ is constant on the interval.",
+      solutionLatex: "G(x)=F(x)+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6563,7 +6869,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-C"
         }
       ],
-      tags: ["C5", "C5.9", "computation", "C5.9-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "computation",
+        "C5.9-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6572,23 +6885,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000243",
-      kind: "free-form-latex",
+      kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.9-C: find basic antiderivatives before formal integration. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.9-C: Fill an antiderivative of $3x^2+2\\cos x$.",
+      promptLatex: "3x^2+2\\cos x",
       validation: {
-        kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        kind: "step-derivation",
+        steps: [
+          {
+            id: "00000012-0000-4000-8000-000000024391",
+            promptMarkdown: "Antiderivative of $3x^2$.",
+            acceptedLatex: ["x^3"],
+            hintMarkdown: "Differentiate $x^3$ to get $3x^2$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024392",
+            promptMarkdown: "Antiderivative of $2\\cos x$.",
+            acceptedLatex: ["2\\sin x"],
+            hintMarkdown: "Differentiate $\\sin x$ to get $\\cos x$."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024393",
+            promptMarkdown: "Constant term.",
+            acceptedLatex: ["C", "+C"],
+            hintMarkdown: "Every family of primitives includes an arbitrary constant."
+          }
+        ]
       },
       hints: [
-        "Use the computation role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "Differentiate the final expression to check it.",
+      solutionLatex: "x^3+2\\sin x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6597,7 +6926,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-C"
         }
       ],
-      tags: ["C5", "C5.9", "computation", "C5.9-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "computation",
+        "C5.9-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6608,21 +6944,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000243",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.9-C: find basic antiderivatives before formal integration. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.9-C: Type a family of antiderivatives for $3x^2+2\\cos x$.",
+      promptLatex: "3x^2+2\\cos x",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["x^3+2\\sin x+C"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.9 Antiderivatives.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.9 Antiderivatives: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.9-C as a computation study unit: find basic antiderivatives before formal integration. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "The derivative of $x^3+2\\sin x+C$ is $3x^2+2\\cos x$.",
+      solutionLatex: "x^3+2\\sin x+C",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6631,7 +6965,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.9-C"
         }
       ],
-      tags: ["C5", "C5.9", "computation", "C5.9-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.9",
+        "computation",
+        "C5.9-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6643,20 +6984,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.10-H: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.10-H: Type the compact L'Hopital conclusion after the hypotheses are checked.",
+      promptLatex: "\\text{L'Hopital}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The original quotient limit equals the derivative quotient limit only under the valid indeterminate-form hypotheses.",
+      solutionLatex: "\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6665,7 +7006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-H"
         }
       ],
-      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style"],
+      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6677,20 +7018,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.10-H: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.10-H: Enter the value of $\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}$ as a decimal.",
+      promptLatex: "\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 0.2,
         tolerance: 0.001
       },
       hints: [
-        "Use the theorem role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "L'Hopital gives $\\lim_{x\\to0}\\frac{e^x}{5+2x}=1/5$.",
+      solutionLatex: "\\frac15",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6699,7 +7039,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-H"
         }
       ],
-      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style"],
+      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6710,40 +7050,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000244",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.10-H: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.10-H: Choose the valid L'Hopital habit.",
+      promptLatex: "\\frac{f(x)}{g(x)}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002433-3",
+          id: "00000007-0000-4000-8000-000000002433-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "First check the quotient is $0/0$ or infinity/infinity and that the derivative quotient limit exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000002433-4",
+          id: "00000007-0000-4000-8000-000000002433-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Differentiate numerator and denominator for every quotient limit."
         },
         {
-          id: "00000007-0000-4000-8000-000000002433-5",
+          id: "00000007-0000-4000-8000-000000002433-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Apply the rule only when numerator and denominator are polynomials."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002433-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002433-a"]
       },
       hints: [
-        "Use the theorem role and the section C5.10 L'Hopital's rule.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Misusing L'Hopital on a non-indeterminate quotient can change the answer.",
+      solutionLatex: "\\text{check indeterminate form first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6752,7 +7091,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-H"
         }
       ],
-      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style"],
+      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6763,33 +7102,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000244",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.10-H: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.10-H: Fill the L'Hopital computation.",
+      promptLatex: "\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000024491",
+            promptMarkdown: "Derivative of $e^x-1$.",
+            acceptedLatex: ["e^x"],
+            hintMarkdown: "Differentiate the numerator."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000024492",
+            promptMarkdown: "Derivative of $5x+x^2$.",
+            acceptedLatex: ["5+2x"],
+            hintMarkdown: "Differentiate the denominator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024493",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac15", "1/5"],
+            hintMarkdown: "Evaluate at $x=0$."
           }
         ]
       },
       hints: [
-        "Use the theorem role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+      solutionMarkdown: "The derivative quotient is continuous at $0$.",
+      solutionLatex: "\\frac15",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6798,7 +7141,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-H"
         }
       ],
-      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style"],
+      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6807,35 +7150,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000244",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.10-H: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.10-H: Evaluate $\\lim_{x\\to1}\\frac{\\ln x}{1-x}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{\\ln x}{1-x}",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["-1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the theorem role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.10-H as a theorem study unit: L'Hopital's rule for 0/0 and infinity/infinity forms under valid conditions. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "P\\Rightarrow Q",
+        "The form is $0/0$ and L'Hopital gives $\\lim_{x\\to1}\\frac{1/x}{-1}=-1$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6844,7 +7174,7 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-H"
         }
       ],
-      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style"],
+      tags: ["C5", "C5.10", "theorem", "C5.10-H", "exam-style", "authored-c5-practice"],
       isExtension: false
     },
     {
@@ -6856,20 +7186,20 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Typed LaTeX answer. C5.10-C: evaluate limits using L'Hopital and identify invalid uses. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+        "C5.10-C: Type the compact L'Hopital conclusion after the hypotheses are checked.",
+      promptLatex: "\\text{L'Hopital}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: ["\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "The original quotient limit equals the derivative quotient limit only under the valid indeterminate-form hypotheses.",
+      solutionLatex: "\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6878,7 +7208,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-C"
         }
       ],
-      tags: ["C5", "C5.10", "computation", "C5.10-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.10",
+        "computation",
+        "C5.10-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6890,20 +7227,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.10-C: evaluate limits using L'Hopital and identify invalid uses. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.10-C: Enter the value of $\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}$ as a decimal.",
+      promptLatex: "\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 0.2,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "L'Hopital gives $\\lim_{x\\to0}\\frac{e^x}{5+2x}=1/5$.",
+      solutionLatex: "\\frac15",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6912,7 +7248,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-C"
         }
       ],
-      tags: ["C5", "C5.10", "computation", "C5.10-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.10",
+        "computation",
+        "C5.10-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6923,40 +7266,39 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000245",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.10-C: evaluate limits using L'Hopital and identify invalid uses. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.10-C: Choose the valid L'Hopital habit.",
+      promptLatex: "\\frac{f(x)}{g(x)}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002443-3",
+          id: "00000007-0000-4000-8000-000000002443-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "First check the quotient is $0/0$ or infinity/infinity and that the derivative quotient limit exists."
         },
         {
-          id: "00000007-0000-4000-8000-000000002443-4",
+          id: "00000007-0000-4000-8000-000000002443-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Differentiate numerator and denominator for every quotient limit."
         },
         {
-          id: "00000007-0000-4000-8000-000000002443-5",
+          id: "00000007-0000-4000-8000-000000002443-c",
           label: "C",
           bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+            "Apply the rule only when numerator and denominator are polynomials."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002443-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002443-a"]
       },
       hints: [
-        "Use the computation role and the section C5.10 L'Hopital's rule.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Misusing L'Hopital on a non-indeterminate quotient can change the answer.",
+      solutionLatex: "\\text{check indeterminate form first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -6965,7 +7307,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-C"
         }
       ],
-      tags: ["C5", "C5.10", "computation", "C5.10-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.10",
+        "computation",
+        "C5.10-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -6976,33 +7325,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000245",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.10-C: evaluate limits using L'Hopital and identify invalid uses. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.10-C: Fill the L'Hopital computation.",
+      promptLatex: "\\lim_{x\\to0}\\frac{e^x-1}{5x+x^2}",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000024591",
+            promptMarkdown: "Derivative of $e^x-1$.",
+            acceptedLatex: ["e^x"],
+            hintMarkdown: "Differentiate the numerator."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000024592",
+            promptMarkdown: "Derivative of $5x+x^2$.",
+            acceptedLatex: ["5+2x"],
+            hintMarkdown: "Differentiate the denominator."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024593",
+            promptMarkdown: "Limit value.",
+            acceptedLatex: ["\\frac15", "1/5"],
+            hintMarkdown: "Evaluate at $x=0$."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+      solutionMarkdown: "The derivative quotient is continuous at $0$.",
+      solutionLatex: "\\frac15",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7011,7 +7364,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-C"
         }
       ],
-      tags: ["C5", "C5.10", "computation", "C5.10-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.10",
+        "computation",
+        "C5.10-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -7020,35 +7380,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000245",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.10-C: evaluate limits using L'Hopital and identify invalid uses. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.10-C: Evaluate $\\lim_{x\\to1}\\frac{\\ln x}{1-x}$.",
+      promptLatex: "\\lim_{x\\to1}\\frac{\\ln x}{1-x}",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["-1"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.10 L'Hopital's rule.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.10 L'Hopital's rule: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.10-C as a computation study unit: evaluate limits using L'Hopital and identify invalid uses. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "The form is $0/0$ and L'Hopital gives $\\lim_{x\\to1}\\frac{1/x}{-1}=-1$.",
+      solutionLatex: "-1",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7057,7 +7404,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.10-C"
         }
       ],
-      tags: ["C5", "C5.10", "computation", "C5.10-C", "exam-style"],
+      tags: [
+        "C5",
+        "C5.10",
+        "computation",
+        "C5.10-C",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -7068,21 +7422,22 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000246",
       kind: "free-form-latex",
       difficulty: 1,
-      promptMarkdown:
-        "Typed LaTeX answer. C5.P-Q: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Check endpoints, critical points, and theorem conditions explicitly.",
-      promptLatex: "\\frac{d}{dx}x^2",
+      promptMarkdown: "C5.P-Q: Type the C5 theorem-use checklist.",
+      promptLatex: "C5\\text{ checklist}",
       validation: {
         kind: "latex",
-        acceptedLatex: ["2x", "\\frac{d}{dx}x^2"],
-        requireEquivalentExpression: true
+        acceptedLatex: [
+          "\\text{hypotheses}\\to\\text{derivative}\\to\\text{conclusion}"
+        ],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.P Problems for Chapter 5.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This free-form-latex response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+        "Most C5 mistakes come from using a correct theorem before checking its hypotheses.",
+      solutionLatex: "\\text{hypotheses}\\to\\text{derivative}\\to\\text{conclusion}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7091,7 +7446,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.P-Q"
         }
       ],
-      tags: ["C5", "C5.P", "computation", "C5.P-Q", "exam-style"],
+      tags: [
+        "C5",
+        "C5.P",
+        "computation",
+        "C5.P-Q",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -7103,20 +7465,19 @@ export const chapterContentBundle: ChapterContentBundle = {
       kind: "numeric",
       difficulty: 1,
       promptMarkdown:
-        "Exam-style computation. C5.P-Q: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Compute the checkpoint value requested by the scaffold.",
-      promptLatex: "14",
+        "C5.P-Q: As a quick C5 review, enter the MVT point for $f(x)=x^2$ on $[1,3]$.",
+      promptLatex: "f(x)=x^2,\\quad [1,3]",
       validation: {
         kind: "numeric",
-        expected: 14,
+        expected: 2,
         tolerance: 0.001
       },
       hints: [
-        "Use the computation role and the section C5.P Problems for Chapter 5.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This numeric response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "14",
+      solutionMarkdown: "The secant slope is $4$ and $2c=4$.",
+      solutionLatex: "2",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7125,7 +7486,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.P-Q"
         }
       ],
-      tags: ["C5", "C5.P", "computation", "C5.P-Q", "exam-style"],
+      tags: [
+        "C5",
+        "C5.P",
+        "computation",
+        "C5.P-Q",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -7136,40 +7504,37 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000246",
       kind: "mcq",
       difficulty: 1,
-      promptMarkdown:
-        "Concept discrimination. C5.P-Q: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Choose the statement that matches the notes and the exam move.",
-      promptLatex: "answer",
+      promptMarkdown: "C5.P-Q: Choose the safest Chapter 5 exam habit.",
+      promptLatex: "\\text{C5 exam method}",
       options: [
         {
-          id: "00000007-0000-4000-8000-000000002453-3",
+          id: "00000007-0000-4000-8000-000000002453-a",
           label: "A",
           bodyMarkdown:
-            "Apply the chapter method: Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions."
+            "Select the theorem by the target conclusion, then verify the conditions before computing."
         },
         {
-          id: "00000007-0000-4000-8000-000000002453-4",
+          id: "00000007-0000-4000-8000-000000002453-b",
           label: "B",
           bodyMarkdown:
-            "Use a memorised final answer without checking the hypotheses or notation."
+            "Start differentiating immediately and choose a theorem afterward."
         },
         {
-          id: "00000007-0000-4000-8000-000000002453-5",
+          id: "00000007-0000-4000-8000-000000002453-c",
           label: "C",
-          bodyMarkdown:
-            "Treat the leaf as optional background and skip the worked-example step."
+          bodyMarkdown: "Use L'Hopital for every limit in Chapter 5."
         }
       ],
       validation: {
         kind: "mcq",
-        correctOptionIds: ["00000007-0000-4000-8000-000000002453-3"]
+        correctOptionIds: ["00000007-0000-4000-8000-000000002453-a"]
       },
       hints: [
-        "Use the computation role and the section C5.P Problems for Chapter 5.",
-        "Reject any option that skips hypotheses or notation."
+        "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
-      solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This mcq response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "2x",
+      solutionMarkdown: "C5 blends theorem hypotheses with derivative computations.",
+      solutionLatex: "\\text{check conditions first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7178,7 +7543,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.P-Q"
         }
       ],
-      tags: ["C5", "C5.P", "computation", "C5.P-Q", "exam-style"],
+      tags: [
+        "C5",
+        "C5.P",
+        "computation",
+        "C5.P-Q",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -7189,33 +7561,40 @@ export const chapterContentBundle: ChapterContentBundle = {
       subTopicId: "00000003-0000-4000-8000-000000000246",
       kind: "step-derivation",
       difficulty: 1,
-      promptMarkdown:
-        "Proof step-fill. C5.P-Q: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+      promptMarkdown: "C5.P-Q: Fill the general C5 proof/computation order.",
+      promptLatex: "\\text{C5 method}",
       validation: {
         kind: "step-derivation",
         steps: [
           {
-            id: "00000012-0000-4000-8000-000000012031",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
+            id: "00000012-0000-4000-8000-000000024691",
+            promptMarkdown: "First step.",
+            acceptedLatex: ["\\text{check hypotheses}"],
+            hintMarkdown:
+              "Continuity, differentiability, interval, or indeterminate-form conditions come first."
           },
           {
-            id: "00000012-0000-4000-8000-000000012032",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
+            id: "00000012-0000-4000-8000-000000024692",
+            promptMarkdown: "Second step.",
+            acceptedLatex: ["\\text{differentiate}"],
+            hintMarkdown: "Most C5 tools use derivative information."
+          },
+          {
+            id: "00000012-0000-4000-8000-000000024693",
+            promptMarkdown: "Final step.",
+            acceptedLatex: ["\\text{state conclusion}"],
+            hintMarkdown: "Finish with the theorem's exact conclusion."
           }
         ]
       },
       hints: [
-        "Use the computation role and the section C5.P Problems for Chapter 5.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "This pattern covers MVT, monotonicity, extrema, zero counts, antiderivatives, and L'Hopital.",
+      solutionLatex:
+        "\\text{check hypotheses}\\to\\text{differentiate}\\to\\text{state conclusion}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7224,7 +7603,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.P-Q"
         }
       ],
-      tags: ["C5", "C5.P", "computation", "C5.P-Q", "exam-style"],
+      tags: [
+        "C5",
+        "C5.P",
+        "computation",
+        "C5.P-Q",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     },
     {
@@ -7233,35 +7619,23 @@ export const chapterContentBundle: ChapterContentBundle = {
       updatedAt: "2026-05-19T00:00:00.000Z",
       topicId: "00000002-0000-4000-8000-000000000012",
       subTopicId: "00000003-0000-4000-8000-000000000246",
-      kind: "step-derivation",
+      kind: "free-form-latex",
       difficulty: 1,
       promptMarkdown:
-        "Proof step-fill. C5.P-Q: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Fill the condition and conclusion fields in order.",
-      promptLatex: "P\\Rightarrow Q",
+        "C5.P-Q: Type the short warning that prevents most C5 theorem errors.",
+      promptLatex: "\\text{common C5 trap}",
       validation: {
-        kind: "step-derivation",
-        steps: [
-          {
-            id: "00000012-0000-4000-8000-000000012041",
-            promptMarkdown: "State the condition or hypothesis used first.",
-            acceptedLatex: ["P", "condition", "hypothesis"],
-            hintMarkdown: "Name the condition before applying the result."
-          },
-          {
-            id: "00000012-0000-4000-8000-000000012042",
-            promptMarkdown: "State the conclusion or computed target.",
-            acceptedLatex: ["Q", "result", "answer"],
-            hintMarkdown: "Finish with the theorem conclusion or final quantity."
-          }
-        ]
+        kind: "latex",
+        acceptedLatex: ["\\text{check hypotheses first}"],
+        requireEquivalentExpression: false
       },
       hints: [
-        "Use the computation role and the section C5.P Problems for Chapter 5.",
-        "Write the formal object first, then simplify or compute."
+        "Use the C5 method from C5.P Problems for Chapter 5: check the theorem hypotheses before using derivative information.",
+        "Typed answers should be LaTeX for theorem statements, inequalities, extrema conclusions, antiderivatives, and L'Hopital limits; use the rendered preview to catch missing intervals and constants."
       ],
       solutionMarkdown:
-        "Use C5.P-Q as a computation study unit: MVT, proof, inequalities, error bounds, monotonicity, second derivative, optimization, zeros, antiderivatives, L'Hopital. Start from $f'(c)=\\frac{f(b)-f(a)}{b-a}$, apply the chapter method (Verify theorem hypotheses, analyse derivative signs, and translate optimisation conditions.), and avoid the common trap: Using Rolle or MVT when differentiability fails.. This step-derivation response is exam-style because it requires the formal condition and the computation or proof role, not just recognition.",
-      solutionLatex: "answer",
+        "Correct derivative work is not enough if the theorem conditions fail.",
+      solutionLatex: "\\text{check hypotheses first}",
       sourceRefs: [
         {
           sourceId: "math1a-notes",
@@ -7270,7 +7644,14 @@ export const chapterContentBundle: ChapterContentBundle = {
           note: "C5.P-Q"
         }
       ],
-      tags: ["C5", "C5.P", "computation", "C5.P-Q", "exam-style"],
+      tags: [
+        "C5",
+        "C5.P",
+        "computation",
+        "C5.P-Q",
+        "exam-style",
+        "authored-c5-practice"
+      ],
       isExtension: false
     }
   ],
@@ -7421,7 +7802,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002221",
-      title: "C5.1-H answer help",
+      title: "C5.1-H C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7442,7 +7823,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002222",
-      title: "C5.1-H answer help",
+      title: "C5.1-H C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7462,7 +7843,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002223",
-      title: "C5.1-H answer help",
+      title: "C5.1-H C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7482,7 +7863,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002224",
-      title: "C5.1-H answer help",
+      title: "C5.1-H C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7502,11 +7883,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002225",
-      title: "C5.1-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.1-H C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7522,7 +7904,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002231",
-      title: "C5.1-C answer help",
+      title: "C5.1-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7543,7 +7925,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002232",
-      title: "C5.1-C answer help",
+      title: "C5.1-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7563,7 +7945,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002233",
-      title: "C5.1-C answer help",
+      title: "C5.1-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7583,7 +7965,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002234",
-      title: "C5.1-C answer help",
+      title: "C5.1-C C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7603,11 +7985,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002235",
-      title: "C5.1-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.1-C C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7623,7 +8006,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002241",
-      title: "C5.2-P answer help",
+      title: "C5.2-P C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7644,7 +8027,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002242",
-      title: "C5.2-P answer help",
+      title: "C5.2-P C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7664,7 +8047,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002243",
-      title: "C5.2-P answer help",
+      title: "C5.2-P C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7684,7 +8067,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002251",
-      title: "C5.2-H answer help",
+      title: "C5.2-H C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7705,7 +8088,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002252",
-      title: "C5.2-H answer help",
+      title: "C5.2-H C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7725,7 +8108,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002253",
-      title: "C5.2-H answer help",
+      title: "C5.2-H C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7745,7 +8128,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002261",
-      title: "C5.3-A answer help",
+      title: "C5.3-A C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7766,7 +8149,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002262",
-      title: "C5.3-A answer help",
+      title: "C5.3-A C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7786,7 +8169,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002263",
-      title: "C5.3-A answer help",
+      title: "C5.3-A C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7806,7 +8189,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002271",
-      title: "C5.3-C answer help",
+      title: "C5.3-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7827,7 +8210,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002272",
-      title: "C5.3-C answer help",
+      title: "C5.3-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7847,7 +8230,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002273",
-      title: "C5.3-C answer help",
+      title: "C5.3-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7867,7 +8250,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002274",
-      title: "C5.3-C answer help",
+      title: "C5.3-C C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7887,11 +8270,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002275",
-      title: "C5.3-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.3-C C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -7907,7 +8291,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002281",
-      title: "C5.4-A answer help",
+      title: "C5.4-A C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7928,7 +8312,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002282",
-      title: "C5.4-A answer help",
+      title: "C5.4-A C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7948,7 +8332,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002283",
-      title: "C5.4-A answer help",
+      title: "C5.4-A C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7968,7 +8352,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002291",
-      title: "C5.4-C answer help",
+      title: "C5.4-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -7989,7 +8373,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002292",
-      title: "C5.4-C answer help",
+      title: "C5.4-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8009,7 +8393,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002293",
-      title: "C5.4-C answer help",
+      title: "C5.4-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8029,12 +8413,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002294",
-      title: "C5.4-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.4-C C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8050,7 +8433,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002295",
-      title: "C5.4-C answer help",
+      title: "C5.4-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8071,7 +8454,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002301",
-      title: "C5.5-H answer help",
+      title: "C5.5-H C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8092,7 +8475,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002302",
-      title: "C5.5-H answer help",
+      title: "C5.5-H C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8112,7 +8495,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002303",
-      title: "C5.5-H answer help",
+      title: "C5.5-H C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8132,7 +8515,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002304",
-      title: "C5.5-H answer help",
+      title: "C5.5-H C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8152,11 +8535,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002305",
-      title: "C5.5-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.5-H C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -8172,7 +8556,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002311",
-      title: "C5.5-C answer help",
+      title: "C5.5-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8193,7 +8577,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002312",
-      title: "C5.5-C answer help",
+      title: "C5.5-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8213,7 +8597,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002313",
-      title: "C5.5-C answer help",
+      title: "C5.5-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8233,12 +8617,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002314",
-      title: "C5.5-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.5-C C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8254,7 +8637,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002315",
-      title: "C5.5-C answer help",
+      title: "C5.5-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8275,7 +8658,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002321",
-      title: "C5.6-D answer help",
+      title: "C5.6-D C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8296,7 +8679,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002322",
-      title: "C5.6-D answer help",
+      title: "C5.6-D C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8316,7 +8699,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002323",
-      title: "C5.6-D answer help",
+      title: "C5.6-D C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8336,12 +8719,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002324",
-      title: "C5.6-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.6-D C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8357,7 +8739,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002325",
-      title: "C5.6-D answer help",
+      title: "C5.6-D C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8378,7 +8760,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002331",
-      title: "C5.6-H answer help",
+      title: "C5.6-H C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8399,7 +8781,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002332",
-      title: "C5.6-H answer help",
+      title: "C5.6-H C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8419,7 +8801,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002333",
-      title: "C5.6-H answer help",
+      title: "C5.6-H C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8439,7 +8821,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002334",
-      title: "C5.6-H answer help",
+      title: "C5.6-H C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8459,11 +8841,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002335",
-      title: "C5.6-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.6-H C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -8479,7 +8862,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002341",
-      title: "C5.6-C answer help",
+      title: "C5.6-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8500,7 +8883,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002342",
-      title: "C5.6-C answer help",
+      title: "C5.6-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8520,7 +8903,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002343",
-      title: "C5.6-C answer help",
+      title: "C5.6-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8540,12 +8923,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002344",
-      title: "C5.6-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.6-C C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8561,7 +8943,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002345",
-      title: "C5.6-C answer help",
+      title: "C5.6-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8582,7 +8964,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002351",
-      title: "C5.7-D answer help",
+      title: "C5.7-D C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8603,7 +8985,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002352",
-      title: "C5.7-D answer help",
+      title: "C5.7-D C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8623,7 +9005,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002353",
-      title: "C5.7-D answer help",
+      title: "C5.7-D C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8643,12 +9025,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002354",
-      title: "C5.7-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.7-D C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8664,12 +9045,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002355",
-      title: "C5.7-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.7-D C5 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8685,7 +9065,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002361",
-      title: "C5.7-H answer help",
+      title: "C5.7-H C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8706,7 +9086,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002362",
-      title: "C5.7-H answer help",
+      title: "C5.7-H C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8726,7 +9106,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002363",
-      title: "C5.7-H answer help",
+      title: "C5.7-H C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8746,7 +9126,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002364",
-      title: "C5.7-H answer help",
+      title: "C5.7-H C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8766,8 +9146,8 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002365",
-      title: "C5.7-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.7-H C5 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
         "Giving only a final answer without the method implied by the question."
@@ -8786,7 +9166,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002371",
-      title: "C5.7-C answer help",
+      title: "C5.7-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8807,7 +9187,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002372",
-      title: "C5.7-C answer help",
+      title: "C5.7-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8827,7 +9207,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002373",
-      title: "C5.7-C answer help",
+      title: "C5.7-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8847,12 +9227,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002374",
-      title: "C5.7-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.7-C C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8868,12 +9247,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002375",
-      title: "C5.7-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.7-C C5 answer help",
+      examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -8889,7 +9267,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002381",
-      title: "C5.8-A answer help",
+      title: "C5.8-A C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8910,7 +9288,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002382",
-      title: "C5.8-A answer help",
+      title: "C5.8-A C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8930,7 +9308,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002383",
-      title: "C5.8-A answer help",
+      title: "C5.8-A C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8950,7 +9328,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002391",
-      title: "C5.8-C answer help",
+      title: "C5.8-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8971,7 +9349,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002392",
-      title: "C5.8-C answer help",
+      title: "C5.8-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -8991,7 +9369,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002393",
-      title: "C5.8-C answer help",
+      title: "C5.8-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9011,7 +9389,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002394",
-      title: "C5.8-C answer help",
+      title: "C5.8-C C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9031,11 +9409,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002395",
-      title: "C5.8-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.8-C C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -9051,7 +9430,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002401",
-      title: "C5.9-D answer help",
+      title: "C5.9-D C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9072,7 +9451,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002402",
-      title: "C5.9-D answer help",
+      title: "C5.9-D C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9092,7 +9471,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002403",
-      title: "C5.9-D answer help",
+      title: "C5.9-D C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9112,12 +9491,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002404",
-      title: "C5.9-D answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.9-D C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -9133,7 +9511,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002405",
-      title: "C5.9-D answer help",
+      title: "C5.9-D C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9154,7 +9532,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002411",
-      title: "C5.9-H answer help",
+      title: "C5.9-H C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9175,7 +9553,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002412",
-      title: "C5.9-H answer help",
+      title: "C5.9-H C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9195,7 +9573,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002413",
-      title: "C5.9-H answer help",
+      title: "C5.9-H C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9215,7 +9593,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002414",
-      title: "C5.9-H answer help",
+      title: "C5.9-H C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9235,11 +9613,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002415",
-      title: "C5.9-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.9-H C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -9255,7 +9634,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002421",
-      title: "C5.9-C answer help",
+      title: "C5.9-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9276,7 +9655,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002422",
-      title: "C5.9-C answer help",
+      title: "C5.9-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9296,7 +9675,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002423",
-      title: "C5.9-C answer help",
+      title: "C5.9-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9316,12 +9695,11 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002424",
-      title: "C5.9-C answer help",
-      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
+      title: "C5.9-C C5 answer help",
+      examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question.",
-        "Using plain text where LaTeX grouping is required."
+        "Giving only a final answer without the method implied by the question."
       ],
       sourceRefs: [
         {
@@ -9337,7 +9715,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002425",
-      title: "C5.9-C answer help",
+      title: "C5.9-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9358,7 +9736,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002431",
-      title: "C5.10-H answer help",
+      title: "C5.10-H C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9379,7 +9757,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002432",
-      title: "C5.10-H answer help",
+      title: "C5.10-H C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9399,7 +9777,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002433",
-      title: "C5.10-H answer help",
+      title: "C5.10-H C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9419,7 +9797,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002434",
-      title: "C5.10-H answer help",
+      title: "C5.10-H C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9439,11 +9817,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002435",
-      title: "C5.10-H answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.10-H C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -9459,7 +9838,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002441",
-      title: "C5.10-C answer help",
+      title: "C5.10-C C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9480,7 +9859,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002442",
-      title: "C5.10-C answer help",
+      title: "C5.10-C C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9500,7 +9879,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002443",
-      title: "C5.10-C answer help",
+      title: "C5.10-C C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9520,7 +9899,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002444",
-      title: "C5.10-C answer help",
+      title: "C5.10-C C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9540,11 +9919,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002445",
-      title: "C5.10-C answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.10-C C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -9560,7 +9940,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002451",
-      title: "C5.P-Q answer help",
+      title: "C5.P-Q C5 answer help",
       examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9581,7 +9961,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002452",
-      title: "C5.P-Q answer help",
+      title: "C5.P-Q C5 answer help",
       examples: ["3", "-1.25", "0.001"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9601,7 +9981,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002453",
-      title: "C5.P-Q answer help",
+      title: "C5.P-Q C5 answer help",
       examples: ["Choose one option only."],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9621,7 +10001,7 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002454",
-      title: "C5.P-Q answer help",
+      title: "C5.P-Q C5 answer help",
       examples: ["condition then result", "P then Q"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
@@ -9641,11 +10021,12 @@ export const chapterContentBundle: ChapterContentBundle = {
       createdAt: "2026-05-19T00:00:00.000Z",
       updatedAt: "2026-05-19T00:00:00.000Z",
       questionId: "00000007-0000-4000-8000-000000002455",
-      title: "C5.P-Q answer help",
-      examples: ["condition then result", "P then Q"],
+      title: "C5.P-Q C5 answer help",
+      examples: ["\\frac{x^2}{2}+C", "2x", "r(\\cos\\theta+i\\sin\\theta)"],
       commonMistakes: [
         "Dropping the condition or domain restriction.",
-        "Giving only a final answer without the method implied by the question."
+        "Giving only a final answer without the method implied by the question.",
+        "Using plain text where LaTeX grouping is required."
       ],
       sourceRefs: [
         {
@@ -9761,13 +10142,13 @@ export const chapterContentBundle: ChapterContentBundle = {
       "00000007-0000-4000-8000-000000002221",
       "00000007-0000-4000-8000-000000002222",
       "00000007-0000-4000-8000-000000002223",
+      "00000007-0000-4000-8000-000000002225",
       "00000007-0000-4000-8000-000000002231",
       "00000007-0000-4000-8000-000000002232",
       "00000007-0000-4000-8000-000000002233",
+      "00000007-0000-4000-8000-000000002235",
       "00000007-0000-4000-8000-000000002241",
-      "00000007-0000-4000-8000-000000002242",
-      "00000007-0000-4000-8000-000000002243",
-      "00000007-0000-4000-8000-000000002251"
+      "00000007-0000-4000-8000-000000002242"
     ],
     timeLimitSeconds: 600,
     passingScorePercent: 70,
@@ -9800,18 +10181,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002221",
         "00000007-0000-4000-8000-000000002222",
-        "00000007-0000-4000-8000-000000002223"
+        "00000007-0000-4000-8000-000000002223",
+        "00000007-0000-4000-8000-000000002225"
       ]
     },
     {
@@ -9832,18 +10215,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002231",
         "00000007-0000-4000-8000-000000002232",
-        "00000007-0000-4000-8000-000000002233"
+        "00000007-0000-4000-8000-000000002233",
+        "00000007-0000-4000-8000-000000002235"
       ]
     },
     {
@@ -9860,8 +10245,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9884,8 +10270,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "mvt-optimization",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9908,8 +10295,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9936,18 +10324,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002271",
         "00000007-0000-4000-8000-000000002272",
-        "00000007-0000-4000-8000-000000002273"
+        "00000007-0000-4000-8000-000000002273",
+        "00000007-0000-4000-8000-000000002275"
       ]
     },
     {
@@ -9964,8 +10354,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -9991,20 +10382,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002291",
         "00000007-0000-4000-8000-000000002292",
         "00000007-0000-4000-8000-000000002293",
-        "00000007-0000-4000-8000-000000002294",
         "00000007-0000-4000-8000-000000002295"
       ]
     },
@@ -10026,18 +10417,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002301",
         "00000007-0000-4000-8000-000000002302",
-        "00000007-0000-4000-8000-000000002303"
+        "00000007-0000-4000-8000-000000002303",
+        "00000007-0000-4000-8000-000000002305"
       ]
     },
     {
@@ -10057,20 +10450,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002311",
         "00000007-0000-4000-8000-000000002312",
         "00000007-0000-4000-8000-000000002313",
-        "00000007-0000-4000-8000-000000002314",
         "00000007-0000-4000-8000-000000002315"
       ]
     },
@@ -10091,20 +10484,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002321",
         "00000007-0000-4000-8000-000000002322",
         "00000007-0000-4000-8000-000000002323",
-        "00000007-0000-4000-8000-000000002324",
         "00000007-0000-4000-8000-000000002325"
       ]
     },
@@ -10126,18 +10519,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002331",
         "00000007-0000-4000-8000-000000002332",
-        "00000007-0000-4000-8000-000000002333"
+        "00000007-0000-4000-8000-000000002333",
+        "00000007-0000-4000-8000-000000002335"
       ]
     },
     {
@@ -10157,20 +10552,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002341",
         "00000007-0000-4000-8000-000000002342",
         "00000007-0000-4000-8000-000000002343",
-        "00000007-0000-4000-8000-000000002344",
         "00000007-0000-4000-8000-000000002345"
       ]
     },
@@ -10191,20 +10586,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
-        "free-form-latex"
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002351",
         "00000007-0000-4000-8000-000000002352",
         "00000007-0000-4000-8000-000000002353",
-        "00000007-0000-4000-8000-000000002354",
         "00000007-0000-4000-8000-000000002355"
       ]
     },
@@ -10226,18 +10621,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002361",
         "00000007-0000-4000-8000-000000002362",
-        "00000007-0000-4000-8000-000000002363"
+        "00000007-0000-4000-8000-000000002363",
+        "00000007-0000-4000-8000-000000002365"
       ]
     },
     {
@@ -10257,20 +10654,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
-        "free-form-latex"
+        "step-derivation",
+        "numeric"
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002371",
         "00000007-0000-4000-8000-000000002372",
         "00000007-0000-4000-8000-000000002373",
-        "00000007-0000-4000-8000-000000002374",
         "00000007-0000-4000-8000-000000002375"
       ]
     },
@@ -10288,8 +10685,9 @@ export const chapterContentBundle: ChapterContentBundle = {
       questionKinds: ["free-form-latex", "numeric", "mcq"],
       questionCount: 3,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 3,
       nonMcqCount: 2,
       requiredNonMcqCount: 2,
       bossEligibleQuestionIds: [
@@ -10316,18 +10714,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002391",
         "00000007-0000-4000-8000-000000002392",
-        "00000007-0000-4000-8000-000000002393"
+        "00000007-0000-4000-8000-000000002393",
+        "00000007-0000-4000-8000-000000002395"
       ]
     },
     {
@@ -10347,20 +10747,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002401",
         "00000007-0000-4000-8000-000000002402",
         "00000007-0000-4000-8000-000000002403",
-        "00000007-0000-4000-8000-000000002404",
         "00000007-0000-4000-8000-000000002405"
       ]
     },
@@ -10382,18 +10782,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002411",
         "00000007-0000-4000-8000-000000002412",
-        "00000007-0000-4000-8000-000000002413"
+        "00000007-0000-4000-8000-000000002413",
+        "00000007-0000-4000-8000-000000002415"
       ]
     },
     {
@@ -10413,20 +10815,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "free-form-latex",
         "numeric",
         "mcq",
-        "free-form-latex",
+        "step-derivation",
         "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "secant-tangent",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002421",
         "00000007-0000-4000-8000-000000002422",
         "00000007-0000-4000-8000-000000002423",
-        "00000007-0000-4000-8000-000000002424",
         "00000007-0000-4000-8000-000000002425"
       ]
     },
@@ -10448,18 +10850,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "mvt-optimization",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002431",
         "00000007-0000-4000-8000-000000002432",
-        "00000007-0000-4000-8000-000000002433"
+        "00000007-0000-4000-8000-000000002433",
+        "00000007-0000-4000-8000-000000002435"
       ]
     },
     {
@@ -10480,18 +10884,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "limit-explorer",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002441",
         "00000007-0000-4000-8000-000000002442",
-        "00000007-0000-4000-8000-000000002443"
+        "00000007-0000-4000-8000-000000002443",
+        "00000007-0000-4000-8000-000000002445"
       ]
     },
     {
@@ -10512,18 +10918,20 @@ export const chapterContentBundle: ChapterContentBundle = {
         "numeric",
         "mcq",
         "step-derivation",
-        "step-derivation"
+        "free-form-latex"
       ],
       questionCount: 5,
       widgetKey: "function-inequality-refresher",
-      authoredOverlay: false,
-      authoredQuestionCount: 0,
+      authoredOverlay: true,
+      authoredReview: "C5 manual authored exam-quality pass",
+      authoredQuestionCount: 5,
       nonMcqCount: 4,
       requiredNonMcqCount: 3,
       bossEligibleQuestionIds: [
         "00000007-0000-4000-8000-000000002451",
         "00000007-0000-4000-8000-000000002452",
-        "00000007-0000-4000-8000-000000002453"
+        "00000007-0000-4000-8000-000000002453",
+        "00000007-0000-4000-8000-000000002455"
       ]
     }
   ]
